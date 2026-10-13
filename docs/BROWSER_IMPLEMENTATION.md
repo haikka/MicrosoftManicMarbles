@@ -85,3 +85,7 @@ Replaced biography dialog with navigation to an in-screen canvas. Keyboard B use
 ## Build 0.7.0 — shared artwork size and match configuration
 
 All artwork/gameplay screens share an 800px responsive footprint. Selection settings moved into an in-screen Game Setup destination showing original GAME_SETUP art; functional wins/difficulty controls are below it. Options now contains sound and simulation clock. Original Game Setup's multiplayer/team/player/input configuration is documented but unported. See GAME_SETUP_AUDIT.md for original versus adapted organization and browser checks. All 24 tests pass.
+
+## Build 0.7.1 — remove Quick Setup
+
+Removed the alternate selection cards, mode state and toggle row. Selection and biography artwork rectangles now match exactly in browser checks: top164.79, left174.55, width798.18, height598.64 CSS pixels at the tested viewport. Mouse Back and B release return correctly, with no captured errors. This is a UI-only change; gameplay rules are unchanged.

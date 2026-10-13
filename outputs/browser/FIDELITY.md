@@ -40,7 +40,7 @@ The distinction below applies to the implementation, not just the investigation.
 | Second Chance | First two eliminated slots get bumper movement, elevator toggles or tilt/door control | Assignment condition follows code. Movement limits, controls and actuator timing approximate. Dead CPU players do not operate Second Chance. |
 | Nuke | At tick3900, radial impulse, sound/ring effect, opened perimeter boundaries and forced trap opening | **Only scheduled creation is confirmed. All consequences implemented here are new.** Open boundaries stay open to permit a long round to finish. |
 | Audio | Original PCM through Web Audio; shared gain, short same-sound retrigger guard, survivor music loops | Mixer levels, overlap limits, resampling, spatialization and loop transition behavior are not DirectSound-equivalent. |
-| UI and progression | Original-art character/field selection by default, optional combined Quick setup, original score/victory composition, four-player free-for-all, first 1/3/5 wins | Portrait order/positions and result positions/counts follow `0x41f540`, `0x41ef40`, `0x41bc50`. Navigation, 100 ms portrait animation cadence, steady WINNER banner, numeric score font and centered field preview are adapted. Original field carousel transform, menu scheduler, high scores, passwords, teams and joystick setup are not ported. |
+| UI and progression | Original-art character/field selection by default,  original score/victory composition, four-player free-for-all, first 1/3/5 wins | Portrait order/positions and result positions/counts follow `0x41f540`, `0x41ef40`, `0x41bc50`. Navigation, 100 ms portrait animation cadence, steady WINNER banner, numeric score font and centered field preview are adapted. Original field carousel transform, menu scheduler, high scores, passwords, teams and joystick setup are not ported. |
 | Keyboard | Arrows or WASD; J charge, Space jump, K offense, L defense; Esc/P pause | Entirely new scheme chosen for browser play. Original executable defaults were arrows with Enter/Space/Shift/Ctrl. No gamepad is required. |
 
 ## What is deliberately not claimed
@@ -60,7 +60,7 @@ The first playable core uses dependency-free JavaScript modules instead of immed
 ## Build 0.2 corrections
 
 - The Bumpers rear rail previously connected the two high ramp endpoints with a single floating segment. It now follows the recovered piecewise floor/ramp profile; the same correction applies to the front ramp rails. This is a renderer correction, not a new tall wall or changed collision behavior.
-- Restored the original selection artwork, nine-cell layout (five characters remain locked), highlight/name graphics, original biographies, score/victory backgrounds and portrait animations. Quick setup remains available; gameplay keys remain visible below either setup. Animation cadence and field-preview transform are still adapted.
+- Restored the original selection artwork, nine-cell layout (five characters remain locked), highlight/name graphics, original biographies, score/victory backgrounds and portrait animations.  gameplay keys remain visible below either setup. Animation cadence and field-preview transform are still adapted.
 - Removed the two document links from the in-game notes. Full documents remain in the delivered project, with no external navigation required from the standalone game.
 - No custom cursor image is defined by the game. The supplied glowing-pointer crop could not be tied to an application element; it may be an in-app browser/automation indicator. No system cursor settings were changed.
 
@@ -93,3 +93,7 @@ Biography is an in-screen view, not a browser dialog. Hold keyboard B to view an
 ## Build 0.7.0 — screen size and Game Setup
 
 Unified responsive 800px artwork footprint across screens, including selection/biography/gameplay. Match settings no longer occupy a selection sidebar; wins and difficulty are in Game Setup, sound/clock in Options. GAME_SETUP background is original; functional HTML controls below it and this menu organization are adaptations. The original placed wins/difficulty in Options and Game Setup controlled player count, multiplayer/teams and input configuration. Those original team/player/device controls remain unavailable; the artwork's labels are not active buttons. The browser supports one keyboard player versus three CPUs.
+
+## Build 0.7.1 — original selection only
+
+Removed Quick Setup and its presentation toggle, card UI and switching logic. Original artwork is the only selection flow. Selection and biography share heading spacing and the same measured artwork rectangle, eliminating vertical movement when viewing a biography.
