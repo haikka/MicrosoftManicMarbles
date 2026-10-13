@@ -19,3 +19,5 @@ Controls and help are inside the game. The repository's root README describes th
 ## Edit and package
 
 Edit the .mjs, HTML and CSS files in this folder. Runtime media are in assets/. The full repository provides `scripts/package_browser.py` to generate standalone HTML and the portable source ZIP. Tests use `node --test tests/*.test.mjs` from the repository/ZIP root (verified with Node 21.4.0). Neither packaging nor tests is required merely to run this source.
+
+Game Setup contains match length and CPU difficulty; Options contains sound and simulation clock. Original teams/player-device configuration, passwords and high scores remain unavailable.

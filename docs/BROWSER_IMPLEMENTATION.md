@@ -81,3 +81,7 @@ Game Setup now displays an unimplemented notice. New Game always resets setupSty
 ## Build 0.6.2 — biographies
 
 Replaced biography dialog with navigation to an in-screen canvas. Keyboard B uses hold/release return supported by 0x40d930 and input polling; mouse uses Back/Esc/Enter. Character selection is preserved. Original image size/position retained; surrounding background composition remains adapted.
+
+## Build 0.7.0 — shared artwork size and match configuration
+
+All artwork/gameplay screens share an 800px responsive footprint. Selection settings moved into an in-screen Game Setup destination showing original GAME_SETUP art; functional wins/difficulty controls are below it. Options now contains sound and simulation clock. Original Game Setup's multiplayer/team/player/input configuration is documented but unported. See GAME_SETUP_AUDIT.md for original versus adapted organization and browser checks. All 24 tests pass.

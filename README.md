@@ -34,7 +34,7 @@ Controls and help are available inside the game. Developer setup and alternative
 ## Limits and unfinished features
 
 - The five unavailable characters and additional retail arenas are not implemented.
-- **Game Setup, Enter Password and High Scores** show explicit unimplemented notices. Options provides adapted browser settings. Quit tells you to close the browser tab.
+- **Enter Password and High Scores** show explicit unimplemented notices. Game Setup controls match length and CPU difficulty; Options controls sound and simulation timing. Original teams/player-device setup remain unavailable. Quit tells you to close the browser tab.
 - **36 Hz is a provisional simulation clock.** Original runtime timing has not been measured. CPU AI/difficulty, physics ordering, special collisions, camera/rendering, projectile and capture behavior, some hazards, effect graphics and sound mixing include approximations.
 - The late-round nuke consequences and parts of Second Chance behavior are reconstructed. The round-end hold/fade and keyboard/mouse adaptations are new presentation choices.
 - There is no multiplayer, original joystick/force-feedback support, complete original Windows logic port or original-runtime equivalence test.

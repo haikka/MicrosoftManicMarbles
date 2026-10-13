@@ -49,11 +49,9 @@ $('#new-game').onclick=()=>{setupStyle='original';setup();};
 const menuButtons=[...document.querySelectorAll('.menu-hotspot')];let menuIndex=0;
 function highlightMenu(i){menuIndex=i;menuButtons.forEach((b,n)=>b.classList.toggle('current',i===n));}
 menuButtons.forEach((b,i)=>{b.addEventListener('pointerenter',()=>{if(menuIndex!==i)menuCue('CLACK');highlightMenu(i);});b.addEventListener('focus',()=>highlightMenu(i));});
-$('#menu-setup').onclick=()=>menuNotice('Game setup','The original Game Setup interface has not been implemented. Choose New Game to select your character and playing field.');
-$('#menu-options').onclick=()=>{$('#option-sound').value=sound.enabled?'on':'off';$('#option-difficulty').value=$('#difficulty').value;$('#option-clock').value=$('#clock').value;dialog('options-dialog');};
+$('#menu-setup').onclick=()=>screen('matchsetup');
+$('#menu-options').onclick=()=>{$('#option-sound').value=sound.enabled?'on':'off';dialog('options-dialog');};
 $('#option-sound').onchange=e=>{if((e.target.value==='on')!==sound.enabled)$('#mute').click();};
-$('#option-difficulty').onchange=e=>{$('#difficulty').value=e.target.value;};
-$('#option-clock').onchange=e=>{$('#clock').value=e.target.value;};
 function menuNotice(title,copy){$('#notice-title').textContent=title;$('#notice-copy').textContent=copy;dialog('menu-notice');}
 $('#menu-password').onclick=()=>menuNotice('Enter password','The original password progression system has not been reconstructed. All four trial characters and three trial arenas are already available.');
 $('#menu-scores').onclick=()=>menuNotice('High scores','The original persistent high-score table has not been reconstructed. The current match score is shown during play.');

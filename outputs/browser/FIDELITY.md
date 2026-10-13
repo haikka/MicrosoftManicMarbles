@@ -89,3 +89,7 @@ Game Setup now shows an unimplemented notice instead of opening Quick setup. New
 ## Build 0.6.2 — biography navigation
 
 Biography is an in-screen view, not a browser dialog. Hold keyboard B to view and release to return; mouse activation stays open until Back/Esc/Enter. Original 0x40d930 draws the 350×248 biography at (129,38) and waits until input-held flags clear; 0x4297d0 and 0x4141e0 populate those flags. The held-input return is supported by code; the explicit mouse Back button and chosen background composition are browser adaptations.
+
+## Build 0.7.0 — screen size and Game Setup
+
+Unified responsive 800px artwork footprint across screens, including selection/biography/gameplay. Match settings no longer occupy a selection sidebar; wins and difficulty are in Game Setup, sound/clock in Options. GAME_SETUP background is original; functional HTML controls below it and this menu organization are adaptations. The original placed wins/difficulty in Options and Game Setup controlled player count, multiplayer/teams and input configuration. Those original team/player/device controls remain unavailable; the artwork's labels are not active buttons. The browser supports one keyboard player versus three CPUs.
