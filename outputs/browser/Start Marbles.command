@@ -8,7 +8,7 @@ import threading, webbrowser
 server=ThreadingHTTPServer(('127.0.0.1',0), SimpleHTTPRequestHandler)
 url='http://127.0.0.1:%d/' % server.server_port
 print('Marbles is available at '+url, flush=True)
-print('Keep this window open while playing. Press Ctrl+C to stop.', flush=True)
+print('Opening Marbles in your browser…', flush=True)
 threading.Timer(.5, lambda:webbrowser.open(url)).start()
 try: server.serve_forever()
 except KeyboardInterrupt: pass

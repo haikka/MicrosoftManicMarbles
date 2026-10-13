@@ -1,6 +1,6 @@
 # Developer and analysis workflows
 
-See the root README for running and playing. The included browser source and media work without the original distribution, Python analysis packages or Ghidra.
+See the root README for launching the game. The included browser source and media work without the original distribution, Python analysis packages or Ghidra.
 
 ## Routine changes
 
@@ -42,3 +42,17 @@ Reports are analyst-authored; publishing does not generate their conclusions. Th
 `scripts/run_ghidra.sh` was configured for a local Ghidra 12.1.4 project under `work/ghidra-project` and an Android Studio JDK. Those installed tools and paths are not included in Git; adjust them for another computer. A fresh Ghidra project can import `original/Mmarbles/App/marbles.mmb` as x86 PE, run analysis, then run `RecoverThunks.java` and `ExportAnalysis.java` with an absolute output directory. See `BINARY_ANALYSIS.md` for details.
 
 Function addresses refer to the supplied binary loaded at 0x400000. Analyst-inferred names are not original symbols; exported decompiler C is evidence, not directly compilable source. A running original Windows copy is still needed to calibrate behavior and timing.
+
+## Manual launch and troubleshooting
+
+The root Mac launcher runs the existing browser-folder launcher, which chooses a free local port and opens a browser automatically. Python 3 must be available as `python3`.
+
+For a manual server from the project root:
+
+```sh
+python3 -m http.server 8765 --bind 127.0.0.1 --directory outputs/browser
+```
+
+Visit http://127.0.0.1:8765/. If this port is occupied, use another port in the command and URL. Source modules need HTTP; opening index.html directly with file:// can block module/audio loading. The server process must remain running while the source game is in use. These details are troubleshooting information, not additional launch steps for the Mac launcher.
+
+The generated standalone HTML is an alternative artifact; direct file playback has not been verified. Neither packaging nor running tests is required to launch the included source game.

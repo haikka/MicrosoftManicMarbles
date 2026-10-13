@@ -6,48 +6,22 @@ The aim is a faithful recreation. The current game is a **behavioral reconstruct
 
 ## Run the game
 
-You need **Python 3** and a modern desktop browser with JavaScript, Canvas and Web Audio enabled. Playing requires no Node.js, package installation, joystick or original Windows installation. Runtime assets are included in the tracked `outputs/browser/assets/` directory.
+**On Mac:** double-click [Start Marbles.command](Start%20Marbles.command). The game opens in your browser automatically. Requires Python 3.
 
-From the project root (the folder containing this README):
+<details>
+<summary>Windows or Linux</summary>
+
+From the project folder, run:
 
 ```sh
 python3 -m http.server 8765 --bind 127.0.0.1 --directory outputs/browser
 ```
 
-Open **http://127.0.0.1:8765/** in your browser. Leave the terminal running while playing; press **Ctrl+C** to stop the server. If that port is occupied, choose another port in both the command and URL. On Windows, `py -3` can be used in place of `python3`.
+Then open **http://127.0.0.1:8765/**. On Windows, use `py -3` if `python3` is unavailable.
 
-On macOS, you can instead double-click [Start Marbles.command](outputs/browser/Start%20Marbles.command). It chooses a free local port and opens your browser.
+</details>
 
-Serve the source over HTTP. Opening `outputs/browser/index.html` directly with `file://` can prevent JavaScript modules and audio from loading.
-
-A standalone `outputs/PLAY_MARBLES.html` can also be generated with the packaging command below. Generated bundles are not tracked in Git. Direct file playback of the bundle has not been verified; the HTTP workflow is the tested path.
-
-## Play
-
-1. Watch or skip the recovered startup screens, then choose **New Game** on the original menu. Up/Down and Enter navigate the menu; mouse clicks also work.
-2. Select a character with arrows or a click. **A**, **Enter**, or a **double-click** confirms. **B** opens the original biography. Five retail characters are unavailable in this trial.
-3. Cycle levels with **Left/Right** or **A/D**. **Enter** or a **double-click on the level preview** confirms. A selects characters but moves left through levels.
-4. Play against three CPU opponents. Knock marbles off the arena; the last survivor wins the round. The default match target is three wins, with one/five-win options available.
-
-| Action | Keyboard |
-|---|---|
-| Move | Arrows or WASD |
-| Charge | Hold J, aim with a direction, then release J |
-| Jump | Space |
-| Offensive ability | K |
-| Defensive ability | L |
-| Pause/resume | Escape or P |
-
-| Character | K: offense | L: defense |
-|---|---|---|
-| Wiggly Squiggly | Yarnish spit | Flatten |
-| The Schreckster | Sonic scream; hold K | Enlarge |
-| Bertha Burp | Bubble capture | Bubble shield |
-| Pete & Bessie | Milk squirt | Brakes |
-
-Early eliminated players may receive **Second Chance** controls: move a bumper with directional keys on Bumpers; operate elevator pairs with J/K on 4 Corners; or use Left/Right to tilt and J to operate the Trap Door, depending on the assigned role. The available action appears below the field.
-
-Sound begins after your first click or key press. The header has **Sound on/off**, **How to play** and **Fidelity notes**. Losing focus pauses active gameplay. Quick setup is an optional toggle inside selection; New Game always begins with Original artwork.
+Controls and help are available inside the game. Developer setup and alternative launch methods are in [DEVELOPMENT.md](docs/DEVELOPMENT.md).
 
 ## What is currently included
 
