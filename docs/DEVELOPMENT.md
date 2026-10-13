@@ -1,0 +1,44 @@
+# Developer and analysis workflows
+
+See the root README for running and playing. The included browser source and media work without the original distribution, Python analysis packages or Ghidra.
+
+## Routine changes
+
+Inspect `git status` before editing. Editable source is `outputs/browser/`; do not edit generated `outputs/PLAY_MARBLES.html`. Run checks appropriate to the change, verify affected UI in a browser when needed, then rebuild:
+
+```sh
+node --test tests/*.test.mjs
+python3 scripts/package_browser.py
+```
+
+Packaging requires only Python 3's standard library. If reports change, `python3 scripts/publish_reports.py` copies them to the ignored deliverables directory. Review and commit intended changes as a local checkpoint. Contributor preservation/checkpoint rules are in `AGENTS.md`.
+
+## Reproduce the optional static investigation
+
+This workflow requires the original ZIP, which is preserved separately and not tracked in Git. Replace `/path/to/Microsoft Manic Marbles.zip` with its actual location. Python 3.11 was used for the investigation.
+
+```sh
+python3 -m venv work/venv
+work/venv/bin/python -m pip install -r scripts/requirements.txt
+work/venv/bin/python scripts/extract_archive.py '/path/to/Microsoft Manic Marbles.zip'
+work/venv/bin/python scripts/extract_assets.py
+work/venv/bin/python scripts/unpack_launcher.py
+work/venv/bin/python scripts/extract_tables.py
+work/venv/bin/python scripts/recover_frames.py
+work/venv/bin/python scripts/build_gallery.py
+work/venv/bin/python scripts/validate_recovery.py
+work/venv/bin/python scripts/build_browser_assets.py
+work/venv/bin/python scripts/audit_audio.py
+python3 scripts/publish_reports.py
+python3 scripts/package_browser.py
+```
+
+Use `work/venv/Scripts/python` for a Windows virtual environment instead of `work/venv/bin/python`. Preserve the original archive unchanged. Extraction is static and does not require running its installers or game executable. Asset rebuilding writes runtime media/tables, so review resulting Git changes.
+
+Reports are analyst-authored; publishing does not generate their conclusions. The analysis gallery references the extraction tree, so keep that tree together when moving it. Preserve original indexed BMP palettes, DIBs, WAVs and PAL bytes alongside previews.
+
+## Decompilation
+
+`scripts/run_ghidra.sh` was configured for a local Ghidra 12.1.4 project under `work/ghidra-project` and an Android Studio JDK. Those installed tools and paths are not included in Git; adjust them for another computer. A fresh Ghidra project can import `original/Mmarbles/App/marbles.mmb` as x86 PE, run analysis, then run `RecoverThunks.java` and `ExportAnalysis.java` with an absolute output directory. See `BINARY_ANALYSIS.md` for details.
+
+Function addresses refer to the supplied binary loaded at 0x400000. Analyst-inferred names are not original symbols; exported decompiler C is evidence, not directly compilable source. A running original Windows copy is still needed to calibrate behavior and timing.

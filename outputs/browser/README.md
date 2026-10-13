@@ -1,36 +1,29 @@
-# Microsoft Marbles — browser reconstruction
+# Microsoft Manic Marbles — playable browser source
 
-A local, keyboard-playable reconstruction of the supplied 1996 trial. Four characters, three arenas, three CPU opponents, abilities, Second Chance controls, match scoring and original-derived graphics/audio.
+A keyboard-playable behavioral reconstruction of the supplied 1996 trial, using recovered graphics/audio and selected original constants. It includes four characters, three arenas and three CPU opponents. Timing, AI, rendering and special interactions remain partly approximate; read [FIDELITY.md](FIDELITY.md).
 
-## Play
+## Run
 
-The parent output folder also contains **PLAY_MARBLES.html**, a standalone bundle with all media embedded. Direct file opening is intended to work in modern browsers, but the browser automation tool blocks file URLs, so it was verified over localhost only. The launcher below is the tested fallback.
+Requires Python 3 and a modern desktop browser. No Node.js or analysis tools are needed to play.
 
-On this Mac, double-click **Start Marbles.command**. It starts a loopback-only HTTP server and opens the game in your browser. Keep its Terminal window open; press Ctrl+C there to stop it. Requires Python 3 (already available on this machine).
-
-Or from this folder:
+From **this folder**, run:
 
 ```sh
 python3 -m http.server 8765 --bind 127.0.0.1
 ```
 
-Then open `http://127.0.0.1:8765/`. Serve over HTTP: opening `index.html` directly as a file does not reliably load JavaScript modules/audio fetches.
+Open **http://127.0.0.1:8765/**. Keep the terminal open; Ctrl+C stops the server. On Windows, use `py -3` if needed. On macOS, double-click `Start Marbles.command` to start on a free port and open a browser. Use HTTP; opening this source index.html through file:// can prevent modules/audio from loading.
 
-Move with **arrows or WASD**; hold/aim/release **J** to charge; **Space** jumps; **K** attacks; **L** defends. **Esc/P** pauses. Choose a character and field, then Start match. The other three marbles are CPU-controlled. Last survivor scores; first to the chosen win target wins the match.
+If you have the full project repository, its root README is the main project/run guide. This shorter README also accompanies the portable source ZIP.
 
-The original timing has not been measured. The default 36 Hz simulation, AI, special interactions and renderer include approximations. Read **FIDELITY.md**, also available in the game's “What is original?” panel. No joystick or third-party browser packages are needed.
+## Play
 
-## Source
+Choose New Game. Character selection: arrows/click chooses, A/Enter/double-click confirms, B opens a biography. Level selection: Left/Right or A/D cycles, Enter/double-click confirms.
 
-- `simulation.mjs`: deterministic 16.16-state behavioral core; independent of DOM/audio.
-- `render.mjs`: reconstructed perspective arena/sprite presentation at 320×240.
-- `audio.mjs`: playback of original WAVs.
-- `app.mjs`, `index.html`, `style.css`: keyboard input, match flow and accessible browser UI.
-- `tables.mjs`, `assets/tables.json`: recovered parameters and provenance.
-- `assets/`: original-derived sprites, texture/palette previews, title art and audio.
+Move with arrows/WASD; hold J, aim and release to charge; Space jumps; K attacks; L defends; Escape/P pauses. Last survivor wins the round; default match target is three wins. Early eliminations may receive Second Chance controls, shown below the field. Audio starts on the first click/key; header buttons provide sound, help and fidelity notes.
 
-Run project tests from the repository root with `node --test tests/*.test.mjs`. Run `scripts/build_browser_assets.py` with the analysis Python environment to rebuild media. That command only packages media/tables; it does not overwrite application source.
+Game Setup, passwords and high scores remain unimplemented. Quick setup is available inside selection; New Game starts with Original artwork. Only the four-character/three-arena trial roster is supported.
 
-On character selection, A/Enter or double-click confirms; B opens the biography. On level selection, Left/Right or A/D cycles; Enter or double-click on the preview confirms. Menu audio starts after the first click/key press. The global Sound button mutes all screens. Build 0.3 restores code-mapped menu music and voices; the parent output folder contains AUDIO_AUDIT.md and a 65-clip AUDIO_CATALOG.html.
+## Edit and package
 
-Build 0.4 adds a brief round-end hold/fade, music playback diagnostics in Fidelity notes, and two ability interaction fixes. See the delivered ABILITY_AUDIT.md. Run all 24 checks using node --test tests/*.test.mjs.
+Edit the .mjs, HTML and CSS files in this folder. Runtime media are in assets/. The full repository provides `scripts/package_browser.py` to generate standalone HTML and the portable source ZIP. Tests use `node --test tests/*.test.mjs` from the repository/ZIP root (verified with Node 21.4.0). Neither packaging nor tests is required merely to run this source.
