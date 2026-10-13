@@ -77,3 +77,7 @@ Local Git now tracks editable code, runtime media, tests, scripts and documentat
 ## Build 0.6.1 — setup navigation correction
 
 Game Setup now displays an unimplemented notice. New Game always resets setupStyle to original before entering character selection; prior Quick setup choices no longer carry into a new game launched from the title.
+
+## Build 0.6.2 — biographies
+
+Replaced biography dialog with navigation to an in-screen canvas. Keyboard B uses hold/release return supported by 0x40d930 and input polling; mouse uses Back/Esc/Enter. Character selection is preserved. Original image size/position retained; surrounding background composition remains adapted.

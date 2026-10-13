@@ -85,3 +85,7 @@ Original six-item main-menu art and highlight patches restored using 0x413bc0 co
 ## Build 0.6.1 — setup navigation
 
 Game Setup now shows an unimplemented notice instead of opening Quick setup. New Game explicitly resets to Original artwork, even if Quick setup was previously selected. Quick setup remains an optional toggle inside selection.
+
+## Build 0.6.2 — biography navigation
+
+Biography is an in-screen view, not a browser dialog. Hold keyboard B to view and release to return; mouse activation stays open until Back/Esc/Enter. Original 0x40d930 draws the 350×248 biography at (129,38) and waits until input-held flags clear; 0x4297d0 and 0x4141e0 populate those flags. The held-input return is supported by code; the explicit mouse Back button and chosen background composition are browser adaptations.
