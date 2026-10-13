@@ -77,3 +77,7 @@ Reflected projectiles now retain their launch force when ownership changes; Schr
 ## Build 0.5 — original startup screens
 
 Restored MICROSOFT → SPLASH (Gray Matter) → MICROSOFT2 → main menu on fresh load. The order follows `0x4269c0`; `0x423d20` sleeps 3,000 ms, `0x420890` sleeps 2,500 ms, and `0x423d70` sleeps 2,500 ms. Resource images are original. Browser load scheduling and the optional Enter/Space/Escape/Skip shortcut are adaptations. Audio still requires a user gesture. The old preview was sometimes left at selection after testing, but a fresh load did already start at the main menu; the three earlier splash images had been omitted.
+
+## Build 0.6 — main menu
+
+Original six-item main-menu art and highlight patches restored using 0x413bc0 coordinates. Help is in the header. Game Setup and Options lead to adapted browser controls; password/high-score systems remain unimplemented and their entries say so. Quit instructs closing the browser tab. Dialog centering on active artwork/canvas is a browser usability adaptation, constrained to remain visible on small screens.

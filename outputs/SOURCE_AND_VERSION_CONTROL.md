@@ -52,8 +52,30 @@ Track runtime source, tests, build/extraction scripts, dependency declarations, 
 
 Decide explicitly how the recovered game media will accompany the repository: include the modest runtime asset set in a private preservation repository, or keep it in a separate asset bundle with an import/build step. The runtime source ZIP already includes the media needed to play. A public code repository and a publicly downloadable bundle of the original game's media are distinct publishing choices.
 
-## Status
+## Local Git is now active
 
-Implemented now: source made directly accessible, pre-change snapshot/checksum saved, startup splash sequence restored and documented.
+The project is a local Git repository on branch `main`, using the already-configured Git identity. Baseline commit `8b695b9`, tagged `v0.5.0`, preserves build 0.5 before the menu changes. The next checkpoint is tagged `v0.6.0`. Nothing has been uploaded and no remote is configured.
 
-Proposed, not yet executed: Git initialization, baseline commit, formatting/reorganization, remote creation and publishing. No repository or remote was silently created, and nothing was uploaded. If adopted, each future feature/fix should finish with a tested, named local checkpoint rather than relying on chat history.
+You can open this entire project folder in a Git-aware editor or GitHub Desktop to inspect changes and history. The actual source remains in `outputs/browser/`; source relocation and formatting are still optional future steps, not completed work.
+
+Useful commands from the project root:
+
+```sh
+git status
+git log --oneline --decorate
+git diff v0.5.0 v0.6.0 -- outputs/browser/
+node --test tests/*.test.mjs
+python3 scripts/package_browser.py
+```
+
+To inspect the baseline without overwriting current work:
+
+```sh
+git worktree add ../marbles-v0.5-review v0.5.0
+```
+
+To undo a particular change after reviewing history, use `git revert <commit>` and rebuild the generated HTML. Avoid `reset --hard` as the normal rollback workflow. Ignored outputs will not automatically change when Git source changes; run the package script after checking out or reverting code.
+
+[Git history backup](checkpoints/marbles-history.bundle) is a portable copy of committed history, usable with `git clone marbles-history.bundle marbles-restored`. It is a snapshot of history at this release, not an automatically updated remote backup. The ZIP checkpoint above remains separate.
+
+No further action from you is needed for local checkpointing. When you want GitHub hosting, choose the account/repository name and visibility; remote creation and pushing remain separate actions.

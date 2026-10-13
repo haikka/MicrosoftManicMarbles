@@ -63,3 +63,13 @@ See `AUDIO_AUDIT.md` for original resource tables, call sites and remaining unce
 ## Build 0.5 — startup sequence and source visibility
 
 Restored the three original startup images and their explicit Sleep durations: MICROSOFT (0x423d20, 3000 ms), SPLASH / Gray Matter (0x420890, 2500 ms), MICROSOFT2 (0x423d70, 2500 ms), in the call order from 0x4269c0. Fresh loads then enter the existing main menu. Optional skipping is a browser adaptation. Source guide and proposed Git workflow are in outputs/SOURCE_AND_VERSION_CONTROL.md; pre-change code/runtime snapshot and checksum are in outputs/checkpoints/build-0.4-before-splash.*. Git has not been initialized and nothing was uploaded.
+
+## Build 0.6 — original main menu, modal placement and Git
+
+`0x413bc0` defines six original options: New Game, Game Setup, Options, Enter Password, High Scores and Quit. Removed the opaque HTML title menu. The existing MAINMENU background supplies inactive text, and recovered SEL_CHAR/GAME_STP/OPTIONS/PASSWRD/HI_SCOR/QUIT images supply the red highlights at x163, y67+30n, size290×30 on a640×480 canvas. Invisible accessible buttons provide mouse and Up/Down/Enter interaction.
+
+New Game uses current selection flow; Game Setup opens Quick setup; Options exposes current browser sound/difficulty/clock controls. These destination interfaces remain adaptations. Password and high-score entries give explicit not-yet-reconstructed notices; Quit explains closing the tab. No password progression/high-score implementation is implied by restoring their menu labels. Help moved to the header; duplicate title fidelity entry removed.
+
+Modal dialogs center on the active artwork/canvas and are constrained to the viewport, with scrollable content where needed. Browser verification measured help and title centers identical; biography and selection centers agree to within 0.02 CSS pixels on a1146px viewport. Up/Down/Enter opening Options, New Game, biography close and return to title were verified, with no captured browser errors. The 24-test suite passes.
+
+Local Git now tracks editable code, runtime media, tests, scripts and documentation. Baseline commit8b695b9 is tagged v0.5.0. Work/tools, original archive/extraction tree, decompiler bulk exports and generated bundles are ignored. No remote or upload has been created. See outputs/SOURCE_AND_VERSION_CONTROL.md and AGENTS.md for future checkpoint workflow.

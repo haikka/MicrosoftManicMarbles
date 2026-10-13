@@ -24,3 +24,7 @@ The reports are analyst-authored; publishing copies them into outputs. The galle
 For decompilation, `scripts/run_ghidra.sh` uses the existing Ghidra 12.1.4 project under `work/ghidra-project` and the local Android Studio JDK. Adjust those paths on another computer. A fresh Ghidra project can import `original/Mmarbles/App/marbles.mmb` as x86 PE, run standard analysis, then run `RecoverThunks.java` followed by `ExportAnalysis.java` with an absolute output directory argument. See `docs/BINARY_ANALYSIS.md` for Mac decompiler build details and analysis limitations.
 
 All function addresses refer to the supplied binary loaded at 0x400000. Names inferred by the analyst are not original symbols. Decompiled C is evidence for further work, not directly compilable source. No claim of runtime equivalence is made.
+
+## Local version control
+
+Local Git checkpoints are active; v0.5.0 is the pre-menu-restoration baseline. See outputs/SOURCE_AND_VERSION_CONTROL.md for source links, history, rollback and backup instructions. AGENTS.md establishes checkpointing for future work. No remote is configured.
