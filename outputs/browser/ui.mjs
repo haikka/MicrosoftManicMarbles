@@ -14,10 +14,12 @@ export const SELECT_CELLS=[
 export const UI_RESOURCES=['MICROSOFT','SPLASH','MICROSOFT2','SEL_SPECIES','SEL_LEVEL','VICTORY','SINGL_SCORE','SS_HILITE','VIC_WINNER','VIC_GOVER','LEVEL01','LEVEL02','LEVEL03','WIGGS','SCHRECK','BERTHA','BESSIE','BIO_WIGGS','BIO_SCHRECK','BIO_BERTHA','BIO_BESSIE',...SELECT_CELLS.map(c=>c.sheet),...['H2','S2','VS'].flatMap(prefix=>['WIGS','SCHR','BURP','PNB'].map(s=>`${prefix}_${s}`))];
 const NAME_ART={0:'WIGGS',2:'SCHRECK',5:'BERTHA',8:'BESSIE'},SUFFIX={0:'WIGS',2:'SCHR',5:'BURP',8:'PNB'};
 function sprite(ctx,im,frame,w,h,columns,x,y){ctx.drawImage(im,(frame%columns)*w,Math.floor(frame/columns)*h,w,h,x,y,w,h);}
+// Compose the browser prompt from recovered pixels; keep the original bitmap unchanged.
+export function drawCharacterBackdrop(ctx,im){ctx.drawImage(im,0,0);ctx.fillStyle='#000';ctx.fillRect(513,177,109,100);ctx.drawImage(im,520,231,94,43,520,207,94,43);}
 export function drawSelection(ctx,images,step,character,arena,time){
  ctx.imageSmoothingEnabled=false;ctx.clearRect(0,0,640,480);
  if(step==='character'){
-  ctx.drawImage(images.SEL_SPECIES,0,0);
+  drawCharacterBackdrop(ctx,images.SEL_SPECIES);
   const index=SELECT_CELLS.findIndex(c=>c.id===character);sprite(ctx,images.SS_HILITE,Math.floor(time/250)%2,118,84,2,125+(index%3)*120,36+Math.floor(index/3)*85);
   SELECT_CELLS.forEach((cell,i)=>{ctx.globalAlpha=NAME_ART[cell.id]?1:.55;sprite(ctx,images[cell.sheet],Math.floor(time/100)%cell.frames,96,58,5,136+(i%3)*120,49+Math.floor(i/3)*85);});ctx.globalAlpha=1;
   ctx.drawImage(images[NAME_ART[character]],133,296);

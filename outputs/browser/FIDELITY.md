@@ -97,3 +97,7 @@ Unified responsive 800px artwork footprint across screens, including selection/b
 ## Build 0.7.1 — original selection only
 
 Removed Quick Setup and its presentation toggle, card UI and switching logic. Original artwork is the only selection flow. Selection and biography share heading spacing and the same measured artwork rectangle, eliminating vertical movement when viewing a biography.
+
+## Build 0.7.2 — selection prompt and WASD
+
+The displayed selection background removes PRESS A TO SELECT and vertically centers the original HOLD B FOR BIO pixels using Canvas composition. The recovered bitmap is retained unchanged. WASD now matches arrow-key character navigation; A moves left rather than confirms. Enter/double-click confirms, B remains hold-to-view. These are keyboard/UI adaptations.

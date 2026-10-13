@@ -89,3 +89,7 @@ All artwork/gameplay screens share an 800px responsive footprint. Selection sett
 ## Build 0.7.1 — remove Quick Setup
 
 Removed the alternate selection cards, mode state and toggle row. Selection and biography artwork rectangles now match exactly in browser checks: top164.79, left174.55, width798.18, height598.64 CSS pixels at the tested viewport. Mouse Back and B release return correctly, with no captured errors. This is a UI-only change; gameplay rules are unchanged.
+
+## Build 0.7.2 — character input and artwork prompt
+
+Added WASD deltas alongside arrow keys, removed character A-confirmation, and updated hints/help. Canvas composition clears the printed A prompt and repositions the original BIO pixels in their panel without changing recovered source media. Browser checks verify D/A and W/S navigation plus B-release return, with no errors.
