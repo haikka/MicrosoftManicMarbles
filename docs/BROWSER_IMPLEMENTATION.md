@@ -93,3 +93,7 @@ Removed the alternate selection cards, mode state and toggle row. Selection and 
 ## Build 0.7.2 — character input and artwork prompt
 
 Added WASD deltas alongside arrow keys, removed character A-confirmation, and updated hints/help. Canvas composition clears the printed A prompt and repositions the original BIO pixels in their panel without changing recovered source media. Browser checks verify D/A and W/S navigation plus B-release return, with no errors.
+
+## Build 0.7.3 — Space confirmation
+
+Space confirms character/level selection and suppresses native focused-button activation and page scrolling. Repeated keydowns do not advance twice. Browser verified character confirmation with Back to title focused, ending on field selection rather than leaving setup or starting a match.

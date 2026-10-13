@@ -101,3 +101,7 @@ Removed Quick Setup and its presentation toggle, card UI and switching logic. Or
 ## Build 0.7.2 — selection prompt and WASD
 
 The displayed selection background removes PRESS A TO SELECT and vertically centers the original HOLD B FOR BIO pixels using Canvas composition. The recovered bitmap is retained unchanged. WASD now matches arrow-key character navigation; A moves left rather than confirms. Enter/double-click confirms, B remains hold-to-view. These are keyboard/UI adaptations.
+
+## Build 0.7.3 — selection Space key
+
+Space is a browser confirmation key on character/level selection, alongside Enter/double-click. Its native button/scroll action is suppressed; gameplay Space still jumps.
