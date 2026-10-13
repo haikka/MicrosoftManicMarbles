@@ -81,3 +81,7 @@ Restored MICROSOFT → SPLASH (Gray Matter) → MICROSOFT2 → main menu on fres
 ## Build 0.6 — main menu
 
 Original six-item main-menu art and highlight patches restored using 0x413bc0 coordinates. Help is in the header. Game Setup and Options lead to adapted browser controls; password/high-score systems remain unimplemented and their entries say so. Quit instructs closing the browser tab. Dialog centering on active artwork/canvas is a browser usability adaptation, constrained to remain visible on small screens.
+
+## Build 0.6.1 — setup navigation
+
+Game Setup now shows an unimplemented notice instead of opening Quick setup. New Game explicitly resets to Original artwork, even if Quick setup was previously selected. Quick setup remains an optional toggle inside selection.

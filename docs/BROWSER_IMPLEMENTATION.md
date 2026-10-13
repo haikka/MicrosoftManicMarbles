@@ -73,3 +73,7 @@ New Game uses current selection flow; Game Setup opens Quick setup; Options expo
 Modal dialogs center on the active artwork/canvas and are constrained to the viewport, with scrollable content where needed. Browser verification measured help and title centers identical; biography and selection centers agree to within 0.02 CSS pixels on a1146px viewport. Up/Down/Enter opening Options, New Game, biography close and return to title were verified, with no captured browser errors. The 24-test suite passes.
 
 Local Git now tracks editable code, runtime media, tests, scripts and documentation. Baseline commit8b695b9 is tagged v0.5.0. Work/tools, original archive/extraction tree, decompiler bulk exports and generated bundles are ignored. No remote or upload has been created. See outputs/SOURCE_AND_VERSION_CONTROL.md and AGENTS.md for future checkpoint workflow.
+
+## Build 0.6.1 — setup navigation correction
+
+Game Setup now displays an unimplemented notice. New Game always resets setupStyle to original before entering character selection; prior Quick setup choices no longer carry into a new game launched from the title.

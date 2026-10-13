@@ -41,11 +41,11 @@ async function load(){const requests={parallax:'parallax.png',elevatorTop:'eleva
 }
 const assetLoad=load().catch(e=>{console.error(e);$('#new-game').textContent='Asset loading failed — reload';$('#new-game').disabled=true;throw e;});
 function setup(){screen('setup');setupStep='character';updateSetup();}
-$('#new-game').onclick=setup;
+$('#new-game').onclick=()=>{setupStyle='original';setup();};
 const menuButtons=[...document.querySelectorAll('.menu-hotspot')];let menuIndex=0;
 function highlightMenu(i){menuIndex=i;menuButtons.forEach((b,n)=>b.classList.toggle('current',i===n));}
 menuButtons.forEach((b,i)=>{b.addEventListener('pointerenter',()=>{if(menuIndex!==i)menuCue('CLACK');highlightMenu(i);});b.addEventListener('focus',()=>highlightMenu(i));});
-$('#menu-setup').onclick=()=>{setupStyle='quick';setup();};
+$('#menu-setup').onclick=()=>menuNotice('Game setup','The original Game Setup interface has not been implemented. Choose New Game to select your character and playing field.');
 $('#menu-options').onclick=()=>{$('#option-sound').value=sound.enabled?'on':'off';$('#option-difficulty').value=$('#difficulty').value;$('#option-clock').value=$('#clock').value;dialog('options-dialog');};
 $('#option-sound').onchange=e=>{if((e.target.value==='on')!==sound.enabled)$('#mute').click();};
 $('#option-difficulty').onchange=e=>{$('#difficulty').value=e.target.value;};
