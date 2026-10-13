@@ -105,3 +105,7 @@ The displayed selection background removes PRESS A TO SELECT and vertically cent
 ## Build 0.7.3 — selection Space key
 
 Space is a browser confirmation key on character/level selection, alongside Enter/double-click. Its native button/scroll action is suppressed; gameplay Space still jumps.
+
+## Build 0.7.4 — collision corrections
+
+The browser now limits planar speed before movement/after contacts, rechecks solid walls after separation, and preserves already-inward velocity during wall correction. These improve browser consistency; the original deferred-impulse/order and special collision callbacks are not fully ported. New collision flashes and recent-impact HUD text identify contact/ability/bumper/nuke sources. The reconstructed nuke remains capable of launching marbles late in a round; only its original scheduled creation is confirmed. No general collision strength increase was added. See COLLISION_AUDIT.md for controlled results and limits.

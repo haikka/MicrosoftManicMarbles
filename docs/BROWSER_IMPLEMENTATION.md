@@ -97,3 +97,7 @@ Added WASD deltas alongside arrow keys, removed character A-confirmation, and up
 ## Build 0.7.3 — Space confirmation
 
 Space confirms character/level selection and suppresses native focused-button activation and page scrolling. Repeated keydowns do not advance twice. Browser verified character confirmation with Back to title focused, ending on field selection rather than leaving setup or starting a match.
+
+## Build 0.7.4 — collision audit
+
+See COLLISION_AUDIT.md and scripts/audit_collisions.mjs for reproducible pre/post cases. Corrected late speed limiting, post-contact solid-wall penetration and inward velocity being reflected outward. Added small collision flashes and recent-impact HUD provenance. Original special collision response/order remain approximate; no global strength increase was made. All33 tests pass.

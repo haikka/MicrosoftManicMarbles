@@ -60,7 +60,9 @@ export class World {
   for(const p of this.players)if(p.alive)this.updatePlayer(p);
   for(let a=0;a<4;a++)for(let b=a+1;b<4;b++)this.collide(this.players[a],this.players[b]);
   this.updateProjectiles();
-  if(this.tick===3900){this.nuke=true;this.effects.push({type:'nuke',x:0,y:0,life:80});this.event('BOOM');for(const p of this.players)if(p.alive){const [nx,ny]=norm(p.x,p.y);p.vx+=mul(nx,fixed(.6));p.vy+=mul(ny,fixed(.6));p.vz=fixed(.4);}this.door.forced=220;}
+  if(this.tick===3900){this.nuke=true;this.effects.push({type:'nuke',x:0,y:0,life:80});this.event('BOOM');for(const p of this.players)if(p.alive){const [nx,ny]=norm(p.x,p.y);p.vx+=mul(nx,fixed(.6));p.vy+=mul(ny,fixed(.6));p.vz=fixed(.4);p.lastImpact={tick:this.tick,kind:'nuke'};}this.door.forced=220;}
+  // Resolve solid-wall constraints after all contact/projectile responses.
+  for(const p of this.players)if(p.alive&&!p.falling&&!p.captured){this.boundary(p,false);this.limitSpeed(p);}
   const alive=this.players.filter(p=>p.alive);if(alive.length<=1){this.finished=true;this.winner=alive.length?alive[0].slot:-1;this.events.push({type:'roundEnd',winner:this.winner});}
  }
  updateArena(){
@@ -106,24 +108,25 @@ export class World {
    if(this.arena===1&&grounded&&Math.abs(p.x)>4*Q)p.vx-=Math.sign(p.x)*850;
    if(this.arena===8&&grounded)p.vx-=Math.round(this.tilt*1800);
   }
-  p.x+=p.vx;p.y+=p.vy;if(!grounded)p.vz+=GRAVITY;p.z+=p.vz;
+  this.limitSpeed(p);p.x+=p.vx;p.y+=p.vy;if(!grounded)p.vz+=GRAVITY;p.z+=p.vz;
   this.boundary(p);
   const floor=this.floor(p.x,p.y);
   if(floor===null){if(p.z<-1.5*Q){p.falling=true;this.event('FALLING');}}
   else if(p.z<floor){if(floor-p.z<fixed(.8)){p.z=floor;p.vz=0;}else {p.x-=p.vx*2;p.y-=p.vy*2;p.vx=-Math.round(p.vx*.8);p.vy=-Math.round(p.vy*.8);}}
-  if(this.arena===1)for(const b of this.bumpers){if(Math.abs(p.z-(this.floor(b.x,b.y)??0))>Q)continue;const dx=p.x-b.x,dy=p.y-b.y,d=hypot(dx,dy);if(d<p.radius+Q){const [nx,ny]=norm(dx,dy);p.x=b.x+mul(nx,p.radius+fixed(1.01));p.y=b.y+mul(ny,p.radius+fixed(1.01));p.vx=mul(nx,fixed(.36));p.vy=mul(ny,fixed(.36));this.event('BUMPER1');this.effects.push({type:'hit',x:b.x,y:b.y,life:8});}}
+  if(this.arena===1)for(const b of this.bumpers){if(Math.abs(p.z-(this.floor(b.x,b.y)??0))>Q)continue;const dx=p.x-b.x,dy=p.y-b.y,d=hypot(dx,dy);if(d<p.radius+Q){const [nx,ny]=norm(dx,dy);p.x=b.x+mul(nx,p.radius+fixed(1.01));p.y=b.y+mul(ny,p.radius+fixed(1.01));p.vx=mul(nx,fixed(.36));p.vy=mul(ny,fixed(.36));this.event('BUMPER1');p.lastImpact={tick:this.tick,kind:'bumper'};this.effects.push({type:'hit',x:b.x,y:b.y,life:8});}}
   const speed=hypot(p.vx,p.vy);if(speed>MAX_SPEED){p.vx=Math.round(p.vx*MAX_SPEED/speed);p.vy=Math.round(p.vy*MAX_SPEED/speed);}
   this.animate(p,speed);p.prev={...i};
  }
- boundary(p){
+ limitSpeed(p){const speed=hypot(p.vx,p.vy);if(speed>MAX_SPEED){p.vx=Math.round(p.vx*MAX_SPEED/speed);p.vy=Math.round(p.vy*MAX_SPEED/speed);}}
+ boundary(p,damageGlass=true){
   const r=p.radius,limit=8*Q-r;
   if(this.nuke&&this.tick>3900)return;
-  const hitX=()=>{p.x=clamp(p.x,-limit,limit);p.vx=-Math.round(p.vx*.8);};
-  const hitY=()=>{p.y=clamp(p.y,-limit,limit);p.vy=-Math.round(p.vy*.8);};
+  const hitX=()=>{p.x=clamp(p.x,-limit,limit);if((p.x>=limit&&p.vx>0)||(p.x<=-limit&&p.vx<0))p.vx=-Math.round(p.vx*.8);};
+  const hitY=()=>{p.y=clamp(p.y,-limit,limit);if((p.y>=limit&&p.vy>0)||(p.y<=-limit&&p.vy<0))p.vy=-Math.round(p.vy*.8);};
   if(this.arena===1){
    if(p.y< -limit)hitY();
    if(p.y>limit){const idx=Math.floor(p.x/Q)+4;
-    if(idx>=0&&idx<8){if(this.glass[idx]<=0x13334&&p.z<this.floor(p.x,limit)+Q){const dmg=p.id===2&&p.defTime?Math.min(hypot(p.vx,p.vy)*2+0x147a,0x8000):Math.min(hypot(p.vx,p.vy)+0x28f,0x8000);this.glass[idx]+=dmg;hitY();this.event('GLASS');}}
+    if(idx>=0&&idx<8){if(this.glass[idx]<=0x13334&&p.z<this.floor(p.x,limit)+Q){const dmg=p.id===2&&p.defTime?Math.min(hypot(p.vx,p.vy)*2+0x147a,0x8000):Math.min(hypot(p.vx,p.vy)+0x28f,0x8000);if(damageGlass&&p.vy>0){this.glass[idx]+=dmg;this.event('GLASS');}hitY();}}
     else if(Math.abs(p.x)<8*Q)hitY();
    }
   }else if(this.arena===5){
@@ -144,7 +147,7 @@ export class World {
   if(relative>0){let massA=a.id===2&&a.defTime?2:1,massB=b.id===2&&b.defTime?2:1;
    if(a.id===5&&a.defTime)massA=5;if(b.id===5&&b.defTime)massB=5;
    const ja=Math.round(relative*2*massB/(massA+massB)),jb=Math.round(relative*2*massA/(massA+massB));a.vx-=mul(nx,ja);a.vy-=mul(ny,ja);b.vx+=mul(nx,jb);b.vy+=mul(ny,jb);
-   if(relative>2000)this.event('CLACK');
+   if(relative>2000){this.event('CLACK');this.effects.push({type:'hit',x:Math.round((a.x+b.x)/2),y:Math.round((a.y+b.y)/2),life:8});}a.lastImpact={tick:this.tick,kind:'marble',source:b.slot};b.lastImpact={tick:this.tick,kind:'marble',source:a.slot};this.events.push({type:'collision',a:a.slot,b:b.slot,relative});
   }
  }
  offense(p){
@@ -156,7 +159,7 @@ export class World {
   if(this.tick%4===0)this.effects.push({type:'scream',x:p.x,y:p.y,angle:p.aim,life:16});
   const targets=this.players.filter(t=>t!==p&&t.alive&&!t.falling&&!(t.id===5&&t.defTime));
   let best=null,dist=Infinity;for(const t of targets){const dx=t.x-p.x,dy=t.y-p.y,d=hypot(dx,dy),angle=Math.atan2(dy,dx)-p.aim;if(Math.cos(angle)>.88&&d<dist){best=t;dist=d;}}
-  if(best&&dist<17*Q){const force=tables.screamForces[clamp((dist-Q)>>17,0,8)];best.vx+=Math.round(Math.cos(p.aim)*force);best.vy+=Math.round(Math.sin(p.aim)*force);}
+  if(best&&dist<17*Q){const force=tables.screamForces[clamp((dist-Q)>>17,0,8)];best.vx+=Math.round(Math.cos(p.aim)*force);best.vy+=Math.round(Math.sin(p.aim)*force);best.lastImpact={tick:this.tick,kind:'scream',source:p.slot};}
  }
  updateProjectiles(){
   for(const shot of this.projectiles){shot.life--;shot.x+=mul(shot.dx,shot.speed);shot.y+=mul(shot.dy,shot.speed);const floor=this.floor(shot.x,shot.y);if(floor!==null)shot.z=floor+Q/3;if(Math.abs(shot.x)>8*Q||Math.abs(shot.y)>8*Q)shot.life=0;
@@ -165,10 +168,10 @@ export class World {
     if(p.id===5&&p.defTime){shot.dx=-shot.dx;shot.dy=-shot.dy;shot.owner=p.slot;this.event('SHIELD');break;}
     if(shot.kind==='bubble'){p.captured={owner:shot.owner,time:95};this.event('BUBBLE');}
     else {p.vx+=mul(shot.dx,shot.force);p.vy+=mul(shot.dy,shot.force);this.event('CLACK');}
-    shot.life=0;this.effects.push({type:'hit',x:p.x,y:p.y,life:12});break;
+    p.lastImpact={tick:this.tick,kind:shot.kind,source:shot.owner};shot.life=0;this.effects.push({type:'hit',x:p.x,y:p.y,life:12});break;
    }
   }this.projectiles=this.projectiles.filter(s=>s.life>0);
  }
  eliminate(p){const before=this.players.filter(t=>t.alive).length;p.alive=false;p.falling=false;p.second=before>=3?this.deaths.length:-1;this.deaths.push(p.slot);this.events.push({type:'eliminated',slot:p.slot});}
- snapshot(){return {tick:this.tick,arena:this.arena,seed:this.seed,winner:this.winner,players:this.players.map(p=>({id:p.id,x:p.x,y:p.y,z:p.z,vx:p.vx,vy:p.vy,vz:p.vz,alive:p.alive,cool:[...p.cool],ai:p.ai.state})),door:{...this.door},glass:[...this.glass]};}
+ snapshot(){return {tick:this.tick,arena:this.arena,seed:this.seed,winner:this.winner,players:this.players.map(p=>({id:p.id,x:p.x,y:p.y,z:p.z,vx:p.vx,vy:p.vy,vz:p.vz,alive:p.alive,lastImpact:p.lastImpact?{...p.lastImpact}:null,cool:[...p.cool],ai:p.ai.state})),door:{...this.door},glass:[...this.glass]};}
 }

@@ -91,6 +91,7 @@ function updateHUD(){const p=world.players[0];for(const row of document.querySel
  if(p.captured)message='Caught in a bubble! Bertha controls your movement until it releases.';
  if(p.falling)message='Falling off the field…';
  if(!p.alive){if(p.second<0)message='You are out. Watch the remaining marbles finish the round.';else if(world.arena===1)message='SECOND CHANCE: use arrows or WASD to move your bumper.';else if(world.arena===5)message='SECOND CHANCE: J toggles the lower elevator pair; K toggles the upper pair.';else message=p.second===0?'SECOND CHANCE: Left / Right or A / D tilts the field.':'SECOND CHANCE: press J to open the trap door.';}
+ if(p.lastImpact&&world.tick-p.lastImpact.tick<36){const impact=p.lastImpact,who=impact.source===undefined?'':` from ${names[world.players[impact.source].id]}`;message+=` Recent impact: ${{marble:'marble collision',bumper:'bumper',spit:'spit',milk:'milk squirt',scream:'sonic scream',bubble:'bubble',nuke:'reconstructed late-round nuke'}[impact.kind]}${who}.`;}
  if(world.nuke)message+=' Sudden danger: the reconstructed nuke has opened the boundaries.';
  $('#status').textContent=message;
 }

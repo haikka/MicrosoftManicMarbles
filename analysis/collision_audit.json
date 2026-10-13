@@ -1,0 +1,16 @@
+{
+  "baselineTag": "v0.7.3",
+  "before": {
+    "incomingImpulseDisplacement": 1.347900390625,
+    "configuredSpeedCap": 0.4499969482421875,
+    "inwardVelocityAfterWallCorrection": 8000,
+    "wallPenetrationAfterContact": 0.2351226806640625
+  },
+  "after": {
+    "incomingImpulseDisplacement": 0.4499969482421875,
+    "configuredSpeedCap": 0.4499969482421875,
+    "inwardVelocityAfterWallCorrection": -10000,
+    "wallPenetrationAfterContact": 0
+  },
+  "note": "Browser regression fixtures; not original Windows-runtime measurements."
+}
