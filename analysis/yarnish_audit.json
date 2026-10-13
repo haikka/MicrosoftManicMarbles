@@ -1,0 +1,94 @@
+{
+  "force": 23592,
+  "forceUnits": 0.3599853515625,
+  "projectileSpeed": 0.3799896240234375,
+  "speedLimit": 0.4499969482421875,
+  "initialNormalMarblePlanarContactRadius": 0.654998779296875,
+  "recoveredInitialNormalMarblePlanarContactRadius": 0.6299972534179688,
+  "currentVerticalTolerance": 1,
+  "recoveredVerticalTolerance": 0.6299972534179688,
+  "cases": [
+    {
+      "name": "stationary/direct",
+      "hit": true,
+      "hitTick": 9,
+      "hitVelocity": [
+        0.3599853515625,
+        0
+      ],
+      "x": 6.5893707275390625,
+      "y": 3,
+      "extraDisplacementAfter36Ticks": 6.5893707275390625
+    },
+    {
+      "name": "stationary/offset0.5",
+      "offset": 0.5,
+      "hit": true,
+      "hitTick": 10,
+      "hitVelocity": [
+        0.3599853515625,
+        0
+      ],
+      "x": 6.8260955810546875,
+      "y": 3.5,
+      "extraDisplacementAfter36Ticks": 6.8260955810546875
+    },
+    {
+      "name": "stationary/offset0.7",
+      "offset": 0.7,
+      "hit": false,
+      "hitTick": null,
+      "hitVelocity": null,
+      "x": 0,
+      "y": 3.6999969482421875,
+      "extraDisplacementAfter36Ticks": 0
+    },
+    {
+      "name": "moving across aim",
+      "vy": 0.2,
+      "hit": false,
+      "hitTick": null,
+      "hitVelocity": null,
+      "x": 0,
+      "y": 6.7625274658203125,
+      "extraDisplacementAfter36Ticks": 0
+    },
+    {
+      "name": "moving toward shot",
+      "vx": -0.25,
+      "hit": true,
+      "hitTick": 6,
+      "hitVelocity": [
+        0.12371826171875,
+        0
+      ],
+      "x": 1.1953125,
+      "y": 3,
+      "extraDisplacementAfter36Ticks": 4.3966522216796875
+    },
+    {
+      "name": "moving away",
+      "vx": 0.25,
+      "hit": true,
+      "hitTick": 22,
+      "hitVelocity": [
+        0.4499969482421875,
+        0
+      ],
+      "x": 4.8402862548828125,
+      "y": 3,
+      "extraDisplacementAfter36Ticks": 2.6353607177734375
+    },
+    {
+      "name": "shielded Bertha",
+      "defended": true,
+      "hit": false,
+      "hitTick": null,
+      "hitVelocity": null,
+      "x": 0,
+      "y": 3,
+      "extraDisplacementAfter36Ticks": 0
+    }
+  ],
+  "note": "Controlled browser scenarios, neutral target input, Trap Door flat region; no original runtime comparison."
+}
