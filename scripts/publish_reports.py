@@ -1,0 +1,8 @@
+#!/usr/bin/env python3
+"""Copy final reports/manifests into the user-facing outputs directory."""
+from pathlib import Path
+import shutil
+root=Path(__file__).resolve().parents[1];out=root/'outputs';out.mkdir(exist_ok=True)
+for p in (root/'docs').glob('*.md'):shutil.copy2(p,out/p.name)
+for name in ['asset_manifest','frame_manifest','character_tables','sound_ids','validation']:
+ shutil.copy2(root/f'analysis/{name}.json',out/f'{name.upper()}.json')

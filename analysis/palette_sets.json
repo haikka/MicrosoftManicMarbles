@@ -1,0 +1,26 @@
+[
+  {
+    "level": "level01",
+    "count": 126,
+    "all_four_character_masks_present": true,
+    "extra_masks": [],
+    "trial_mask": 293,
+    "trial_palette_present": true
+  },
+  {
+    "level": "level05",
+    "count": 126,
+    "all_four_character_masks_present": true,
+    "extra_masks": [],
+    "trial_mask": 293,
+    "trial_palette_present": true
+  },
+  {
+    "level": "level08",
+    "count": 126,
+    "all_four_character_masks_present": true,
+    "extra_masks": [],
+    "trial_mask": 293,
+    "trial_palette_present": true
+  }
+]

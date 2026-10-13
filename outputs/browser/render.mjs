@@ -1,0 +1,56 @@
+import {Q} from './simulation.mjs';
+export class Renderer {
+ constructor(canvas,images){this.canvas=canvas;this.c=canvas.getContext('2d',{alpha:false});this.images=images;this.c.imageSmoothingEnabled=false;}
+ project(x,y,z=0){const d=1-y*.023;return {x:160+x*12.4/d,y:126+y*7.1/d-z*12.4/d,s:1/d};}
+ poly(points,fill,stroke){const c=this.c;c.beginPath();points.forEach((p,i)=>i?c.lineTo(p.x,p.y):c.moveTo(p.x,p.y));c.closePath();if(fill){c.fillStyle=fill;c.fill();}if(stroke){c.strokeStyle=stroke;c.lineWidth=.6;c.stroke();}}
+ tri(image,p,uv){const c=this.c;const [a,b,d]=p,[u,v,w]=uv,den=u.x*(v.y-w.y)+v.x*(w.y-u.y)+w.x*(u.y-v.y);if(Math.abs(den)<.0001)return;
+  const solve=k=>[(a[k]*(v.y-w.y)+b[k]*(w.y-u.y)+d[k]*(u.y-v.y))/den,(a[k]*(w.x-v.x)+b[k]*(u.x-w.x)+d[k]*(v.x-u.x))/den,(a[k]*(v.x*w.y-w.x*v.y)+b[k]*(w.x*u.y-u.x*w.y)+d[k]*(u.x*v.y-v.x*u.y))/den];const x=solve('x'),y=solve('y');
+  c.save();this.poly(p);c.clip();c.setTransform(x[0],y[0],x[1],y[1],x[2],y[2]);c.drawImage(image,0,0);c.restore();
+ }
+ quad(image,vertices,uv){this.tri(image,[vertices[0],vertices[1],vertices[2]],[uv[0],uv[1],uv[2]]);this.tri(image,[vertices[0],vertices[2],vertices[3]],[uv[0],uv[2],uv[3]]);}
+ height(world,x,y){if(world.arena===1)return Math.max(0,Math.abs(x)-4);if(world.arena===8)return x*world.tilt;return 0;}
+ render(w){const c=this.c;c.setTransform(1,0,0,1,0,0);c.imageSmoothingEnabled=false;c.fillStyle='#16191b';c.fillRect(0,0,320,240);
+  // Original parallax bitmap is mostly dark gray; retain it under the arena.
+  if(this.images.parallax)c.drawImage(this.images.parallax,0,0,320,240);
+  const tex=this.images[`floor${w.arena}`];
+  for(let y=-8;y<8;y+=2)for(let x=-8;x<8;x+=2){if(w.arena===8&&x>=-2&&x<2&&y>=-2&&y<2)continue;
+   const coords=[[x,y],[x+2,y],[x+2,y+2],[x,y+2]],points=coords.map(([a,b])=>this.project(a,b,this.height(w,a,b))),uv=coords.map(([a,b])=>({x:(a+8)*16,y:(8-b)*16}));this.quad(tex,points,uv);
+  }
+  if(w.arena===8){const a=w.door.angle*Math.PI*.47;for(const sign of [-1,1]){const hinge=sign*2,inner=hinge-sign*2*Math.cos(a),z=-2*Math.sin(a);const coords=[[hinge,-2,0],[inner,-2,z],[inner,2,z],[hinge,2,0]];this.quad(tex,coords.map(([x,y,z])=>this.project(x,y,z+x*w.tilt)),[{x:(hinge+8)*16,y:160},{x:128,y:160},{x:128,y:96},{x:(hinge+8)*16,y:96}]);}}
+  // Elevator dimensions and 64x64 face textures recovered from 0x40d730 / 0x44ac90.
+  if(w.arena===5){for(const e of w.elevators){const x=e.x/Q,y=e.y/Q,z=e.height/Q;
+   for(const pair of [[[x-1,y-1],[x-1,y+1]],[[x-1,y+1],[x+1,y+1]],[[x+1,y+1],[x+1,y-1]]]){const [a,b]=pair;this.quad(this.images.elevatorSide,[this.project(...a,0),this.project(...b,0),this.project(...b,z),this.project(...a,z)],[{x:0,y:63},{x:63,y:63},{x:63,y:0},{x:0,y:0}]);}
+   const coords=[[x-1,y-1],[x+1,y-1],[x+1,y+1],[x-1,y+1]];this.quad((e.x===0&&e.y===0)?this.images.elevatorCenter:this.images.elevatorTop,coords.map(([a,b])=>this.project(a,b,z)),[{x:0,y:63},{x:63,y:63},{x:63,y:0},{x:0,y:0}]);
+  }}
+  // Border rail colors communicate the same safe/danger categories as the readme.
+  const wall=(a,b,safe=true)=>{const za=this.height(w,...a),zb=this.height(w,...b);this.poly([this.project(...a,za),this.project(...b,zb),this.project(...b,zb+.32),this.project(...a,za+.32)],safe?'#467347':'#9b8122','#a9bd7a');};
+  if(!w.nuke){if(w.arena===1){for(let x=-8;x<8;x+=2)wall([x,-8],[x+2,-8]);for(let x=-8;x<-4;x+=2)wall([x,8],[x+2,8]);for(let x=4;x<8;x+=2)wall([x,8],[x+2,8]);}
+   if(w.arena===5){wall([-3,-8],[3,-8]);wall([-3,8],[3,8]);wall([-8,-3],[-8,3]);wall([8,-3],[8,3]);}
+   if(w.arena===8){wall([-8,-8],[8,-8]);wall([-8,-8],[-8,8]);wall([8,-8],[8,8]);}}
+  const items=[];
+  for(const p of w.players)if(p.alive){items.push({y:p.y/Q,draw:()=>this.player(p,w)});}
+  if(w.arena===1){for(const b of w.bumpers)items.push({y:b.y/Q,draw:()=>{
+   const ring=[[-.5,-1],[.5,-1],[1,-.5],[1,.5],[.5,1],[-.5,1],[-1,.5],[-1,-.5]];
+   const faces=ring.map((v,i)=>({a:v,b:ring[(i+1)%8]})).sort((a,b)=>(a.a[1]+a.b[1])-(b.a[1]+b.b[1]));
+   for(const {a,b:other} of faces){const x=b.x/Q,y=b.y/Q;this.quad(this.images.bumperTexture,[this.project(x+a[0],y+a[1],0),this.project(x+other[0],y+other[1],0),this.project(x+other[0]*.75,y+other[1]*.75,1.2),this.project(x+a[0]*.75,y+a[1]*.75,1.2)],[{x:0,y:31},{x:31,y:31},{x:31,y:0},{x:0,y:0}]);}
+  }});}
+
+  items.sort((a,b)=>a.y-b.y);for(const item of items)item.draw();
+  for(const shot of w.projectiles){const s=this.project(shot.x/Q,shot.y/Q,shot.z/Q+.3);c.strokeStyle=shot.kind==='bubble'?'#b6f8ff':shot.kind==='milk'?'#fffde2':'#ebaa65';c.fillStyle=c.strokeStyle;c.beginPath();c.arc(s.x,s.y,(shot.kind==='bubble'?4:2)*s.s,0,Math.PI*2);shot.kind==='bubble'?c.stroke():c.fill();}
+  if(w.arena===1){for(let i=0;i<8;i++)if(w.glass[i]<=0x13334){const x=i-4,points=[[x,8,0],[x+1,8,0],[x+1,8,1],[x,8,1]].map(v=>this.project(...v));this.poly(points,'#a7e0e333','#b2e6e6');if(w.glass[i]>0x3334){c.strokeStyle='#e6ffff';c.beginPath();c.moveTo(points[0].x,points[0].y);c.lineTo(points[2].x,points[2].y);c.stroke();}}}
+  for(const e of w.effects){const s=this.project(e.x/Q,e.y/Q,.5);c.strokeStyle=e.type==='nuke'?'#fff4b0':e.type==='scream'?'#e6c7ff':'#fafad5';c.lineWidth=1;
+   if(e.type==='scream'){const age=16-e.life,r=age*2;const center=this.project(e.x/Q+Math.cos(e.angle)*age*.12,e.y/Q+Math.sin(e.angle)*age*.12,.5);c.beginPath();c.ellipse(center.x,center.y,Math.max(1,r/2),Math.max(1,r/3),0,0,Math.PI*2);c.stroke();}
+   else {c.beginPath();c.arc(s.x,s.y,e.type==='nuke'?(80-e.life)*3:Math.max(1,12-e.life),0,Math.PI*2);c.stroke();}}
+  if(w.arena===8&&!w.nuke)wall([-8,8],[8,8]);
+  c.fillStyle='#000a';c.fillRect(0,0,320,18);c.font='bold 9px monospace';c.textBaseline='middle';c.fillStyle='#dfd7b5';c.textAlign='left';c.fillText({1:'BUMPERS',5:'4 CORNERS',8:'TRAP DOOR'}[w.arena],7,9);c.textAlign='right';c.fillText(`${w.players.filter(p=>p.alive).length} MARBLES LEFT`,313,9);
+  if(w.tick<180){c.textAlign='center';c.fillStyle='#f5e6a8';c.font='8px monospace';c.fillText('HAZARDS WAKING UP',160,227);}
+ }
+ player(p,w){const c=this.c,floor=w.floor(p.x,p.y)??-1,ground=this.project(p.x/Q,p.y/Q,floor/Q),s=this.project(p.x/Q,p.y/Q,p.z/Q),size=20*s.s*(p.radius/(.4*Q));
+  if(!p.falling){c.fillStyle='#0007';c.beginPath();c.ellipse(ground.x,ground.y,Math.max(2,size*.44),Math.max(1,size*.18),0,0,Math.PI*2);c.fill();}
+  const flatten=p.id===0&&p.defTime>0,h=flatten?size*.3:size;
+  c.drawImage(this.images[`char${w.arena}_${p.id}`],(p.frame%12)*56,Math.floor(p.frame/12)*56,56,56,Math.round(s.x-size/2),Math.round(s.y-h),Math.round(size),Math.round(h));
+  if((p.id===5&&p.defTime>0)||p.captured){c.strokeStyle='#aeebff';c.beginPath();c.ellipse(s.x,s.y-h/2,size*.68,size*.66,0,0,Math.PI*2);c.stroke();}
+  if(p.chargeHeld){const end=this.project(p.x/Q+Math.cos(p.aim)*2,p.y/Q+Math.sin(p.aim)*2,p.z/Q+.4);c.strokeStyle='#fff6a5';c.beginPath();c.moveTo(s.x,s.y-h/2);c.lineTo(end.x,end.y);c.stroke();c.fillStyle='#fff6a5';c.fillRect(end.x-1,end.y-1,3,3);}
+  if(p.slot===0&&!p.falling){c.fillStyle='#ffffad';this.poly([{x:s.x-3,y:s.y-h-7},{x:s.x+3,y:s.y-h-7},{x:s.x,y:s.y-h-3}],'#ffffad');}
+ }
+}

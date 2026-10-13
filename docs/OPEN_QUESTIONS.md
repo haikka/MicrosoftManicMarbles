@@ -1,0 +1,43 @@
+# Open questions and targeted experiments
+
+Priority is based on how much uncertainty it removes from a faithful trial reconstruction. “Unknown” here does not mean absent from the binary: much of it is exported code awaiting semantic work or runtime validation.
+
+| Priority | Question / evidence | Experiment and measurable result |
+|---|---|---|
+| P0 | What is the original logic cadence? `0x405410` increments per loop; no delta-time integrator identified; hazard gate180 disagrees with naively assuming60Hz and manual5s. | Run on controlled period configuration; count updates and flips over measured time, with two CPU speeds and display rates. Establish whether original behavior is frame-bound and record baseline. |
+| P0 | Does the extracted trial start with only these assets? Launch stub references registry/CD; missing path strings may be obsolete. | Launch working-copy MMB with App working directory; trace file/resource requests. Inventory only actual missing accesses and compare launcher/direct execution. |
+| P0 | Can per-tick native state be logged reproducibly? | Break/hook after `0x415e20` and loop tick; record four player slots, flags, counters, input masks, RNG state, surface IDs. Save binary hash, emulator settings and input sequence. |
+| P1 | Which decompiler prototypes are wrong? Several thunks show omitted arguments and bogus return values. | Correct types against stack/register use in disassembly; begin with player constructor, palette loader, collision and surface dispatch. Never mechanically compile raw output. |
+| P1 | Exact fixed-point rounding, overflow, trig/normalization and initialization? | Execute isolated math helpers against boundary vectors using the original code or debugger; compare integer outputs, including negative shifts/division and zero vectors. Capture generated tables if x87 rounding differs. |
+| P1 | Charge target preference/aim assistance, holding limits, repeat activation? | Controlled four-position setup; log `0x416c90`, aim angle and flags while tapping/holding/releasing each directional combination. |
+| P1 | Full offense/defense interaction matrix? Bubble capture/control/release, shield reflection, scream range, spit/milk hit response, flatten immunity and enlarge size changes. | Test each active attack against each defense, grounded/airborne/near-edge. Record spawn, hit, state changes, lifetime and reset counters, not just video. |
+| P1 | Are collision updates order-dependent or asymmetric? `0x421d10` walks later list objects; special branches differ by operand. | Swap slot/species/list order for equivalent collision setups. Compare separated positions and transferred velocities, including zero-distance and simultaneous three-body contacts. |
+| P1 | Trap-door timing and pressure law versus manual2s? | Hold at several X positions and with multiple marbles; log angle/state each tick from `0x421240/0x421930`. Test opening/closing reversal and jumping across it. |
+| P1 | What does the center elevator in 4 Corners do? Code creates five objects; manual emphasizes four corners. | Capture arena intro and center occupancy/collision, compare geometry callbacks and safety flags. Do not delete the center object to fit the description. |
+| P1 | Exact nuke behavior at tick3900? | Hold a round open through that tick; record spawn, motion, blast/collision consequences, sounds and whether rules/AI change. Purpose is currently inferred, consequences unknown. |
+| P1 | Palette cache order, shading fallbacks, texture orientation and raster edges? | Compare original indexed frames/palette with sample remaps for swapped slot order. Capture sprites against contrasting backgrounds, slopes, shadows and overlapping polygons; inspect individual pixels. |
+| P1 | AI state meanings, difficulty and RNG reproducibility? | Label transitions in `0x40fa50`; compare identical seeded scenarios on easy/normal/hard. Identify every RNG call and initial seed, target changes and avoidance failures. |
+| P2 | Complete arena boundaries, ramp slopes, elevator raise/lower interactions and glass removal time? | Dump constructor/static tables into a separate geometry manifest; annotate 18×18 callbacks. Correlate glass damage thresholds with animation and collision removal. |
+| P2 | Intro grace period shared by all hazards or separate gates? | Start stationary on each hazard and log eligibility/flash/frame counters. Do not extrapolate the door's180 tick gate to all hazards. |
+| P2 | Exact draws/simultaneous deaths and team award timing? | Force zero/one/two-partner survivors during one update; trace winner setter, score screen and `0x412240`. Confirm no duplicate award on pause/focus changes. |
+| P2 | Second Chance control limits and assignment with fewer players? | Eliminate each slot in different orders for 2/3/4-player and team setups. Trace `0x4044b0`; measure bumper movement bounds and elevator/door key behavior. |
+| P2 | Menu/portrait/victory animation frame counts and timing? | Recover `0x424830` arguments for each resource; compare timestamps and source rectangles. Normal rolling frames are recovered; not all UI/effect sequences are cataloged individually. |
+| P2 | Audio gain, simultaneous voices, effects held/retriggered and seamless music? | Record audio/event IDs and DirectSound buffer parameters; compare original clips with captured output. Embedded music progression is known, mixer semantics are not fully traced. |
+| P2 | Are high-score/password features inert trial gates? | Exercise both UI paths and inspect reachable callbacks. Promotional resources and literal strings alone are insufficient. |
+| P3 | How much locked-character behavior is finished? | Trace descriptors/callbacks and run isolated tests in a disposable analysis copy if needed. Keep unsupported character access outside faithful trial behavior. |
+| P3 | Which leftover files are unused? | Cross-check static string/data references with runtime file opens. Keep even unused originals; avoid asserting that a string-only missing path blocks execution. |
+
+## Currently missing validation, not missing media
+
+- No Windows gameplay was executed during this pass; the saved `err_manic.txt` is historical evidence from the archive.
+- No measured frame rate, input latency, performance target, full-game audio capture or screenshot corpus exists yet.
+- No whole-program equivalence claim is made from automated decompilation.
+- Full retail content is not established. Extra biographies, sprite sheets, callbacks and promotional text cannot supply absent retail arenas or tournament rules.
+
+## What would require approximation if implementation started now
+
+Wall-clock tick scheduling, some AI decisions/difficulty responses, unresolved projectile/defense interactions, rasterizer edge/lighting details, exact action/UI animation timing and rare round-ending cases. These should first be investigated; they are not design choices to silently invent.
+
+## Resolved during this investigation
+
+MMB is the main PE executable; the compressed EX_ is a CD launcher stub. Active characters are IDs0/2/5/8. Arena IDs1/5/8 map to Bumpers/4 Corners/Trap Door. Rendering mixes software-projected arena geometry with sprites. Physics is mostly16.16 fixed point. The character palette-mask system, default keyboard bindings, charge-on-release, rolling-frame offsets, sound IDs, survivor music changes and score target comparison have concrete binary evidence. See BINARY_ANALYSIS.md for addresses and limits.

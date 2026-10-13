@@ -1,0 +1,79 @@
+# Fidelity ledger — playable browser build 0.2
+
+This build is a **behavioral reconstruction of the supplied SideWinder trial**, not native x86 emulation or a completed source port. The original executable has not been run for comparison. The user authorized sensible keyboard controls and approximations where recovery is impractical, provided those changes are called out.
+
+The distinction below applies to the implementation, not just the investigation. A recovered parameter inside a new algorithm does not make that algorithm original.
+
+## Directly recovered material
+
+- Original title, character-selection, arena-selection, single-score and victory backgrounds; character/name/highlight/biography artwork; arena texture pixels, three arena thumbnails and WAV recordings.
+- Four enabled species: 0 Wiggly, 2 Schreck, 5 Bertha, 8 Pete/Bessie. Original character descriptor/stat tables are packaged in `assets/tables.json` and `tables.mjs`.
+- Forty-eight normal rolling frames per character, source-offset based; eight direction-sector mappings (`0x44c368`) and sixteen phase rates (`0x44c3a8`). The browser's direction calculation uses JavaScript trigonometry, so exact phase/direction boundaries are not guaranteed.
+- Arena/roster palette conversion, using original roster mask 293. The packaged palette sheets use fixed source load order Wiggly, Schreck, Bertha, Bessie. They do **not** recompute the cache for reordered player slots or fewer players.
+- Acceleration, axis steering gates, scalar friction, charge speed/counter, jump impulse/counter, offense and defense parameter blocks. Positions and velocities are stored as 16.16 integers, with gravity -2424 and speed cap 0x7333.
+- Charge launches on key release. Standard jump eligibility uses floor +0x3333. These rules are traced to `0x417270` and `0x417510`.
+- Spit initial speed 0x6147 (`0x432710`), milk speed 0x570a (`0x4359c0`), bubble initial speed 0x4a3d (`0x433500`). Spit/milk impacts use the owning species' offense force (`0x4325a0`, `0x435780`). The bubble's later random speed/steering is not reproduced.
+- Schreck's distance-force table at `0x44c3e8`; target selection/cone eligibility is reconstructed.
+- Glass damage increments and thresholds, two bumper positions and octagonal mesh/texture, five elevator positions and 2×2 mesh/face textures, elevator rise cap 0x4000 and height 0x24000, trap opening grace gate at tick 180, and late-round event at tick 3900.
+- Three looping music recordings selected by surviving count: 4 → SONG1, 3 → SONG2, 2/1 → SONG3.
+- Last survivor wins and default three wins per match. Team scoring is not implemented in this build.
+
+## Explicit reconstructions and approximations
+
+| Area | What this browser build does | Difference / confidence |
+|---|---|---|
+| Clock | Fixed 36 updates/sec; setup also offers 30/60 | 36 is inferred from 180 ticks and the manual's 5-second statement, **not measured**. Original DirectDraw cadence remains unknown. Browser refresh does not control physics; long stalls are capped, focus loss pauses. |
+| Physics | Integer positions/velocities, scalar planar friction, directional acceleration, speed clamp | JavaScript `hypot`/trig and reconstructed integration order replace original math helpers, pending impulse sequencing and surface callbacks. Not bit-exact. |
+| Pair collision | Separate to summed radii +131; exchange approaching normal momentum | Standard response is inspired by recovered relative-normal logic. Artificial mass ratios 2 for enlarged Schreck and 5 for shield are new; there is no claim these are original masses. Airborne/descending and multi-contact edge cases differ. |
+| Charge aim | Held directions aim; when neutral, nearest live opponent supplies initial aim | Original sector/target preference is incompletely mapped. |
+| AI | Seeded seek/avoid/charge controller with counter-steering, attacks, defenses and jumps | A new controller, **not a port of `0x40fa50`**. Easy/normal/hard probability changes are newly chosen. Uses the CRT-style recurrence, but original call sequence and initial seed are not reproduced. |
+| Cooldowns | Counters decrease each update; defense active duration uses reset minus window | The raw counters are original; release/repress and ability state timing are simplified. |
+| Wiggly | Spit projectile; flatten stops planar motion and skips marble/projectile hits | Original spit speed/force used. Lifetime, collision volume and immunity exceptions approximate; special flatten art is replaced by compressed rolling art. |
+| Schreck | Hold K for sustained directional scream; L increases radius gradually and reduces speed | Original force table and growth step/cap used; cone, target choice, active duration, size restoration and special collision response approximate. |
+| Bertha | Bubble captures, lifts, and lets owner steer victim for 95 ticks; shield reflects projectiles | Capture duration 95, lift height 2.2, steering 0.065 units/tick and shield reflection model are newly chosen. Actual attachment, targeting, lifetime, ownership and release behavior need more work. |
+| Pete/Bessie | Milk projectile; brakes apply half-velocity impulses on alternating counter parity | Impulse idea and milk speed/force come from code. Projectile appearance/lifetime and ability scheduling approximate. |
+| Rendering | 320×240 Canvas, perspective texture mapping and depth-sorted sprites; pixelated upscale | Camera equation, affine triangle rasterization, wall geometry, shadows, lighting and sorting are reconstructed. Original software quad rasterizer has **not** been ported. Character and result composition uses the recovered 640×480 artwork and placement coordinates, with HTML controls around it. |
+| Effect art | Simple drawn rings, lines, bubbles and flashes | These visual effects are newly drawn; original effect-sheet frame mapping is not fully recovered. Normal character rolling images and floor textures are original-derived. |
+| Bumpers | Recovered ramp profile and bumper positions; fixed bumper impulse; cumulative front glass damage | Collision response, wall spans, crack drawing and instant break are reconstructed. Original break animation/removal delay is not reproduced. |
+| 4 Corners | Five 2×2 platforms rise under occupancy, hold and lower; open corner edge spans | Locations, target height and raise cap recovered. Platform geometry and top/side texture offsets are recovered from `0x40d730` and `0x44ac90`. Trigger/hold/lower logic, center interaction and edge rules approximate; this is not an exact surface-grid translation. |
+| Trap Door | Center 4×4 opening; occupancy increases normalized angle, then delayed closing | Gate180 is original. Increment .018/tick, 0.48 opening threshold, closing .035/tick and hole geometry are approximate, not the original angle/position law. |
+| Second Chance | First two eliminated slots get bumper movement, elevator toggles or tilt/door control | Assignment condition follows code. Movement limits, controls and actuator timing approximate. Dead CPU players do not operate Second Chance. |
+| Nuke | At tick3900, radial impulse, sound/ring effect, opened perimeter boundaries and forced trap opening | **Only scheduled creation is confirmed. All consequences implemented here are new.** Open boundaries stay open to permit a long round to finish. |
+| Audio | Original PCM through Web Audio; shared gain, short same-sound retrigger guard, survivor music loops | Mixer levels, overlap limits, resampling, spatialization and loop transition behavior are not DirectSound-equivalent. |
+| UI and progression | Original-art character/field selection by default, optional combined Quick setup, original score/victory composition, four-player free-for-all, first 1/3/5 wins | Portrait order/positions and result positions/counts follow `0x41f540`, `0x41ef40`, `0x41bc50`. Navigation, 100 ms portrait animation cadence, steady WINNER banner, numeric score font and centered field preview are adapted. Original field carousel transform, menu scheduler, high scores, passwords, teams and joystick setup are not ported. |
+| Keyboard | Arrows or WASD; J charge, Space jump, K offense, L defense; Esc/P pause | Entirely new scheme chosen for browser play. Original executable defaults were arrows with Enter/Space/Shift/Ctrl. No gamepad is required. |
+
+## What is deliberately not claimed
+
+This is not a pixel-perfect or timing-perfect recreation. It is not the advertised retail game and does not unlock five unsupported characters. Tests verify the implemented browser behavior and use of selected constants, not equivalence to Windows gameplay.
+
+## Efficient next fidelity improvements
+
+1. Obtain original gameplay recordings and per-tick traces in a controlled Windows environment, especially cadence, charge/turning, collisions, trap door and long rounds.
+2. Replace the new AI with typed, translated original state transitions; map difficulty and random-call ordering.
+3. Port projectile/capture and special collision callbacks, then all arena surface cells.
+4. Replace Canvas geometry/rasterization with the recovered indexed software renderer and original camera matrices. Compile to WebAssembly if helpful after semantic recovery.
+5. Map and replay original action/effect/victory frames; reproduce UI composition and sound parameters.
+
+The first playable core uses dependency-free JavaScript modules instead of immediately compiling decompiler C to Wasm. This keeps the explicitly approximate behavior inspectable and testable while semantics remain incomplete. It does not change the longer-term recommendation to translate the original integer renderer and logic.
+
+## Build 0.2 corrections
+
+- The Bumpers rear rail previously connected the two high ramp endpoints with a single floating segment. It now follows the recovered piecewise floor/ramp profile; the same correction applies to the front ramp rails. This is a renderer correction, not a new tall wall or changed collision behavior.
+- Restored the original selection artwork, nine-cell layout (five characters remain locked), highlight/name graphics, original biographies, score/victory backgrounds and portrait animations. Quick setup remains available; gameplay keys remain visible below either setup. Animation cadence and field-preview transform are still adapted.
+- Removed the two document links from the in-game notes. Full documents remain in the delivered project, with no external navigation required from the standalone game.
+- No custom cursor image is defined by the game. The supplied glowing-pointer crop could not be tied to an application element; it may be an in-app browser/automation indicator. No system cursor settings were changed.
+
+## Build 0.3 audio and keyboard corrections
+
+A now confirms the original-art character/field screens (Enter still works). Gameplay A remains left. Restored GUISONG across GUI screens, CLACK navigation, character-confirmation voices, BUMPER1 field confirmation, and initial winner voices after 1 second on victory / 2 seconds on round scores. These resource assignments and clock thresholds come from original code. Browser gesture gating, mouse/Quick setup cue mapping, mixing and immediate field transition are adaptations. Random later winner celebrations and camera-intro voices remain unported. SELECT.wav and the 29 external samples have no established active assignment and are not inserted arbitrarily. See the delivered AUDIO_AUDIT.md and AUDIO_CATALOG.html for the evidence and every original clip.
+
+## Build 0.4 corrections and adaptations
+
+Level selection uses Left/Right or A/D to cycle, Enter or double-click to confirm. Character double-click confirms too. The round-end 1,200 ms hold and 350 ms fade are **new presentation timing**, not recovered original constants. Fidelity notes now expose actual active music sources and recent track changes. Gameplay state is initialized before choosing its music.
+
+Reflected projectiles now retain their launch force when ownership changes; Schreck no longer applies his scream twice on the activation tick. These correct browser behavior, not a complete port of original ability callbacks. Wiggly's unshielded direct-hit tests show sustained displacement against all three opponents; no strength multiplier was added. See the delivered ABILITY_AUDIT.md for all eight abilities and remaining approximations.
+
+## Build 0.5 — original startup screens
+
+Restored MICROSOFT → SPLASH (Gray Matter) → MICROSOFT2 → main menu on fresh load. The order follows `0x4269c0`; `0x423d20` sleeps 3,000 ms, `0x420890` sleeps 2,500 ms, and `0x423d70` sleeps 2,500 ms. Resource images are original. Browser load scheduling and the optional Enter/Space/Escape/Skip shortcut are adaptations. Audio still requires a user gesture. The old preview was sometimes left at selection after testing, but a fresh load did already start at the main menu; the three earlier splash images had been omitted.

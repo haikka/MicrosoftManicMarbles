@@ -1,0 +1,150 @@
+[
+  {
+    "va": "0x4043f2",
+    "text": "         (((((                  H"
+  },
+  {
+    "va": "0x40625a",
+    "text": "Arial"
+  },
+  {
+    "va": "0x40629e",
+    "text": "Cancel"
+  },
+  {
+    "va": "0x4062c6",
+    "text": "Please insert your"
+  },
+  {
+    "va": "0x4062ec",
+    "text": "Sidewinder Game Pad"
+  },
+  {
+    "va": "0x406314",
+    "text": "CD into your CD-ROM drive."
+  },
+  {
+    "va": "0x406366",
+    "text": "Arial"
+  },
+  {
+    "va": "0x40638a",
+    "text": "If the game does not start by its self, double-click the My Computer icon on the desktop.  Double-click the CD-ROM drive, and then double-click the Setup icon."
+  },
+  {
+    "va": "0x4064e2",
+    "text": "&Close"
+  },
+  {
+    "va": "0x4064fa",
+    "text": "VS_VERSION_INFO"
+  },
+  {
+    "va": "0x406556",
+    "text": "StringFileInfo"
+  },
+  {
+    "va": "0x40657a",
+    "text": "040904b0"
+  },
+  {
+    "va": "0x406592",
+    "text": "CompanyName"
+  },
+  {
+    "va": "0x4065ac",
+    "text": "Microsoft Corporation"
+  },
+  {
+    "va": "0x4065de",
+    "text": "FileDescription"
+  },
+  {
+    "va": "0x406600",
+    "text": "Microsoft Marbles HD Stub"
+  },
+  {
+    "va": "0x40663a",
+    "text": "FileVersion"
+  },
+  {
+    "va": "0x406662",
+    "text": "InternalName"
+  },
+  {
+    "va": "0x40667c",
+    "text": "FindCD"
+  },
+  {
+    "va": "0x406692",
+    "text": "LegalCopyright"
+  },
+  {
+    "va": "0x4066b0",
+    "text": "Copyright "
+  },
+  {
+    "va": "0x4066c6",
+    "text": " 1996 Microsoft Corporation"
+  },
+  {
+    "va": "0x406706",
+    "text": "OriginalFilename"
+  },
+  {
+    "va": "0x406728",
+    "text": "Marbles.exe"
+  },
+  {
+    "va": "0x406746",
+    "text": "ProductName"
+  },
+  {
+    "va": "0x406760",
+    "text": "Microsoft Marbles"
+  },
+  {
+    "va": "0x40678a",
+    "text": "ProductVersion"
+  },
+  {
+    "va": "0x4067b6",
+    "text": "VarFileInfo"
+  },
+  {
+    "va": "0x4067d6",
+    "text": "Translation"
+  },
+  {
+    "va": "0x406bf8",
+    "text": "333f3"
+  },
+  {
+    "va": "0x406c84",
+    "text": "f3fff"
+  },
+  {
+    "va": "0x4074a0",
+    "text": "333f3"
+  },
+  {
+    "va": "0x40752c",
+    "text": "f3fff"
+  },
+  {
+    "va": "0x40839e",
+    "text": "CDPath"
+  },
+  {
+    "va": "0x4083ba",
+    "text": "8Software\\Microsoft\\Microsoft Kids\\MarblesU\\Configuration"
+  },
+  {
+    "va": "0x40842e",
+    "text": "App\\marbles.mmb"
+  },
+  {
+    "va": "0x40844e",
+    "text": "Setup.exe"
+  }
+]

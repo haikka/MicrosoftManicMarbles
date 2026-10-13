@@ -1,0 +1,3074 @@
+[
+  {
+    "character_id": 0,
+    "character": "Wiggly Squiggly",
+    "source": "original/Mmarbles/App/marbles/wiggly.BMP",
+    "table_va": "0x44d428",
+    "source_byte_offset": 0,
+    "top_origin_rect": [
+      0,
+      336,
+      56,
+      56
+    ],
+    "frame_index": 0,
+    "path": "assets/frames/0/rolling_00.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 0,
+    "character": "Wiggly Squiggly",
+    "source": "original/Mmarbles/App/marbles/wiggly.BMP",
+    "table_va": "0x44d42c",
+    "source_byte_offset": 56,
+    "top_origin_rect": [
+      56,
+      336,
+      56,
+      56
+    ],
+    "frame_index": 1,
+    "path": "assets/frames/0/rolling_01.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 0,
+    "character": "Wiggly Squiggly",
+    "source": "original/Mmarbles/App/marbles/wiggly.BMP",
+    "table_va": "0x44d430",
+    "source_byte_offset": 112,
+    "top_origin_rect": [
+      112,
+      336,
+      56,
+      56
+    ],
+    "frame_index": 2,
+    "path": "assets/frames/0/rolling_02.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 0,
+    "character": "Wiggly Squiggly",
+    "source": "original/Mmarbles/App/marbles/wiggly.BMP",
+    "table_va": "0x44d434",
+    "source_byte_offset": 168,
+    "top_origin_rect": [
+      168,
+      336,
+      56,
+      56
+    ],
+    "frame_index": 3,
+    "path": "assets/frames/0/rolling_03.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 0,
+    "character": "Wiggly Squiggly",
+    "source": "original/Mmarbles/App/marbles/wiggly.BMP",
+    "table_va": "0x44d438",
+    "source_byte_offset": 224,
+    "top_origin_rect": [
+      224,
+      336,
+      56,
+      56
+    ],
+    "frame_index": 4,
+    "path": "assets/frames/0/rolling_04.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 0,
+    "character": "Wiggly Squiggly",
+    "source": "original/Mmarbles/App/marbles/wiggly.BMP",
+    "table_va": "0x44d43c",
+    "source_byte_offset": 280,
+    "top_origin_rect": [
+      280,
+      336,
+      56,
+      56
+    ],
+    "frame_index": 5,
+    "path": "assets/frames/0/rolling_05.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 0,
+    "character": "Wiggly Squiggly",
+    "source": "original/Mmarbles/App/marbles/wiggly.BMP",
+    "table_va": "0x44d440",
+    "source_byte_offset": 336,
+    "top_origin_rect": [
+      336,
+      336,
+      56,
+      56
+    ],
+    "frame_index": 6,
+    "path": "assets/frames/0/rolling_06.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 0,
+    "character": "Wiggly Squiggly",
+    "source": "original/Mmarbles/App/marbles/wiggly.BMP",
+    "table_va": "0x44d444",
+    "source_byte_offset": 392,
+    "top_origin_rect": [
+      392,
+      336,
+      56,
+      56
+    ],
+    "frame_index": 7,
+    "path": "assets/frames/0/rolling_07.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 0,
+    "character": "Wiggly Squiggly",
+    "source": "original/Mmarbles/App/marbles/wiggly.BMP",
+    "table_va": "0x44d448",
+    "source_byte_offset": 448,
+    "top_origin_rect": [
+      448,
+      336,
+      56,
+      56
+    ],
+    "frame_index": 8,
+    "path": "assets/frames/0/rolling_08.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 0,
+    "character": "Wiggly Squiggly",
+    "source": "original/Mmarbles/App/marbles/wiggly.BMP",
+    "table_va": "0x44d44c",
+    "source_byte_offset": 28672,
+    "top_origin_rect": [
+      0,
+      280,
+      56,
+      56
+    ],
+    "frame_index": 9,
+    "path": "assets/frames/0/rolling_09.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 0,
+    "character": "Wiggly Squiggly",
+    "source": "original/Mmarbles/App/marbles/wiggly.BMP",
+    "table_va": "0x44d450",
+    "source_byte_offset": 28728,
+    "top_origin_rect": [
+      56,
+      280,
+      56,
+      56
+    ],
+    "frame_index": 10,
+    "path": "assets/frames/0/rolling_10.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 0,
+    "character": "Wiggly Squiggly",
+    "source": "original/Mmarbles/App/marbles/wiggly.BMP",
+    "table_va": "0x44d454",
+    "source_byte_offset": 28784,
+    "top_origin_rect": [
+      112,
+      280,
+      56,
+      56
+    ],
+    "frame_index": 11,
+    "path": "assets/frames/0/rolling_11.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 0,
+    "character": "Wiggly Squiggly",
+    "source": "original/Mmarbles/App/marbles/wiggly.BMP",
+    "table_va": "0x44d458",
+    "source_byte_offset": 28840,
+    "top_origin_rect": [
+      168,
+      280,
+      56,
+      56
+    ],
+    "frame_index": 12,
+    "path": "assets/frames/0/rolling_12.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 0,
+    "character": "Wiggly Squiggly",
+    "source": "original/Mmarbles/App/marbles/wiggly.BMP",
+    "table_va": "0x44d45c",
+    "source_byte_offset": 28896,
+    "top_origin_rect": [
+      224,
+      280,
+      56,
+      56
+    ],
+    "frame_index": 13,
+    "path": "assets/frames/0/rolling_13.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 0,
+    "character": "Wiggly Squiggly",
+    "source": "original/Mmarbles/App/marbles/wiggly.BMP",
+    "table_va": "0x44d460",
+    "source_byte_offset": 28952,
+    "top_origin_rect": [
+      280,
+      280,
+      56,
+      56
+    ],
+    "frame_index": 14,
+    "path": "assets/frames/0/rolling_14.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 0,
+    "character": "Wiggly Squiggly",
+    "source": "original/Mmarbles/App/marbles/wiggly.BMP",
+    "table_va": "0x44d464",
+    "source_byte_offset": 29008,
+    "top_origin_rect": [
+      336,
+      280,
+      56,
+      56
+    ],
+    "frame_index": 15,
+    "path": "assets/frames/0/rolling_15.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 0,
+    "character": "Wiggly Squiggly",
+    "source": "original/Mmarbles/App/marbles/wiggly.BMP",
+    "table_va": "0x44d468",
+    "source_byte_offset": 29064,
+    "top_origin_rect": [
+      392,
+      280,
+      56,
+      56
+    ],
+    "frame_index": 16,
+    "path": "assets/frames/0/rolling_16.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 0,
+    "character": "Wiggly Squiggly",
+    "source": "original/Mmarbles/App/marbles/wiggly.BMP",
+    "table_va": "0x44d46c",
+    "source_byte_offset": 29120,
+    "top_origin_rect": [
+      448,
+      280,
+      56,
+      56
+    ],
+    "frame_index": 17,
+    "path": "assets/frames/0/rolling_17.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 0,
+    "character": "Wiggly Squiggly",
+    "source": "original/Mmarbles/App/marbles/wiggly.BMP",
+    "table_va": "0x44d470",
+    "source_byte_offset": 57344,
+    "top_origin_rect": [
+      0,
+      224,
+      56,
+      56
+    ],
+    "frame_index": 18,
+    "path": "assets/frames/0/rolling_18.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 0,
+    "character": "Wiggly Squiggly",
+    "source": "original/Mmarbles/App/marbles/wiggly.BMP",
+    "table_va": "0x44d474",
+    "source_byte_offset": 57400,
+    "top_origin_rect": [
+      56,
+      224,
+      56,
+      56
+    ],
+    "frame_index": 19,
+    "path": "assets/frames/0/rolling_19.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 0,
+    "character": "Wiggly Squiggly",
+    "source": "original/Mmarbles/App/marbles/wiggly.BMP",
+    "table_va": "0x44d478",
+    "source_byte_offset": 57456,
+    "top_origin_rect": [
+      112,
+      224,
+      56,
+      56
+    ],
+    "frame_index": 20,
+    "path": "assets/frames/0/rolling_20.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 0,
+    "character": "Wiggly Squiggly",
+    "source": "original/Mmarbles/App/marbles/wiggly.BMP",
+    "table_va": "0x44d47c",
+    "source_byte_offset": 57512,
+    "top_origin_rect": [
+      168,
+      224,
+      56,
+      56
+    ],
+    "frame_index": 21,
+    "path": "assets/frames/0/rolling_21.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 0,
+    "character": "Wiggly Squiggly",
+    "source": "original/Mmarbles/App/marbles/wiggly.BMP",
+    "table_va": "0x44d480",
+    "source_byte_offset": 57568,
+    "top_origin_rect": [
+      224,
+      224,
+      56,
+      56
+    ],
+    "frame_index": 22,
+    "path": "assets/frames/0/rolling_22.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 0,
+    "character": "Wiggly Squiggly",
+    "source": "original/Mmarbles/App/marbles/wiggly.BMP",
+    "table_va": "0x44d484",
+    "source_byte_offset": 57624,
+    "top_origin_rect": [
+      280,
+      224,
+      56,
+      56
+    ],
+    "frame_index": 23,
+    "path": "assets/frames/0/rolling_23.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 0,
+    "character": "Wiggly Squiggly",
+    "source": "original/Mmarbles/App/marbles/wiggly.BMP",
+    "table_va": "0x44d488",
+    "source_byte_offset": 57680,
+    "top_origin_rect": [
+      336,
+      224,
+      56,
+      56
+    ],
+    "frame_index": 24,
+    "path": "assets/frames/0/rolling_24.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 0,
+    "character": "Wiggly Squiggly",
+    "source": "original/Mmarbles/App/marbles/wiggly.BMP",
+    "table_va": "0x44d48c",
+    "source_byte_offset": 57736,
+    "top_origin_rect": [
+      392,
+      224,
+      56,
+      56
+    ],
+    "frame_index": 25,
+    "path": "assets/frames/0/rolling_25.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 0,
+    "character": "Wiggly Squiggly",
+    "source": "original/Mmarbles/App/marbles/wiggly.BMP",
+    "table_va": "0x44d490",
+    "source_byte_offset": 57792,
+    "top_origin_rect": [
+      448,
+      224,
+      56,
+      56
+    ],
+    "frame_index": 26,
+    "path": "assets/frames/0/rolling_26.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 0,
+    "character": "Wiggly Squiggly",
+    "source": "original/Mmarbles/App/marbles/wiggly.BMP",
+    "table_va": "0x44d494",
+    "source_byte_offset": 86016,
+    "top_origin_rect": [
+      0,
+      168,
+      56,
+      56
+    ],
+    "frame_index": 27,
+    "path": "assets/frames/0/rolling_27.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 0,
+    "character": "Wiggly Squiggly",
+    "source": "original/Mmarbles/App/marbles/wiggly.BMP",
+    "table_va": "0x44d498",
+    "source_byte_offset": 86072,
+    "top_origin_rect": [
+      56,
+      168,
+      56,
+      56
+    ],
+    "frame_index": 28,
+    "path": "assets/frames/0/rolling_28.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 0,
+    "character": "Wiggly Squiggly",
+    "source": "original/Mmarbles/App/marbles/wiggly.BMP",
+    "table_va": "0x44d49c",
+    "source_byte_offset": 86128,
+    "top_origin_rect": [
+      112,
+      168,
+      56,
+      56
+    ],
+    "frame_index": 29,
+    "path": "assets/frames/0/rolling_29.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 0,
+    "character": "Wiggly Squiggly",
+    "source": "original/Mmarbles/App/marbles/wiggly.BMP",
+    "table_va": "0x44d4a0",
+    "source_byte_offset": 86184,
+    "top_origin_rect": [
+      168,
+      168,
+      56,
+      56
+    ],
+    "frame_index": 30,
+    "path": "assets/frames/0/rolling_30.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 0,
+    "character": "Wiggly Squiggly",
+    "source": "original/Mmarbles/App/marbles/wiggly.BMP",
+    "table_va": "0x44d4a4",
+    "source_byte_offset": 86240,
+    "top_origin_rect": [
+      224,
+      168,
+      56,
+      56
+    ],
+    "frame_index": 31,
+    "path": "assets/frames/0/rolling_31.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 0,
+    "character": "Wiggly Squiggly",
+    "source": "original/Mmarbles/App/marbles/wiggly.BMP",
+    "table_va": "0x44d4a8",
+    "source_byte_offset": 86296,
+    "top_origin_rect": [
+      280,
+      168,
+      56,
+      56
+    ],
+    "frame_index": 32,
+    "path": "assets/frames/0/rolling_32.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 0,
+    "character": "Wiggly Squiggly",
+    "source": "original/Mmarbles/App/marbles/wiggly.BMP",
+    "table_va": "0x44d4ac",
+    "source_byte_offset": 86352,
+    "top_origin_rect": [
+      336,
+      168,
+      56,
+      56
+    ],
+    "frame_index": 33,
+    "path": "assets/frames/0/rolling_33.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 0,
+    "character": "Wiggly Squiggly",
+    "source": "original/Mmarbles/App/marbles/wiggly.BMP",
+    "table_va": "0x44d4b0",
+    "source_byte_offset": 86408,
+    "top_origin_rect": [
+      392,
+      168,
+      56,
+      56
+    ],
+    "frame_index": 34,
+    "path": "assets/frames/0/rolling_34.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 0,
+    "character": "Wiggly Squiggly",
+    "source": "original/Mmarbles/App/marbles/wiggly.BMP",
+    "table_va": "0x44d4b4",
+    "source_byte_offset": 86464,
+    "top_origin_rect": [
+      448,
+      168,
+      56,
+      56
+    ],
+    "frame_index": 35,
+    "path": "assets/frames/0/rolling_35.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 0,
+    "character": "Wiggly Squiggly",
+    "source": "original/Mmarbles/App/marbles/wiggly.BMP",
+    "table_va": "0x44d4b8",
+    "source_byte_offset": 114688,
+    "top_origin_rect": [
+      0,
+      112,
+      56,
+      56
+    ],
+    "frame_index": 36,
+    "path": "assets/frames/0/rolling_36.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 0,
+    "character": "Wiggly Squiggly",
+    "source": "original/Mmarbles/App/marbles/wiggly.BMP",
+    "table_va": "0x44d4bc",
+    "source_byte_offset": 114744,
+    "top_origin_rect": [
+      56,
+      112,
+      56,
+      56
+    ],
+    "frame_index": 37,
+    "path": "assets/frames/0/rolling_37.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 0,
+    "character": "Wiggly Squiggly",
+    "source": "original/Mmarbles/App/marbles/wiggly.BMP",
+    "table_va": "0x44d4c0",
+    "source_byte_offset": 114800,
+    "top_origin_rect": [
+      112,
+      112,
+      56,
+      56
+    ],
+    "frame_index": 38,
+    "path": "assets/frames/0/rolling_38.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 0,
+    "character": "Wiggly Squiggly",
+    "source": "original/Mmarbles/App/marbles/wiggly.BMP",
+    "table_va": "0x44d4c4",
+    "source_byte_offset": 114856,
+    "top_origin_rect": [
+      168,
+      112,
+      56,
+      56
+    ],
+    "frame_index": 39,
+    "path": "assets/frames/0/rolling_39.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 0,
+    "character": "Wiggly Squiggly",
+    "source": "original/Mmarbles/App/marbles/wiggly.BMP",
+    "table_va": "0x44d4c8",
+    "source_byte_offset": 114912,
+    "top_origin_rect": [
+      224,
+      112,
+      56,
+      56
+    ],
+    "frame_index": 40,
+    "path": "assets/frames/0/rolling_40.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 0,
+    "character": "Wiggly Squiggly",
+    "source": "original/Mmarbles/App/marbles/wiggly.BMP",
+    "table_va": "0x44d4cc",
+    "source_byte_offset": 114968,
+    "top_origin_rect": [
+      280,
+      112,
+      56,
+      56
+    ],
+    "frame_index": 41,
+    "path": "assets/frames/0/rolling_41.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 0,
+    "character": "Wiggly Squiggly",
+    "source": "original/Mmarbles/App/marbles/wiggly.BMP",
+    "table_va": "0x44d4d0",
+    "source_byte_offset": 115024,
+    "top_origin_rect": [
+      336,
+      112,
+      56,
+      56
+    ],
+    "frame_index": 42,
+    "path": "assets/frames/0/rolling_42.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 0,
+    "character": "Wiggly Squiggly",
+    "source": "original/Mmarbles/App/marbles/wiggly.BMP",
+    "table_va": "0x44d4d4",
+    "source_byte_offset": 115080,
+    "top_origin_rect": [
+      392,
+      112,
+      56,
+      56
+    ],
+    "frame_index": 43,
+    "path": "assets/frames/0/rolling_43.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 0,
+    "character": "Wiggly Squiggly",
+    "source": "original/Mmarbles/App/marbles/wiggly.BMP",
+    "table_va": "0x44d4d8",
+    "source_byte_offset": 115136,
+    "top_origin_rect": [
+      448,
+      112,
+      56,
+      56
+    ],
+    "frame_index": 44,
+    "path": "assets/frames/0/rolling_44.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 0,
+    "character": "Wiggly Squiggly",
+    "source": "original/Mmarbles/App/marbles/wiggly.BMP",
+    "table_va": "0x44d4dc",
+    "source_byte_offset": 143360,
+    "top_origin_rect": [
+      0,
+      56,
+      56,
+      56
+    ],
+    "frame_index": 45,
+    "path": "assets/frames/0/rolling_45.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 0,
+    "character": "Wiggly Squiggly",
+    "source": "original/Mmarbles/App/marbles/wiggly.BMP",
+    "table_va": "0x44d4e0",
+    "source_byte_offset": 143416,
+    "top_origin_rect": [
+      56,
+      56,
+      56,
+      56
+    ],
+    "frame_index": 46,
+    "path": "assets/frames/0/rolling_46.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 0,
+    "character": "Wiggly Squiggly",
+    "source": "original/Mmarbles/App/marbles/wiggly.BMP",
+    "table_va": "0x44d4e4",
+    "source_byte_offset": 143472,
+    "top_origin_rect": [
+      112,
+      56,
+      56,
+      56
+    ],
+    "frame_index": 47,
+    "path": "assets/frames/0/rolling_47.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 2,
+    "character": "The Schreckster",
+    "source": "original/Mmarbles/App/marbles/shreck.bmp",
+    "table_va": "0x44d428",
+    "source_byte_offset": 0,
+    "top_origin_rect": [
+      0,
+      280,
+      56,
+      56
+    ],
+    "frame_index": 0,
+    "path": "assets/frames/2/rolling_00.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 2,
+    "character": "The Schreckster",
+    "source": "original/Mmarbles/App/marbles/shreck.bmp",
+    "table_va": "0x44d42c",
+    "source_byte_offset": 56,
+    "top_origin_rect": [
+      56,
+      280,
+      56,
+      56
+    ],
+    "frame_index": 1,
+    "path": "assets/frames/2/rolling_01.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 2,
+    "character": "The Schreckster",
+    "source": "original/Mmarbles/App/marbles/shreck.bmp",
+    "table_va": "0x44d430",
+    "source_byte_offset": 112,
+    "top_origin_rect": [
+      112,
+      280,
+      56,
+      56
+    ],
+    "frame_index": 2,
+    "path": "assets/frames/2/rolling_02.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 2,
+    "character": "The Schreckster",
+    "source": "original/Mmarbles/App/marbles/shreck.bmp",
+    "table_va": "0x44d434",
+    "source_byte_offset": 168,
+    "top_origin_rect": [
+      168,
+      280,
+      56,
+      56
+    ],
+    "frame_index": 3,
+    "path": "assets/frames/2/rolling_03.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 2,
+    "character": "The Schreckster",
+    "source": "original/Mmarbles/App/marbles/shreck.bmp",
+    "table_va": "0x44d438",
+    "source_byte_offset": 224,
+    "top_origin_rect": [
+      224,
+      280,
+      56,
+      56
+    ],
+    "frame_index": 4,
+    "path": "assets/frames/2/rolling_04.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 2,
+    "character": "The Schreckster",
+    "source": "original/Mmarbles/App/marbles/shreck.bmp",
+    "table_va": "0x44d43c",
+    "source_byte_offset": 280,
+    "top_origin_rect": [
+      280,
+      280,
+      56,
+      56
+    ],
+    "frame_index": 5,
+    "path": "assets/frames/2/rolling_05.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 2,
+    "character": "The Schreckster",
+    "source": "original/Mmarbles/App/marbles/shreck.bmp",
+    "table_va": "0x44d440",
+    "source_byte_offset": 336,
+    "top_origin_rect": [
+      336,
+      280,
+      56,
+      56
+    ],
+    "frame_index": 6,
+    "path": "assets/frames/2/rolling_06.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 2,
+    "character": "The Schreckster",
+    "source": "original/Mmarbles/App/marbles/shreck.bmp",
+    "table_va": "0x44d444",
+    "source_byte_offset": 392,
+    "top_origin_rect": [
+      392,
+      280,
+      56,
+      56
+    ],
+    "frame_index": 7,
+    "path": "assets/frames/2/rolling_07.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 2,
+    "character": "The Schreckster",
+    "source": "original/Mmarbles/App/marbles/shreck.bmp",
+    "table_va": "0x44d448",
+    "source_byte_offset": 448,
+    "top_origin_rect": [
+      448,
+      280,
+      56,
+      56
+    ],
+    "frame_index": 8,
+    "path": "assets/frames/2/rolling_08.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 2,
+    "character": "The Schreckster",
+    "source": "original/Mmarbles/App/marbles/shreck.bmp",
+    "table_va": "0x44d44c",
+    "source_byte_offset": 28672,
+    "top_origin_rect": [
+      0,
+      224,
+      56,
+      56
+    ],
+    "frame_index": 9,
+    "path": "assets/frames/2/rolling_09.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 2,
+    "character": "The Schreckster",
+    "source": "original/Mmarbles/App/marbles/shreck.bmp",
+    "table_va": "0x44d450",
+    "source_byte_offset": 28728,
+    "top_origin_rect": [
+      56,
+      224,
+      56,
+      56
+    ],
+    "frame_index": 10,
+    "path": "assets/frames/2/rolling_10.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 2,
+    "character": "The Schreckster",
+    "source": "original/Mmarbles/App/marbles/shreck.bmp",
+    "table_va": "0x44d454",
+    "source_byte_offset": 28784,
+    "top_origin_rect": [
+      112,
+      224,
+      56,
+      56
+    ],
+    "frame_index": 11,
+    "path": "assets/frames/2/rolling_11.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 2,
+    "character": "The Schreckster",
+    "source": "original/Mmarbles/App/marbles/shreck.bmp",
+    "table_va": "0x44d458",
+    "source_byte_offset": 28840,
+    "top_origin_rect": [
+      168,
+      224,
+      56,
+      56
+    ],
+    "frame_index": 12,
+    "path": "assets/frames/2/rolling_12.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 2,
+    "character": "The Schreckster",
+    "source": "original/Mmarbles/App/marbles/shreck.bmp",
+    "table_va": "0x44d45c",
+    "source_byte_offset": 28896,
+    "top_origin_rect": [
+      224,
+      224,
+      56,
+      56
+    ],
+    "frame_index": 13,
+    "path": "assets/frames/2/rolling_13.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 2,
+    "character": "The Schreckster",
+    "source": "original/Mmarbles/App/marbles/shreck.bmp",
+    "table_va": "0x44d460",
+    "source_byte_offset": 28952,
+    "top_origin_rect": [
+      280,
+      224,
+      56,
+      56
+    ],
+    "frame_index": 14,
+    "path": "assets/frames/2/rolling_14.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 2,
+    "character": "The Schreckster",
+    "source": "original/Mmarbles/App/marbles/shreck.bmp",
+    "table_va": "0x44d464",
+    "source_byte_offset": 29008,
+    "top_origin_rect": [
+      336,
+      224,
+      56,
+      56
+    ],
+    "frame_index": 15,
+    "path": "assets/frames/2/rolling_15.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 2,
+    "character": "The Schreckster",
+    "source": "original/Mmarbles/App/marbles/shreck.bmp",
+    "table_va": "0x44d468",
+    "source_byte_offset": 29064,
+    "top_origin_rect": [
+      392,
+      224,
+      56,
+      56
+    ],
+    "frame_index": 16,
+    "path": "assets/frames/2/rolling_16.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 2,
+    "character": "The Schreckster",
+    "source": "original/Mmarbles/App/marbles/shreck.bmp",
+    "table_va": "0x44d46c",
+    "source_byte_offset": 29120,
+    "top_origin_rect": [
+      448,
+      224,
+      56,
+      56
+    ],
+    "frame_index": 17,
+    "path": "assets/frames/2/rolling_17.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 2,
+    "character": "The Schreckster",
+    "source": "original/Mmarbles/App/marbles/shreck.bmp",
+    "table_va": "0x44d470",
+    "source_byte_offset": 57344,
+    "top_origin_rect": [
+      0,
+      168,
+      56,
+      56
+    ],
+    "frame_index": 18,
+    "path": "assets/frames/2/rolling_18.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 2,
+    "character": "The Schreckster",
+    "source": "original/Mmarbles/App/marbles/shreck.bmp",
+    "table_va": "0x44d474",
+    "source_byte_offset": 57400,
+    "top_origin_rect": [
+      56,
+      168,
+      56,
+      56
+    ],
+    "frame_index": 19,
+    "path": "assets/frames/2/rolling_19.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 2,
+    "character": "The Schreckster",
+    "source": "original/Mmarbles/App/marbles/shreck.bmp",
+    "table_va": "0x44d478",
+    "source_byte_offset": 57456,
+    "top_origin_rect": [
+      112,
+      168,
+      56,
+      56
+    ],
+    "frame_index": 20,
+    "path": "assets/frames/2/rolling_20.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 2,
+    "character": "The Schreckster",
+    "source": "original/Mmarbles/App/marbles/shreck.bmp",
+    "table_va": "0x44d47c",
+    "source_byte_offset": 57512,
+    "top_origin_rect": [
+      168,
+      168,
+      56,
+      56
+    ],
+    "frame_index": 21,
+    "path": "assets/frames/2/rolling_21.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 2,
+    "character": "The Schreckster",
+    "source": "original/Mmarbles/App/marbles/shreck.bmp",
+    "table_va": "0x44d480",
+    "source_byte_offset": 57568,
+    "top_origin_rect": [
+      224,
+      168,
+      56,
+      56
+    ],
+    "frame_index": 22,
+    "path": "assets/frames/2/rolling_22.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 2,
+    "character": "The Schreckster",
+    "source": "original/Mmarbles/App/marbles/shreck.bmp",
+    "table_va": "0x44d484",
+    "source_byte_offset": 57624,
+    "top_origin_rect": [
+      280,
+      168,
+      56,
+      56
+    ],
+    "frame_index": 23,
+    "path": "assets/frames/2/rolling_23.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 2,
+    "character": "The Schreckster",
+    "source": "original/Mmarbles/App/marbles/shreck.bmp",
+    "table_va": "0x44d488",
+    "source_byte_offset": 57680,
+    "top_origin_rect": [
+      336,
+      168,
+      56,
+      56
+    ],
+    "frame_index": 24,
+    "path": "assets/frames/2/rolling_24.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 2,
+    "character": "The Schreckster",
+    "source": "original/Mmarbles/App/marbles/shreck.bmp",
+    "table_va": "0x44d48c",
+    "source_byte_offset": 57736,
+    "top_origin_rect": [
+      392,
+      168,
+      56,
+      56
+    ],
+    "frame_index": 25,
+    "path": "assets/frames/2/rolling_25.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 2,
+    "character": "The Schreckster",
+    "source": "original/Mmarbles/App/marbles/shreck.bmp",
+    "table_va": "0x44d490",
+    "source_byte_offset": 57792,
+    "top_origin_rect": [
+      448,
+      168,
+      56,
+      56
+    ],
+    "frame_index": 26,
+    "path": "assets/frames/2/rolling_26.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 2,
+    "character": "The Schreckster",
+    "source": "original/Mmarbles/App/marbles/shreck.bmp",
+    "table_va": "0x44d494",
+    "source_byte_offset": 86016,
+    "top_origin_rect": [
+      0,
+      112,
+      56,
+      56
+    ],
+    "frame_index": 27,
+    "path": "assets/frames/2/rolling_27.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 2,
+    "character": "The Schreckster",
+    "source": "original/Mmarbles/App/marbles/shreck.bmp",
+    "table_va": "0x44d498",
+    "source_byte_offset": 86072,
+    "top_origin_rect": [
+      56,
+      112,
+      56,
+      56
+    ],
+    "frame_index": 28,
+    "path": "assets/frames/2/rolling_28.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 2,
+    "character": "The Schreckster",
+    "source": "original/Mmarbles/App/marbles/shreck.bmp",
+    "table_va": "0x44d49c",
+    "source_byte_offset": 86128,
+    "top_origin_rect": [
+      112,
+      112,
+      56,
+      56
+    ],
+    "frame_index": 29,
+    "path": "assets/frames/2/rolling_29.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 2,
+    "character": "The Schreckster",
+    "source": "original/Mmarbles/App/marbles/shreck.bmp",
+    "table_va": "0x44d4a0",
+    "source_byte_offset": 86184,
+    "top_origin_rect": [
+      168,
+      112,
+      56,
+      56
+    ],
+    "frame_index": 30,
+    "path": "assets/frames/2/rolling_30.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 2,
+    "character": "The Schreckster",
+    "source": "original/Mmarbles/App/marbles/shreck.bmp",
+    "table_va": "0x44d4a4",
+    "source_byte_offset": 86240,
+    "top_origin_rect": [
+      224,
+      112,
+      56,
+      56
+    ],
+    "frame_index": 31,
+    "path": "assets/frames/2/rolling_31.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 2,
+    "character": "The Schreckster",
+    "source": "original/Mmarbles/App/marbles/shreck.bmp",
+    "table_va": "0x44d4a8",
+    "source_byte_offset": 86296,
+    "top_origin_rect": [
+      280,
+      112,
+      56,
+      56
+    ],
+    "frame_index": 32,
+    "path": "assets/frames/2/rolling_32.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 2,
+    "character": "The Schreckster",
+    "source": "original/Mmarbles/App/marbles/shreck.bmp",
+    "table_va": "0x44d4ac",
+    "source_byte_offset": 86352,
+    "top_origin_rect": [
+      336,
+      112,
+      56,
+      56
+    ],
+    "frame_index": 33,
+    "path": "assets/frames/2/rolling_33.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 2,
+    "character": "The Schreckster",
+    "source": "original/Mmarbles/App/marbles/shreck.bmp",
+    "table_va": "0x44d4b0",
+    "source_byte_offset": 86408,
+    "top_origin_rect": [
+      392,
+      112,
+      56,
+      56
+    ],
+    "frame_index": 34,
+    "path": "assets/frames/2/rolling_34.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 2,
+    "character": "The Schreckster",
+    "source": "original/Mmarbles/App/marbles/shreck.bmp",
+    "table_va": "0x44d4b4",
+    "source_byte_offset": 86464,
+    "top_origin_rect": [
+      448,
+      112,
+      56,
+      56
+    ],
+    "frame_index": 35,
+    "path": "assets/frames/2/rolling_35.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 2,
+    "character": "The Schreckster",
+    "source": "original/Mmarbles/App/marbles/shreck.bmp",
+    "table_va": "0x44d4b8",
+    "source_byte_offset": 114688,
+    "top_origin_rect": [
+      0,
+      56,
+      56,
+      56
+    ],
+    "frame_index": 36,
+    "path": "assets/frames/2/rolling_36.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 2,
+    "character": "The Schreckster",
+    "source": "original/Mmarbles/App/marbles/shreck.bmp",
+    "table_va": "0x44d4bc",
+    "source_byte_offset": 114744,
+    "top_origin_rect": [
+      56,
+      56,
+      56,
+      56
+    ],
+    "frame_index": 37,
+    "path": "assets/frames/2/rolling_37.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 2,
+    "character": "The Schreckster",
+    "source": "original/Mmarbles/App/marbles/shreck.bmp",
+    "table_va": "0x44d4c0",
+    "source_byte_offset": 114800,
+    "top_origin_rect": [
+      112,
+      56,
+      56,
+      56
+    ],
+    "frame_index": 38,
+    "path": "assets/frames/2/rolling_38.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 2,
+    "character": "The Schreckster",
+    "source": "original/Mmarbles/App/marbles/shreck.bmp",
+    "table_va": "0x44d4c4",
+    "source_byte_offset": 114856,
+    "top_origin_rect": [
+      168,
+      56,
+      56,
+      56
+    ],
+    "frame_index": 39,
+    "path": "assets/frames/2/rolling_39.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 2,
+    "character": "The Schreckster",
+    "source": "original/Mmarbles/App/marbles/shreck.bmp",
+    "table_va": "0x44d4c8",
+    "source_byte_offset": 114912,
+    "top_origin_rect": [
+      224,
+      56,
+      56,
+      56
+    ],
+    "frame_index": 40,
+    "path": "assets/frames/2/rolling_40.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 2,
+    "character": "The Schreckster",
+    "source": "original/Mmarbles/App/marbles/shreck.bmp",
+    "table_va": "0x44d4cc",
+    "source_byte_offset": 114968,
+    "top_origin_rect": [
+      280,
+      56,
+      56,
+      56
+    ],
+    "frame_index": 41,
+    "path": "assets/frames/2/rolling_41.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 2,
+    "character": "The Schreckster",
+    "source": "original/Mmarbles/App/marbles/shreck.bmp",
+    "table_va": "0x44d4d0",
+    "source_byte_offset": 115024,
+    "top_origin_rect": [
+      336,
+      56,
+      56,
+      56
+    ],
+    "frame_index": 42,
+    "path": "assets/frames/2/rolling_42.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 2,
+    "character": "The Schreckster",
+    "source": "original/Mmarbles/App/marbles/shreck.bmp",
+    "table_va": "0x44d4d4",
+    "source_byte_offset": 115080,
+    "top_origin_rect": [
+      392,
+      56,
+      56,
+      56
+    ],
+    "frame_index": 43,
+    "path": "assets/frames/2/rolling_43.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 2,
+    "character": "The Schreckster",
+    "source": "original/Mmarbles/App/marbles/shreck.bmp",
+    "table_va": "0x44d4d8",
+    "source_byte_offset": 115136,
+    "top_origin_rect": [
+      448,
+      56,
+      56,
+      56
+    ],
+    "frame_index": 44,
+    "path": "assets/frames/2/rolling_44.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 2,
+    "character": "The Schreckster",
+    "source": "original/Mmarbles/App/marbles/shreck.bmp",
+    "table_va": "0x44d4dc",
+    "source_byte_offset": 143360,
+    "top_origin_rect": [
+      0,
+      0,
+      56,
+      56
+    ],
+    "frame_index": 45,
+    "path": "assets/frames/2/rolling_45.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 2,
+    "character": "The Schreckster",
+    "source": "original/Mmarbles/App/marbles/shreck.bmp",
+    "table_va": "0x44d4e0",
+    "source_byte_offset": 143416,
+    "top_origin_rect": [
+      56,
+      0,
+      56,
+      56
+    ],
+    "frame_index": 46,
+    "path": "assets/frames/2/rolling_46.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 2,
+    "character": "The Schreckster",
+    "source": "original/Mmarbles/App/marbles/shreck.bmp",
+    "table_va": "0x44d4e4",
+    "source_byte_offset": 143472,
+    "top_origin_rect": [
+      112,
+      0,
+      56,
+      56
+    ],
+    "frame_index": 47,
+    "path": "assets/frames/2/rolling_47.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 5,
+    "character": "Bertha Burp",
+    "source": "original/Mmarbles/App/marbles/burp.bmp",
+    "table_va": "0x44d428",
+    "source_byte_offset": 0,
+    "top_origin_rect": [
+      0,
+      336,
+      56,
+      56
+    ],
+    "frame_index": 0,
+    "path": "assets/frames/5/rolling_00.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 5,
+    "character": "Bertha Burp",
+    "source": "original/Mmarbles/App/marbles/burp.bmp",
+    "table_va": "0x44d42c",
+    "source_byte_offset": 56,
+    "top_origin_rect": [
+      56,
+      336,
+      56,
+      56
+    ],
+    "frame_index": 1,
+    "path": "assets/frames/5/rolling_01.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 5,
+    "character": "Bertha Burp",
+    "source": "original/Mmarbles/App/marbles/burp.bmp",
+    "table_va": "0x44d430",
+    "source_byte_offset": 112,
+    "top_origin_rect": [
+      112,
+      336,
+      56,
+      56
+    ],
+    "frame_index": 2,
+    "path": "assets/frames/5/rolling_02.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 5,
+    "character": "Bertha Burp",
+    "source": "original/Mmarbles/App/marbles/burp.bmp",
+    "table_va": "0x44d434",
+    "source_byte_offset": 168,
+    "top_origin_rect": [
+      168,
+      336,
+      56,
+      56
+    ],
+    "frame_index": 3,
+    "path": "assets/frames/5/rolling_03.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 5,
+    "character": "Bertha Burp",
+    "source": "original/Mmarbles/App/marbles/burp.bmp",
+    "table_va": "0x44d438",
+    "source_byte_offset": 224,
+    "top_origin_rect": [
+      224,
+      336,
+      56,
+      56
+    ],
+    "frame_index": 4,
+    "path": "assets/frames/5/rolling_04.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 5,
+    "character": "Bertha Burp",
+    "source": "original/Mmarbles/App/marbles/burp.bmp",
+    "table_va": "0x44d43c",
+    "source_byte_offset": 280,
+    "top_origin_rect": [
+      280,
+      336,
+      56,
+      56
+    ],
+    "frame_index": 5,
+    "path": "assets/frames/5/rolling_05.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 5,
+    "character": "Bertha Burp",
+    "source": "original/Mmarbles/App/marbles/burp.bmp",
+    "table_va": "0x44d440",
+    "source_byte_offset": 336,
+    "top_origin_rect": [
+      336,
+      336,
+      56,
+      56
+    ],
+    "frame_index": 6,
+    "path": "assets/frames/5/rolling_06.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 5,
+    "character": "Bertha Burp",
+    "source": "original/Mmarbles/App/marbles/burp.bmp",
+    "table_va": "0x44d444",
+    "source_byte_offset": 392,
+    "top_origin_rect": [
+      392,
+      336,
+      56,
+      56
+    ],
+    "frame_index": 7,
+    "path": "assets/frames/5/rolling_07.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 5,
+    "character": "Bertha Burp",
+    "source": "original/Mmarbles/App/marbles/burp.bmp",
+    "table_va": "0x44d448",
+    "source_byte_offset": 448,
+    "top_origin_rect": [
+      448,
+      336,
+      56,
+      56
+    ],
+    "frame_index": 8,
+    "path": "assets/frames/5/rolling_08.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 5,
+    "character": "Bertha Burp",
+    "source": "original/Mmarbles/App/marbles/burp.bmp",
+    "table_va": "0x44d44c",
+    "source_byte_offset": 28672,
+    "top_origin_rect": [
+      0,
+      280,
+      56,
+      56
+    ],
+    "frame_index": 9,
+    "path": "assets/frames/5/rolling_09.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 5,
+    "character": "Bertha Burp",
+    "source": "original/Mmarbles/App/marbles/burp.bmp",
+    "table_va": "0x44d450",
+    "source_byte_offset": 28728,
+    "top_origin_rect": [
+      56,
+      280,
+      56,
+      56
+    ],
+    "frame_index": 10,
+    "path": "assets/frames/5/rolling_10.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 5,
+    "character": "Bertha Burp",
+    "source": "original/Mmarbles/App/marbles/burp.bmp",
+    "table_va": "0x44d454",
+    "source_byte_offset": 28784,
+    "top_origin_rect": [
+      112,
+      280,
+      56,
+      56
+    ],
+    "frame_index": 11,
+    "path": "assets/frames/5/rolling_11.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 5,
+    "character": "Bertha Burp",
+    "source": "original/Mmarbles/App/marbles/burp.bmp",
+    "table_va": "0x44d458",
+    "source_byte_offset": 28840,
+    "top_origin_rect": [
+      168,
+      280,
+      56,
+      56
+    ],
+    "frame_index": 12,
+    "path": "assets/frames/5/rolling_12.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 5,
+    "character": "Bertha Burp",
+    "source": "original/Mmarbles/App/marbles/burp.bmp",
+    "table_va": "0x44d45c",
+    "source_byte_offset": 28896,
+    "top_origin_rect": [
+      224,
+      280,
+      56,
+      56
+    ],
+    "frame_index": 13,
+    "path": "assets/frames/5/rolling_13.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 5,
+    "character": "Bertha Burp",
+    "source": "original/Mmarbles/App/marbles/burp.bmp",
+    "table_va": "0x44d460",
+    "source_byte_offset": 28952,
+    "top_origin_rect": [
+      280,
+      280,
+      56,
+      56
+    ],
+    "frame_index": 14,
+    "path": "assets/frames/5/rolling_14.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 5,
+    "character": "Bertha Burp",
+    "source": "original/Mmarbles/App/marbles/burp.bmp",
+    "table_va": "0x44d464",
+    "source_byte_offset": 29008,
+    "top_origin_rect": [
+      336,
+      280,
+      56,
+      56
+    ],
+    "frame_index": 15,
+    "path": "assets/frames/5/rolling_15.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 5,
+    "character": "Bertha Burp",
+    "source": "original/Mmarbles/App/marbles/burp.bmp",
+    "table_va": "0x44d468",
+    "source_byte_offset": 29064,
+    "top_origin_rect": [
+      392,
+      280,
+      56,
+      56
+    ],
+    "frame_index": 16,
+    "path": "assets/frames/5/rolling_16.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 5,
+    "character": "Bertha Burp",
+    "source": "original/Mmarbles/App/marbles/burp.bmp",
+    "table_va": "0x44d46c",
+    "source_byte_offset": 29120,
+    "top_origin_rect": [
+      448,
+      280,
+      56,
+      56
+    ],
+    "frame_index": 17,
+    "path": "assets/frames/5/rolling_17.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 5,
+    "character": "Bertha Burp",
+    "source": "original/Mmarbles/App/marbles/burp.bmp",
+    "table_va": "0x44d470",
+    "source_byte_offset": 57344,
+    "top_origin_rect": [
+      0,
+      224,
+      56,
+      56
+    ],
+    "frame_index": 18,
+    "path": "assets/frames/5/rolling_18.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 5,
+    "character": "Bertha Burp",
+    "source": "original/Mmarbles/App/marbles/burp.bmp",
+    "table_va": "0x44d474",
+    "source_byte_offset": 57400,
+    "top_origin_rect": [
+      56,
+      224,
+      56,
+      56
+    ],
+    "frame_index": 19,
+    "path": "assets/frames/5/rolling_19.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 5,
+    "character": "Bertha Burp",
+    "source": "original/Mmarbles/App/marbles/burp.bmp",
+    "table_va": "0x44d478",
+    "source_byte_offset": 57456,
+    "top_origin_rect": [
+      112,
+      224,
+      56,
+      56
+    ],
+    "frame_index": 20,
+    "path": "assets/frames/5/rolling_20.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 5,
+    "character": "Bertha Burp",
+    "source": "original/Mmarbles/App/marbles/burp.bmp",
+    "table_va": "0x44d47c",
+    "source_byte_offset": 57512,
+    "top_origin_rect": [
+      168,
+      224,
+      56,
+      56
+    ],
+    "frame_index": 21,
+    "path": "assets/frames/5/rolling_21.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 5,
+    "character": "Bertha Burp",
+    "source": "original/Mmarbles/App/marbles/burp.bmp",
+    "table_va": "0x44d480",
+    "source_byte_offset": 57568,
+    "top_origin_rect": [
+      224,
+      224,
+      56,
+      56
+    ],
+    "frame_index": 22,
+    "path": "assets/frames/5/rolling_22.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 5,
+    "character": "Bertha Burp",
+    "source": "original/Mmarbles/App/marbles/burp.bmp",
+    "table_va": "0x44d484",
+    "source_byte_offset": 57624,
+    "top_origin_rect": [
+      280,
+      224,
+      56,
+      56
+    ],
+    "frame_index": 23,
+    "path": "assets/frames/5/rolling_23.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 5,
+    "character": "Bertha Burp",
+    "source": "original/Mmarbles/App/marbles/burp.bmp",
+    "table_va": "0x44d488",
+    "source_byte_offset": 57680,
+    "top_origin_rect": [
+      336,
+      224,
+      56,
+      56
+    ],
+    "frame_index": 24,
+    "path": "assets/frames/5/rolling_24.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 5,
+    "character": "Bertha Burp",
+    "source": "original/Mmarbles/App/marbles/burp.bmp",
+    "table_va": "0x44d48c",
+    "source_byte_offset": 57736,
+    "top_origin_rect": [
+      392,
+      224,
+      56,
+      56
+    ],
+    "frame_index": 25,
+    "path": "assets/frames/5/rolling_25.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 5,
+    "character": "Bertha Burp",
+    "source": "original/Mmarbles/App/marbles/burp.bmp",
+    "table_va": "0x44d490",
+    "source_byte_offset": 57792,
+    "top_origin_rect": [
+      448,
+      224,
+      56,
+      56
+    ],
+    "frame_index": 26,
+    "path": "assets/frames/5/rolling_26.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 5,
+    "character": "Bertha Burp",
+    "source": "original/Mmarbles/App/marbles/burp.bmp",
+    "table_va": "0x44d494",
+    "source_byte_offset": 86016,
+    "top_origin_rect": [
+      0,
+      168,
+      56,
+      56
+    ],
+    "frame_index": 27,
+    "path": "assets/frames/5/rolling_27.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 5,
+    "character": "Bertha Burp",
+    "source": "original/Mmarbles/App/marbles/burp.bmp",
+    "table_va": "0x44d498",
+    "source_byte_offset": 86072,
+    "top_origin_rect": [
+      56,
+      168,
+      56,
+      56
+    ],
+    "frame_index": 28,
+    "path": "assets/frames/5/rolling_28.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 5,
+    "character": "Bertha Burp",
+    "source": "original/Mmarbles/App/marbles/burp.bmp",
+    "table_va": "0x44d49c",
+    "source_byte_offset": 86128,
+    "top_origin_rect": [
+      112,
+      168,
+      56,
+      56
+    ],
+    "frame_index": 29,
+    "path": "assets/frames/5/rolling_29.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 5,
+    "character": "Bertha Burp",
+    "source": "original/Mmarbles/App/marbles/burp.bmp",
+    "table_va": "0x44d4a0",
+    "source_byte_offset": 86184,
+    "top_origin_rect": [
+      168,
+      168,
+      56,
+      56
+    ],
+    "frame_index": 30,
+    "path": "assets/frames/5/rolling_30.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 5,
+    "character": "Bertha Burp",
+    "source": "original/Mmarbles/App/marbles/burp.bmp",
+    "table_va": "0x44d4a4",
+    "source_byte_offset": 86240,
+    "top_origin_rect": [
+      224,
+      168,
+      56,
+      56
+    ],
+    "frame_index": 31,
+    "path": "assets/frames/5/rolling_31.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 5,
+    "character": "Bertha Burp",
+    "source": "original/Mmarbles/App/marbles/burp.bmp",
+    "table_va": "0x44d4a8",
+    "source_byte_offset": 86296,
+    "top_origin_rect": [
+      280,
+      168,
+      56,
+      56
+    ],
+    "frame_index": 32,
+    "path": "assets/frames/5/rolling_32.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 5,
+    "character": "Bertha Burp",
+    "source": "original/Mmarbles/App/marbles/burp.bmp",
+    "table_va": "0x44d4ac",
+    "source_byte_offset": 86352,
+    "top_origin_rect": [
+      336,
+      168,
+      56,
+      56
+    ],
+    "frame_index": 33,
+    "path": "assets/frames/5/rolling_33.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 5,
+    "character": "Bertha Burp",
+    "source": "original/Mmarbles/App/marbles/burp.bmp",
+    "table_va": "0x44d4b0",
+    "source_byte_offset": 86408,
+    "top_origin_rect": [
+      392,
+      168,
+      56,
+      56
+    ],
+    "frame_index": 34,
+    "path": "assets/frames/5/rolling_34.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 5,
+    "character": "Bertha Burp",
+    "source": "original/Mmarbles/App/marbles/burp.bmp",
+    "table_va": "0x44d4b4",
+    "source_byte_offset": 86464,
+    "top_origin_rect": [
+      448,
+      168,
+      56,
+      56
+    ],
+    "frame_index": 35,
+    "path": "assets/frames/5/rolling_35.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 5,
+    "character": "Bertha Burp",
+    "source": "original/Mmarbles/App/marbles/burp.bmp",
+    "table_va": "0x44d4b8",
+    "source_byte_offset": 114688,
+    "top_origin_rect": [
+      0,
+      112,
+      56,
+      56
+    ],
+    "frame_index": 36,
+    "path": "assets/frames/5/rolling_36.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 5,
+    "character": "Bertha Burp",
+    "source": "original/Mmarbles/App/marbles/burp.bmp",
+    "table_va": "0x44d4bc",
+    "source_byte_offset": 114744,
+    "top_origin_rect": [
+      56,
+      112,
+      56,
+      56
+    ],
+    "frame_index": 37,
+    "path": "assets/frames/5/rolling_37.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 5,
+    "character": "Bertha Burp",
+    "source": "original/Mmarbles/App/marbles/burp.bmp",
+    "table_va": "0x44d4c0",
+    "source_byte_offset": 114800,
+    "top_origin_rect": [
+      112,
+      112,
+      56,
+      56
+    ],
+    "frame_index": 38,
+    "path": "assets/frames/5/rolling_38.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 5,
+    "character": "Bertha Burp",
+    "source": "original/Mmarbles/App/marbles/burp.bmp",
+    "table_va": "0x44d4c4",
+    "source_byte_offset": 114856,
+    "top_origin_rect": [
+      168,
+      112,
+      56,
+      56
+    ],
+    "frame_index": 39,
+    "path": "assets/frames/5/rolling_39.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 5,
+    "character": "Bertha Burp",
+    "source": "original/Mmarbles/App/marbles/burp.bmp",
+    "table_va": "0x44d4c8",
+    "source_byte_offset": 114912,
+    "top_origin_rect": [
+      224,
+      112,
+      56,
+      56
+    ],
+    "frame_index": 40,
+    "path": "assets/frames/5/rolling_40.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 5,
+    "character": "Bertha Burp",
+    "source": "original/Mmarbles/App/marbles/burp.bmp",
+    "table_va": "0x44d4cc",
+    "source_byte_offset": 114968,
+    "top_origin_rect": [
+      280,
+      112,
+      56,
+      56
+    ],
+    "frame_index": 41,
+    "path": "assets/frames/5/rolling_41.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 5,
+    "character": "Bertha Burp",
+    "source": "original/Mmarbles/App/marbles/burp.bmp",
+    "table_va": "0x44d4d0",
+    "source_byte_offset": 115024,
+    "top_origin_rect": [
+      336,
+      112,
+      56,
+      56
+    ],
+    "frame_index": 42,
+    "path": "assets/frames/5/rolling_42.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 5,
+    "character": "Bertha Burp",
+    "source": "original/Mmarbles/App/marbles/burp.bmp",
+    "table_va": "0x44d4d4",
+    "source_byte_offset": 115080,
+    "top_origin_rect": [
+      392,
+      112,
+      56,
+      56
+    ],
+    "frame_index": 43,
+    "path": "assets/frames/5/rolling_43.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 5,
+    "character": "Bertha Burp",
+    "source": "original/Mmarbles/App/marbles/burp.bmp",
+    "table_va": "0x44d4d8",
+    "source_byte_offset": 115136,
+    "top_origin_rect": [
+      448,
+      112,
+      56,
+      56
+    ],
+    "frame_index": 44,
+    "path": "assets/frames/5/rolling_44.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 5,
+    "character": "Bertha Burp",
+    "source": "original/Mmarbles/App/marbles/burp.bmp",
+    "table_va": "0x44d4dc",
+    "source_byte_offset": 143360,
+    "top_origin_rect": [
+      0,
+      56,
+      56,
+      56
+    ],
+    "frame_index": 45,
+    "path": "assets/frames/5/rolling_45.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 5,
+    "character": "Bertha Burp",
+    "source": "original/Mmarbles/App/marbles/burp.bmp",
+    "table_va": "0x44d4e0",
+    "source_byte_offset": 143416,
+    "top_origin_rect": [
+      56,
+      56,
+      56,
+      56
+    ],
+    "frame_index": 46,
+    "path": "assets/frames/5/rolling_46.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 5,
+    "character": "Bertha Burp",
+    "source": "original/Mmarbles/App/marbles/burp.bmp",
+    "table_va": "0x44d4e4",
+    "source_byte_offset": 143472,
+    "top_origin_rect": [
+      112,
+      56,
+      56,
+      56
+    ],
+    "frame_index": 47,
+    "path": "assets/frames/5/rolling_47.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 8,
+    "character": "Farmer Pete and Bessie",
+    "source": "original/Mmarbles/App/marbles/bessie.bmp",
+    "table_va": "0x44d428",
+    "source_byte_offset": 0,
+    "top_origin_rect": [
+      0,
+      281,
+      56,
+      56
+    ],
+    "frame_index": 0,
+    "path": "assets/frames/8/rolling_00.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 8,
+    "character": "Farmer Pete and Bessie",
+    "source": "original/Mmarbles/App/marbles/bessie.bmp",
+    "table_va": "0x44d42c",
+    "source_byte_offset": 56,
+    "top_origin_rect": [
+      56,
+      281,
+      56,
+      56
+    ],
+    "frame_index": 1,
+    "path": "assets/frames/8/rolling_01.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 8,
+    "character": "Farmer Pete and Bessie",
+    "source": "original/Mmarbles/App/marbles/bessie.bmp",
+    "table_va": "0x44d430",
+    "source_byte_offset": 112,
+    "top_origin_rect": [
+      112,
+      281,
+      56,
+      56
+    ],
+    "frame_index": 2,
+    "path": "assets/frames/8/rolling_02.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 8,
+    "character": "Farmer Pete and Bessie",
+    "source": "original/Mmarbles/App/marbles/bessie.bmp",
+    "table_va": "0x44d434",
+    "source_byte_offset": 168,
+    "top_origin_rect": [
+      168,
+      281,
+      56,
+      56
+    ],
+    "frame_index": 3,
+    "path": "assets/frames/8/rolling_03.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 8,
+    "character": "Farmer Pete and Bessie",
+    "source": "original/Mmarbles/App/marbles/bessie.bmp",
+    "table_va": "0x44d438",
+    "source_byte_offset": 224,
+    "top_origin_rect": [
+      224,
+      281,
+      56,
+      56
+    ],
+    "frame_index": 4,
+    "path": "assets/frames/8/rolling_04.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 8,
+    "character": "Farmer Pete and Bessie",
+    "source": "original/Mmarbles/App/marbles/bessie.bmp",
+    "table_va": "0x44d43c",
+    "source_byte_offset": 280,
+    "top_origin_rect": [
+      280,
+      281,
+      56,
+      56
+    ],
+    "frame_index": 5,
+    "path": "assets/frames/8/rolling_05.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 8,
+    "character": "Farmer Pete and Bessie",
+    "source": "original/Mmarbles/App/marbles/bessie.bmp",
+    "table_va": "0x44d440",
+    "source_byte_offset": 336,
+    "top_origin_rect": [
+      336,
+      281,
+      56,
+      56
+    ],
+    "frame_index": 6,
+    "path": "assets/frames/8/rolling_06.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 8,
+    "character": "Farmer Pete and Bessie",
+    "source": "original/Mmarbles/App/marbles/bessie.bmp",
+    "table_va": "0x44d444",
+    "source_byte_offset": 392,
+    "top_origin_rect": [
+      392,
+      281,
+      56,
+      56
+    ],
+    "frame_index": 7,
+    "path": "assets/frames/8/rolling_07.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 8,
+    "character": "Farmer Pete and Bessie",
+    "source": "original/Mmarbles/App/marbles/bessie.bmp",
+    "table_va": "0x44d448",
+    "source_byte_offset": 448,
+    "top_origin_rect": [
+      448,
+      281,
+      56,
+      56
+    ],
+    "frame_index": 8,
+    "path": "assets/frames/8/rolling_08.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 8,
+    "character": "Farmer Pete and Bessie",
+    "source": "original/Mmarbles/App/marbles/bessie.bmp",
+    "table_va": "0x44d44c",
+    "source_byte_offset": 28672,
+    "top_origin_rect": [
+      0,
+      225,
+      56,
+      56
+    ],
+    "frame_index": 9,
+    "path": "assets/frames/8/rolling_09.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 8,
+    "character": "Farmer Pete and Bessie",
+    "source": "original/Mmarbles/App/marbles/bessie.bmp",
+    "table_va": "0x44d450",
+    "source_byte_offset": 28728,
+    "top_origin_rect": [
+      56,
+      225,
+      56,
+      56
+    ],
+    "frame_index": 10,
+    "path": "assets/frames/8/rolling_10.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 8,
+    "character": "Farmer Pete and Bessie",
+    "source": "original/Mmarbles/App/marbles/bessie.bmp",
+    "table_va": "0x44d454",
+    "source_byte_offset": 28784,
+    "top_origin_rect": [
+      112,
+      225,
+      56,
+      56
+    ],
+    "frame_index": 11,
+    "path": "assets/frames/8/rolling_11.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 8,
+    "character": "Farmer Pete and Bessie",
+    "source": "original/Mmarbles/App/marbles/bessie.bmp",
+    "table_va": "0x44d458",
+    "source_byte_offset": 28840,
+    "top_origin_rect": [
+      168,
+      225,
+      56,
+      56
+    ],
+    "frame_index": 12,
+    "path": "assets/frames/8/rolling_12.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 8,
+    "character": "Farmer Pete and Bessie",
+    "source": "original/Mmarbles/App/marbles/bessie.bmp",
+    "table_va": "0x44d45c",
+    "source_byte_offset": 28896,
+    "top_origin_rect": [
+      224,
+      225,
+      56,
+      56
+    ],
+    "frame_index": 13,
+    "path": "assets/frames/8/rolling_13.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 8,
+    "character": "Farmer Pete and Bessie",
+    "source": "original/Mmarbles/App/marbles/bessie.bmp",
+    "table_va": "0x44d460",
+    "source_byte_offset": 28952,
+    "top_origin_rect": [
+      280,
+      225,
+      56,
+      56
+    ],
+    "frame_index": 14,
+    "path": "assets/frames/8/rolling_14.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 8,
+    "character": "Farmer Pete and Bessie",
+    "source": "original/Mmarbles/App/marbles/bessie.bmp",
+    "table_va": "0x44d464",
+    "source_byte_offset": 29008,
+    "top_origin_rect": [
+      336,
+      225,
+      56,
+      56
+    ],
+    "frame_index": 15,
+    "path": "assets/frames/8/rolling_15.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 8,
+    "character": "Farmer Pete and Bessie",
+    "source": "original/Mmarbles/App/marbles/bessie.bmp",
+    "table_va": "0x44d468",
+    "source_byte_offset": 29064,
+    "top_origin_rect": [
+      392,
+      225,
+      56,
+      56
+    ],
+    "frame_index": 16,
+    "path": "assets/frames/8/rolling_16.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 8,
+    "character": "Farmer Pete and Bessie",
+    "source": "original/Mmarbles/App/marbles/bessie.bmp",
+    "table_va": "0x44d46c",
+    "source_byte_offset": 29120,
+    "top_origin_rect": [
+      448,
+      225,
+      56,
+      56
+    ],
+    "frame_index": 17,
+    "path": "assets/frames/8/rolling_17.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 8,
+    "character": "Farmer Pete and Bessie",
+    "source": "original/Mmarbles/App/marbles/bessie.bmp",
+    "table_va": "0x44d470",
+    "source_byte_offset": 57344,
+    "top_origin_rect": [
+      0,
+      169,
+      56,
+      56
+    ],
+    "frame_index": 18,
+    "path": "assets/frames/8/rolling_18.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 8,
+    "character": "Farmer Pete and Bessie",
+    "source": "original/Mmarbles/App/marbles/bessie.bmp",
+    "table_va": "0x44d474",
+    "source_byte_offset": 57400,
+    "top_origin_rect": [
+      56,
+      169,
+      56,
+      56
+    ],
+    "frame_index": 19,
+    "path": "assets/frames/8/rolling_19.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 8,
+    "character": "Farmer Pete and Bessie",
+    "source": "original/Mmarbles/App/marbles/bessie.bmp",
+    "table_va": "0x44d478",
+    "source_byte_offset": 57456,
+    "top_origin_rect": [
+      112,
+      169,
+      56,
+      56
+    ],
+    "frame_index": 20,
+    "path": "assets/frames/8/rolling_20.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 8,
+    "character": "Farmer Pete and Bessie",
+    "source": "original/Mmarbles/App/marbles/bessie.bmp",
+    "table_va": "0x44d47c",
+    "source_byte_offset": 57512,
+    "top_origin_rect": [
+      168,
+      169,
+      56,
+      56
+    ],
+    "frame_index": 21,
+    "path": "assets/frames/8/rolling_21.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 8,
+    "character": "Farmer Pete and Bessie",
+    "source": "original/Mmarbles/App/marbles/bessie.bmp",
+    "table_va": "0x44d480",
+    "source_byte_offset": 57568,
+    "top_origin_rect": [
+      224,
+      169,
+      56,
+      56
+    ],
+    "frame_index": 22,
+    "path": "assets/frames/8/rolling_22.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 8,
+    "character": "Farmer Pete and Bessie",
+    "source": "original/Mmarbles/App/marbles/bessie.bmp",
+    "table_va": "0x44d484",
+    "source_byte_offset": 57624,
+    "top_origin_rect": [
+      280,
+      169,
+      56,
+      56
+    ],
+    "frame_index": 23,
+    "path": "assets/frames/8/rolling_23.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 8,
+    "character": "Farmer Pete and Bessie",
+    "source": "original/Mmarbles/App/marbles/bessie.bmp",
+    "table_va": "0x44d488",
+    "source_byte_offset": 57680,
+    "top_origin_rect": [
+      336,
+      169,
+      56,
+      56
+    ],
+    "frame_index": 24,
+    "path": "assets/frames/8/rolling_24.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 8,
+    "character": "Farmer Pete and Bessie",
+    "source": "original/Mmarbles/App/marbles/bessie.bmp",
+    "table_va": "0x44d48c",
+    "source_byte_offset": 57736,
+    "top_origin_rect": [
+      392,
+      169,
+      56,
+      56
+    ],
+    "frame_index": 25,
+    "path": "assets/frames/8/rolling_25.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 8,
+    "character": "Farmer Pete and Bessie",
+    "source": "original/Mmarbles/App/marbles/bessie.bmp",
+    "table_va": "0x44d490",
+    "source_byte_offset": 57792,
+    "top_origin_rect": [
+      448,
+      169,
+      56,
+      56
+    ],
+    "frame_index": 26,
+    "path": "assets/frames/8/rolling_26.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 8,
+    "character": "Farmer Pete and Bessie",
+    "source": "original/Mmarbles/App/marbles/bessie.bmp",
+    "table_va": "0x44d494",
+    "source_byte_offset": 86016,
+    "top_origin_rect": [
+      0,
+      113,
+      56,
+      56
+    ],
+    "frame_index": 27,
+    "path": "assets/frames/8/rolling_27.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 8,
+    "character": "Farmer Pete and Bessie",
+    "source": "original/Mmarbles/App/marbles/bessie.bmp",
+    "table_va": "0x44d498",
+    "source_byte_offset": 86072,
+    "top_origin_rect": [
+      56,
+      113,
+      56,
+      56
+    ],
+    "frame_index": 28,
+    "path": "assets/frames/8/rolling_28.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 8,
+    "character": "Farmer Pete and Bessie",
+    "source": "original/Mmarbles/App/marbles/bessie.bmp",
+    "table_va": "0x44d49c",
+    "source_byte_offset": 86128,
+    "top_origin_rect": [
+      112,
+      113,
+      56,
+      56
+    ],
+    "frame_index": 29,
+    "path": "assets/frames/8/rolling_29.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 8,
+    "character": "Farmer Pete and Bessie",
+    "source": "original/Mmarbles/App/marbles/bessie.bmp",
+    "table_va": "0x44d4a0",
+    "source_byte_offset": 86184,
+    "top_origin_rect": [
+      168,
+      113,
+      56,
+      56
+    ],
+    "frame_index": 30,
+    "path": "assets/frames/8/rolling_30.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 8,
+    "character": "Farmer Pete and Bessie",
+    "source": "original/Mmarbles/App/marbles/bessie.bmp",
+    "table_va": "0x44d4a4",
+    "source_byte_offset": 86240,
+    "top_origin_rect": [
+      224,
+      113,
+      56,
+      56
+    ],
+    "frame_index": 31,
+    "path": "assets/frames/8/rolling_31.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 8,
+    "character": "Farmer Pete and Bessie",
+    "source": "original/Mmarbles/App/marbles/bessie.bmp",
+    "table_va": "0x44d4a8",
+    "source_byte_offset": 86296,
+    "top_origin_rect": [
+      280,
+      113,
+      56,
+      56
+    ],
+    "frame_index": 32,
+    "path": "assets/frames/8/rolling_32.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 8,
+    "character": "Farmer Pete and Bessie",
+    "source": "original/Mmarbles/App/marbles/bessie.bmp",
+    "table_va": "0x44d4ac",
+    "source_byte_offset": 86352,
+    "top_origin_rect": [
+      336,
+      113,
+      56,
+      56
+    ],
+    "frame_index": 33,
+    "path": "assets/frames/8/rolling_33.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 8,
+    "character": "Farmer Pete and Bessie",
+    "source": "original/Mmarbles/App/marbles/bessie.bmp",
+    "table_va": "0x44d4b0",
+    "source_byte_offset": 86408,
+    "top_origin_rect": [
+      392,
+      113,
+      56,
+      56
+    ],
+    "frame_index": 34,
+    "path": "assets/frames/8/rolling_34.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 8,
+    "character": "Farmer Pete and Bessie",
+    "source": "original/Mmarbles/App/marbles/bessie.bmp",
+    "table_va": "0x44d4b4",
+    "source_byte_offset": 86464,
+    "top_origin_rect": [
+      448,
+      113,
+      56,
+      56
+    ],
+    "frame_index": 35,
+    "path": "assets/frames/8/rolling_35.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 8,
+    "character": "Farmer Pete and Bessie",
+    "source": "original/Mmarbles/App/marbles/bessie.bmp",
+    "table_va": "0x44d4b8",
+    "source_byte_offset": 114688,
+    "top_origin_rect": [
+      0,
+      57,
+      56,
+      56
+    ],
+    "frame_index": 36,
+    "path": "assets/frames/8/rolling_36.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 8,
+    "character": "Farmer Pete and Bessie",
+    "source": "original/Mmarbles/App/marbles/bessie.bmp",
+    "table_va": "0x44d4bc",
+    "source_byte_offset": 114744,
+    "top_origin_rect": [
+      56,
+      57,
+      56,
+      56
+    ],
+    "frame_index": 37,
+    "path": "assets/frames/8/rolling_37.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 8,
+    "character": "Farmer Pete and Bessie",
+    "source": "original/Mmarbles/App/marbles/bessie.bmp",
+    "table_va": "0x44d4c0",
+    "source_byte_offset": 114800,
+    "top_origin_rect": [
+      112,
+      57,
+      56,
+      56
+    ],
+    "frame_index": 38,
+    "path": "assets/frames/8/rolling_38.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 8,
+    "character": "Farmer Pete and Bessie",
+    "source": "original/Mmarbles/App/marbles/bessie.bmp",
+    "table_va": "0x44d4c4",
+    "source_byte_offset": 114856,
+    "top_origin_rect": [
+      168,
+      57,
+      56,
+      56
+    ],
+    "frame_index": 39,
+    "path": "assets/frames/8/rolling_39.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 8,
+    "character": "Farmer Pete and Bessie",
+    "source": "original/Mmarbles/App/marbles/bessie.bmp",
+    "table_va": "0x44d4c8",
+    "source_byte_offset": 114912,
+    "top_origin_rect": [
+      224,
+      57,
+      56,
+      56
+    ],
+    "frame_index": 40,
+    "path": "assets/frames/8/rolling_40.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 8,
+    "character": "Farmer Pete and Bessie",
+    "source": "original/Mmarbles/App/marbles/bessie.bmp",
+    "table_va": "0x44d4cc",
+    "source_byte_offset": 114968,
+    "top_origin_rect": [
+      280,
+      57,
+      56,
+      56
+    ],
+    "frame_index": 41,
+    "path": "assets/frames/8/rolling_41.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 8,
+    "character": "Farmer Pete and Bessie",
+    "source": "original/Mmarbles/App/marbles/bessie.bmp",
+    "table_va": "0x44d4d0",
+    "source_byte_offset": 115024,
+    "top_origin_rect": [
+      336,
+      57,
+      56,
+      56
+    ],
+    "frame_index": 42,
+    "path": "assets/frames/8/rolling_42.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 8,
+    "character": "Farmer Pete and Bessie",
+    "source": "original/Mmarbles/App/marbles/bessie.bmp",
+    "table_va": "0x44d4d4",
+    "source_byte_offset": 115080,
+    "top_origin_rect": [
+      392,
+      57,
+      56,
+      56
+    ],
+    "frame_index": 43,
+    "path": "assets/frames/8/rolling_43.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 8,
+    "character": "Farmer Pete and Bessie",
+    "source": "original/Mmarbles/App/marbles/bessie.bmp",
+    "table_va": "0x44d4d8",
+    "source_byte_offset": 115136,
+    "top_origin_rect": [
+      448,
+      57,
+      56,
+      56
+    ],
+    "frame_index": 44,
+    "path": "assets/frames/8/rolling_44.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 8,
+    "character": "Farmer Pete and Bessie",
+    "source": "original/Mmarbles/App/marbles/bessie.bmp",
+    "table_va": "0x44d4dc",
+    "source_byte_offset": 143360,
+    "top_origin_rect": [
+      0,
+      1,
+      56,
+      56
+    ],
+    "frame_index": 45,
+    "path": "assets/frames/8/rolling_45.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 8,
+    "character": "Farmer Pete and Bessie",
+    "source": "original/Mmarbles/App/marbles/bessie.bmp",
+    "table_va": "0x44d4e0",
+    "source_byte_offset": 143416,
+    "top_origin_rect": [
+      56,
+      1,
+      56,
+      56
+    ],
+    "frame_index": 46,
+    "path": "assets/frames/8/rolling_46.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  },
+  {
+    "character_id": 8,
+    "character": "Farmer Pete and Bessie",
+    "source": "original/Mmarbles/App/marbles/bessie.bmp",
+    "table_va": "0x44d4e4",
+    "source_byte_offset": 143472,
+    "top_origin_rect": [
+      112,
+      1,
+      56,
+      56
+    ],
+    "frame_index": 47,
+    "path": "assets/frames/8/rolling_47.png",
+    "evidence": "0x415290 direction base + 0x42abe0 phase [0,12); 0x42a9a0 size 0x370000 endpoints"
+  }
+]

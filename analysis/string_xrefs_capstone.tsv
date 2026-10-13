@@ -1,0 +1,74 @@
+004014a6	00430b30	SVWUha
+00401587	00421bc0	SVWUh
+004015eb	0042a030	SVUh`@H
+004016b3	00434500	SVWUh
+0040173f	00430510	SVWUh
+00401a55	00438170	SVWUh
+00401a8c	00434720	SVWUh
+00401c1c	00424830	VWjD3
+00401ce4	00433be0	Vhg!@
+00403462	0044aa30	Comic Sans MS
+00404091	0044aa64	zombie bumper init
+004040c1	0044aa40	zombie bumper init finished
+00404101	0044aa64	zombie bumper init
+00404131	0044aa40	zombie bumper init finished
+00404171	0044aa64	zombie bumper init
+0040419e	0044aa40	zombie bumper init finished
+0040467e	0044ab18	three
+004046a8	0044ab00	snd_off
+004046b0	0044aaf4	snd_soft
+004046b8	0044aae8	snd_med
+004046c0	0044aadc	snd_loud
+004046c8	0044aad0	mus_off
+004046d0	0044aac4	mus_soft
+004046f8	0044aab8	mus_med
+00404703	0044aaac	mus_loud
+00404747	0044aaa4	GO_SEL
+0040483d	0044aa98	go_back
+00405166	0044abbc	error ??? %d
+0040517e	0044ac14	out o mem : %d
+00405193	0044ac28	invalid parms : %d
+004051a8	0044ac40	invalid object : %d
+004051bd	0044abfc	surface busy : %d
+004051d2	0044abe4	surface lost : %d
+004051e7	0044abcc	still drawing : %d
+0040522b	0044aba0	trying to restore %d
+0040529b	0044ab88	couldn't unlock %d
+004052c0	0044ab70	not fullscreen???
+0040556a	004054eb	SSSSh
+00405588	004054eb	SSSSh
+00405594	004054eb	SSSSh
+004055a8	004054eb	SSSSh
+0040d750	0044adc0	elevator creation
+0040d7cf	0044ad70	%s\marbles\%s
+0040d887	0044ada4	elevator created OK!
+0040d933	0044ae48	bio_wiggs
+0040d93b	0044ae3c	bio_sumo
+0040d943	0044ae2c	bio_schreck
+0040d94b	0044ae1c	bio_ocu_tron
+0040d953	0044ae10	bio_flu
+0040d95b	0044ae00	bio_bertha
+0040d963	0044adf4	bio_sheri
+0040d96b	0044ade8	bio_char
+0040d97b	0044add8	bio_bessie
+0040dd16	0044af30	H2_WIGS
+0040dd1e	0044af24	H2_SUMO
+0040dd26	0044af18	H2_SCHR
+0040dd2e	0044af10	H2_OCU
+0040dd36	0044af08	H2_FLU
+0040dd4c	0044aefc	H2_BURP
+0040dd54	0044aef0	H2_BOMB
+0040dd5c	0044aee4	H2_CHAR
+0040dd64	0044aedc	H2_PNB
+0040dd6c	0044aed0	VS_WIGS
+0040dd77	0044aec4	VS_SUMO
+0040dd82	0044aeb8	VS_SCHR
+0040dd8d	0044aeb0	VS_OCU
+0040dd98	0044aea8	VS_FLU
+0040dda3	0044ae9c	VS_BURP
+0040ddae	0044ae90	VS_BOMB
+0040ddb9	0044ae84	VS_CHAR
+0040ddc4	0044ae7c	VS_PNB
+0040de0a	0044ae54	VICTORY
+0040de77	0044ae70	VIC_GOVER
+0040de98	0044ae60	VIC_WINNER

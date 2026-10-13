@@ -1,0 +1,104 @@
+# Gameplay specification — evidence ledger
+
+This specifies the supplied **August 1996 SideWinder trial**, not the advertised future retail game. No runtime session has been observed during this investigation. Readme descriptions are confirmed **documentation**, not automatically verified executable behavior.
+
+Evidence labels:
+- **F**: file or machine-code fact; source identified.
+- **D**: original documentation explicitly says this; implementation may differ.
+- **I**: strong inference from identified evidence.
+- **U**: requires more static analysis or runtime observation.
+- **A**: would be an approximation if implemented before U is resolved. No invented default is authorized by this specification.
+
+## Playable cast
+
+The readme section D describes four trial characters. Each has Charge (A), Jump (B), offense (C), and defense (Z). The UI art corroborates their special abilities.
+
+| Character | Offense | Defense | Evidence and unresolved detail |
+|---|---|---|---|
+| Bertha Burp | Bubble Burp traps hit marbles in a bubble above the field; attacker controls it with movement keys | Bubble Shield briefly makes marbles/objects bounce away | D; BIO_BERTHA art. U: bubble attachment, release/fall conditions, duration and cooldown |
+| Farmer Pete and Bessie | Aimed milk squirt drives opponents away | Brakes quickly stop the player | D; BIO_BESSIE. U: force, range, hold behavior and ground interaction |
+| Wiggly Squiggly | Aimed Yarnish spit keeps opponents away | Flatten lets opponents roll over without damage | D; BIO_WIGGS. U: projectile hit behavior and immunity exceptions |
+| The Schreckster | Hold aimed Sonic Scream to push opponents back | Enlarge to twice normal size, becoming difficult to move | D; BIO_SCHRECK. U: exact collision radius/mass changes versus visual scaling |
+
+All characters can aim and charge for extra impact, and jump to evade marbles/obstacles (**D**). Do not treat “damage” wording as proof of a health-point system.
+
+Additional locked or promotional cast is represented in BIO_* artwork (**F**, visible text): Ashley Char (Fireballs / Vanish), Flu (Sneeze / Cough), Ocu-Tron (Shock / Hover), Sherri Bomb (Bomb Throw / Explode-Implode), Sumo (Pounce / Enlarge). Their artwork and external marble sheets are recoverable, but they are **not established trial-playable characters**. Their full behavior cannot be inferred from those labels.
+
+## Controls and setup
+
+**D:** arrows/D-pad navigate selection; A selects, B shows character information. Gameplay uses directional movement, A charge, B jump, C offense, Z defense. Default setup is one human and three CPU players; game starts after selection. Supports up to four local players with SideWinder pads. Game Setup adjusts human/computer count, multiplayer versus teams, input devices and bindings. Configuration artwork shows two keyboard layouts and a pad diagram (**F**); code-confirmed defaults are listed below.
+
+**D:** options change difficulty, number of wins, arena choice and audio volume. **F:** menu labels exist for easy/normal/hard, three/five/ten, winner/“loozer”/random, and four sound/music volume settings. Asset existence does not prove every label is reachable.
+
+## Rules
+
+**D:** knock opponents off the playing field while avoiding elimination. Win three games under the default description to become champion; wins can be changed in options. Teams exist. Death does not end all interaction: eliminated players receive arena-specific “Second Chance” control, can influence surviving opponents and help a teammate, but cannot personally win the round through it.
+
+**D:** field danger is initially disabled for five seconds and flashes before activating. Green-glowing edges are safe. The readme contains an inconsistency: its BLACK/WHITE STRIPES heading is followed by “Yellow and Black” text for possible danger; the YELLOW/BLACK section also says yellow/black and describes definite danger. Preserve that inconsistency in source notes; resolve actual appearance from runtime rather than silently correcting it.
+
+**F:** one remaining marble wins; two surviving partners can win in team mode; winner and partner receive one point, and the configured target defaults to 3 (`0x42e1e0`, `0x411ea0`, `0x412240`, `0x429f00`). **U:** simultaneous-death resolution, draw timing and selection-order edge cases. High-score/password resources alone do not establish functional modes; the trial includes “Available in the Full Version” text.
+
+## Three documented arenas
+
+| Arena | Documented geometry/hazards | Second Chance |
+|---|---|---|
+| 4 Corners | Square arena; four corner elevators rise when crossed, lower when collided with; lowered corners expose lethal edges; rising columns may eject a marble; surrounding solid walls | First control toggles top elevators, second bottom elevators; prose also says walls are affected, requiring observation |
+| Trap Door | Square solid-walled arena; center door opens after a marble stays on it longer than two seconds | First eliminated player tilts the field; second controls the door |
+| Bumpers | Rectangular arena with left/right ramps; left/right edges are lethal; front Plexiglas breaks after repeated collisions; protected portions along front/back and two bumpers | Each of two controllers slowly moves one bumper over its permitted half of the field |
+
+Source: original readme, playing-field descriptions. **U:** exact bounds, trigger volumes, elevator speed, pressure timer reset, glass hit count, bumper steering constraints and death height. File numbers 01, 05 and 08 must be mapped through constructors; the manual's numbering 1/2/3 is not a file ID.
+
+## Presentation
+
+**F:** indexed 8-bit BMP atlases and embedded menu DIBs provide pre-rendered characters and interface art. Rolling-marble sheets include different orientations and effect graphics. Arena art includes walls, hazard borders, texture tiles and environmental pieces. The historical debug log records floating-point coordinates and drawing priorities. These support a mixed sprite/geometry presentation; see BINARY_ANALYSIS for actual rendering routines.
+
+**U:** complete action transition timing, shadow/effect exceptions and pixel-exact depth ordering still need verification. The normal rolling frames, palette remapping, transparency convention and display transitions have now been traced in code (below).
+
+**F:** 36 embedded and 29 external PCM WAVs are recoverable; character/arena effects and short music clips are present. **F:** the 26-entry gameplay sound table and survivor-count-dependent looping SONG1/2/3 selection have been recovered. **U:** repeated/held effects, mixing gain, channel priority and loop seam fidelity still need runtime correlation. Do not substitute longer invented music or remastered effects.
+
+## Fidelity policy
+
+Where a behavior is still U, preserve that uncertainty. A browser implementation made now would need A values for any unresolved timing/forces/AI; these must be isolated and marked, never presented as recovered facts. The original runtime is the reference oracle for validating the eventual port.
+
+
+## Code-confirmed refinements
+
+The following supersedes only the corresponding U items above; documentation remains separately attributed. Detailed addresses and raw constants are in BINARY_ANALYSIS.md.
+
+### Enabled roster and binding behavior
+
+`0x41f540` accepts species IDs **0 Wiggly, 2 Schreck, 5 Bertha, 8 Pete/Bessie** and rejects a species already chosen by another slot. Nine descriptors and ability callback sets exist, including substantial code for the five locked characters; their presence still does not prove finished or supported retail behavior.
+
+| Action | Arrow-key layout (device 5) | Letter-key layout (device 6) |
+|---|---|---|
+| Up/down/left/right | Arrow keys | W / Z / A / S |
+| Charge | Enter | X |
+| Jump | Space | C |
+| Offense | Shift | V |
+| Defense | Ctrl | B |
+
+Sources: `0x429f00`, `0x4269c0`, `0x411ff0`, `0x425420`. These are executable defaults; the readme's A/B/C/Z wording is not a literal keyboard configuration for this build. Pad input uses digitalized direction thresholds and action bits. No analog steering curve should be added.
+
+**Charge aims while held and launches on release** (`0x4171b0`, `0x417310`, `0x417270`). Input direction and target-angle sectors influence aiming (`0x416c90`); exact target preference remains U. Ordinary movement accelerates and coasts with per-species scalar friction; charge-held steering is suppressed. Ground height, jumps, ramps and impacts use 16.16 integer math. The code's unit is an update, not a proven wall-clock duration.
+
+### Arena identifiers and additional behavior
+
+| Display thumbnail | File/code ID | Identified arena | Additional code evidence |
+|---|---:|---|---|
+| LEVEL01 | 1 | Bumpers | Two bumpers at (0, ±4); eight glass panels; cumulative speed-dependent cracking |
+| LEVEL02 | 5 | 4 Corners | Five elevator objects, including a center one at (0,0); role/appearance of center needs observation |
+| LEVEL03 | 8 | Trap Door | Two hinged panels; pressure changes opening angle; field tilt controlled after elimination |
+
+The code confirms the file-to-arena mapping; manual ordering differs. Trap-door opening contribution is disabled before tick 180. Glass breakage is an impact accumulator, not a fixed number of collisions. Second Chance creation checks that at least three players remain **before removing the dying player**, so it normally assigns controls to the first two eliminated players in a four-player round.
+
+At tick 3900, a code-created object named “nuke” in debug strings appears (`0x42e1e0` -> `0x436640`). **F:** scheduled object creation. **I:** anti-stalemate purpose. **U:** precise consequences, animation/audio, whether special cases prevent reaching it, and seconds until it occurs. Do not invent a round timer display or declare a measured timeout from this alone.
+
+### AI
+
+**F:** device 7 invokes a multi-state CPU controller (`0x40efa0`, `0x40fa50`), with targets, nearest-hazard estimates, deadlines, random decisions and checks of ability counters. CPU actions feed the human input-mask interface. It includes edge/hazard avoidance and character actions; a naive chase bot would be an approximation. State names, difficulty scaling and exact random-call sequence remain partly U, even though the corresponding code is exported.
+
+### Graphics/audio fidelity requirements
+
+**F:** gameplay is 320×240 indexed color; menus use 640×480 16-bit display mode with indexed source art. Arena geometry is transformed/projected and software-rasterized; marbles use projected, animated sprites. Four normal rolling strips ×12 frames are recovered for each active character. Eight movement-angle sectors select strip and direction. Sprite index 0 is transparent after load-time palette remapping. Per-level/per-roster palettes, shade lookup tables, ordered rendering, jump deformation and shadows are part of the original look.
+
+**F:** music loops change with surviving players: 4 -> SONG1, 3 -> SONG2, 2 or 1 -> SONG3. WAV samples and rates are available. Playback cadence and presentation should remain original; no replacement compositions or procedural visual redesign is needed.

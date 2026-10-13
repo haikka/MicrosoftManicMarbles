@@ -1,0 +1,65 @@
+# Browser reconstruction — build 0.2
+
+The user authorized implementation after the initial investigation, including new behavior where original recovery is impractical, with explicit disclosure. The resulting build is playable with a keyboard and uses original-derived media and recovered constants. It is **not** a completed literal port of the native game.
+
+## Deliverables
+
+- `outputs/PLAY_MARBLES.html`: single-file game with embedded images, tables and audio; no external game assets required.
+- `outputs/browser/`: editable source modules, original-derived assets, detailed fidelity ledger and local Mac launcher.
+- `outputs/MARBLES_BROWSER_SOURCE.zip`: portable source/assets archive.
+- `outputs/BROWSER_FIDELITY.md`: complete original-versus-new ledger.
+- `outputs/BROWSER_VALIDATION.json`: automated validation summary.
+- `outputs/BROWSER_PREVIEW.png`: actual browser screenshot.
+
+## Implemented scope
+
+One human, three CPU opponents; all four enabled trial characters; Bumpers, 4 Corners and Trap Door; movement, charge-on-release, jumping, offense/defense, knockback, elimination, Second Chance controls, round scoring and first-to-target matches. Original graphics/audio are integrated. Keyboard controls: arrows/WASD, J charge, Space jump, K offense, L defense, Esc/P pause. Focus loss pauses; short key presses are buffered until a simulation update. The interface includes setup, difficulty/clock options, action readiness, score, sound toggle and fidelity notes.
+
+## Implementation decision
+
+The first playable version uses dependency-free JavaScript modules and Canvas. It keeps integer spatial state and packages original stat/animation tables, but does not compile raw Ghidra C. A later typed translation of the original logic and software renderer can replace these modules, potentially through WebAssembly. This is a deliberate first playable behavioral implementation, not evidence that the original source was recovered.
+
+## New binary evidence used
+
+Further inspection recovered projectile starting speeds and impact forces (`0x432710`, `0x4325a0`, `0x4359c0`, `0x435780`, `0x433500`), scream force table `0x44c3e8`, elevator 2×2 geometry and 64×64 texture offsets (`0x40d730`, `0x44ac90`), and the octagonal bumper geometry/32×32 face texture (`0x43a580`, `0x44fa30`). Browser packaging extracts these texture regions from the already remapped original atlases.
+
+## Remaining limitations
+
+No Windows runtime validation was performed. 36 Hz is provisional. AI decisions/difficulty, some special collision and ability behaviors, hazard timing, nuke consequences, camera, rasterization, effects, UI and mixing are reconstructed. Team mode, retail-only characters/arenas, original victory/menu animation and high-score/password systems are outside this build. See the fidelity ledger for specific invented numbers and behaviors.
+
+## Validation
+
+Eleven automated simulation tests exercise charge release, recovered jump/gravity/friction values, collision separation/normal transfer, projectile impacts/capture, four defenses, trap gate, glass damage, elimination/Second Chance/winner logic, seeded determinism and all twelve character/arena combinations through completed rounds. These tests establish internal behavior, not equivalence to the original.
+
+Live browser checks exercised setup, all three arena views, original-derived texture/sprite rendering, short keyboard action taps, pause/resume, round completion/next-round flow, score visibility, fidelity dialog and the embedded-asset bundle. No console warnings/errors were observed in the checked game states. Audio files loaded through Web Audio; waveform/mixing fidelity was not measured. The tool blocks `file://` navigation, so direct-file launch of the standalone HTML could not be browser-automated; the same standalone bundle was tested over localhost. The source-folder HTTP version is the tested fallback.
+
+## Reproduction
+
+```sh
+work/venv/bin/python scripts/build_browser_assets.py
+node --test tests/simulation.test.mjs
+python3 scripts/package_browser.py
+```
+
+The packager embeds the media into one HTML and archives editable source. `outputs/browser/Start Marbles.command` serves the source folder on a free loopback port and opens the default browser. No hosting service or public deployment was created.
+
+## User-feedback revision (0.2)
+
+Fixed floating rear/front ramp rails in Bumpers by segmenting them along the recovered height profile. Replaced the default combined setup with original-art character and arena screens, retaining Quick setup as an option and the keyboard legend in both. Recovered character grid order, sprite/highlight/name positions and score/victory composition from `0x41f540`, `0x41ef40` and `0x41bc50`. Result screens now use original animated portraits/backgrounds instead of the generic match-win overlay. Removed the two document links from the in-game notes to avoid standalone/navigation failures.
+
+The initial combined setup was an implementation shortcut for keyboard usability, not a technical limitation or missing artwork. Original UI timing and field-carousel transforms remain approximate. The reported glowing cursor is not drawn by application CSS or JavaScript; its attribution to the browser/system layer remains an inference.
+
+## Build 0.3 — menu audio and printed A prompt
+
+See `AUDIO_AUDIT.md` for original resource tables, call sites and remaining uncertainties. The browser now maps A to confirmation in original selection, unlocks menu sound on the first gesture, preserves GUISONG across GUI states, plays recovered navigation/confirmation/winner cues, and provides global mute. `tests/audio.test.mjs` adds lifecycle regression coverage; the build includes all 16 passing tests. `scripts/audit_audio.py` produces the 65-clip listening catalog and machine-readable manifest. No gameplay physics changed.
+
+## Build 0.4 — interaction and presentation audit
+
+- Character double-click confirms. Level Left/Right or A/D cycles; Enter or double-click on the selected preview confirms. A no longer starts a level. Quick setup cards also accept double-click.
+- Round completion holds the final field for 1,200 ms and fades it for 350 ms before results. This is explicitly new presentation timing. Physics and scoring stop at the established round end; the delay pauses for hidden pages, modal dialogs and confirmation overlays.
+- Music selection now initializes the world before entering the gameplay screen. Active source names and recent tracks are inspectable under Fidelity notes → Music playback diagnostics; logged music changes report the actual started buffer and active-loop set, not just a desired filename.
+- See ABILITY_AUDIT.md for two corrected browser bugs (reflected projectile force and duplicate first scream pulse), controlled hit/displacement results and original-code limitations. No general force increase was made. 24 automated tests pass.
+
+## Build 0.5 — startup sequence and source visibility
+
+Restored the three original startup images and their explicit Sleep durations: MICROSOFT (0x423d20, 3000 ms), SPLASH / Gray Matter (0x420890, 2500 ms), MICROSOFT2 (0x423d70, 2500 ms), in the call order from 0x4269c0. Fresh loads then enter the existing main menu. Optional skipping is a browser adaptation. Source guide and proposed Git workflow are in outputs/SOURCE_AND_VERSION_CONTROL.md; pre-change code/runtime snapshot and checksum are in outputs/checkpoints/build-0.4-before-splash.*. Git has not been initialized and nothing was uploaded.

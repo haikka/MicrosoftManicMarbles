@@ -1,0 +1,71 @@
+# Asset inventory — Microsoft Marbles SideWinder trial
+
+## Scope and provenance
+
+This archive is the **August 1996 SideWinder Game Pad trial**, not a complete retail release. The original readme explicitly identifies it as incomplete and advertises a future retail version with 20+ fields and nine characters. Preserve this distinction throughout reconstruction.
+
+Original ZIP: `/Users/haik/Downloads/Microsoft Manic Marbles.zip` (12,971,965 bytes). SHA-256: `63066bfad1ec035079fb4b24ec5bf1832891d16a22291d61822ace071153fffd`. The source ZIP was read, never modified. `original/` contains extracted distribution files, not installed or executed files. Archive member timestamps include 1996 files and 2015 directories; they do not establish the archive's creation date.
+
+The archive contains **805 files**, 33 directory entries, and **34,077,437 uncompressed file bytes**. `analysis/archive_inventory.json` records every file, size and SHA-256. `analysis/asset_manifest.json` catalogs all 444 App files and all 170 main-executable resource leaves, including dimensions, formats, hashes, offsets and generated preview paths.
+
+## Layout
+
+| Location | Content | Interpretation |
+|---|---|---|
+| `original/Mmarbles/App/marbles.mmb` | PE32 x86 GUI executable | Actual game, despite extension |
+| `App/marbles/` | Marble/effect sprite atlases, icon strips, victory strips | External gameplay and victory art |
+| `App/levels/` | Arena texture atlases, other marble/test images, parallax background | Includes likely development leftovers |
+| `App/levels/level01`, `level05`, `level08` | Three active-looking atlas/palette families | Correlate with code, not filename order in manual |
+| `App/SOUNDS/` | 29 PCM WAVs | Legacy/external sound and music clips |
+| `App/err_manic.txt` | Saved debug output | Historical evidence, not a runtime trace collected here |
+| `Marbles Read Me.txt` | Controls, four characters, three fields, trial restrictions | Primary user-facing gameplay source |
+| `Setup.exe`, `setup/MARBLES.EX_` | Installer and compressed launcher | Separate from main game |
+| `setup/directx/`, top-level dsetup libraries | Period DirectX distribution and hardware drivers | Do not mistake driver artwork/data or Direct3D components for game dependencies |
+| `SUPPORT/` | Microsoft system-information tools/help | Support software, not gameplay documentation |
+
+805-file extension totals: 379 PAL, 102 DRV, 101 DLL, 71 VXD, 34 BMP, 29 WAV, 19 INI, 12 INF, 10 NEW, 8 ACV, 8 CSP, 7 EXE, 5 TXT, 4 UC, 3 .118, 2 SBK, 2 MPD, 2 COM, 2 JAM, and one each MMB/DAT/EX_/CNT/HLP. Most executables/libraries are redistributable infrastructure.
+
+## Embedded resources
+
+`marbles.mmb` contains **133 RT_BITMAP**, **36 named WAV**, and **one RT_MENU** resource, all language 1033. Every bitmap and WAV decoded successfully. Raw DIBs and WAVs remain byte-for-byte extracted; generated BMPs add a 14-byte BMP file header to the DIB; PNGs are RGB previews, not replacements for indexed originals.
+
+- `assets/resources/2/`: DIB and wrapped BMP resources.
+- `assets/resources/WAV/`: native PCM WAVs.
+- `assets/resources/4/102_1033.bin`: raw menu resource.
+- `assets/previews/`: individual PNG previews, preserving original sheet dimensions.
+- `assets/contact_sheets/`: four embedded-art overview sheets plus external-art overview.
+- `outputs/ASSET_GALLERY.html`: local browsable gallery and audio audition controls.
+
+The 640×480 menus include MAINMENU, SEL_SPECIES, SEL_LEVEL, GAME_SETUP, PLR_STP, CUSTOMKEY, CONFIG_JOY, MULTI_SCORE, SINGL_SCORE and VICTORY. Numerous separately named highlights/labels overlay these. GAMEPLAY is a 320×240 placeholder image saying “GAMEPLAY HERE”; it is not evidence of the actual game renderer.
+
+Character UI animations use 480-pixel-wide atlases; biographies are 350×248 images. Four characters have H2, S2 and VS score/victory artwork. Other characters have biographies and selection animations, which does **not** prove they are enabled.
+
+## External graphics
+
+34 BMPs decode successfully. Gameplay sheets commonly have width 512; their rows contain variable-sized effects and pre-rendered marble orientations, so blindly splitting the entire image into one uniform grid is incorrect. Four active characters have horizontal 24-pixel-high icon strips and 112-pixel-wide vertical victory strips. Retain original indexed pixels/palettes, color-key behavior and source rectangles before packing a web atlas.
+
+The three organized arena atlases are `level01/playfield01.bmp` (256×352), `level05/playfield05.bmp` (256×384), and `level08/playfield08.bmp` (256×352). Resource thumbnails LEVEL01/02/03 depict those three atlas families in that order. External `playfield2.bmp` and `playfield8.bmp` are exact duplicates. `schreck.bmp` and `shreck.bmp` are distinct files; code references the latter spelling.
+
+There are 126 `.pal` files for level01, 126 for level05, and 127 for level08. Each is 1,026 bytes. These are custom binary data, not standard JASC text palettes. See binary analysis for the decoder and selection relationship.
+
+## Audio
+
+All **65 WAV containers** decode as PCM. Their formats span mono/stereo, 11,025/22,050/44,100 Hz and 8/16 bits; preserve native rates and samples. The manifest supplies duration and format per file. The executable includes character voices, victory voices, CHARGE/JUMP, BURP/BUBBLE, SHIELD, SPIT, SCREAM, BRAKES, FLATTEN, bumpers, doors, elevators, glass and other effects. GUISONG and SONG1/2/3 are short ~3.6-second clips; looping and sequencing must be recovered from code/runtime rather than assuming these are full songs.
+
+Exact embedded duplicates: BURP = BUBBLE; BUMPER1 = SELECT. They remain separate semantic resource names in the catalog. External james*.wav clips are 2.2–4.4 seconds and should not automatically replace the embedded music.
+
+## Additional recovery
+
+`scripts/unpack_launcher.py` decodes the SZDD-compressed `MARBLES.EX_` to `assets/launcher/MARBLES.EXE` (22,528-byte PE32). No original code has been run. Main game resources are cataloged exhaustively; installer/support binary resources are not recursively extracted, since they are outside the game asset set.
+
+## Reproduction
+
+Use Python 3.11 with `pefile==2024.8.26`, `capstone==5.0.9`, `pillow==12.3.0` (installed in `work/venv`). Run `scripts/extract_archive.py`, `scripts/extract_assets.py`, `scripts/unpack_launcher.py`, and `scripts/build_gallery.py` from the project. Scripts use their own location to find the project. The archive extractor accepts an alternate ZIP path as its first argument. The original distribution remains the authority; generated previews are analysis artifacts.
+
+## Code-derived frames and palette previews
+
+`assets/frames/` contains 192 normal rolling-frame PNGs (48 for each enabled character), cataloged by source byte offset and rectangle in `analysis/frame_manifest.json`. `assets/contact_sheets/rolling_*.png` displays the four direction strips. These are source-color crops; original palette conversion is a separate step. Effect and victory sheets remain intact where individual timing/rectangles have not been fully annotated.
+
+`assets/palette_previews/` contains 27 sheets remapped to the three arena palettes for roster mask 293, using the sample slot order Wiggly, Schreck, Bertha, Bessie. The 1,026-byte PAL layout is 256 RGB0 entries followed by two shading fallback indices. The previews reproduce the shared RGB555 lookup behavior but are not original runtime screenshots.
+
+After the extraction commands above, run `scripts/extract_tables.py`, `scripts/recover_frames.py`, `scripts/build_gallery.py`, then `scripts/validate_recovery.py` using `work/venv/bin/python`. Pinned packages are in `scripts/requirements.txt`. Validation results are saved in `analysis/validation.json`.

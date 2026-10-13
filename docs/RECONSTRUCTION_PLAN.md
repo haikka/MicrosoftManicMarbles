@@ -1,0 +1,93 @@
+# Reconstruction feasibility and plan
+
+> Phase 1 assessment, retained as the original plan. A subsequent authorized playable build is documented in BROWSER_IMPLEMENTATION.md; it uses a behavioral JavaScript core while the exact port remains future work.
+
+## Assessment
+
+**A faithful browser reconstruction of this supplied trial is practical.** The archive contains the active art, sound, native gameplay code and hard-coded arena construction data. The missing ingredient is not a new visual design or a generic physics engine: it is a validated interpretation of the original code and its timing.
+
+This is not enough to promise restoration of the advertised complete retail game. Five other characters have graphics, tables and ability routines, but the trial selection code only enables four. Only three arena IDs have initialization paths in the traced game dispatcher. Twenty-plus retail arenas, tournament progression and bonus rounds cannot be conjured from promotional text or leftover BMPs.
+
+Recovery should be measured by subsystem rather than one misleading percentage:
+
+| Subsystem | Direct recovery achieved | Remaining work |
+|---|---|---|
+| Distribution | All 805 files inventoried and hashed | Keep source immutable; reproduce installed launch environment |
+| Main PE resources | All 170 leaves extracted; all 133 DIBs and 36 WAVs decode | Reproduce resource-driven UI animation/state behavior |
+| External media | All 34 BMPs and 29 WAVs decode; all 379 PAL files retained | Establish which leftovers are actually used; verify runtime file accesses |
+| Rolling animation | 192 frames cropped using code offsets; phase/angle selection traced | Validate phase orientation, rate and action transitions |
+| Colors/rendering | Palette selection/remapping, software framebuffer, perspective geometry and sprite paths located | Type and translate rasterizer edge rules, shading, clipping and draw order |
+| Input/physics | Defaults, input masks, stat blocks, integration, friction and representative collisions recovered | Validate all collision/surface/ability branches and integer behavior |
+| Abilities | Active species and start/hold/release tables mapped; representative routines inspected | Finish projectile/capture/shield/release details and interaction matrix |
+| CPU opponents | Real state machine, hazard evaluation, input injection and deadlines located | Label states, difficulty effects and RNG sequence; compare traces |
+| Arenas | 1/5/8 mapped; constructors, trap/elevator/glass/Second Chance code recovered | Complete geometry tables and hazard state machines; observe center elevator/nuke |
+| Rules/audio | Winner/team score increment, win target, sound IDs and music transitions traced | Runtime timing, draw edges, sound overlap and matching endgame presentation |
+
+No percentage of “gameplay recovered” is asserted: code coverage, semantic understanding and behavioral validation are different measurements.
+
+## Preferred approach: hybrid, strongly code-driven
+
+Use **manual recovery/translation of original deterministic logic and software rendering**, with a thin browser platform layer. Use runtime behavioral measurements to resolve ambiguity and verify the translation. Preserve original bytes for assets and tables.
+
+A direct source port is unavailable because the source was not supplied. Ghidra C cannot simply be compiled: it includes guessed signatures, overlapping globals, thunk artifacts and inline-assembly interpretations. However, many small routines and constant tables can be ported nearly literally once their types and calling conventions are corrected. This is much more faithful than tuning replacement physics until it looks plausible.
+
+A behavior-only implementation from the readme would lose charge-on-release, actual keyboard bindings, cumulative glass damage, special collision branches, palette changes, camera motion and timed events. A complete x86/Windows emulation route might preserve the native program, but adds OS/API emulation, old DirectDraw behavior and packaging/performance work; keep it as an alternative benchmark route, not the default reconstruction architecture.
+
+## Recommended browser stack
+
+This is an engineering recommendation based on the recovered binary, not a benchmarked prototype.
+
+- **C or C++ compiled to WebAssembly with Emscripten** for the fixed-point simulation, RNG, callback state machines and original-style CPU rasterizer. Use explicitly sized integers, 64-bit intermediates, defined wrap/shift helpers and controlled signed division. C/C++ signed overflow must not be left undefined. x87-generated lookup tables may need capture or explicit reproduction to match original rounding.
+- **Small TypeScript/JavaScript host** for loading assets, keyboard and Gamepad input, browser lifecycle, audio and diagnostics. Keep display refresh separate from simulation ticks, but choose the tick policy only after measuring the original. Emscripten requires adapting native loops to browser scheduling; its runtime/interop facilities support this split. [Emscripten runtime documentation](https://emscripten.org/docs/porting/emscripten-runtime-environment.html), [C++/JavaScript integration](https://emscripten.org/docs/porting/connecting_cpp_and_javascript/index.html).
+- **A 320×240 indexed framebuffer plus 256-color palette**, expanded to RGBA for display. First use a simple Canvas presentation path; optionally upload the completed frame as a nearest-filtered WebGL texture. Retain the original CPU rasterizer initially. A shader-based arena renderer should only replace it if pixel comparisons justify that work.
+- **Original 640×480 menu composition**, resource rectangles, highlights and timing. HTML can host the canvas and loading/permission controls; rebuilding the menus as redesigned HTML would change the experience.
+- **Web Audio buffers for decoded PCM**, retaining source samples, sample rates, loop flags and event IDs. Match volume and overlapping-playback behavior explicitly. [AudioBuffer documentation](https://developer.mozilla.org/en-US/docs/Web/API/AudioBuffer).
+- **Gamepad API and keyboard events** mapped into the recovered action masks. Preserve digital thresholds, edge transitions and four-slot assignment; browser pad button numbering needs a deliberate adapter. [Gamepad API usage](https://developer.mozilla.org/en-US/docs/Web/API/Gamepad_API/Using_the_Gamepad_API).
+
+No large engine, physics library, 3D modeler, AI-generated replacement art, networking stack or asset redesign is required for the trial. Native compilation of the same recovered core should remain available for fast differential tests and debugging.
+
+## Most efficient next steps
+
+### 1. Establish a reference runtime before porting
+
+Create an isolated Windows environment capable of executing the supplied x86 program and its DirectDraw/DirectSound interfaces. A compatible Windows VM/Wine environment can be a quick access test; a period-appropriate Windows 95/98 environment with controlled CPU/display behavior should be the timing reference if modern compatibility changes cadence. No runtime platform was installed or launched in this pass. Use an available licensed OS/environment; do not bundle an assumed OS image into the project.
+
+First try the actual `App/marbles.mmb` executable through a process launcher with working directory `App` (or rename only a working copy to `.exe`). The decoded launcher is a CD-path stub; bypassing its launch indirection for investigation is simpler than treating it as the game. Preserve the unmodified executable for reference and record every compatibility setting.
+
+Capture launch, file accesses, menu transitions, all three arenas and all four characters. Log frame/update count and wall-clock time. Record whether DirectDraw flip is synchronized, and whether changing emulated CPU speed or refresh rate changes the physics rate. The five-second readme claim and code's 180-tick gate are useful measurement anchors, not proof of a fixed rate.
+
+**Exit condition:** repeatable startup, known input layout, three arenas accessible, video/audio capture and a measured tick cadence.
+
+### 2. Correct types and build a reference trace corpus
+
+Start with `0x414a00` player layout and `0x415e20` update chain; replace guessed prototypes in a working Ghidra project. Label the 21-dword stats and 12 ability callbacks. Recover the 18×18 surface grid cells, geometry tables, RNG state and scheduler ordering. Keep a manual symbol map tied to binary SHA-256.
+
+Record player position, velocity, speed, state flags and counters at the end of each update, plus input masks and RNG state. Use repeatable trajectories: accelerate/coast/brake; charge press/hold/release; jump at rest/in motion; pair collision at known approach angles; each hazard with and without defense. Record per-tick audio IDs and framebuffer checksums where possible.
+
+**Exit condition:** representative original traces for each subsystem, with uncertainty reduced enough to set expected outputs for a future port.
+
+### 3. First implementation milestone, only in a later assignment
+
+Recover one flat-arena movement path, one marble sprite, one collision pair and exact palette/shading. Compile natively first, then to Wasm. Compare each tick to original traces before expanding scope. Include the original integer rounding and list traversal order from the beginning. Do not make a generic playable mockup first and attempt to retrofit original behavior afterward.
+
+**Exit condition:** trace agreement on inputs/positions/velocity/counters, plus matching reference pixels for a controlled scene.
+
+### 4. Complete trial logic and presentation
+
+Add the four active species' abilities, projectiles, all three arena constructors/callbacks, Second Chance controls, camera transitions, AI, round/team scoring, music changes, victory sequences and menus. Prioritize interactions, not only isolated abilities. Investigate tick-3900 nuke behavior before declaring long rounds complete. Locked characters and unused assets stay cataloged but outside the baseline.
+
+**Exit condition:** all controlled scenarios match the original; full rounds exhibit original behavior, not just plausible outcomes.
+
+### 5. Validate browser differences
+
+Test keyboard rollover, focus/pause, controller attach/detach, resize without aspect distortion, audio startup/loop continuity and frame pacing on the target browsers. Keep simulation invariant under browser refresh-rate changes unless the measured original policy requires a particular coupling. Pixel comparisons must use the native game resolution before upscale.
+
+Only after fidelity is established should renderer optimization, optional presentation conveniences or wider compatibility changes be considered, each separately reversible.
+
+## Risks and decision points
+
+The major risk is **timing**, followed by integer/assembly semantics, incomplete semantic typing, palette/draw-order fidelity and interacting character/hazard states. The data volume is modest; raw resource recovery is largely solved. The biggest false shortcut would be substituting modern physics and an orbiting 3D camera for the original pipeline.
+
+If a reference runtime proves inaccessible, static work can still recover more callbacks, geometry and tables, and individual x86 routines can be executed in a controlled CPU emulator with synthetic state. That validates arithmetic but cannot alone establish full-game timing, input latency or presentation. Any behavior filled without evidence must remain explicitly marked as an approximation.
+
+No recreation has been implemented in this assignment. The asset gallery, palette previews and frame crops are inspection artifacts only.

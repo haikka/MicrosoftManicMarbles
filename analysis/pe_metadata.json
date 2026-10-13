@@ -1,0 +1,563 @@
+{
+  "image_base": "0x400000",
+  "entry_point": "0x43cec0",
+  "timestamp": 840745831,
+  "machine": "0x14c",
+  "sections": [
+    {
+      "name": ".text",
+      "rva": "0x1000",
+      "virtual_size": 294807,
+      "raw_size": 294912,
+      "file_offset": 1024
+    },
+    {
+      "name": ".rdata",
+      "rva": "0x49000",
+      "virtual_size": 835,
+      "raw_size": 1024,
+      "file_offset": 295936
+    },
+    {
+      "name": ".data",
+      "rva": "0x4a000",
+      "virtual_size": 715596,
+      "raw_size": 31232,
+      "file_offset": 296960
+    },
+    {
+      "name": ".idata",
+      "rva": "0xf9000",
+      "virtual_size": 4373,
+      "raw_size": 4608,
+      "file_offset": 328192
+    },
+    {
+      "name": ".edata",
+      "rva": "0xfb000",
+      "virtual_size": 316,
+      "raw_size": 512,
+      "file_offset": 332800
+    },
+    {
+      "name": ".rsrc",
+      "rva": "0xfc000",
+      "virtual_size": 11854448,
+      "raw_size": 11854848,
+      "file_offset": 333312
+    },
+    {
+      "name": ".reloc",
+      "rva": "0xc4b000",
+      "virtual_size": 47666,
+      "raw_size": 48128,
+      "file_offset": 12188160
+    }
+  ],
+  "imports": {
+    "KERNEL32.dll": [
+      {
+        "name": "OutputDebugStringA",
+        "address": "0x4f94cc"
+      },
+      {
+        "name": "GetModuleHandleA",
+        "address": "0x4f94d0"
+      },
+      {
+        "name": "GetTickCount",
+        "address": "0x4f94d4"
+      },
+      {
+        "name": "Sleep",
+        "address": "0x4f94d8"
+      },
+      {
+        "name": "LocalAlloc",
+        "address": "0x4f94dc"
+      },
+      {
+        "name": "LocalFree",
+        "address": "0x4f94e0"
+      },
+      {
+        "name": "LoadResource",
+        "address": "0x4f94e4"
+      },
+      {
+        "name": "GetCurrentDirectoryA",
+        "address": "0x4f94e8"
+      },
+      {
+        "name": "GetFullPathNameA",
+        "address": "0x4f94ec"
+      },
+      {
+        "name": "_lclose",
+        "address": "0x4f94f0"
+      },
+      {
+        "name": "CompareStringW",
+        "address": "0x4f94f4"
+      },
+      {
+        "name": "CompareStringA",
+        "address": "0x4f94f8"
+      },
+      {
+        "name": "SetEndOfFile",
+        "address": "0x4f94fc"
+      },
+      {
+        "name": "SetConsoleCtrlHandler",
+        "address": "0x4f9500"
+      },
+      {
+        "name": "LCMapStringW",
+        "address": "0x4f9504"
+      },
+      {
+        "name": "LCMapStringA",
+        "address": "0x4f9508"
+      },
+      {
+        "name": "GetStringTypeW",
+        "address": "0x4f950c"
+      },
+      {
+        "name": "GetStringTypeA",
+        "address": "0x4f9510"
+      },
+      {
+        "name": "CreateFileA",
+        "address": "0x4f9514"
+      },
+      {
+        "name": "FlushFileBuffers",
+        "address": "0x4f9518"
+      },
+      {
+        "name": "SetStdHandle",
+        "address": "0x4f951c"
+      },
+      {
+        "name": "GetTimeZoneInformation",
+        "address": "0x4f9520"
+      },
+      {
+        "name": "SetFilePointer",
+        "address": "0x4f9524"
+      },
+      {
+        "name": "WriteFile",
+        "address": "0x4f9528"
+      },
+      {
+        "name": "GetStdHandle",
+        "address": "0x4f952c"
+      },
+      {
+        "name": "GetFileType",
+        "address": "0x4f9530"
+      },
+      {
+        "name": "LockResource",
+        "address": "0x4f9534"
+      },
+      {
+        "name": "_lopen",
+        "address": "0x4f9538"
+      },
+      {
+        "name": "SetHandleCount",
+        "address": "0x4f953c"
+      },
+      {
+        "name": "GetACP",
+        "address": "0x4f9540"
+      },
+      {
+        "name": "GetCPInfo",
+        "address": "0x4f9544"
+      },
+      {
+        "name": "WideCharToMultiByte",
+        "address": "0x4f9548"
+      },
+      {
+        "name": "GetEnvironmentStringsW",
+        "address": "0x4f954c"
+      },
+      {
+        "name": "FreeEnvironmentStringsW",
+        "address": "0x4f9550"
+      },
+      {
+        "name": "GetEnvironmentStrings",
+        "address": "0x4f9554"
+      },
+      {
+        "name": "MultiByteToWideChar",
+        "address": "0x4f9558"
+      },
+      {
+        "name": "FreeEnvironmentStringsA",
+        "address": "0x4f955c"
+      },
+      {
+        "name": "lstrlenA",
+        "address": "0x4f9560"
+      },
+      {
+        "name": "GetModuleFileNameA",
+        "address": "0x4f9564"
+      },
+      {
+        "name": "UnhandledExceptionFilter",
+        "address": "0x4f9568"
+      },
+      {
+        "name": "FindResourceA",
+        "address": "0x4f956c"
+      },
+      {
+        "name": "GetDriveTypeA",
+        "address": "0x4f9570"
+      },
+      {
+        "name": "CloseHandle",
+        "address": "0x4f9574"
+      },
+      {
+        "name": "GetLastError",
+        "address": "0x4f9578"
+      },
+      {
+        "name": "ReadFile",
+        "address": "0x4f957c"
+      },
+      {
+        "name": "HeapCreate",
+        "address": "0x4f9580"
+      },
+      {
+        "name": "GetLocalTime",
+        "address": "0x4f9584"
+      },
+      {
+        "name": "HeapDestroy",
+        "address": "0x4f9588"
+      },
+      {
+        "name": "LoadLibraryA",
+        "address": "0x4f958c"
+      },
+      {
+        "name": "GetProcAddress",
+        "address": "0x4f9590"
+      },
+      {
+        "name": "HeapReAlloc",
+        "address": "0x4f9594"
+      },
+      {
+        "name": "SetEnvironmentVariableA",
+        "address": "0x4f9598"
+      },
+      {
+        "name": "_lread",
+        "address": "0x4f959c"
+      },
+      {
+        "name": "GetOEMCP",
+        "address": "0x4f95a0"
+      },
+      {
+        "name": "RtlUnwind",
+        "address": "0x4f95a4"
+      },
+      {
+        "name": "ExitProcess",
+        "address": "0x4f95a8"
+      },
+      {
+        "name": "HeapAlloc",
+        "address": "0x4f95ac"
+      },
+      {
+        "name": "HeapFree",
+        "address": "0x4f95b0"
+      },
+      {
+        "name": "GetStartupInfoA",
+        "address": "0x4f95b4"
+      },
+      {
+        "name": "GetCommandLineA",
+        "address": "0x4f95b8"
+      },
+      {
+        "name": "GetVersion",
+        "address": "0x4f95bc"
+      }
+    ],
+    "USER32.dll": [
+      {
+        "name": "ReleaseDC",
+        "address": "0x4f961c"
+      },
+      {
+        "name": "TranslateMessage",
+        "address": "0x4f9620"
+      },
+      {
+        "name": "GetDC",
+        "address": "0x4f9624"
+      },
+      {
+        "name": "DispatchMessageA",
+        "address": "0x4f9628"
+      },
+      {
+        "name": "GetAsyncKeyState",
+        "address": "0x4f962c"
+      },
+      {
+        "name": "GetMessageA",
+        "address": "0x4f9630"
+      },
+      {
+        "name": "PeekMessageA",
+        "address": "0x4f9634"
+      },
+      {
+        "name": "SetWindowPos",
+        "address": "0x4f9638"
+      },
+      {
+        "name": "GetWindowRect",
+        "address": "0x4f963c"
+      },
+      {
+        "name": "SystemParametersInfoA",
+        "address": "0x4f9640"
+      },
+      {
+        "name": "AdjustWindowRectEx",
+        "address": "0x4f9644"
+      },
+      {
+        "name": "GetMenu",
+        "address": "0x4f9648"
+      },
+      {
+        "name": "SetRect",
+        "address": "0x4f964c"
+      },
+      {
+        "name": "SetWindowLongA",
+        "address": "0x4f9650"
+      },
+      {
+        "name": "GetWindowLongA",
+        "address": "0x4f9654"
+      },
+      {
+        "name": "GetWindowDC",
+        "address": "0x4f9658"
+      },
+      {
+        "name": "MessageBoxA",
+        "address": "0x4f965c"
+      },
+      {
+        "name": "SetCursorPos",
+        "address": "0x4f9660"
+      },
+      {
+        "name": "DefWindowProcA",
+        "address": "0x4f9664"
+      },
+      {
+        "name": "SetCursor",
+        "address": "0x4f9668"
+      },
+      {
+        "name": "ClientToScreen",
+        "address": "0x4f966c"
+      },
+      {
+        "name": "LoadImageA",
+        "address": "0x4f9670"
+      },
+      {
+        "name": "GetCursorPos",
+        "address": "0x4f9674"
+      },
+      {
+        "name": "WaitMessage",
+        "address": "0x4f9678"
+      },
+      {
+        "name": "LoadIconA",
+        "address": "0x4f967c"
+      },
+      {
+        "name": "LoadCursorA",
+        "address": "0x4f9680"
+      },
+      {
+        "name": "RegisterClassA",
+        "address": "0x4f9684"
+      },
+      {
+        "name": "CreateWindowExA",
+        "address": "0x4f9688"
+      },
+      {
+        "name": "UpdateWindow",
+        "address": "0x4f968c"
+      },
+      {
+        "name": "SetFocus",
+        "address": "0x4f9690"
+      },
+      {
+        "name": "DestroyWindow",
+        "address": "0x4f9694"
+      },
+      {
+        "name": "PostQuitMessage",
+        "address": "0x4f9698"
+      },
+      {
+        "name": "IsIconic",
+        "address": "0x4f969c"
+      },
+      {
+        "name": "IsZoomed",
+        "address": "0x4f96a0"
+      },
+      {
+        "name": "GetSystemMetrics",
+        "address": "0x4f96a4"
+      },
+      {
+        "name": "GetClientRect",
+        "address": "0x4f96a8"
+      },
+      {
+        "name": "EndPaint",
+        "address": "0x4f96ac"
+      },
+      {
+        "name": "BeginPaint",
+        "address": "0x4f96b0"
+      }
+    ],
+    "DDRAW.dll": [
+      {
+        "name": "DirectDrawCreate",
+        "address": "0x4f93dc"
+      }
+    ],
+    "GDI32.dll": [
+      {
+        "name": "DeleteDC",
+        "address": "0x4f943c"
+      },
+      {
+        "name": "CreateDIBitmap",
+        "address": "0x4f9440"
+      },
+      {
+        "name": "CreatePalette",
+        "address": "0x4f9444"
+      },
+      {
+        "name": "SelectPalette",
+        "address": "0x4f9448"
+      },
+      {
+        "name": "CreateFontA",
+        "address": "0x4f944c"
+      },
+      {
+        "name": "DeleteObject",
+        "address": "0x4f9450"
+      },
+      {
+        "name": "ExtTextOutA",
+        "address": "0x4f9454"
+      },
+      {
+        "name": "SetBkMode",
+        "address": "0x4f9458"
+      },
+      {
+        "name": "SetBkColor",
+        "address": "0x4f945c"
+      },
+      {
+        "name": "SetTextColor",
+        "address": "0x4f9460"
+      },
+      {
+        "name": "GetPixel",
+        "address": "0x4f9464"
+      },
+      {
+        "name": "SetPixel",
+        "address": "0x4f9468"
+      },
+      {
+        "name": "GetObjectA",
+        "address": "0x4f946c"
+      },
+      {
+        "name": "GetStockObject",
+        "address": "0x4f9470"
+      },
+      {
+        "name": "GetTextExtentPointA",
+        "address": "0x4f9474"
+      },
+      {
+        "name": "RealizePalette",
+        "address": "0x4f9478"
+      },
+      {
+        "name": "SetStretchBltMode",
+        "address": "0x4f947c"
+      },
+      {
+        "name": "CreateCompatibleDC",
+        "address": "0x4f9480"
+      },
+      {
+        "name": "StretchBlt",
+        "address": "0x4f9484"
+      },
+      {
+        "name": "GetDeviceCaps",
+        "address": "0x4f9488"
+      },
+      {
+        "name": "SelectObject",
+        "address": "0x4f948c"
+      }
+    ],
+    "WINMM.dll": [
+      {
+        "name": "joyGetPosEx",
+        "address": "0x4f96fc"
+      }
+    ],
+    "DSOUND.dll": [
+      {
+        "name": "DirectSoundCreate",
+        "address": "0x4f940c"
+      }
+    ]
+  }
+}

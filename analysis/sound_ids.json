@@ -1,0 +1,132 @@
+[
+  {
+    "id": 0,
+    "name": "TICK",
+    "table_va": "0x44de30"
+  },
+  {
+    "id": 1,
+    "name": "DOOR",
+    "table_va": "0x44de34"
+  },
+  {
+    "id": 2,
+    "name": "CHARGE",
+    "table_va": "0x44de38"
+  },
+  {
+    "id": 3,
+    "name": "YIKES",
+    "table_va": "0x44de3c"
+  },
+  {
+    "id": 4,
+    "name": "SHIELD",
+    "table_va": "0x44de40"
+  },
+  {
+    "id": 5,
+    "name": "BUBBLE",
+    "table_va": "0x44de44"
+  },
+  {
+    "id": 6,
+    "name": "SPIT",
+    "table_va": "0x44de48"
+  },
+  {
+    "id": 7,
+    "name": "BIG",
+    "table_va": "0x44de4c"
+  },
+  {
+    "id": 8,
+    "name": "MOO",
+    "table_va": "0x44de50"
+  },
+  {
+    "id": 9,
+    "name": "SCREAM",
+    "table_va": "0x44de54"
+  },
+  {
+    "id": 10,
+    "name": "BURP",
+    "table_va": "0x44de58"
+  },
+  {
+    "id": 11,
+    "name": "BUMPER1",
+    "table_va": "0x44de5c"
+  },
+  {
+    "id": 12,
+    "name": "BUMPER2",
+    "table_va": "0x44de60"
+  },
+  {
+    "id": 13,
+    "name": "JUMP",
+    "table_va": "0x44de64"
+  },
+  {
+    "id": 14,
+    "name": "BRAKES",
+    "table_va": "0x44de68"
+  },
+  {
+    "id": 15,
+    "name": "CLACK",
+    "table_va": "0x44de6c"
+  },
+  {
+    "id": 16,
+    "name": "ELEVDOWN",
+    "table_va": "0x44de70"
+  },
+  {
+    "id": 17,
+    "name": "ELEVUP",
+    "table_va": "0x44de74"
+  },
+  {
+    "id": 18,
+    "name": "BOOM",
+    "table_va": "0x44de78"
+  },
+  {
+    "id": 19,
+    "name": "FALLING",
+    "table_va": "0x44de7c"
+  },
+  {
+    "id": 20,
+    "name": "FLATTEN",
+    "table_va": "0x44de80"
+  },
+  {
+    "id": 21,
+    "name": "CREAK",
+    "table_va": "0x44de84"
+  },
+  {
+    "id": 22,
+    "name": "GLASS",
+    "table_va": "0x44de88"
+  },
+  {
+    "id": 23,
+    "name": "SONG1",
+    "table_va": "0x44de8c"
+  },
+  {
+    "id": 24,
+    "name": "SONG2",
+    "table_va": "0x44de90"
+  },
+  {
+    "id": 25,
+    "name": "SONG3",
+    "table_va": "0x44de94"
+  }
+]

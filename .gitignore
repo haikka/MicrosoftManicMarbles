@@ -1,0 +1,14 @@
+# Original distribution and reproducible extraction/decompiler output
+/original/
+/assets/
+/work/
+/analysis/ghidra/
+/analysis/*.log
+# Generated deliverables; editable browser source currently lives here.
+/outputs/*
+!/outputs/browser/
+!/outputs/SOURCE_AND_VERSION_CONTROL.md
+/outputs/browser/BINARY_ANALYSIS.md
+__pycache__/
+*.pyc
+.DS_Store
