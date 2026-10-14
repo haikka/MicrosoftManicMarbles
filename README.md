@@ -48,7 +48,7 @@ The editable game currently lives in **`outputs/browser/`**, despite the directo
 | Path | Contents |
 |---|---|
 | `outputs/browser/app.mjs` | Input, screens, options and match flow |
-| `outputs/browser/simulation.mjs` | Physics, abilities, AI, arena rules |
+| `outputs/browser/simulation.mjs`, `fixed-math.mjs` | Physics, abilities, AI, arena rules |
 | `outputs/browser/render.mjs`, `ui.mjs` | Canvas rendering and original interface composition |
 | `outputs/browser/audio.mjs`, `presentation.mjs` | Audio lifecycle and round-end presentation |
 | `outputs/browser/index.html`, `style.css` | Browser page and styling |
@@ -75,7 +75,7 @@ Development tests require Node.js with the built-in test runner and MockTimers s
 node --test tests/*.test.mjs
 ```
 
-There are currently 61 tests. See [DEVELOPMENT.md](docs/DEVELOPMENT.md) for the optional original-archive extraction and decompiler workflows. Those require tools and original files that are not needed to run the browser game.
+There are currently 72 tests. See [DEVELOPMENT.md](docs/DEVELOPMENT.md) for the optional original-archive extraction and decompiler workflows. Those require tools and original files that are not needed to run the browser game.
 
 ## Checkpoints and rollback
 

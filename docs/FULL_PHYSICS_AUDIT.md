@@ -68,3 +68,7 @@ The efficient next step is a controlled native run: record per-frame position/ve
 ## Follow-up 0.8.1
 
 COOLDOWN_AUDIT.md corrects a species-dispatch mistake in this audit: milk release had been attributed to 0x4187b0, but trial species 8 uses 0x418110. Its cooldown is now preserved. Wiggly’s two-tick release remainder is supported by both its actual callback table and release routine.
+
+## Follow-up 0.8.2
+
+PROJECTILE_FIDELITY.md documents recovered bubble/milk planar homing, per-update bubble speed samples, quantized angle/vector helpers, stored impact direction and Trap Door forced-fall gravity/deletion. The current suite has 72 tests. Capture dynamics and deferred-impulse integration remain unresolved; earlier homing/fall limitations in this historical audit are narrowed by that follow-up.

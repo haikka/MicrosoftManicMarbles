@@ -1,4 +1,4 @@
-# Fidelity ledger — playable browser build 0.8.1
+# Fidelity ledger — playable browser build 0.8.2
 
 This build is a **behavioral reconstruction of the supplied SideWinder trial**, not native x86 emulation or a completed source port. The original executable has not been run for comparison. The user authorized sensible keyboard controls and approximations where recovery is impractical, provided those changes are called out.
 
@@ -12,7 +12,7 @@ The distinction below applies to the implementation, not just the investigation.
 - Arena/roster palette conversion, using original roster mask 293. The packaged palette sheets use fixed source load order Wiggly, Schreck, Bertha, Bessie. They do **not** recompute the cache for reordered player slots or fewer players.
 - Acceleration, axis steering gates, scalar friction, charge speed/counter, jump impulse/counter, offense and defense parameter blocks. Positions and velocities are stored as 16.16 integers, with gravity -2424 and speed cap 0x7333.
 - Charge launches on key release. Standard jump eligibility uses floor +0x3333. These rules are traced to `0x417270` and `0x417510`.
-- Spit initial speed 0x6147 (`0x432710`), milk speed 0x570a (`0x4359c0`), bubble initial speed 0x4a3d (`0x433500`). Spit/milk impacts use the owning species' offense force (`0x4325a0`, `0x435780`). The bubble's later random speed/steering is not reproduced.
+- Spit initial speed 0x6147 (`0x432710`), milk speed 0x570a (`0x4359c0`), bubble initial speed 0x4a3d (`0x433500`). Spit/milk impacts use the owning species' offense force (`0x4325a0`, `0x435780`). Bubble sustained speed and bubble/milk planar steering now follow their recovered callbacks; see PROJECTILE_FIDELITY.md.
 - Schreck's distance-force table at `0x44c3e8`; target selection/cone eligibility is reconstructed.
 - Glass damage increments and thresholds, two bumper positions and octagonal mesh/texture, five elevator positions and 2×2 mesh/face textures, elevator rise cap 0x4000 and height 0x24000, trap opening grace gate at tick 180, and late-round event at tick 3900.
 - Three looping music recordings selected by surviving count: 4 → SONG1, 3 → SONG2, 2/1 → SONG3.
@@ -23,20 +23,20 @@ The distinction below applies to the implementation, not just the investigation.
 | Area | What this browser build does | Difference / confidence |
 |---|---|---|
 | Clock | Fixed 36 updates/sec; Options also offers 30/60 | 36 is inferred, not measured. Browser stalls are capped and focus loss pauses. |
-| Physics | Integer positions/velocities, scalar planar friction, directional acceleration, speed clamp | JavaScript `hypot`/trig and reconstructed integration order replace original math helpers, pending impulse sequencing and surface callbacks. Not bit-exact. |
+| Physics | Integer positions/velocities, scalar planar friction, directional acceleration, speed clamp | Projectile headings/vectors use original lookup structure. Other JavaScript normalization/trig, reconstructed integration order, pending impulses and surface callbacks remain non-bit-exact. |
 | Pair collision | Summed planar/vertical radii, approaching normal transfer; enlarged Schreck doubles effective velocity; shield holds its owner and reflects the other marble | Factors/reflection traced to 0x4227d0 / 0x422d70. Symmetric separation, floating-point normalization, deferred impulses and descending contacts still differ. |
 | Charge aim | Directional input acquires the first eligible target within a 22.5-degree half-sector; neutral input aims at the nearest opponent | Sector bounds recovered at 0x44c418; neutral targeting is still adapted. |
 | AI | Seeded seek/avoid/charge controller with counter-steering, attacks, defenses and jumps | A new controller, **not a port of `0x40fa50`**. Easy/normal/hard probability changes are newly chosen. Uses the CRT-style recurrence, but original call sequence and initial seed are not reproduced. |
 | Cooldowns | Recovered active windows and species-specific release counter remainders; jump release ends ascent, L release ends defense, K release ends scream/milk | Callback rules traced to 0x4175b0, 0x418570, 0x417170, 0x418d30 and 0x418110. Activation/exit animation scheduling is incomplete. |
 | Wiggly | Ballistic spit starts at player height with vz 0x1999 and half gravity; flatten stops planar motion and skips contacts | Speed, force and projectile radius recovered. Surface interactions, flight scheduling and special flatten art remain partial. |
 | Schreck | Held scream targets the first eligible opponent in the direction sector; enlargement grows only after activation and shrinks on exit | Force table, growth step/cap and enlarged effective velocity recovered. Vertical scream eligibility and special descending contacts remain incomplete. |
-| Bertha | Bubble captures for the remaining part of a 90-tick age; shield reflects projectiles at diameter 0x1cccc while retaining creator immunity | Age/reflection rules recovered. Capture lift height 2.2 and steering 0.065 units/tick are still new; native homing/attachment not ported. |
-| Pete/Bessie | Milk retains launch height, requires held K, uses original square XY/contact-height test; brakes halve velocity on alternating counter parity | Speed/force, contact test and held-owner condition recovered. Homing, full surface callbacks and exit scheduling remain incomplete. |
+| Bertha | Bubble captures for the remaining part of a 90-tick age; shield reflects projectiles at diameter 0x1cccc while retaining creator immunity | Age/reflection rules recovered. Capture lift height 2.2 and steering 0.065 units/tick are still new; Planar bubble tracking is recovered; attachment/capture integration remains approximate. |
+| Pete/Bessie | Milk retains launch height, requires held K, uses original square XY/contact-height test; brakes halve velocity on alternating counter parity | Speed/force, contact test and held-owner condition recovered. Planar tracking now follows 0x4353b0; vertical tracking, full surface callbacks and exit scheduling remain incomplete. |
 | Rendering | 320×240 Canvas, perspective texture mapping and depth-sorted sprites; pixelated upscale | Camera equation, affine triangle rasterization, wall geometry, shadows, lighting and sorting are reconstructed. Original software quad rasterizer has **not** been ported. Character and result composition uses the recovered 640×480 artwork and placement coordinates, with HTML controls around it. |
 | Effect art | Simple drawn rings, lines, bubbles and flashes | These visual effects are newly drawn; original effect-sheet frame mapping is not fully recovered. Normal character rolling images and floor textures are original-derived. |
 | Bumpers | Recovered ramp profile and bumper positions; fixed bumper impulse; cumulative front glass damage | Collision response, wall spans, crack drawing and instant break are reconstructed. Original break animation/removal delay is not reproduced. |
 | 4 Corners | Platforms rise under occupancy, remain raised, and lower after side contact beyond tick300 or Second Chance input | Rise/lower cap 0x4000, height 0x24000 and side callback rules recovered. Surface-grid geometry, launches and exact contact ordering remain approximations. |
-| Trap Door | Recovered integer opening/closing angles, occupancy contribution, grace180, hold120 and held Second Chance increment | Source 0x421240 / 0x421930. Cosine-derived gap is reconstructed; original rotated surface/slope integration and fall callbacks remain incomplete. |
+| Trap Door | Recovered integer opening/closing angles, occupancy contribution, grace180, hold120 and held Second Chance increment | Source 0x421240 / 0x421930. Cosine-derived gap is reconstructed; forced-fall gravity/deletion recovered; rotated surface, slope and fall-entry integration remain incomplete. |
 | Second Chance | First two eliminated slots get bumper movement, elevator toggles or tilt/door control | Assignment condition follows code. Movement limits, controls and actuator timing approximate. Dead CPU players do not operate Second Chance. |
 | Nuke | Tick3900 starts a descending oscillating object and TICK loop; terrain contact detonates, forces falling, and applies recovered impulses | Sources 0x436640 / 0x436290 / 0x4160d0. Original repeats cosine for both horizontal axes; retained deliberately. Terrain deformation, visual mesh and exact death/scoring sequencing remain incomplete. |
 | Audio | Original PCM through Web Audio; shared gain, short same-sound retrigger guard, survivor music loops | Mixer levels, overlap limits, resampling, spatialization and loop transition behavior are not DirectSound-equivalent. |
@@ -123,3 +123,9 @@ Corrected directional counter-steering, release timing, unintended Schreck growt
 ## Build 0.8.1 — cooldown callback exception
 
 Wiggly release genuinely caps the remaining offense cooldown at 42−40=2 ticks (0x418570). Schreck and Bertha cap it at 40. Pete & Bessie’s actual callback 0x418110 only clears the active flag: milk now retains its 72-tick cooldown instead of incorrectly inheriting the two-tick cap. CPU attack probabilities remain a browser adaptation. See COOLDOWN_AUDIT.md.
+
+## Build 0.8.2 — projectile tracking and trap falls
+
+Bubble/milk planar homing now uses recovered global-update cadence and raw-angle turn rejection. Bubble speed uses a shared per-update random sample, and flying bubbles settle to terrain after contacts. Stored impact heading is distinct from reflected flight direction. Original-style quantized heading/trig lookup helpers replace smooth math for projectiles. Trap Door forced falls use doubled gravity and the -10-unit deletion threshold. Capture steering remains approximate; recovered impulse details are recorded in PROJECTILE_FIDELITY.md for further integration-order recovery.
+
+72 tests and 216 stress scenarios validate this checkpoint. They do not establish native equivalence.

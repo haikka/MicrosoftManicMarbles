@@ -1,0 +1,4580 @@
+{
+  "executable_sha256": "e737e7ab7b004b58de60f226edd562d47c71157c7850cf88d943f3903ae89f46",
+  "callbacks": [
+    {
+      "species": 0,
+      "offense_start": "0x4184e0",
+      "offense_hold": "0x418530",
+      "offense_release": "0x418570"
+    },
+    {
+      "species": 2,
+      "offense_start": "0x4170d0",
+      "offense_hold": "0x417110",
+      "offense_release": "0x417170"
+    },
+    {
+      "species": 5,
+      "offense_start": "0x418c50",
+      "offense_hold": "0x418ce0",
+      "offense_release": "0x418d30"
+    },
+    {
+      "species": 8,
+      "offense_start": "0x418080",
+      "offense_hold": "0x4180d0",
+      "offense_release": "0x418110"
+    }
+  ],
+  "math_literals": {
+    "0x4490d0": 65536.0,
+    "0x4490d8": 0.006135923151367188,
+    "0x449038": 2670176.857796755
+  },
+  "instruction_windows": [
+    {
+      "address": "0x418c50",
+      "window_bytes": 128,
+      "sha256": "68c85196997dab357d21c5611da5753fa865abb5c21f56b17769c925b3b13360",
+      "instructions": [
+        {
+          "va": "0x418c50",
+          "op": "sub",
+          "args": "esp, 4"
+        },
+        {
+          "va": "0x418c53",
+          "op": "push",
+          "args": "esi"
+        },
+        {
+          "va": "0x418c54",
+          "op": "mov",
+          "args": "esi, dword ptr [esp + 0xc]"
+        },
+        {
+          "va": "0x418c58",
+          "op": "mov",
+          "args": "eax, dword ptr [esi + 0x584]"
+        },
+        {
+          "va": "0x418c5e",
+          "op": "test",
+          "args": "eax, eax"
+        },
+        {
+          "va": "0x418c60",
+          "op": "jne",
+          "args": "0x418cb9"
+        },
+        {
+          "va": "0x418c62",
+          "op": "mov",
+          "args": "eax, dword ptr [esi + 0x10]"
+        },
+        {
+          "va": "0x418c65",
+          "op": "lea",
+          "args": "ecx, [esp + 4]"
+        },
+        {
+          "va": "0x418c69",
+          "op": "or",
+          "args": "eax, 0x400"
+        },
+        {
+          "va": "0x418c6e",
+          "op": "push",
+          "args": "ecx"
+        },
+        {
+          "va": "0x418c6f",
+          "op": "push",
+          "args": "0"
+        },
+        {
+          "va": "0x418c71",
+          "op": "mov",
+          "args": "dword ptr [esi + 0x10], eax"
+        },
+        {
+          "va": "0x418c74",
+          "op": "push",
+          "args": "esi"
+        },
+        {
+          "va": "0x418c75",
+          "op": "call",
+          "args": "0x4021ee"
+        },
+        {
+          "va": "0x418c7a",
+          "op": "mov",
+          "args": "ecx, dword ptr [esp + 4]"
+        },
+        {
+          "va": "0x418c7e",
+          "op": "cmp",
+          "args": "ecx, 0xffff0000"
+        },
+        {
+          "va": "0x418c84",
+          "op": "je",
+          "args": "0x418cb9"
+        },
+        {
+          "va": "0x418c86",
+          "op": "test",
+          "args": "eax, eax"
+        },
+        {
+          "va": "0x418c88",
+          "op": "je",
+          "args": "0x418c91"
+        },
+        {
+          "va": "0x418c8a",
+          "op": "or",
+          "args": "dword ptr [esi + 0x10], 0x20000"
+        },
+        {
+          "va": "0x418c91",
+          "op": "mov",
+          "args": "eax, dword ptr [esp + 4]"
+        },
+        {
+          "va": "0x418c95",
+          "op": "push",
+          "args": "eax"
+        },
+        {
+          "va": "0x418c96",
+          "op": "push",
+          "args": "esi"
+        },
+        {
+          "va": "0x418c97",
+          "op": "call",
+          "args": "0x4017e9"
+        },
+        {
+          "va": "0x418c9c",
+          "op": "push",
+          "args": "5"
+        },
+        {
+          "va": "0x418c9e",
+          "op": "call",
+          "args": "0x4010eb"
+        },
+        {
+          "va": "0x418ca3",
+          "op": "mov",
+          "args": "eax, dword ptr [esi + 0x4f4]"
+        },
+        {
+          "va": "0x418ca9",
+          "op": "or",
+          "args": "dword ptr [eax + 0x24], 4"
+        },
+        {
+          "va": "0x418cad",
+          "op": "mov",
+          "args": "edx, dword ptr [esi + 0x57c]"
+        },
+        {
+          "va": "0x418cb3",
+          "op": "mov",
+          "args": "dword ptr [esi + 0x584], edx"
+        },
+        {
+          "va": "0x418cb9",
+          "op": "pop",
+          "args": "esi"
+        },
+        {
+          "va": "0x418cba",
+          "op": "add",
+          "args": "esp, 4"
+        },
+        {
+          "va": "0x418cbd",
+          "op": "ret",
+          "args": "4"
+        },
+        {
+          "va": "0x418cc0",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x418cc1",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x418cc2",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x418cc3",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x418cc4",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x418cc5",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x418cc6",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x418cc7",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x418cc8",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x418cc9",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x418cca",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x418ccb",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x418ccc",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x418ccd",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x418cce",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x418ccf",
+          "op": "int3",
+          "args": ""
+        }
+      ]
+    },
+    {
+      "address": "0x4330c0",
+      "window_bytes": 700,
+      "sha256": "9e17a78afbd993ce031e3028fc28025acdb08cba58645e874546778243923a6e",
+      "instructions": [
+        {
+          "va": "0x4330c0",
+          "op": "sub",
+          "args": "esp, 0x28"
+        },
+        {
+          "va": "0x4330c3",
+          "op": "push",
+          "args": "ebx"
+        },
+        {
+          "va": "0x4330c4",
+          "op": "push",
+          "args": "esi"
+        },
+        {
+          "va": "0x4330c5",
+          "op": "mov",
+          "args": "esi, dword ptr [esp + 0x34]"
+        },
+        {
+          "va": "0x4330c9",
+          "op": "push",
+          "args": "edi"
+        },
+        {
+          "va": "0x4330ca",
+          "op": "push",
+          "args": "ebp"
+        },
+        {
+          "va": "0x4330cb",
+          "op": "nop",
+          "args": ""
+        },
+        {
+          "va": "0x4330cc",
+          "op": "mov",
+          "args": "eax, dword ptr [esi + 0x10]"
+        },
+        {
+          "va": "0x4330cf",
+          "op": "mov",
+          "args": "edi, dword ptr [esi + 0x24]"
+        },
+        {
+          "va": "0x4330d2",
+          "op": "add",
+          "args": "edi, 0xc"
+        },
+        {
+          "va": "0x4330d5",
+          "op": "inc",
+          "args": "eax"
+        },
+        {
+          "va": "0x4330d6",
+          "op": "mov",
+          "args": "ecx, dword ptr [esi + 0x168]"
+        },
+        {
+          "va": "0x4330dc",
+          "op": "mov",
+          "args": "dword ptr [esi + 0x10], eax"
+        },
+        {
+          "va": "0x4330df",
+          "op": "push",
+          "args": "ecx"
+        },
+        {
+          "va": "0x4330e0",
+          "op": "call",
+          "args": "0x40188e"
+        },
+        {
+          "va": "0x4330e5",
+          "op": "test",
+          "args": "eax, eax"
+        },
+        {
+          "va": "0x4330e7",
+          "op": "je",
+          "args": "0x433336"
+        },
+        {
+          "va": "0x4330ed",
+          "op": "mov",
+          "args": "ecx, dword ptr [esi + 0x10]"
+        },
+        {
+          "va": "0x4330f0",
+          "op": "cmp",
+          "args": "ecx, 0x3c"
+        },
+        {
+          "va": "0x4330f3",
+          "op": "jg",
+          "args": "0x433336"
+        },
+        {
+          "va": "0x4330f9",
+          "op": "mov",
+          "args": "ecx, dword ptr [eax + 0xc]"
+        },
+        {
+          "va": "0x4330fc",
+          "op": "test",
+          "args": "ecx, 0x80000000"
+        },
+        {
+          "va": "0x433102",
+          "op": "je",
+          "args": "0x43310b"
+        },
+        {
+          "va": "0x433104",
+          "op": "or",
+          "args": "dword ptr [esi + 0xc], 0x80000000"
+        },
+        {
+          "va": "0x43310b",
+          "op": "mov",
+          "args": "ecx, dword ptr [0x44b5a0]"
+        },
+        {
+          "va": "0x433111",
+          "op": "test",
+          "args": "cl, 7"
+        },
+        {
+          "va": "0x433114",
+          "op": "jne",
+          "args": "0x4331a0"
+        },
+        {
+          "va": "0x43311a",
+          "op": "mov",
+          "args": "eax, dword ptr [eax + 0x10]"
+        },
+        {
+          "va": "0x43311d",
+          "op": "test",
+          "args": "eax, 0x20000"
+        },
+        {
+          "va": "0x433122",
+          "op": "je",
+          "args": "0x4331a0"
+        },
+        {
+          "va": "0x433124",
+          "op": "and",
+          "args": "eax, 3"
+        },
+        {
+          "va": "0x433127",
+          "op": "push",
+          "args": "eax"
+        },
+        {
+          "va": "0x433128",
+          "op": "call",
+          "args": "0x40188e"
+        },
+        {
+          "va": "0x43312d",
+          "op": "test",
+          "args": "eax, eax"
+        },
+        {
+          "va": "0x43312f",
+          "op": "je",
+          "args": "0x4331a0"
+        },
+        {
+          "va": "0x433131",
+          "op": "mov",
+          "args": "ecx, dword ptr [esi + 0x170]"
+        },
+        {
+          "va": "0x433137",
+          "op": "mov",
+          "args": "dword ptr [esi + 0x174], ecx"
+        },
+        {
+          "va": "0x43313d",
+          "op": "mov",
+          "args": "eax, dword ptr [eax + 0x24]"
+        },
+        {
+          "va": "0x433140",
+          "op": "mov",
+          "args": "edx, dword ptr [eax + 0x10]"
+        },
+        {
+          "va": "0x433143",
+          "op": "mov",
+          "args": "ecx, dword ptr [eax + 0xc]"
+        },
+        {
+          "va": "0x433146",
+          "op": "push",
+          "args": "edx"
+        },
+        {
+          "va": "0x433147",
+          "op": "mov",
+          "args": "eax, dword ptr [edi + 4]"
+        },
+        {
+          "va": "0x43314a",
+          "op": "push",
+          "args": "ecx"
+        },
+        {
+          "va": "0x43314b",
+          "op": "mov",
+          "args": "edx, dword ptr [edi]"
+        },
+        {
+          "va": "0x43314d",
+          "op": "push",
+          "args": "eax"
+        },
+        {
+          "va": "0x43314e",
+          "op": "push",
+          "args": "edx"
+        },
+        {
+          "va": "0x43314f",
+          "op": "call",
+          "args": "0x401f41"
+        },
+        {
+          "va": "0x433154",
+          "op": "mov",
+          "args": "ecx, dword ptr [esi + 0x174]"
+        },
+        {
+          "va": "0x43315a",
+          "op": "mov",
+          "args": "dword ptr [esi + 0x170], eax"
+        },
+        {
+          "va": "0x433160",
+          "op": "mov",
+          "args": "eax, ecx"
+        },
+        {
+          "va": "0x433162",
+          "op": "mov",
+          "args": "edx, dword ptr [esi + 0x170]"
+        },
+        {
+          "va": "0x433168",
+          "op": "sub",
+          "args": "eax, edx"
+        },
+        {
+          "va": "0x43316a",
+          "op": "cdq",
+          "args": ""
+        },
+        {
+          "va": "0x43316b",
+          "op": "xor",
+          "args": "eax, edx"
+        },
+        {
+          "va": "0x43316d",
+          "op": "sub",
+          "args": "eax, edx"
+        },
+        {
+          "va": "0x43316f",
+          "op": "cmp",
+          "args": "eax, 0x2a0000"
+        },
+        {
+          "va": "0x433174",
+          "op": "jle",
+          "args": "0x43317c"
+        },
+        {
+          "va": "0x433176",
+          "op": "mov",
+          "args": "dword ptr [esi + 0x170], ecx"
+        },
+        {
+          "va": "0x43317c",
+          "op": "mov",
+          "args": "eax, dword ptr [esi + 0x170]"
+        },
+        {
+          "va": "0x433182",
+          "op": "push",
+          "args": "eax"
+        },
+        {
+          "va": "0x433183",
+          "op": "call",
+          "args": "0x4014ba"
+        },
+        {
+          "va": "0x433188",
+          "op": "mov",
+          "args": "dword ptr [esi + 0x19c], eax"
+        },
+        {
+          "va": "0x43318e",
+          "op": "mov",
+          "args": "eax, dword ptr [esi + 0x170]"
+        },
+        {
+          "va": "0x433194",
+          "op": "push",
+          "args": "eax"
+        },
+        {
+          "va": "0x433195",
+          "op": "call",
+          "args": "0x401cb7"
+        },
+        {
+          "va": "0x43319a",
+          "op": "mov",
+          "args": "dword ptr [esi + 0x1a0], eax"
+        },
+        {
+          "va": "0x4331a0",
+          "op": "mov",
+          "args": "ebp, dword ptr [0x4e146c]"
+        },
+        {
+          "va": "0x4331a6",
+          "op": "mov",
+          "args": "eax, dword ptr [esi + 0x19c]"
+        },
+        {
+          "va": "0x4331ac",
+          "op": "and",
+          "args": "ebp, 0x1fff"
+        },
+        {
+          "va": "0x4331b2",
+          "op": "mov",
+          "args": "dword ptr [esp + 0x34], eax"
+        },
+        {
+          "va": "0x4331b6",
+          "op": "add",
+          "args": "ebp, 0x2852"
+        },
+        {
+          "va": "0x4331bc",
+          "op": "mov",
+          "args": "dword ptr [esi + 0x1a8], ebp"
+        },
+        {
+          "va": "0x4331c2",
+          "op": "mov",
+          "args": "dword ptr [esp + 0x30], ebp"
+        },
+        {
+          "va": "0x4331c6",
+          "op": "mov",
+          "args": "eax, dword ptr [esp + 0x34]"
+        },
+        {
+          "va": "0x4331ca",
+          "op": "mov",
+          "args": "ebx, dword ptr [esp + 0x30]"
+        },
+        {
+          "va": "0x4331ce",
+          "op": "imul",
+          "args": "ebx"
+        },
+        {
+          "va": "0x4331d0",
+          "op": "shrd",
+          "args": "eax, edx, 0x10"
+        },
+        {
+          "va": "0x4331d4",
+          "op": "mov",
+          "args": "dword ptr [esp + 0x2c], eax"
+        },
+        {
+          "va": "0x4331d8",
+          "op": "mov",
+          "args": "ecx, dword ptr [esi + 0x190]"
+        },
+        {
+          "va": "0x4331de",
+          "op": "mov",
+          "args": "eax, dword ptr [esp + 0x2c]"
+        },
+        {
+          "va": "0x4331e2",
+          "op": "add",
+          "args": "ecx, eax"
+        },
+        {
+          "va": "0x4331e4",
+          "op": "mov",
+          "args": "edx, dword ptr [esi + 0x1a0]"
+        },
+        {
+          "va": "0x4331ea",
+          "op": "mov",
+          "args": "dword ptr [esi + 0x184], ecx"
+        },
+        {
+          "va": "0x4331f0",
+          "op": "mov",
+          "args": "dword ptr [esp + 0x24], ebp"
+        },
+        {
+          "va": "0x4331f4",
+          "op": "mov",
+          "args": "dword ptr [esp + 0x28], edx"
+        },
+        {
+          "va": "0x4331f8",
+          "op": "mov",
+          "args": "eax, dword ptr [esp + 0x28]"
+        },
+        {
+          "va": "0x4331fc",
+          "op": "mov",
+          "args": "ebx, dword ptr [esp + 0x24]"
+        },
+        {
+          "va": "0x433200",
+          "op": "imul",
+          "args": "ebx"
+        },
+        {
+          "va": "0x433202",
+          "op": "shrd",
+          "args": "eax, edx, 0x10"
+        },
+        {
+          "va": "0x433206",
+          "op": "mov",
+          "args": "dword ptr [esp + 0x20], eax"
+        },
+        {
+          "va": "0x43320a",
+          "op": "mov",
+          "args": "eax, dword ptr [esi + 0x194]"
+        },
+        {
+          "va": "0x433210",
+          "op": "mov",
+          "args": "edx, dword ptr [esp + 0x20]"
+        },
+        {
+          "va": "0x433214",
+          "op": "add",
+          "args": "eax, edx"
+        },
+        {
+          "va": "0x433216",
+          "op": "mov",
+          "args": "ebx, dword ptr [esi + 0x1a4]"
+        },
+        {
+          "va": "0x43321c",
+          "op": "mov",
+          "args": "dword ptr [esp + 0x10], eax"
+        },
+        {
+          "va": "0x433220",
+          "op": "mov",
+          "args": "dword ptr [esi + 0x188], eax"
+        },
+        {
+          "va": "0x433226",
+          "op": "mov",
+          "args": "dword ptr [esp + 0x18], ebp"
+        },
+        {
+          "va": "0x43322a",
+          "op": "mov",
+          "args": "dword ptr [esp + 0x1c], ebx"
+        },
+        {
+          "va": "0x43322e",
+          "op": "mov",
+          "args": "eax, dword ptr [esp + 0x1c]"
+        },
+        {
+          "va": "0x433232",
+          "op": "mov",
+          "args": "ebx, dword ptr [esp + 0x18]"
+        },
+        {
+          "va": "0x433236",
+          "op": "imul",
+          "args": "ebx"
+        },
+        {
+          "va": "0x433238",
+          "op": "shrd",
+          "args": "eax, edx, 0x10"
+        },
+        {
+          "va": "0x43323c",
+          "op": "mov",
+          "args": "dword ptr [esp + 0x14], eax"
+        },
+        {
+          "va": "0x433240",
+          "op": "mov",
+          "args": "eax, dword ptr [esi + 0x198]"
+        },
+        {
+          "va": "0x433246",
+          "op": "mov",
+          "args": "edx, dword ptr [esp + 0x14]"
+        },
+        {
+          "va": "0x43324a",
+          "op": "add",
+          "args": "eax, edx"
+        },
+        {
+          "va": "0x43324c",
+          "op": "mov",
+          "args": "ebx, dword ptr [esp + 0x10]"
+        },
+        {
+          "va": "0x433250",
+          "op": "push",
+          "args": "eax"
+        },
+        {
+          "va": "0x433251",
+          "op": "mov",
+          "args": "dword ptr [esi + 0x18c], eax"
+        },
+        {
+          "va": "0x433257",
+          "op": "push",
+          "args": "ebx"
+        },
+        {
+          "va": "0x433258",
+          "op": "push",
+          "args": "ecx"
+        },
+        {
+          "va": "0x433259",
+          "op": "mov",
+          "args": "ecx, dword ptr [esi + 0x24]"
+        },
+        {
+          "va": "0x43325c",
+          "op": "push",
+          "args": "ecx"
+        },
+        {
+          "va": "0x43325d",
+          "op": "call",
+          "args": "0x40168b"
+        },
+        {
+          "va": "0x433262",
+          "op": "mov",
+          "args": "edx, dword ptr [esi + 0x188]"
+        },
+        {
+          "va": "0x433268",
+          "op": "lea",
+          "args": "eax, [esi + 0x19c]"
+        },
+        {
+          "va": "0x43326e",
+          "op": "push",
+          "args": "eax"
+        },
+        {
+          "va": "0x43326f",
+          "op": "lea",
+          "args": "ecx, [esi + 0x184]"
+        },
+        {
+          "va": "0x433275",
+          "op": "mov",
+          "args": "eax, dword ptr [esi + 0x18c]"
+        },
+        {
+          "va": "0x43327b",
+          "op": "mov",
+          "args": "ecx, dword ptr [ecx]"
+        },
+        {
+          "va": "0x43327d",
+          "op": "push",
+          "args": "eax"
+        },
+        {
+          "va": "0x43327e",
+          "op": "push",
+          "args": "edx"
+        },
+        {
+          "va": "0x43327f",
+          "op": "push",
+          "args": "ecx"
+        },
+        {
+          "va": "0x433280",
+          "op": "call",
+          "args": "0x4015c8"
+        },
+        {
+          "va": "0x433285",
+          "op": "push",
+          "args": "esi"
+        },
+        {
+          "va": "0x433286",
+          "op": "mov",
+          "args": "dword ptr [esi + 0x1a8], eax"
+        },
+        {
+          "va": "0x43328c",
+          "op": "mov",
+          "args": "dword ptr [esi + 0x198], 0"
+        },
+        {
+          "va": "0x433296",
+          "op": "mov",
+          "args": "dword ptr [esi + 0x194], 0"
+        },
+        {
+          "va": "0x4332a0",
+          "op": "mov",
+          "args": "dword ptr [esi + 0x190], 0"
+        },
+        {
+          "va": "0x4332aa",
+          "op": "call",
+          "args": "0x40187a"
+        },
+        {
+          "va": "0x4332af",
+          "op": "mov",
+          "args": "ecx, dword ptr [edi + 4]"
+        },
+        {
+          "va": "0x4332b2",
+          "op": "mov",
+          "args": "eax, dword ptr [edi + 8]"
+        },
+        {
+          "va": "0x4332b5",
+          "op": "add",
+          "args": "ecx, 0x100000"
+        },
+        {
+          "va": "0x4332bb",
+          "op": "add",
+          "args": "eax, 0x100000"
+        },
+        {
+          "va": "0x4332c0",
+          "op": "sar",
+          "args": "eax, 0xb"
+        },
+        {
+          "va": "0x4332c3",
+          "op": "and",
+          "args": "ecx, 0xfffff800"
+        },
+        {
+          "va": "0x4332c9",
+          "op": "shl",
+          "args": "ecx, 7"
+        },
+        {
+          "va": "0x4332cc",
+          "op": "lea",
+          "args": "edx, [esi + 0xf0]"
+        },
+        {
+          "va": "0x4332d2",
+          "op": "or",
+          "args": "ecx, eax"
+        },
+        {
+          "va": "0x4332d4",
+          "op": "push",
+          "args": "ecx"
+        },
+        {
+          "va": "0x4332d5",
+          "op": "push",
+          "args": "edx"
+        },
+        {
+          "va": "0x4332d6",
+          "op": "call",
+          "args": "0x4017d0"
+        },
+        {
+          "va": "0x4332db",
+          "op": "mov",
+          "args": "ecx, dword ptr [esi + 0x24]"
+        },
+        {
+          "va": "0x4332de",
+          "op": "push",
+          "args": "ecx"
+        },
+        {
+          "va": "0x4332df",
+          "op": "call",
+          "args": "0x40204f"
+        },
+        {
+          "va": "0x4332e4",
+          "op": "mov",
+          "args": "ecx, dword ptr [esi + 0x24]"
+        },
+        {
+          "va": "0x4332e7",
+          "op": "lea",
+          "args": "eax, [esi + 0xfc]"
+        },
+        {
+          "va": "0x4332ed",
+          "op": "mov",
+          "args": "edx, dword ptr [ecx + 8]"
+        },
+        {
+          "va": "0x4332f0",
+          "op": "push",
+          "args": "edx"
+        },
+        {
+          "va": "0x4332f1",
+          "op": "push",
+          "args": "eax"
+        },
+        {
+          "va": "0x4332f2",
+          "op": "call",
+          "args": "0x4019a1"
+        },
+        {
+          "va": "0x4332f7",
+          "op": "mov",
+          "args": "ecx, dword ptr [esi + 0x28]"
+        },
+        {
+          "va": "0x4332fa",
+          "op": "mov",
+          "args": "edx, dword ptr [edi + 4]"
+        },
+        {
+          "va": "0x4332fd",
+          "op": "push",
+          "args": "ecx"
+        },
+        {
+          "va": "0x4332fe",
+          "op": "mov",
+          "args": "eax, dword ptr [edi]"
+        },
+        {
+          "va": "0x433300",
+          "op": "push",
+          "args": "edx"
+        },
+        {
+          "va": "0x433301",
+          "op": "push",
+          "args": "eax"
+        },
+        {
+          "va": "0x433302",
+          "op": "call",
+          "args": "dword ptr [0x4deb04]"
+        },
+        {
+          "va": "0x433308",
+          "op": "test",
+          "args": "al, 0xf0"
+        },
+        {
+          "va": "0x43330a",
+          "op": "jne",
+          "args": "0x433310"
+        },
+        {
+          "va": "0x43330c",
+          "op": "test",
+          "args": "al, 0xf"
+        },
+        {
+          "va": "0x43330e",
+          "op": "je",
+          "args": "0x433317"
+        },
+        {
+          "va": "0x433310",
+          "op": "or",
+          "args": "dword ptr [esi + 0xc], 0x80000000"
+        },
+        {
+          "va": "0x433317",
+          "op": "mov",
+          "args": "eax, dword ptr [edi + 4]"
+        },
+        {
+          "va": "0x43331a",
+          "op": "mov",
+          "args": "ecx, dword ptr [edi]"
+        },
+        {
+          "va": "0x43331c",
+          "op": "push",
+          "args": "eax"
+        },
+        {
+          "va": "0x43331d",
+          "op": "push",
+          "args": "ecx"
+        },
+        {
+          "va": "0x43331e",
+          "op": "call",
+          "args": "0x401d70"
+        },
+        {
+          "va": "0x433323",
+          "op": "pop",
+          "args": "ebp"
+        },
+        {
+          "va": "0x433324",
+          "op": "mov",
+          "args": "dword ptr [edi + 8], eax"
+        },
+        {
+          "va": "0x433327",
+          "op": "pop",
+          "args": "edi"
+        },
+        {
+          "va": "0x433328",
+          "op": "mov",
+          "args": "dword ptr [esi + 0x1ac], eax"
+        },
+        {
+          "va": "0x43332e",
+          "op": "pop",
+          "args": "esi"
+        },
+        {
+          "va": "0x43332f",
+          "op": "pop",
+          "args": "ebx"
+        },
+        {
+          "va": "0x433330",
+          "op": "add",
+          "args": "esp, 0x28"
+        },
+        {
+          "va": "0x433333",
+          "op": "ret",
+          "args": "4"
+        },
+        {
+          "va": "0x433336",
+          "op": "mov",
+          "args": "eax, dword ptr [esi + 0xc]"
+        },
+        {
+          "va": "0x433339",
+          "op": "pop",
+          "args": "ebp"
+        },
+        {
+          "va": "0x43333a",
+          "op": "or",
+          "args": "eax, 0x80000000"
+        },
+        {
+          "va": "0x43333f",
+          "op": "pop",
+          "args": "edi"
+        },
+        {
+          "va": "0x433340",
+          "op": "mov",
+          "args": "dword ptr [esi + 0xc], eax"
+        },
+        {
+          "va": "0x433343",
+          "op": "pop",
+          "args": "esi"
+        },
+        {
+          "va": "0x433344",
+          "op": "pop",
+          "args": "ebx"
+        },
+        {
+          "va": "0x433345",
+          "op": "add",
+          "args": "esp, 0x28"
+        },
+        {
+          "va": "0x433348",
+          "op": "ret",
+          "args": "4"
+        },
+        {
+          "va": "0x43334b",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x43334c",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x43334d",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x43334e",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x43334f",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x433350",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x433351",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x433352",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x433353",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x433354",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x433355",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x433356",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x433357",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x433358",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x433359",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x43335a",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x43335b",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x43335c",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x43335d",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x43335e",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x43335f",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x433360",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x433361",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x433362",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x433363",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x433364",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x433365",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x433366",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x433367",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x433368",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x433369",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x43336a",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x43336b",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x43336c",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x43336d",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x43336e",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x43336f",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x433370",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x433371",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x433372",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x433373",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x433374",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x433375",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x433376",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x433377",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x433378",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x433379",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x43337a",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x43337b",
+          "op": "int3",
+          "args": ""
+        }
+      ]
+    },
+    {
+      "address": "0x4353b0",
+      "window_bytes": 750,
+      "sha256": "bf8cca4ac9b8cbf7ec25e29fcbd6a5823f7da3f19b8073cee6ab7d426cc8d8f3",
+      "instructions": [
+        {
+          "va": "0x4353b0",
+          "op": "sub",
+          "args": "esp, 0x28"
+        },
+        {
+          "va": "0x4353b3",
+          "op": "push",
+          "args": "ebx"
+        },
+        {
+          "va": "0x4353b4",
+          "op": "push",
+          "args": "esi"
+        },
+        {
+          "va": "0x4353b5",
+          "op": "mov",
+          "args": "esi, dword ptr [esp + 0x34]"
+        },
+        {
+          "va": "0x4353b9",
+          "op": "push",
+          "args": "edi"
+        },
+        {
+          "va": "0x4353ba",
+          "op": "push",
+          "args": "ebp"
+        },
+        {
+          "va": "0x4353bb",
+          "op": "mov",
+          "args": "eax, dword ptr [esi + 0x168]"
+        },
+        {
+          "va": "0x4353c1",
+          "op": "push",
+          "args": "eax"
+        },
+        {
+          "va": "0x4353c2",
+          "op": "call",
+          "args": "0x40188e"
+        },
+        {
+          "va": "0x4353c7",
+          "op": "mov",
+          "args": "ecx, eax"
+        },
+        {
+          "va": "0x4353c9",
+          "op": "mov",
+          "args": "eax, dword ptr [esi + 0x24]"
+        },
+        {
+          "va": "0x4353cc",
+          "op": "test",
+          "args": "ecx, ecx"
+        },
+        {
+          "va": "0x4353ce",
+          "op": "nop",
+          "args": ""
+        },
+        {
+          "va": "0x4353cf",
+          "op": "lea",
+          "args": "edi, [eax + 0xc]"
+        },
+        {
+          "va": "0x4353d2",
+          "op": "mov",
+          "args": "edx, dword ptr [eax + 4]"
+        },
+        {
+          "va": "0x4353d5",
+          "op": "mov",
+          "args": "dword ptr [esp + 0x10], edx"
+        },
+        {
+          "va": "0x4353d9",
+          "op": "jne",
+          "args": "0x435402"
+        },
+        {
+          "va": "0x4353db",
+          "op": "mov",
+          "args": "eax, dword ptr [esi + 0x160]"
+        },
+        {
+          "va": "0x4353e1",
+          "op": "mov",
+          "args": "ecx, dword ptr [esi + 0xc]"
+        },
+        {
+          "va": "0x4353e4",
+          "op": "or",
+          "args": "eax, 0x80000000"
+        },
+        {
+          "va": "0x4353e9",
+          "op": "or",
+          "args": "ecx, 0x80000000"
+        },
+        {
+          "va": "0x4353ef",
+          "op": "pop",
+          "args": "ebp"
+        },
+        {
+          "va": "0x4353f0",
+          "op": "mov",
+          "args": "dword ptr [esi + 0x160], eax"
+        },
+        {
+          "va": "0x4353f6",
+          "op": "pop",
+          "args": "edi"
+        },
+        {
+          "va": "0x4353f7",
+          "op": "mov",
+          "args": "dword ptr [esi + 0xc], ecx"
+        },
+        {
+          "va": "0x4353fa",
+          "op": "pop",
+          "args": "esi"
+        },
+        {
+          "va": "0x4353fb",
+          "op": "pop",
+          "args": "ebx"
+        },
+        {
+          "va": "0x4353fc",
+          "op": "add",
+          "args": "esp, 0x28"
+        },
+        {
+          "va": "0x4353ff",
+          "op": "ret",
+          "args": "4"
+        },
+        {
+          "va": "0x435402",
+          "op": "mov",
+          "args": "eax, dword ptr [ecx + 0x10]"
+        },
+        {
+          "va": "0x435405",
+          "op": "test",
+          "args": "ah, 4"
+        },
+        {
+          "va": "0x435408",
+          "op": "jne",
+          "args": "0x435411"
+        },
+        {
+          "va": "0x43540a",
+          "op": "or",
+          "args": "dword ptr [esi + 0xc], 0x80000000"
+        },
+        {
+          "va": "0x435411",
+          "op": "mov",
+          "args": "eax, dword ptr [esi + 0x10]"
+        },
+        {
+          "va": "0x435414",
+          "op": "mov",
+          "args": "ebx, 3"
+        },
+        {
+          "va": "0x435419",
+          "op": "inc",
+          "args": "eax"
+        },
+        {
+          "va": "0x43541a",
+          "op": "cdq",
+          "args": ""
+        },
+        {
+          "va": "0x43541b",
+          "op": "mov",
+          "args": "dword ptr [esi + 0x10], eax"
+        },
+        {
+          "va": "0x43541e",
+          "op": "mov",
+          "args": "ebp, dword ptr [ecx + 0xe0]"
+        },
+        {
+          "va": "0x435424",
+          "op": "idiv",
+          "args": "ebx"
+        },
+        {
+          "va": "0x435426",
+          "op": "mov",
+          "args": "eax, dword ptr [ebp + edx*4 + 0xc4]"
+        },
+        {
+          "va": "0x43542d",
+          "op": "mov",
+          "args": "edx, dword ptr [ecx + 0xe4]"
+        },
+        {
+          "va": "0x435433",
+          "op": "add",
+          "args": "eax, edx"
+        },
+        {
+          "va": "0x435435",
+          "op": "mov",
+          "args": "ecx, dword ptr [esi + 0x1a8]"
+        },
+        {
+          "va": "0x43543b",
+          "op": "mov",
+          "args": "dword ptr [esi + 0x104], eax"
+        },
+        {
+          "va": "0x435441",
+          "op": "mov",
+          "args": "dword ptr [esp + 0x30], ecx"
+        },
+        {
+          "va": "0x435445",
+          "op": "mov",
+          "args": "eax, dword ptr [esi + 0x19c]"
+        },
+        {
+          "va": "0x43544b",
+          "op": "mov",
+          "args": "dword ptr [esp + 0x34], eax"
+        },
+        {
+          "va": "0x43544f",
+          "op": "mov",
+          "args": "eax, dword ptr [esp + 0x34]"
+        },
+        {
+          "va": "0x435453",
+          "op": "mov",
+          "args": "ebx, dword ptr [esp + 0x30]"
+        },
+        {
+          "va": "0x435457",
+          "op": "imul",
+          "args": "ebx"
+        },
+        {
+          "va": "0x435459",
+          "op": "shrd",
+          "args": "eax, edx, 0x10"
+        },
+        {
+          "va": "0x43545d",
+          "op": "mov",
+          "args": "dword ptr [esp + 0x2c], eax"
+        },
+        {
+          "va": "0x435461",
+          "op": "mov",
+          "args": "ecx, dword ptr [esi + 0x190]"
+        },
+        {
+          "va": "0x435467",
+          "op": "mov",
+          "args": "eax, dword ptr [esp + 0x2c]"
+        },
+        {
+          "va": "0x43546b",
+          "op": "add",
+          "args": "ecx, eax"
+        },
+        {
+          "va": "0x43546d",
+          "op": "mov",
+          "args": "edx, dword ptr [esi + 0x1a8]"
+        },
+        {
+          "va": "0x435473",
+          "op": "mov",
+          "args": "eax, dword ptr [esi + 0x1a0]"
+        },
+        {
+          "va": "0x435479",
+          "op": "mov",
+          "args": "dword ptr [esi + 0x184], ecx"
+        },
+        {
+          "va": "0x43547f",
+          "op": "mov",
+          "args": "dword ptr [esp + 0x24], edx"
+        },
+        {
+          "va": "0x435483",
+          "op": "mov",
+          "args": "dword ptr [esp + 0x28], eax"
+        },
+        {
+          "va": "0x435487",
+          "op": "mov",
+          "args": "eax, dword ptr [esp + 0x28]"
+        },
+        {
+          "va": "0x43548b",
+          "op": "mov",
+          "args": "ebx, dword ptr [esp + 0x24]"
+        },
+        {
+          "va": "0x43548f",
+          "op": "imul",
+          "args": "ebx"
+        },
+        {
+          "va": "0x435491",
+          "op": "shrd",
+          "args": "eax, edx, 0x10"
+        },
+        {
+          "va": "0x435495",
+          "op": "mov",
+          "args": "dword ptr [esp + 0x20], eax"
+        },
+        {
+          "va": "0x435499",
+          "op": "mov",
+          "args": "ebp, dword ptr [esi + 0x194]"
+        },
+        {
+          "va": "0x43549f",
+          "op": "mov",
+          "args": "eax, dword ptr [esp + 0x20]"
+        },
+        {
+          "va": "0x4354a3",
+          "op": "add",
+          "args": "ebp, eax"
+        },
+        {
+          "va": "0x4354a5",
+          "op": "mov",
+          "args": "edx, dword ptr [esi + 0x1a8]"
+        },
+        {
+          "va": "0x4354ab",
+          "op": "mov",
+          "args": "eax, dword ptr [esi + 0x1a4]"
+        },
+        {
+          "va": "0x4354b1",
+          "op": "mov",
+          "args": "dword ptr [esi + 0x188], ebp"
+        },
+        {
+          "va": "0x4354b7",
+          "op": "mov",
+          "args": "dword ptr [esp + 0x18], edx"
+        },
+        {
+          "va": "0x4354bb",
+          "op": "mov",
+          "args": "dword ptr [esp + 0x1c], eax"
+        },
+        {
+          "va": "0x4354bf",
+          "op": "mov",
+          "args": "eax, dword ptr [esp + 0x1c]"
+        },
+        {
+          "va": "0x4354c3",
+          "op": "mov",
+          "args": "ebx, dword ptr [esp + 0x18]"
+        },
+        {
+          "va": "0x4354c7",
+          "op": "imul",
+          "args": "ebx"
+        },
+        {
+          "va": "0x4354c9",
+          "op": "shrd",
+          "args": "eax, edx, 0x10"
+        },
+        {
+          "va": "0x4354cd",
+          "op": "mov",
+          "args": "dword ptr [esp + 0x14], eax"
+        },
+        {
+          "va": "0x4354d1",
+          "op": "mov",
+          "args": "eax, dword ptr [esi + 0x198]"
+        },
+        {
+          "va": "0x4354d7",
+          "op": "mov",
+          "args": "edx, dword ptr [esp + 0x14]"
+        },
+        {
+          "va": "0x4354db",
+          "op": "add",
+          "args": "eax, edx"
+        },
+        {
+          "va": "0x4354dd",
+          "op": "push",
+          "args": "eax"
+        },
+        {
+          "va": "0x4354de",
+          "op": "mov",
+          "args": "dword ptr [esi + 0x18c], eax"
+        },
+        {
+          "va": "0x4354e4",
+          "op": "push",
+          "args": "ebp"
+        },
+        {
+          "va": "0x4354e5",
+          "op": "push",
+          "args": "ecx"
+        },
+        {
+          "va": "0x4354e6",
+          "op": "mov",
+          "args": "ecx, dword ptr [esi + 0x24]"
+        },
+        {
+          "va": "0x4354e9",
+          "op": "push",
+          "args": "ecx"
+        },
+        {
+          "va": "0x4354ea",
+          "op": "call",
+          "args": "0x40168b"
+        },
+        {
+          "va": "0x4354ef",
+          "op": "lea",
+          "args": "ecx, [esi + 0x19c]"
+        },
+        {
+          "va": "0x4354f5",
+          "op": "mov",
+          "args": "eax, dword ptr [esi + 0x18c]"
+        },
+        {
+          "va": "0x4354fb",
+          "op": "mov",
+          "args": "edx, dword ptr [esi + 0x188]"
+        },
+        {
+          "va": "0x435501",
+          "op": "push",
+          "args": "ecx"
+        },
+        {
+          "va": "0x435502",
+          "op": "lea",
+          "args": "ecx, [esi + 0x184]"
+        },
+        {
+          "va": "0x435508",
+          "op": "push",
+          "args": "eax"
+        },
+        {
+          "va": "0x435509",
+          "op": "push",
+          "args": "edx"
+        },
+        {
+          "va": "0x43550a",
+          "op": "mov",
+          "args": "ecx, dword ptr [ecx]"
+        },
+        {
+          "va": "0x43550c",
+          "op": "push",
+          "args": "ecx"
+        },
+        {
+          "va": "0x43550d",
+          "op": "call",
+          "args": "0x4015c8"
+        },
+        {
+          "va": "0x435512",
+          "op": "push",
+          "args": "esi"
+        },
+        {
+          "va": "0x435513",
+          "op": "mov",
+          "args": "dword ptr [esi + 0x1a8], eax"
+        },
+        {
+          "va": "0x435519",
+          "op": "mov",
+          "args": "dword ptr [esi + 0x198], 0"
+        },
+        {
+          "va": "0x435523",
+          "op": "mov",
+          "args": "dword ptr [esi + 0x194], 0"
+        },
+        {
+          "va": "0x43552d",
+          "op": "mov",
+          "args": "dword ptr [esi + 0x190], 0"
+        },
+        {
+          "va": "0x435537",
+          "op": "call",
+          "args": "0x40187a"
+        },
+        {
+          "va": "0x43553c",
+          "op": "mov",
+          "args": "eax, dword ptr [edi + 4]"
+        },
+        {
+          "va": "0x43553f",
+          "op": "mov",
+          "args": "ecx, dword ptr [edi + 8]"
+        },
+        {
+          "va": "0x435542",
+          "op": "add",
+          "args": "eax, 0x100000"
+        },
+        {
+          "va": "0x435547",
+          "op": "add",
+          "args": "ecx, 0x100000"
+        },
+        {
+          "va": "0x43554d",
+          "op": "sar",
+          "args": "ecx, 0xb"
+        },
+        {
+          "va": "0x435550",
+          "op": "and",
+          "args": "eax, 0xfffff800"
+        },
+        {
+          "va": "0x435555",
+          "op": "shl",
+          "args": "eax, 7"
+        },
+        {
+          "va": "0x435558",
+          "op": "lea",
+          "args": "edx, [esi + 0xf0]"
+        },
+        {
+          "va": "0x43555e",
+          "op": "or",
+          "args": "eax, ecx"
+        },
+        {
+          "va": "0x435560",
+          "op": "push",
+          "args": "eax"
+        },
+        {
+          "va": "0x435561",
+          "op": "push",
+          "args": "edx"
+        },
+        {
+          "va": "0x435562",
+          "op": "call",
+          "args": "0x4017d0"
+        },
+        {
+          "va": "0x435567",
+          "op": "mov",
+          "args": "ecx, dword ptr [esi + 0x24]"
+        },
+        {
+          "va": "0x43556a",
+          "op": "push",
+          "args": "ecx"
+        },
+        {
+          "va": "0x43556b",
+          "op": "call",
+          "args": "0x40204f"
+        },
+        {
+          "va": "0x435570",
+          "op": "mov",
+          "args": "ecx, dword ptr [esi + 0x24]"
+        },
+        {
+          "va": "0x435573",
+          "op": "lea",
+          "args": "eax, [esi + 0xfc]"
+        },
+        {
+          "va": "0x435579",
+          "op": "mov",
+          "args": "edx, dword ptr [ecx + 8]"
+        },
+        {
+          "va": "0x43557c",
+          "op": "push",
+          "args": "edx"
+        },
+        {
+          "va": "0x43557d",
+          "op": "push",
+          "args": "eax"
+        },
+        {
+          "va": "0x43557e",
+          "op": "call",
+          "args": "0x401262"
+        },
+        {
+          "va": "0x435583",
+          "op": "mov",
+          "args": "ecx, dword ptr [esi + 0x28]"
+        },
+        {
+          "va": "0x435586",
+          "op": "mov",
+          "args": "edx, dword ptr [edi + 4]"
+        },
+        {
+          "va": "0x435589",
+          "op": "push",
+          "args": "ecx"
+        },
+        {
+          "va": "0x43558a",
+          "op": "mov",
+          "args": "eax, dword ptr [edi]"
+        },
+        {
+          "va": "0x43558c",
+          "op": "push",
+          "args": "edx"
+        },
+        {
+          "va": "0x43558d",
+          "op": "push",
+          "args": "eax"
+        },
+        {
+          "va": "0x43558e",
+          "op": "call",
+          "args": "dword ptr [0x4deb04]"
+        },
+        {
+          "va": "0x435594",
+          "op": "test",
+          "args": "al, 0xf0"
+        },
+        {
+          "va": "0x435596",
+          "op": "jne",
+          "args": "0x43559c"
+        },
+        {
+          "va": "0x435598",
+          "op": "test",
+          "args": "al, 0xf"
+        },
+        {
+          "va": "0x43559a",
+          "op": "je",
+          "args": "0x4355a3"
+        },
+        {
+          "va": "0x43559c",
+          "op": "or",
+          "args": "dword ptr [esi + 0xc], 0x80000000"
+        },
+        {
+          "va": "0x4355a3",
+          "op": "mov",
+          "args": "eax, dword ptr [esi + 0x170]"
+        },
+        {
+          "va": "0x4355a9",
+          "op": "mov",
+          "args": "ecx, dword ptr [esi + 0x24]"
+        },
+        {
+          "va": "0x4355ac",
+          "op": "mov",
+          "args": "dword ptr [ecx + 0x20], eax"
+        },
+        {
+          "va": "0x4355af",
+          "op": "mov",
+          "args": "eax, dword ptr [esi + 0x16c]"
+        },
+        {
+          "va": "0x4355b5",
+          "op": "test",
+          "args": "eax, eax"
+        },
+        {
+          "va": "0x4355b7",
+          "op": "jl",
+          "args": "0x4356ab"
+        },
+        {
+          "va": "0x4355bd",
+          "op": "mov",
+          "args": "cl, byte ptr [0x44b5a0]"
+        },
+        {
+          "va": "0x4355c3",
+          "op": "test",
+          "args": "cl, 1"
+        },
+        {
+          "va": "0x4355c6",
+          "op": "je",
+          "args": "0x4356ab"
+        },
+        {
+          "va": "0x4355cc",
+          "op": "push",
+          "args": "eax"
+        },
+        {
+          "va": "0x4355cd",
+          "op": "call",
+          "args": "0x40188e"
+        },
+        {
+          "va": "0x4355d2",
+          "op": "mov",
+          "args": "ebx, eax"
+        },
+        {
+          "va": "0x4355d4",
+          "op": "test",
+          "args": "ebx, ebx"
+        },
+        {
+          "va": "0x4355d6",
+          "op": "je",
+          "args": "0x4356ab"
+        },
+        {
+          "va": "0x4355dc",
+          "op": "mov",
+          "args": "eax, dword ptr [esi + 0x170]"
+        },
+        {
+          "va": "0x4355e2",
+          "op": "mov",
+          "args": "ebp, dword ptr [esp + 0x10]"
+        },
+        {
+          "va": "0x4355e6",
+          "op": "mov",
+          "args": "dword ptr [esi + 0x174], eax"
+        },
+        {
+          "va": "0x4355ec",
+          "op": "mov",
+          "args": "eax, dword ptr [ebx + 0x24]"
+        },
+        {
+          "va": "0x4355ef",
+          "op": "mov",
+          "args": "ecx, dword ptr [eax + 0x10]"
+        },
+        {
+          "va": "0x4355f2",
+          "op": "mov",
+          "args": "edx, dword ptr [eax + 0xc]"
+        },
+        {
+          "va": "0x4355f5",
+          "op": "push",
+          "args": "ecx"
+        },
+        {
+          "va": "0x4355f6",
+          "op": "mov",
+          "args": "eax, dword ptr [ebp + 4]"
+        },
+        {
+          "va": "0x4355f9",
+          "op": "push",
+          "args": "edx"
+        },
+        {
+          "va": "0x4355fa",
+          "op": "mov",
+          "args": "ecx, dword ptr [edi + 4]"
+        },
+        {
+          "va": "0x4355fd",
+          "op": "add",
+          "args": "eax, ecx"
+        },
+        {
+          "va": "0x4355ff",
+          "op": "mov",
+          "args": "edx, dword ptr [esp + 0x18]"
+        },
+        {
+          "va": "0x435603",
+          "op": "push",
+          "args": "eax"
+        },
+        {
+          "va": "0x435604",
+          "op": "mov",
+          "args": "eax, dword ptr [edi]"
+        },
+        {
+          "va": "0x435606",
+          "op": "add",
+          "args": "eax, dword ptr [edx]"
+        },
+        {
+          "va": "0x435608",
+          "op": "push",
+          "args": "eax"
+        },
+        {
+          "va": "0x435609",
+          "op": "call",
+          "args": "0x401f41"
+        },
+        {
+          "va": "0x43560e",
+          "op": "mov",
+          "args": "ecx, dword ptr [esi + 0x174]"
+        },
+        {
+          "va": "0x435614",
+          "op": "mov",
+          "args": "dword ptr [esi + 0x170], eax"
+        },
+        {
+          "va": "0x43561a",
+          "op": "mov",
+          "args": "eax, ecx"
+        },
+        {
+          "va": "0x43561c",
+          "op": "mov",
+          "args": "edx, dword ptr [esi + 0x170]"
+        },
+        {
+          "va": "0x435622",
+          "op": "sub",
+          "args": "eax, edx"
+        },
+        {
+          "va": "0x435624",
+          "op": "cdq",
+          "args": ""
+        },
+        {
+          "va": "0x435625",
+          "op": "xor",
+          "args": "eax, edx"
+        },
+        {
+          "va": "0x435627",
+          "op": "sub",
+          "args": "eax, edx"
+        },
+        {
+          "va": "0x435629",
+          "op": "cmp",
+          "args": "eax, 0x2a0000"
+        },
+        {
+          "va": "0x43562e",
+          "op": "jle",
+          "args": "0x435636"
+        },
+        {
+          "va": "0x435630",
+          "op": "mov",
+          "args": "dword ptr [esi + 0x170], ecx"
+        },
+        {
+          "va": "0x435636",
+          "op": "mov",
+          "args": "eax, dword ptr [esi + 0x170]"
+        },
+        {
+          "va": "0x43563c",
+          "op": "push",
+          "args": "eax"
+        },
+        {
+          "va": "0x43563d",
+          "op": "call",
+          "args": "0x4014ba"
+        },
+        {
+          "va": "0x435642",
+          "op": "mov",
+          "args": "dword ptr [esi + 0x19c], eax"
+        },
+        {
+          "va": "0x435648",
+          "op": "mov",
+          "args": "eax, dword ptr [esi + 0x170]"
+        },
+        {
+          "va": "0x43564e",
+          "op": "push",
+          "args": "eax"
+        },
+        {
+          "va": "0x43564f",
+          "op": "call",
+          "args": "0x401cb7"
+        },
+        {
+          "va": "0x435654",
+          "op": "mov",
+          "args": "dword ptr [esi + 0x1a0], eax"
+        },
+        {
+          "va": "0x43565a",
+          "op": "mov",
+          "args": "eax, dword ptr [ebx + 0x24]"
+        },
+        {
+          "va": "0x43565d",
+          "op": "mov",
+          "args": "ecx, dword ptr [eax + 0x14]"
+        },
+        {
+          "va": "0x435660",
+          "op": "mov",
+          "args": "eax, dword ptr [edi + 8]"
+        },
+        {
+          "va": "0x435663",
+          "op": "cmp",
+          "args": "ecx, eax"
+        },
+        {
+          "va": "0x435665",
+          "op": "jge",
+          "args": "0x43568d"
+        },
+        {
+          "va": "0x435667",
+          "op": "mov",
+          "args": "eax, dword ptr [0x4db350]"
+        },
+        {
+          "va": "0x43566c",
+          "op": "mov",
+          "args": "ecx, dword ptr [ebx + 0x198]"
+        },
+        {
+          "va": "0x435672",
+          "op": "cdq",
+          "args": ""
+        },
+        {
+          "va": "0x435673",
+          "op": "and",
+          "args": "edx, 3"
+        },
+        {
+          "va": "0x435676",
+          "op": "pop",
+          "args": "ebp"
+        },
+        {
+          "va": "0x435677",
+          "op": "add",
+          "args": "eax, edx"
+        },
+        {
+          "va": "0x435679",
+          "op": "pop",
+          "args": "edi"
+        },
+        {
+          "va": "0x43567a",
+          "op": "sar",
+          "args": "eax, 2"
+        },
+        {
+          "va": "0x43567d",
+          "op": "pop",
+          "args": "esi"
+        },
+        {
+          "va": "0x43567e",
+          "op": "add",
+          "args": "ecx, eax"
+        },
+        {
+          "va": "0x435680",
+          "op": "mov",
+          "args": "dword ptr [ebx + 0x198], ecx"
+        },
+        {
+          "va": "0x435686",
+          "op": "pop",
+          "args": "ebx"
+        },
+        {
+          "va": "0x435687",
+          "op": "add",
+          "args": "esp, 0x28"
+        },
+        {
+          "va": "0x43568a",
+          "op": "ret",
+          "args": "4"
+        },
+        {
+          "va": "0x43568d",
+          "op": "jle",
+          "args": "0x4356ab"
+        },
+        {
+          "va": "0x43568f",
+          "op": "mov",
+          "args": "eax, dword ptr [0x4db350]"
+        },
+        {
+          "va": "0x435694",
+          "op": "mov",
+          "args": "ecx, dword ptr [ebx + 0x198]"
+        },
+        {
+          "va": "0x43569a",
+          "op": "cdq",
+          "args": ""
+        },
+        {
+          "va": "0x43569b",
+          "op": "and",
+          "args": "edx, 3"
+        }
+      ]
+    },
+    {
+      "address": "0x433860",
+      "window_bytes": 240,
+      "sha256": "1f3db9d5c48fc163528deb1fb9d3d85b5e01a1697d20aeb226ff052fe61ebca2",
+      "instructions": [
+        {
+          "va": "0x433860",
+          "op": "sub",
+          "args": "esp, 8"
+        },
+        {
+          "va": "0x433863",
+          "op": "push",
+          "args": "esi"
+        },
+        {
+          "va": "0x433864",
+          "op": "mov",
+          "args": "esi, dword ptr [esp + 0x14]"
+        },
+        {
+          "va": "0x433868",
+          "op": "mov",
+          "args": "eax, dword ptr [esi + 0x14]"
+        },
+        {
+          "va": "0x43386b",
+          "op": "cmp",
+          "args": "eax, 8"
+        },
+        {
+          "va": "0x43386e",
+          "op": "ja",
+          "args": "0x433879"
+        },
+        {
+          "va": "0x433870",
+          "op": "xor",
+          "args": "eax, eax"
+        },
+        {
+          "va": "0x433872",
+          "op": "pop",
+          "args": "esi"
+        },
+        {
+          "va": "0x433873",
+          "op": "add",
+          "args": "esp, 8"
+        },
+        {
+          "va": "0x433876",
+          "op": "ret",
+          "args": "8"
+        },
+        {
+          "va": "0x433879",
+          "op": "lea",
+          "args": "eax, [esp + 8]"
+        },
+        {
+          "va": "0x43387d",
+          "op": "lea",
+          "args": "ecx, [esp + 4]"
+        },
+        {
+          "va": "0x433881",
+          "op": "mov",
+          "args": "edx, dword ptr [esp + 0x10]"
+        },
+        {
+          "va": "0x433885",
+          "op": "push",
+          "args": "eax"
+        },
+        {
+          "va": "0x433886",
+          "op": "push",
+          "args": "ecx"
+        },
+        {
+          "va": "0x433887",
+          "op": "push",
+          "args": "esi"
+        },
+        {
+          "va": "0x433888",
+          "op": "push",
+          "args": "edx"
+        },
+        {
+          "va": "0x433889",
+          "op": "call",
+          "args": "0x401050"
+        },
+        {
+          "va": "0x43388e",
+          "op": "test",
+          "args": "eax, eax"
+        },
+        {
+          "va": "0x433890",
+          "op": "jne",
+          "args": "0x43389b"
+        },
+        {
+          "va": "0x433892",
+          "op": "xor",
+          "args": "eax, eax"
+        },
+        {
+          "va": "0x433894",
+          "op": "pop",
+          "args": "esi"
+        },
+        {
+          "va": "0x433895",
+          "op": "add",
+          "args": "esp, 8"
+        },
+        {
+          "va": "0x433898",
+          "op": "ret",
+          "args": "8"
+        },
+        {
+          "va": "0x43389b",
+          "op": "mov",
+          "args": "eax, dword ptr [esi + 0x14]"
+        },
+        {
+          "va": "0x43389e",
+          "op": "sub",
+          "args": "eax, 0x102"
+        },
+        {
+          "va": "0x4338a3",
+          "op": "cmp",
+          "args": "eax, 0xbf"
+        },
+        {
+          "va": "0x4338a8",
+          "op": "ja",
+          "args": "0x4338ef"
+        },
+        {
+          "va": "0x4338aa",
+          "op": "xor",
+          "args": "ecx, ecx"
+        },
+        {
+          "va": "0x4338ac",
+          "op": "mov",
+          "args": "cl, byte ptr [eax + 0x433910]"
+        },
+        {
+          "va": "0x4338b2",
+          "op": "jmp",
+          "args": "dword ptr [ecx*4 + 0x4338f8]"
+        },
+        {
+          "va": "0x4338b9",
+          "op": "mov",
+          "args": "eax, dword ptr [esi + 0x19c]"
+        },
+        {
+          "va": "0x4338bf",
+          "op": "neg",
+          "args": "eax"
+        },
+        {
+          "va": "0x4338c1",
+          "op": "mov",
+          "args": "dword ptr [esi + 0x19c], eax"
+        },
+        {
+          "va": "0x4338c7",
+          "op": "mov",
+          "args": "eax, dword ptr [esi + 0x1a0]"
+        },
+        {
+          "va": "0x4338cd",
+          "op": "neg",
+          "args": "eax"
+        },
+        {
+          "va": "0x4338cf",
+          "op": "mov",
+          "args": "dword ptr [esi + 0x1a0], eax"
+        },
+        {
+          "va": "0x4338d5",
+          "op": "mov",
+          "args": "eax, dword ptr [esi + 0x1a4]"
+        },
+        {
+          "va": "0x4338db",
+          "op": "neg",
+          "args": "eax"
+        },
+        {
+          "va": "0x4338dd",
+          "op": "mov",
+          "args": "dword ptr [esi + 0x1a4], eax"
+        },
+        {
+          "va": "0x4338e3",
+          "op": "mov",
+          "args": "ecx, dword ptr [esi + 0x168]"
+        },
+        {
+          "va": "0x4338e9",
+          "op": "mov",
+          "args": "dword ptr [esi + 0x16c], ecx"
+        },
+        {
+          "va": "0x4338ef",
+          "op": "xor",
+          "args": "eax, eax"
+        },
+        {
+          "va": "0x4338f1",
+          "op": "pop",
+          "args": "esi"
+        },
+        {
+          "va": "0x4338f2",
+          "op": "add",
+          "args": "esp, 8"
+        },
+        {
+          "va": "0x4338f5",
+          "op": "ret",
+          "args": "8"
+        },
+        {
+          "va": "0x4338f8",
+          "op": "mov",
+          "args": "ecx, 0xb9004338"
+        },
+        {
+          "va": "0x4338fd",
+          "op": "cmp",
+          "args": "byte ptr [ebx], al"
+        },
+        {
+          "va": "0x433900",
+          "op": "mov",
+          "args": "ecx, 0xb9004338"
+        },
+        {
+          "va": "0x433905",
+          "op": "cmp",
+          "args": "byte ptr [ebx], al"
+        },
+        {
+          "va": "0x433908",
+          "op": "mov",
+          "args": "ecx, 0xef004338"
+        },
+        {
+          "va": "0x43390d",
+          "op": "cmp",
+          "args": "byte ptr [ebx], al"
+        },
+        {
+          "va": "0x433910",
+          "op": "add",
+          "args": "byte ptr [0x5050505], al"
+        },
+        {
+          "va": "0x433916",
+          "op": "add",
+          "args": "eax, 0x5050505"
+        },
+        {
+          "va": "0x43391b",
+          "op": "add",
+          "args": "eax, 0x5050505"
+        },
+        {
+          "va": "0x433920",
+          "op": "add",
+          "args": "eax, 0x5050505"
+        },
+        {
+          "va": "0x433925",
+          "op": "add",
+          "args": "eax, 0x5050505"
+        },
+        {
+          "va": "0x43392a",
+          "op": "add",
+          "args": "eax, 0x5050505"
+        },
+        {
+          "va": "0x43392f",
+          "op": "add",
+          "args": "eax, 0x5050505"
+        },
+        {
+          "va": "0x433934",
+          "op": "add",
+          "args": "eax, 0x5050505"
+        },
+        {
+          "va": "0x433939",
+          "op": "add",
+          "args": "eax, 0x5050505"
+        },
+        {
+          "va": "0x43393e",
+          "op": "add",
+          "args": "eax, 0x5050505"
+        },
+        {
+          "va": "0x433943",
+          "op": "add",
+          "args": "eax, 0x5050505"
+        },
+        {
+          "va": "0x433948",
+          "op": "add",
+          "args": "eax, 0x5050505"
+        }
+      ]
+    },
+    {
+      "address": "0x4325a0",
+      "window_bytes": 256,
+      "sha256": "c04c3513bcd5752b2e0291a151698e9397dadfc289d26f1353887a5dca3b458c",
+      "instructions": [
+        {
+          "va": "0x4325a0",
+          "op": "sub",
+          "args": "esp, 0x20"
+        },
+        {
+          "va": "0x4325a3",
+          "op": "push",
+          "args": "ebx"
+        },
+        {
+          "va": "0x4325a4",
+          "op": "push",
+          "args": "esi"
+        },
+        {
+          "va": "0x4325a5",
+          "op": "mov",
+          "args": "esi, dword ptr [esp + 0x2c]"
+        },
+        {
+          "va": "0x4325a9",
+          "op": "push",
+          "args": "edi"
+        },
+        {
+          "va": "0x4325aa",
+          "op": "push",
+          "args": "ebp"
+        },
+        {
+          "va": "0x4325ab",
+          "op": "mov",
+          "args": "eax, dword ptr [esi + 0x168]"
+        },
+        {
+          "va": "0x4325b1",
+          "op": "push",
+          "args": "eax"
+        },
+        {
+          "va": "0x4325b2",
+          "op": "call",
+          "args": "0x40188e"
+        },
+        {
+          "va": "0x4325b7",
+          "op": "mov",
+          "args": "ebp, eax"
+        },
+        {
+          "va": "0x4325b9",
+          "op": "mov",
+          "args": "edi, dword ptr [esp + 0x38]"
+        },
+        {
+          "va": "0x4325bd",
+          "op": "cmp",
+          "args": "edi, ebp"
+        },
+        {
+          "va": "0x4325bf",
+          "op": "jne",
+          "args": "0x4325cd"
+        },
+        {
+          "va": "0x4325c1",
+          "op": "xor",
+          "args": "eax, eax"
+        },
+        {
+          "va": "0x4325c3",
+          "op": "pop",
+          "args": "ebp"
+        },
+        {
+          "va": "0x4325c4",
+          "op": "pop",
+          "args": "edi"
+        },
+        {
+          "va": "0x4325c5",
+          "op": "pop",
+          "args": "esi"
+        },
+        {
+          "va": "0x4325c6",
+          "op": "pop",
+          "args": "ebx"
+        },
+        {
+          "va": "0x4325c7",
+          "op": "add",
+          "args": "esp, 0x20"
+        },
+        {
+          "va": "0x4325ca",
+          "op": "ret",
+          "args": "8"
+        },
+        {
+          "va": "0x4325cd",
+          "op": "mov",
+          "args": "eax, dword ptr [edi + 0x14]"
+        },
+        {
+          "va": "0x4325d0",
+          "op": "cmp",
+          "args": "eax, 8"
+        },
+        {
+          "va": "0x4325d3",
+          "op": "ja",
+          "args": "0x43268b"
+        },
+        {
+          "va": "0x4325d9",
+          "op": "lea",
+          "args": "eax, [esp + 0x28]"
+        },
+        {
+          "va": "0x4325dd",
+          "op": "lea",
+          "args": "ecx, [esp + 0x2c]"
+        },
+        {
+          "va": "0x4325e1",
+          "op": "push",
+          "args": "eax"
+        },
+        {
+          "va": "0x4325e2",
+          "op": "push",
+          "args": "ecx"
+        },
+        {
+          "va": "0x4325e3",
+          "op": "push",
+          "args": "edi"
+        },
+        {
+          "va": "0x4325e4",
+          "op": "push",
+          "args": "esi"
+        },
+        {
+          "va": "0x4325e5",
+          "op": "call",
+          "args": "0x401050"
+        },
+        {
+          "va": "0x4325ea",
+          "op": "test",
+          "args": "eax, eax"
+        },
+        {
+          "va": "0x4325ec",
+          "op": "jne",
+          "args": "0x4325fa"
+        },
+        {
+          "va": "0x4325ee",
+          "op": "xor",
+          "args": "eax, eax"
+        },
+        {
+          "va": "0x4325f0",
+          "op": "pop",
+          "args": "ebp"
+        },
+        {
+          "va": "0x4325f1",
+          "op": "pop",
+          "args": "edi"
+        },
+        {
+          "va": "0x4325f2",
+          "op": "pop",
+          "args": "esi"
+        },
+        {
+          "va": "0x4325f3",
+          "op": "pop",
+          "args": "ebx"
+        },
+        {
+          "va": "0x4325f4",
+          "op": "add",
+          "args": "esp, 0x20"
+        },
+        {
+          "va": "0x4325f7",
+          "op": "ret",
+          "args": "8"
+        },
+        {
+          "va": "0x4325fa",
+          "op": "push",
+          "args": "edi"
+        },
+        {
+          "va": "0x4325fb",
+          "op": "call",
+          "args": "0x40130c"
+        },
+        {
+          "va": "0x432600",
+          "op": "mov",
+          "args": "dword ptr [esi + 0x16c], eax"
+        },
+        {
+          "va": "0x432606",
+          "op": "test",
+          "args": "ebp, ebp"
+        },
+        {
+          "va": "0x432608",
+          "op": "je",
+          "args": "0x432676"
+        },
+        {
+          "va": "0x43260a",
+          "op": "mov",
+          "args": "eax, dword ptr [ebp + 0x578]"
+        },
+        {
+          "va": "0x432610",
+          "op": "mov",
+          "args": "ecx, dword ptr [esi + 0x170]"
+        },
+        {
+          "va": "0x432616",
+          "op": "mov",
+          "args": "dword ptr [esp + 0x20], eax"
+        },
+        {
+          "va": "0x43261a",
+          "op": "push",
+          "args": "ecx"
+        },
+        {
+          "va": "0x43261b",
+          "op": "call",
+          "args": "0x4014ba"
+        },
+        {
+          "va": "0x432620",
+          "op": "mov",
+          "args": "dword ptr [esp + 0x24], eax"
+        },
+        {
+          "va": "0x432624",
+          "op": "mov",
+          "args": "eax, dword ptr [esp + 0x24]"
+        },
+        {
+          "va": "0x432628",
+          "op": "mov",
+          "args": "ebx, dword ptr [esp + 0x20]"
+        },
+        {
+          "va": "0x43262c",
+          "op": "imul",
+          "args": "ebx"
+        },
+        {
+          "va": "0x43262e",
+          "op": "shrd",
+          "args": "eax, edx, 0x10"
+        },
+        {
+          "va": "0x432632",
+          "op": "mov",
+          "args": "dword ptr [esp + 0x1c], eax"
+        },
+        {
+          "va": "0x432636",
+          "op": "mov",
+          "args": "eax, dword ptr [esp + 0x1c]"
+        },
+        {
+          "va": "0x43263a",
+          "op": "mov",
+          "args": "dword ptr [edi + 0x190], eax"
+        },
+        {
+          "va": "0x432640",
+          "op": "mov",
+          "args": "ecx, dword ptr [ebp + 0x578]"
+        },
+        {
+          "va": "0x432646",
+          "op": "mov",
+          "args": "edx, dword ptr [esi + 0x170]"
+        },
+        {
+          "va": "0x43264c",
+          "op": "mov",
+          "args": "dword ptr [esp + 0x14], ecx"
+        },
+        {
+          "va": "0x432650",
+          "op": "push",
+          "args": "edx"
+        },
+        {
+          "va": "0x432651",
+          "op": "call",
+          "args": "0x401cb7"
+        },
+        {
+          "va": "0x432656",
+          "op": "mov",
+          "args": "dword ptr [esp + 0x18], eax"
+        },
+        {
+          "va": "0x43265a",
+          "op": "mov",
+          "args": "eax, dword ptr [esp + 0x18]"
+        },
+        {
+          "va": "0x43265e",
+          "op": "mov",
+          "args": "ebx, dword ptr [esp + 0x14]"
+        },
+        {
+          "va": "0x432662",
+          "op": "imul",
+          "args": "ebx"
+        },
+        {
+          "va": "0x432664",
+          "op": "shrd",
+          "args": "eax, edx, 0x10"
+        },
+        {
+          "va": "0x432668",
+          "op": "mov",
+          "args": "dword ptr [esp + 0x10], eax"
+        },
+        {
+          "va": "0x43266c",
+          "op": "mov",
+          "args": "eax, dword ptr [esp + 0x10]"
+        },
+        {
+          "va": "0x432670",
+          "op": "mov",
+          "args": "dword ptr [edi + 0x194], eax"
+        },
+        {
+          "va": "0x432676",
+          "op": "mov",
+          "args": "eax, dword ptr [esi + 0xc]"
+        },
+        {
+          "va": "0x432679",
+          "op": "pop",
+          "args": "ebp"
+        },
+        {
+          "va": "0x43267a",
+          "op": "or",
+          "args": "eax, 0x80000000"
+        },
+        {
+          "va": "0x43267f",
+          "op": "pop",
+          "args": "edi"
+        },
+        {
+          "va": "0x432680",
+          "op": "mov",
+          "args": "dword ptr [esi + 0xc], eax"
+        },
+        {
+          "va": "0x432683",
+          "op": "pop",
+          "args": "esi"
+        },
+        {
+          "va": "0x432684",
+          "op": "pop",
+          "args": "ebx"
+        },
+        {
+          "va": "0x432685",
+          "op": "add",
+          "args": "esp, 0x20"
+        },
+        {
+          "va": "0x432688",
+          "op": "ret",
+          "args": "8"
+        },
+        {
+          "va": "0x43268b",
+          "op": "xor",
+          "args": "eax, eax"
+        },
+        {
+          "va": "0x43268d",
+          "op": "pop",
+          "args": "ebp"
+        },
+        {
+          "va": "0x43268e",
+          "op": "pop",
+          "args": "edi"
+        },
+        {
+          "va": "0x43268f",
+          "op": "pop",
+          "args": "esi"
+        },
+        {
+          "va": "0x432690",
+          "op": "pop",
+          "args": "ebx"
+        },
+        {
+          "va": "0x432691",
+          "op": "add",
+          "args": "esp, 0x20"
+        },
+        {
+          "va": "0x432694",
+          "op": "ret",
+          "args": "8"
+        },
+        {
+          "va": "0x432697",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x432698",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x432699",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x43269a",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x43269b",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x43269c",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x43269d",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x43269e",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x43269f",
+          "op": "int3",
+          "args": ""
+        }
+      ]
+    },
+    {
+      "address": "0x4169b0",
+      "window_bytes": 256,
+      "sha256": "ea31e9882fa6e899992452825adac916930d1467443cf4269e3f5bc02d8e568f",
+      "instructions": [
+        {
+          "va": "0x4169b0",
+          "op": "push",
+          "args": "esi"
+        },
+        {
+          "va": "0x4169b1",
+          "op": "mov",
+          "args": "esi, dword ptr [esp + 8]"
+        },
+        {
+          "va": "0x4169b5",
+          "op": "mov",
+          "args": "dword ptr [esi + 0x1ac], 0xff9d0000"
+        },
+        {
+          "va": "0x4169bf",
+          "op": "mov",
+          "args": "eax, dword ptr [0x4db350]"
+        },
+        {
+          "va": "0x4169c4",
+          "op": "mov",
+          "args": "ecx, dword ptr [esi + 0x180]"
+        },
+        {
+          "va": "0x4169ca",
+          "op": "push",
+          "args": "esi"
+        },
+        {
+          "va": "0x4169cb",
+          "op": "lea",
+          "args": "ecx, [ecx + eax*2]"
+        },
+        {
+          "va": "0x4169ce",
+          "op": "mov",
+          "args": "dword ptr [esi + 0x180], ecx"
+        },
+        {
+          "va": "0x4169d4",
+          "op": "call",
+          "args": "0x4020c2"
+        },
+        {
+          "va": "0x4169d9",
+          "op": "push",
+          "args": "esi"
+        },
+        {
+          "va": "0x4169da",
+          "op": "call",
+          "args": "0x401a14"
+        },
+        {
+          "va": "0x4169df",
+          "op": "push",
+          "args": "esi"
+        },
+        {
+          "va": "0x4169e0",
+          "op": "call",
+          "args": "0x4021a8"
+        },
+        {
+          "va": "0x4169e5",
+          "op": "mov",
+          "args": "ecx, dword ptr [esi + 0x4b8]"
+        },
+        {
+          "va": "0x4169eb",
+          "op": "mov",
+          "args": "eax, dword ptr [esi + 0x24]"
+        },
+        {
+          "va": "0x4169ee",
+          "op": "or",
+          "args": "ecx, 0x80000000"
+        },
+        {
+          "va": "0x4169f4",
+          "op": "mov",
+          "args": "dword ptr [esi + 0x4b8], ecx"
+        },
+        {
+          "va": "0x4169fa",
+          "op": "mov",
+          "args": "edx, dword ptr [eax + 0x14]"
+        },
+        {
+          "va": "0x4169fd",
+          "op": "cmp",
+          "args": "edx, 0xfff60000"
+        },
+        {
+          "va": "0x416a03",
+          "op": "jge",
+          "args": "0x416a0c"
+        },
+        {
+          "va": "0x416a05",
+          "op": "or",
+          "args": "dword ptr [esi + 0xc], 0x80000000"
+        },
+        {
+          "va": "0x416a0c",
+          "op": "mov",
+          "args": "ecx, dword ptr [0x4deb2c]"
+        },
+        {
+          "va": "0x416a12",
+          "op": "mov",
+          "args": "edx, dword ptr [eax + 0x10]"
+        },
+        {
+          "va": "0x416a15",
+          "op": "cmp",
+          "args": "edx, ecx"
+        },
+        {
+          "va": "0x416a17",
+          "op": "jl",
+          "args": "0x416a31"
+        },
+        {
+          "va": "0x416a19",
+          "op": "push",
+          "args": "0x80000000"
+        },
+        {
+          "va": "0x416a1e",
+          "op": "lea",
+          "args": "eax, [esi + 0x50]"
+        },
+        {
+          "va": "0x416a21",
+          "op": "push",
+          "args": "eax"
+        },
+        {
+          "va": "0x416a22",
+          "op": "call",
+          "args": "0x4017d0"
+        },
+        {
+          "va": "0x416a27",
+          "op": "mov",
+          "args": "dword ptr [esi + 0x4d0], eax"
+        },
+        {
+          "va": "0x416a2d",
+          "op": "pop",
+          "args": "esi"
+        },
+        {
+          "va": "0x416a2e",
+          "op": "ret",
+          "args": "4"
+        },
+        {
+          "va": "0x416a31",
+          "op": "push",
+          "args": "0x64"
+        },
+        {
+          "va": "0x416a33",
+          "op": "lea",
+          "args": "eax, [esi + 0x50]"
+        },
+        {
+          "va": "0x416a36",
+          "op": "push",
+          "args": "eax"
+        },
+        {
+          "va": "0x416a37",
+          "op": "call",
+          "args": "0x4017d0"
+        },
+        {
+          "va": "0x416a3c",
+          "op": "mov",
+          "args": "dword ptr [esi + 0x4d0], eax"
+        },
+        {
+          "va": "0x416a42",
+          "op": "pop",
+          "args": "esi"
+        },
+        {
+          "va": "0x416a43",
+          "op": "ret",
+          "args": "4"
+        },
+        {
+          "va": "0x416a46",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x416a47",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x416a48",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x416a49",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x416a4a",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x416a4b",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x416a4c",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x416a4d",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x416a4e",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x416a4f",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x416a50",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x416a51",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x416a52",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x416a53",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x416a54",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x416a55",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x416a56",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x416a57",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x416a58",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x416a59",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x416a5a",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x416a5b",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x416a5c",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x416a5d",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x416a5e",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x416a5f",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x416a60",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x416a61",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x416a62",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x416a63",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x416a64",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x416a65",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x416a66",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x416a67",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x416a68",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x416a69",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x416a6a",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x416a6b",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x416a6c",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x416a6d",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x416a6e",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x416a6f",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x416a70",
+          "op": "push",
+          "args": "ebx"
+        },
+        {
+          "va": "0x416a71",
+          "op": "push",
+          "args": "esi"
+        },
+        {
+          "va": "0x416a72",
+          "op": "mov",
+          "args": "esi, dword ptr [esp + 0xc]"
+        },
+        {
+          "va": "0x416a76",
+          "op": "push",
+          "args": "edi"
+        },
+        {
+          "va": "0x416a77",
+          "op": "mov",
+          "args": "eax, dword ptr [esi + 0x24]"
+        },
+        {
+          "va": "0x416a7a",
+          "op": "mov",
+          "args": "ecx, dword ptr [esi + 0x1ac]"
+        },
+        {
+          "va": "0x416a80",
+          "op": "mov",
+          "args": "edi, dword ptr [eax + 0x14]"
+        },
+        {
+          "va": "0x416a83",
+          "op": "sub",
+          "args": "edi, ecx"
+        },
+        {
+          "va": "0x416a85",
+          "op": "mov",
+          "args": "ecx, dword ptr [eax + 4]"
+        },
+        {
+          "va": "0x416a88",
+          "op": "sar",
+          "args": "edi, 4"
+        },
+        {
+          "va": "0x416a8b",
+          "op": "add",
+          "args": "ecx, 0x20"
+        },
+        {
+          "va": "0x416a8e",
+          "op": "mov",
+          "args": "eax, dword ptr [esi + 0x28]"
+        },
+        {
+          "va": "0x416a91",
+          "op": "cdq",
+          "args": ""
+        },
+        {
+          "va": "0x416a92",
+          "op": "sub",
+          "args": "eax, edx"
+        },
+        {
+          "va": "0x416a94",
+          "op": "sar",
+          "args": "eax, 1"
+        },
+        {
+          "va": "0x416a96",
+          "op": "cmp",
+          "args": "edi, 0x4000"
+        },
+        {
+          "va": "0x416a9c",
+          "op": "jl",
+          "args": "0x416aa3"
+        },
+        {
+          "va": "0x416a9e",
+          "op": "mov",
+          "args": "edi, 0x4000"
+        },
+        {
+          "va": "0x416aa3",
+          "op": "mov",
+          "args": "edx, edi"
+        },
+        {
+          "va": "0x416aa5",
+          "op": "sub",
+          "args": "edx, eax"
+        },
+        {
+          "va": "0x416aa7",
+          "op": "sub",
+          "args": "eax, edi"
+        },
+        {
+          "va": "0x416aa9",
+          "op": "mov",
+          "args": "dword ptr [ecx], edx"
+        },
+        {
+          "va": "0x416aab",
+          "op": "mov",
+          "args": "dword ptr [ecx + 4], edx"
+        }
+      ]
+    },
+    {
+      "address": "0x43b610",
+      "window_bytes": 80,
+      "sha256": "c1eff5ed8a9bd25164d39f98e953f96fd318ef5353eec6a6f159b57f1b513e7c",
+      "instructions": [
+        {
+          "va": "0x43b610",
+          "op": "sub",
+          "args": "esp, 8"
+        },
+        {
+          "va": "0x43b613",
+          "op": "xor",
+          "args": "eax, eax"
+        },
+        {
+          "va": "0x43b615",
+          "op": "mov",
+          "args": "dword ptr [esp], eax"
+        },
+        {
+          "va": "0x43b619",
+          "op": "push",
+          "args": "esi"
+        },
+        {
+          "va": "0x43b61a",
+          "op": "mov",
+          "args": "esi, 0x4f20a0"
+        },
+        {
+          "va": "0x43b61f",
+          "op": "mov",
+          "args": "dword ptr [esp + 8], eax"
+        },
+        {
+          "va": "0x43b623",
+          "op": "fld",
+          "args": "qword ptr [esp + 4]"
+        },
+        {
+          "va": "0x43b627",
+          "op": "fld",
+          "args": "st(0)"
+        },
+        {
+          "va": "0x43b629",
+          "op": "fsin",
+          "args": ""
+        },
+        {
+          "va": "0x43b62b",
+          "op": "add",
+          "args": "esi, 4"
+        },
+        {
+          "va": "0x43b62e",
+          "op": "fmul",
+          "args": "qword ptr [0x4490d0]"
+        },
+        {
+          "va": "0x43b634",
+          "op": "call",
+          "args": "0x43bd8c"
+        },
+        {
+          "va": "0x43b639",
+          "op": "fadd",
+          "args": "qword ptr [0x4490d8]"
+        },
+        {
+          "va": "0x43b63f",
+          "op": "mov",
+          "args": "dword ptr [esi - 4], eax"
+        },
+        {
+          "va": "0x43b642",
+          "op": "cmp",
+          "args": "esi, 0x4f30a0"
+        },
+        {
+          "va": "0x43b648",
+          "op": "jb",
+          "args": "0x43b627"
+        },
+        {
+          "va": "0x43b64a",
+          "op": "fstp",
+          "args": "qword ptr [esp + 4]"
+        },
+        {
+          "va": "0x43b64e",
+          "op": "mov",
+          "args": "eax, 1"
+        },
+        {
+          "va": "0x43b653",
+          "op": "pop",
+          "args": "esi"
+        },
+        {
+          "va": "0x43b654",
+          "op": "add",
+          "args": "esp, 8"
+        },
+        {
+          "va": "0x43b657",
+          "op": "ret",
+          "args": ""
+        },
+        {
+          "va": "0x43b658",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x43b659",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x43b65a",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x43b65b",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x43b65c",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x43b65d",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x43b65e",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x43b65f",
+          "op": "int3",
+          "args": ""
+        }
+      ]
+    },
+    {
+      "address": "0x40aef0",
+      "window_bytes": 220,
+      "sha256": "3b024812f0518c4762de117145608ad1e0e64fd732f289b79ca8683d64b76ea7",
+      "instructions": [
+        {
+          "va": "0x40aef0",
+          "op": "push",
+          "args": "ebx"
+        },
+        {
+          "va": "0x40aef1",
+          "op": "push",
+          "args": "esi"
+        },
+        {
+          "va": "0x40aef2",
+          "op": "mov",
+          "args": "ebx, dword ptr [esp + 0x10]"
+        },
+        {
+          "va": "0x40aef6",
+          "op": "push",
+          "args": "edi"
+        },
+        {
+          "va": "0x40aef7",
+          "op": "mov",
+          "args": "eax, ebx"
+        },
+        {
+          "va": "0x40aef9",
+          "op": "xor",
+          "args": "ecx, ecx"
+        },
+        {
+          "va": "0x40aefb",
+          "op": "cdq",
+          "args": ""
+        },
+        {
+          "va": "0x40aefc",
+          "op": "xor",
+          "args": "eax, edx"
+        },
+        {
+          "va": "0x40aefe",
+          "op": "mov",
+          "args": "edi, dword ptr [esp + 0x10]"
+        },
+        {
+          "va": "0x40af02",
+          "op": "sub",
+          "args": "eax, edx"
+        },
+        {
+          "va": "0x40af04",
+          "op": "cmp",
+          "args": "eax, 0x100"
+        },
+        {
+          "va": "0x40af09",
+          "op": "setl",
+          "args": "cl"
+        },
+        {
+          "va": "0x40af0c",
+          "op": "mov",
+          "args": "esi, eax"
+        },
+        {
+          "va": "0x40af0e",
+          "op": "mov",
+          "args": "eax, edi"
+        },
+        {
+          "va": "0x40af10",
+          "op": "cdq",
+          "args": ""
+        },
+        {
+          "va": "0x40af11",
+          "op": "xor",
+          "args": "eax, edx"
+        },
+        {
+          "va": "0x40af13",
+          "op": "sub",
+          "args": "eax, edx"
+        },
+        {
+          "va": "0x40af15",
+          "op": "cmp",
+          "args": "eax, 0x100"
+        },
+        {
+          "va": "0x40af1a",
+          "op": "jge",
+          "args": "0x40af34"
+        },
+        {
+          "va": "0x40af1c",
+          "op": "mov",
+          "args": "eax, 0x400000"
+        },
+        {
+          "va": "0x40af21",
+          "op": "test",
+          "args": "ebx, ebx"
+        },
+        {
+          "va": "0x40af23",
+          "op": "jg",
+          "args": "0x40afc1"
+        },
+        {
+          "va": "0x40af29",
+          "op": "pop",
+          "args": "edi"
+        },
+        {
+          "va": "0x40af2a",
+          "op": "mov",
+          "args": "eax, 0xc00000"
+        },
+        {
+          "va": "0x40af2f",
+          "op": "pop",
+          "args": "esi"
+        },
+        {
+          "va": "0x40af30",
+          "op": "pop",
+          "args": "ebx"
+        },
+        {
+          "va": "0x40af31",
+          "op": "ret",
+          "args": "8"
+        },
+        {
+          "va": "0x40af34",
+          "op": "test",
+          "args": "ecx, ecx"
+        },
+        {
+          "va": "0x40af36",
+          "op": "je",
+          "args": "0x40af4b"
+        },
+        {
+          "va": "0x40af38",
+          "op": "xor",
+          "args": "eax, eax"
+        },
+        {
+          "va": "0x40af3a",
+          "op": "test",
+          "args": "edi, edi"
+        },
+        {
+          "va": "0x40af3c",
+          "op": "setge",
+          "args": "al"
+        },
+        {
+          "va": "0x40af3f",
+          "op": "dec",
+          "args": "eax"
+        },
+        {
+          "va": "0x40af40",
+          "op": "pop",
+          "args": "edi"
+        },
+        {
+          "va": "0x40af41",
+          "op": "and",
+          "args": "eax, 0x800000"
+        },
+        {
+          "va": "0x40af46",
+          "op": "pop",
+          "args": "esi"
+        },
+        {
+          "va": "0x40af47",
+          "op": "pop",
+          "args": "ebx"
+        },
+        {
+          "va": "0x40af48",
+          "op": "ret",
+          "args": "8"
+        },
+        {
+          "va": "0x40af4b",
+          "op": "sar",
+          "args": "eax, 6"
+        },
+        {
+          "va": "0x40af4e",
+          "op": "sar",
+          "args": "esi, 6"
+        },
+        {
+          "va": "0x40af51",
+          "op": "mov",
+          "args": "ecx, eax"
+        },
+        {
+          "va": "0x40af53",
+          "op": "cmp",
+          "args": "ecx, 0x40"
+        },
+        {
+          "va": "0x40af56",
+          "op": "jge",
+          "args": "0x40af5d"
+        },
+        {
+          "va": "0x40af58",
+          "op": "cmp",
+          "args": "esi, 0x40"
+        },
+        {
+          "va": "0x40af5b",
+          "op": "jl",
+          "args": "0x40af63"
+        },
+        {
+          "va": "0x40af5d",
+          "op": "sar",
+          "args": "ecx, 1"
+        },
+        {
+          "va": "0x40af5f",
+          "op": "sar",
+          "args": "esi, 1"
+        },
+        {
+          "va": "0x40af61",
+          "op": "jmp",
+          "args": "0x40af53"
+        },
+        {
+          "va": "0x40af63",
+          "op": "test",
+          "args": "edi, edi"
+        },
+        {
+          "va": "0x40af65",
+          "op": "jle",
+          "args": "0x40af95"
+        },
+        {
+          "va": "0x40af67",
+          "op": "test",
+          "args": "ebx, ebx"
+        },
+        {
+          "va": "0x40af69",
+          "op": "jle",
+          "args": "0x40af7e"
+        },
+        {
+          "va": "0x40af6b",
+          "op": "shl",
+          "args": "ecx, 6"
+        },
+        {
+          "va": "0x40af6e",
+          "op": "pop",
+          "args": "edi"
+        },
+        {
+          "va": "0x40af6f",
+          "op": "add",
+          "args": "ecx, esi"
+        },
+        {
+          "va": "0x40af71",
+          "op": "pop",
+          "args": "esi"
+        },
+        {
+          "va": "0x40af72",
+          "op": "pop",
+          "args": "ebx"
+        },
+        {
+          "va": "0x40af73",
+          "op": "nop",
+          "args": ""
+        },
+        {
+          "va": "0x40af74",
+          "op": "mov",
+          "args": "eax, dword ptr [ecx*4 + 0x4f30b0]"
+        },
+        {
+          "va": "0x40af7b",
+          "op": "ret",
+          "args": "8"
+        },
+        {
+          "va": "0x40af7e",
+          "op": "shl",
+          "args": "ecx, 6"
+        },
+        {
+          "va": "0x40af81",
+          "op": "mov",
+          "args": "eax, 0x1000000"
+        },
+        {
+          "va": "0x40af86",
+          "op": "add",
+          "args": "ecx, esi"
+        },
+        {
+          "va": "0x40af88",
+          "op": "pop",
+          "args": "edi"
+        },
+        {
+          "va": "0x40af89",
+          "op": "pop",
+          "args": "esi"
+        },
+        {
+          "va": "0x40af8a",
+          "op": "pop",
+          "args": "ebx"
+        },
+        {
+          "va": "0x40af8b",
+          "op": "sub",
+          "args": "eax, dword ptr [ecx*4 + 0x4f30b0]"
+        },
+        {
+          "va": "0x40af92",
+          "op": "ret",
+          "args": "8"
+        },
+        {
+          "va": "0x40af95",
+          "op": "test",
+          "args": "ebx, ebx"
+        },
+        {
+          "va": "0x40af97",
+          "op": "jle",
+          "args": "0x40afb0"
+        },
+        {
+          "va": "0x40af99",
+          "op": "shl",
+          "args": "ecx, 6"
+        },
+        {
+          "va": "0x40af9c",
+          "op": "mov",
+          "args": "eax, 0x800000"
+        },
+        {
+          "va": "0x40afa1",
+          "op": "add",
+          "args": "ecx, esi"
+        },
+        {
+          "va": "0x40afa3",
+          "op": "pop",
+          "args": "edi"
+        },
+        {
+          "va": "0x40afa4",
+          "op": "pop",
+          "args": "esi"
+        },
+        {
+          "va": "0x40afa5",
+          "op": "pop",
+          "args": "ebx"
+        },
+        {
+          "va": "0x40afa6",
+          "op": "sub",
+          "args": "eax, dword ptr [ecx*4 + 0x4f30b0]"
+        },
+        {
+          "va": "0x40afad",
+          "op": "ret",
+          "args": "8"
+        },
+        {
+          "va": "0x40afb0",
+          "op": "shl",
+          "args": "ecx, 6"
+        },
+        {
+          "va": "0x40afb3",
+          "op": "add",
+          "args": "ecx, esi"
+        },
+        {
+          "va": "0x40afb5",
+          "op": "mov",
+          "args": "eax, dword ptr [ecx*4 + 0x4f30b0]"
+        },
+        {
+          "va": "0x40afbc",
+          "op": "add",
+          "args": "eax, 0x800000"
+        },
+        {
+          "va": "0x40afc1",
+          "op": "pop",
+          "args": "edi"
+        },
+        {
+          "va": "0x40afc2",
+          "op": "pop",
+          "args": "esi"
+        },
+        {
+          "va": "0x40afc3",
+          "op": "pop",
+          "args": "ebx"
+        },
+        {
+          "va": "0x40afc4",
+          "op": "ret",
+          "args": "8"
+        },
+        {
+          "va": "0x40afc7",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x40afc8",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x40afc9",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x40afca",
+          "op": "int3",
+          "args": ""
+        },
+        {
+          "va": "0x40afcb",
+          "op": "int3",
+          "args": ""
+        }
+      ]
+    },
+    {
+      "address": "0x41d6e0",
+      "window_bytes": 64,
+      "sha256": "0ea48c1053a5291010562efdb81e2647a7c72045e866b7f274830f4c14c68d51",
+      "instructions": [
+        {
+          "va": "0x41d6e0",
+          "op": "and",
+          "args": "al, 0x24"
+        },
+        {
+          "va": "0x41d6e2",
+          "op": "mov",
+          "args": "dword ptr [esp + 0x18], esi"
+        },
+        {
+          "va": "0x41d6e6",
+          "op": "fild",
+          "args": "dword ptr [esp + 0x18]"
+        },
+        {
+          "va": "0x41d6ea",
+          "op": "fxch",
+          "args": "st(1)"
+        },
+        {
+          "va": "0x41d6ec",
+          "op": "cmp",
+          "args": "dword ptr [0x44fe2c], 0"
+        },
+        {
+          "va": "0x41d6f3",
+          "op": "jne",
+          "args": "0x41d6f9"
+        },
+        {
+          "va": "0x41d6f5",
+          "op": "fpatan",
+          "args": ""
+        },
+        {
+          "va": "0x41d6f7",
+          "op": "jmp",
+          "args": "0x41d6fe"
+        },
+        {
+          "va": "0x41d6f9",
+          "op": "call",
+          "args": "0x43cd35"
+        },
+        {
+          "va": "0x41d6fe",
+          "op": "fmul",
+          "args": "qword ptr [0x449038]"
+        },
+        {
+          "va": "0x41d704",
+          "op": "call",
+          "args": "0x43bd8c"
+        },
+        {
+          "va": "0x41d709",
+          "op": "mov",
+          "args": "dword ptr [ebx], eax"
+        },
+        {
+          "va": "0x41d70b",
+          "op": "test",
+          "args": "eax, eax"
+        },
+        {
+          "va": "0x41d70d",
+          "op": "jge",
+          "args": "0x41d716"
+        },
+        {
+          "va": "0x41d70f",
+          "op": "add",
+          "args": "eax, 0x1000000"
+        },
+        {
+          "va": "0x41d714",
+          "op": "mov",
+          "args": "dword ptr [ebx], eax"
+        },
+        {
+          "va": "0x41d716",
+          "op": "add",
+          "args": "esi, 0x4000"
+        },
+        {
+          "va": "0x41d71c",
+          "op": "add",
+          "args": "ebx, 4"
+        }
+      ]
+    }
+  ],
+  "note": "Instruction windows may include bytes after a return; semantic interpretation is in docs/PROJECTILE_FIDELITY.md."
+}

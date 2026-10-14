@@ -7,6 +7,7 @@ for(const arena of [1,5,8])for(const character of [0,2,5,8])for(const difficulty
   const input=mode==='CPU'?w.aiInput(w.players[0]):{x:Math.sign(Math.sin(n/37)),y:Math.sign(Math.cos(n/29)),charge:n%80<15,jump:n%60<7,offense:character===2||character===8?n%35<20:n%8===0,defense:n%100<15};
   w.step(input);contacts+=w.events.filter(e=>e.type==='collision').length;
   for(const p of w.players){for(const key of ['x','y','z','vx','vy','vz','radius']){if(!Number.isFinite(p[key]))throw Error(`${arena}/${character}/${difficulty}/${seed}/${mode}: ${key} not finite`);if(['x','y','z'].includes(key)&&!Number.isInteger(p[key]))throw Error(`${key} not integer`);checks++;}if(p.cool.some(c=>c<0||!Number.isInteger(c)))throw Error('Invalid cooldown');if(p.alive&&!p.falling&&!p.captured&&Math.hypot(p.vx,p.vy)>MAX_SPEED+2)throw Error('Planar speed cap violation');if(p.captured)captures++;}
+  for(const shot of w.projectiles){for(const key of ['x','y','z','dx','dy','speed','age','life','angle']){if(!Number.isFinite(shot[key])||!Number.isInteger(shot[key]))throw Error(`Invalid projectile ${shot.kind}/${key}`);checks++;}}
   if(w.door.angle<0||w.door.angle>1)throw Error('Invalid door angle');
  }
  if(!w.finished)throw Error(`Incomplete stress scenario ${arena}/${character}/${difficulty}/${seed}/${mode}`);

@@ -1,3 +1,4 @@
+import {nativeHeading,turnToRadians} from '../outputs/browser/fixed-math.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {World,Q,GRAVITY,MAX_SPEED} from '../outputs/browser/simulation.mjs';
@@ -20,7 +21,7 @@ test('two enlarged collision volumes use summed radius in vertical gate',()=>{co
 test('contact with raised elevator sides does not teleport a floor-level player on top',()=>{const w=quiet(0,5),p=w.players[0],e=w.elevators[1];e.height=e.target=0x24000;e.hold=100;p.x=e.x-Q-p.radius-100;p.y=e.y;p.z=0;p.vx=10000;w.step(idle);assert.ok(p.x<=e.x-Q-p.radius);assert.equal(p.z,0);});
 
 test('counter-steering remains available above the same-direction speed gate',()=>{const w=quiet(),p=w.players[0];p.vx=25000;w.step({x:-1});assert.equal(p.vx,25000-137-983);});
-test('directional attack aim snaps to an eligible target within the recovered sector',()=>{const w=quiet(),[a,b]=w.players;a.x=a.y=0;b.x=2*Q;b.y=Q/2;for(const p of w.players.slice(2))p.alive=false;w.aimAt(a,{x:1,y:0});assert.ok(Math.abs(a.aim-Math.atan2(b.y,b.x))<1e-8);});
+test('directional attack aim snaps to an eligible target within the recovered sector',()=>{const w=quiet(),[a,b]=w.players;a.x=a.y=0;b.x=2*Q;b.y=Q/2;for(const p of w.players.slice(2))p.alive=false;w.aimAt(a,{x:1,y:0});assert.equal(a.aim,turnToRadians(nativeHeading(b.x,b.y)));assert.equal(a.aimTarget,b.slot);});
 test('nuke warning precedes the blast, which disables normal motion',()=>{const w=quiet();w.tick=3899;w.step(idle);assert.ok(w.nukeObject);assert.equal(w.nuke,false);assert.ok(w.events.some(e=>e.type==='soundLoop'&&e.on));for(let n=0;n<500&&!w.nuke;n++)w.step(idle);assert.equal(w.nuke,true);assert.ok(w.players.filter(p=>p.alive).every(p=>p.falling));assert.ok(w.events.some(e=>e.type==='soundLoop'&&!e.on));for(let n=0;n<100&&!w.finished;n++)w.step({x:1,y:1,charge:true});assert.ok(w.finished);});
 
 test('shield collision reflects the attacker while leaving the shield owner unmoved',()=>{const w=quiet(),a=w.players[0],b=w.players.find(p=>p.id===5);a.x=a.y=0;b.x=Q/2;b.y=0;a.vx=10000;b.vx=0;b.defTime=20;const bx=b.x;w.collide(a,b);assert.equal(b.x,bx);assert.equal(b.vx,0);assert.equal(a.vx,-5000);});
