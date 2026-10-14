@@ -5,13 +5,14 @@ import base64,json,re,zipfile,shutil
 root=Path(__file__).resolve().parents[1];app=root/'outputs/browser';out=root/'outputs'
 assets={str(p.relative_to(app/'assets')):'data:'+('audio/wav' if p.suffix=='.wav' else 'image/png')+';base64,'+base64.b64encode(p.read_bytes()).decode() for p in (app/'assets').rglob('*') if p.is_file() and p.suffix in ['.png','.wav']}
 js='const BUNDLED_ASSETS='+json.dumps(assets)+';\nconst tables='+ (app/'assets/tables.json').read_text()+';\n'
-for name in ['fixed-math.mjs','simulation.mjs','render.mjs','audio.mjs','presentation.mjs','ui.mjs','app.mjs']:
+for name in ['math-tables.mjs','fixed-math.mjs','contact-surfaces.mjs','native-ai.mjs','simulation.mjs','render.mjs','audio.mjs','presentation.mjs','ui.mjs','app.mjs']:
  s=(app/name).read_text();s=re.sub(r'^import .*?;\n','',s,flags=re.M);s=re.sub(r'\bexport (?=(const|class|function)\b)','',s)
  s=s.replace('fetch(`assets/${name}.wav`)','fetch(BUNDLED_ASSETS[`${name}.wav`])')
  s=s.replace('im.src=`assets/${path}`','im.src=BUNDLED_ASSETS[path]')
  for expr in ['c.id','p.id']:
   s=s.replace('src="assets/portrait${'+expr+'}.png"','src="${BUNDLED_ASSETS[\'portrait\'+'+expr+'+\'.png\']}"')
  s=s.replace('src="assets/LEVEL0${i+1}.png"','src="${BUNDLED_ASSETS[\'LEVEL0\'+(i+1)+\'.png\']}"')
+ s=s.replace('export default ', 'const lookups=' ) if name=='math-tables.mjs' else s
  js+='\n'+s
 html=(app/'index.html').read_text().replace('<link rel="stylesheet" href="style.css">','<style>'+(app/'style.css').read_text()+'</style>')
 html=re.sub(r'src="assets/([^"]+)"',lambda m:'src="'+assets[m[1]]+'"',html)

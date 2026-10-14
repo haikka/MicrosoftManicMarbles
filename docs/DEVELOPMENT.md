@@ -66,3 +66,7 @@ work/venv/bin/python scripts/emulate_native_normalization.py
 ```
 
 This uses Unicorn to execute the original normalization helper and its float-to-integer conversion in a memory-only x86 harness. It writes analysis/native_normalization_vectors.json and tests/fixtures/native-normalization.json. No Windows startup, installer, imports or whole-game execution occurs. The stored 270 fixtures ship with the tests, so ordinary development and browser play do not require Unicorn or the original executable. See MOTION_CORE_FIDELITY.md for the limited verification scope.
+
+## Native contact, surface and AI fixtures
+
+After original PE extraction and installing the analysis requirements, run `work/venv/bin/python scripts/emulate_contact_surfaces.py`. It uses the memory-only harness to generate lookup tables and contact/slope/defensive-AI/charge fixtures. It writes tracked runtime math-tables.mjs and fixtures, so review the diff. Stored fixtures ship with ordinary tests; Windows, Unicorn and the original executable are not required to play or run those tests. See ORDERED_CONTACT_SURFACE_AI.md for exact addresses and limits.

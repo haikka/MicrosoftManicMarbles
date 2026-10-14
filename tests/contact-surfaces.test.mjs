@@ -1,0 +1,22 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {nativeOrdinaryContact,nativeSlope} from '../outputs/browser/contact-surfaces.mjs';
+const evidence=JSON.parse(fs.readFileSync(new URL('./fixtures/native-contact-surfaces.json',import.meta.url),'utf8'));
+test('ordinary contact translation matches 72 isolated native x86 executions',()=>{for(const c of evidence.contacts){const actual=nativeOrdinaryContact(c.a,c.b,c.angle);for(const [key,result] of [['a',c.resultA],['b',c.resultB]])for(const field of ['velocity','direction','speed'])assert.deepEqual(actual[key][field],result[field],`${key}/${field}/${c.angle}`);}});
+test('slope projection matches 72 isolated native x86 executions',()=>{for(const c of evidence.slopes){const actual=nativeSlope(c.actor,c.actor.temporary,c);for(const [key,field] of [['direction','direction'],['temporary','temporary'],['pending','pending']])assert.deepEqual(actual[key],c.result[field],String(c.angle));}});
+import {nativeDefenseChoice,nativeChargeTracking} from '../outputs/browser/native-ai.mjs';
+import {nativeCos,nativeSin} from '../outputs/browser/fixed-math.mjs';
+import {World,Q} from '../outputs/browser/simulation.mjs';
+test('defensive selector matches 128 actual native AI decisions',()=>{for(const c of evidence.defenses){const a=nativeDefenseChoice(c.species,[0,0,0,0],c.grounded,c.random);assert.equal(a?.mask??0,c.mask);assert.equal(a?.state??1,c.state);assert.equal(a?.duration===60?183:100,c.deadline);}});
+test('charge tracking matches 48 native control decisions including raw-angle turn quirks',()=>{for(const c of evidence.charges){const a=nativeChargeTracking(c.current,c.target,c.remaining,30,14);assert.equal(a.active,c.active);assert.equal(a.remaining,c.resultRemaining);assert.deepEqual(a.angle===null||!a.active?[65536,0]:[nativeCos(a.angle),nativeSin(a.angle)],c.direction);assert.equal(a.active?28180:1000,c.speed);}});
+const idle={x:0,y:0,charge:false,jump:false,offense:false,defense:false};
+function quiet(arena=8){const w=new World({arena,character:0});w.aiInput=()=>({...idle});w.players.forEach((p,i)=>{p.x=(-5+i*3)*Q;p.y=5*Q;p.z=w.floor(p.x,p.y)??0;p.input={...idle};});return w;}
+test('body contacts run before each player integrates in slot order',()=>{const w=quiet(),order=[],old=w.collide.bind(w);w.collide=(a,b)=>{if((a.slot===0&&b.slot===1)||(a.slot===1&&b.slot===0))order.push([a.slot,a.x,b.x]);old(a,b);};const [a,b]=w.players;a.x=0;b.x=Q/2;a.y=b.y=5*Q;w.step({x:1});assert.deepEqual(order[0],[0,0,Q/2]);assert.equal(order[1][0],1);assert.ok(order[1][2]>0);assert.ok(b.x>Q/2);});
+test('ordinary separation moves the other actor rather than splitting the correction',()=>{const w=quiet(),[a,b]=w.players;a.x=0;b.x=Q/2;a.y=b.y=5*Q;w.collide(a,b);assert.equal(a.x,0);assert.equal(b.x,a.radius+b.radius+131);});
+test('Bumpers ramp projection replaces guessed acceleration and adds vertical motion',()=>{const w=quiet(1),p=w.players[0];p.x=5*Q;p.y=0;p.z=Q;w.step(idle);assert.equal(p.vx,-1211);assert.equal(p.vz,0);w.step(idle);assert.ok(p.vz<0);assert.ok(p.z>=w.floor(p.x,p.y));});
+test('uphill steering is cosine-projected before the ramp gravity contribution',()=>{const w=quiet(1),p=w.players[0];p.x=5*Q;p.y=0;p.z=Q;w.step({x:1});assert.equal(p.vx,-516);assert.equal(p.vz,0);});
+test('post-release charge tracking continues through the recovered window and then ends',()=>{const w=quiet(),[a,b]=w.players;a.x=-5*Q;b.x=5*Q;a.y=b.y=5*Q;w.step({charge:true,x:1});w.step(idle);assert.equal(a.chargeActive,true);b.y+=Q;w.step(idle);assert.ok(a.motion.dir.y>0);for(let n=0;n<14;n++)w.step(idle);assert.equal(a.chargeActive,false);});
+test('native defensive reaction requires ready counters and an actual targeted charging threat',()=>{const w=quiet(),[a,b]=w.players;a.chargeActive=true;a.aimTarget=b.slot;a.x=0;b.x=2*Q;a.y=b.y=5*Q;w.frameRandom=1;const input=World.prototype.aiInput.call(w,b);assert.equal(input.defense,true);assert.equal(b.ai.nativeDefense.state,0x40000);assert.equal(nativeDefenseChoice(2,[0,0,1,0],true,1),null);});
+
+test("Pete activates a native brake choice before considering its stationary exit",()=>{const w=quiet(),a=w.players[0],p=w.players[3];a.chargeActive=true;a.aimTarget=p.slot;a.x=0;p.x=2*Q;a.y=p.y=5*Q;w.frameRandom=1;const input=World.prototype.aiInput.call(w,p);assert.equal(input.defense,true);assert.equal(p.ai.nativeDefense.started,w.tick);});

@@ -41,3 +41,7 @@ Wall-clock tick scheduling, some AI decisions/difficulty responses, unresolved p
 ## Resolved during this investigation
 
 MMB is the main PE executable; the compressed EX_ is a CD launcher stub. Active characters are IDs0/2/5/8. Arena IDs1/5/8 map to Bumpers/4 Corners/Trap Door. Rendering mixes software-projected arena geometry with sprites. Physics is mostly16.16 fixed point. The character palette-mask system, default keyboard bindings, charge-on-release, rolling-frame offsets, sound IDs, survivor music changes and score target comparison have concrete binary evidence. See BINARY_ANALYSIS.md for addresses and limits.
+
+## Build 0.10.0 progress
+
+Native lookup initialization, ordinary contact response, shared slope math, charge tracking and defensive AI choices now have isolated x86 fixtures. Ordinary contact ordering and Bumpers slope mapping were integrated. This resolves selected formulas, not the whole original frame. Asymmetric shield dispatch, complete trap/platform surface mapping, native navigation/attack/difficulty/RNG order and runtime cadence remain open; see ORDERED_CONTACT_SURFACE_AI.md.

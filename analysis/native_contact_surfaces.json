@@ -1,0 +1,9973 @@
+{
+  "executable_sha256": "e737e7ab7b004b58de60f226edd562d47c71157c7850cf88d943f3903ae89f46",
+  "contacts": [
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          65536,
+          0,
+          0
+        ],
+        "speed": 10000
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          65536,
+          0,
+          0
+        ],
+        "speed": 0,
+        "diameter": 88473
+      },
+      "angle": 0,
+      "resultA": {
+        "speed": 16,
+        "direction": [
+          65536,
+          0,
+          0
+        ],
+        "velocity": [
+          16,
+          0,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 9984,
+        "direction": [
+          65529,
+          0,
+          0
+        ],
+        "velocity": [
+          9984,
+          0,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          34036,
+          -56004,
+          0
+        ],
+        "speed": 18377
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          -51911,
+          -40002,
+          0
+        ],
+        "speed": 27614
+      },
+      "angle": 15253504,
+      "resultA": {
+        "speed": 12256,
+        "direction": [
+          -64845,
+          -9592,
+          0
+        ],
+        "velocity": [
+          -12128,
+          -1794,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 30764,
+        "direction": [
+          -431,
+          -65531,
+          0
+        ],
+        "velocity": [
+          -202,
+          -30767,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          2412,
+          -65491,
+          0
+        ],
+        "speed": 1586
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          -64703,
+          -10410,
+          0
+        ],
+        "speed": 9296
+      },
+      "angle": 7438336,
+      "resultA": {
+        "speed": 9360,
+        "direction": [
+          57099,
+          -32163,
+          0
+        ],
+        "velocity": [
+          8156,
+          -4594,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 17340,
+        "direction": [
+          -65292,
+          5789,
+          0
+        ],
+        "velocity": [
+          -17276,
+          1532,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          1206,
+          -65524,
+          0
+        ],
+        "speed": 23662
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          48288,
+          44308,
+          0
+        ],
+        "speed": 495
+      },
+      "angle": 12337152,
+      "resultA": {
+        "speed": 2612,
+        "direction": [
+          65584,
+          -1280,
+          0
+        ],
+        "velocity": [
+          2614,
+          -51,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 23340,
+        "direction": [
+          -5096,
+          -65342,
+          0
+        ],
+        "velocity": [
+          -1815,
+          -23273,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          63943,
+          14359,
+          0
+        ],
+        "speed": 13317
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          65091,
+          7623,
+          0
+        ],
+        "speed": 5530
+      },
+      "angle": 11419648,
+      "resultA": {
+        "speed": 16880,
+        "direction": [
+          58712,
+          29106,
+          0
+        ],
+        "velocity": [
+          15125,
+          7498,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 5176,
+        "direction": [
+          42541,
+          -49860,
+          0
+        ],
+        "velocity": [
+          3360,
+          -3938,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          -65179,
+          -6823,
+          0
+        ],
+        "speed": 25307
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          -43412,
+          -49095,
+          0
+        ],
+        "speed": 8211
+      },
+      "angle": 11091968,
+      "resultA": {
+        "speed": 21424,
+        "direction": [
+          -64418,
+          12056,
+          0
+        ],
+        "velocity": [
+          -21061,
+          3942,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 15912,
+        "direction": [
+          -39325,
+          -52421,
+          0
+        ],
+        "velocity": [
+          -9549,
+          -12729,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          56004,
+          34036,
+          0
+        ],
+        "speed": 17952
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          -51911,
+          -40002,
+          0
+        ],
+        "speed": 20140
+      },
+      "angle": 13746176,
+      "resultA": {
+        "speed": 19644,
+        "direction": [
+          42379,
+          49999,
+          0
+        ],
+        "velocity": [
+          12704,
+          14988,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 22356,
+        "direction": [
+          -39028,
+          -52632,
+          0
+        ],
+        "velocity": [
+          -13317,
+          -17959,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          32302,
+          -57022,
+          0
+        ],
+        "speed": 11654
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          -49360,
+          43110,
+          0
+        ],
+        "speed": 9666
+      },
+      "angle": 3293184,
+      "resultA": {
+        "speed": 20932,
+        "direction": [
+          6230,
+          -65248,
+          0
+        ],
+        "velocity": [
+          1990,
+          -20840,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 17416,
+        "direction": [
+          -13272,
+          64184,
+          0
+        ],
+        "velocity": [
+          -3527,
+          17058,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          17479,
+          -63162,
+          0
+        ],
+        "speed": 25962
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          -45768,
+          -46906,
+          0
+        ],
+        "speed": 8614,
+        "diameter": 88473
+      },
+      "angle": 966656,
+      "resultA": {
+        "speed": 30320,
+        "direction": [
+          -12237,
+          -64376,
+          0
+        ],
+        "velocity": [
+          -5662,
+          -29788,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 7584,
+        "direction": [
+          4786,
+          -65367,
+          0
+        ],
+        "velocity": [
+          554,
+          -7565,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          51911,
+          -40002,
+          0
+        ],
+        "speed": 2702
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          57022,
+          -32302,
+          0
+        ],
+        "speed": 24461
+      },
+      "angle": 3948544,
+      "resultA": {
+        "speed": 10272,
+        "direction": [
+          8631,
+          -64986,
+          0
+        ],
+        "velocity": [
+          1353,
+          -10186,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 22348,
+        "direction": [
+          64701,
+          -10323,
+          0
+        ],
+        "velocity": [
+          22070,
+          -3521,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          -61705,
+          22078,
+          0
+        ],
+        "speed": 12087
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          -19792,
+          62475,
+          0
+        ],
+        "speed": 19444
+      },
+      "angle": 8699904,
+      "resultA": {
+        "speed": 6548,
+        "direction": [
+          -43595,
+          48978,
+          0
+        ],
+        "velocity": [
+          -4356,
+          4894,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 21908,
+        "direction": [
+          -38581,
+          52980,
+          0
+        ],
+        "velocity": [
+          -12898,
+          17712,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          -15142,
+          63762,
+          0
+        ],
+        "speed": 6809
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          -53348,
+          -38064,
+          0
+        ],
+        "speed": 21437
+      },
+      "angle": 13942784,
+      "resultA": {
+        "speed": 15364,
+        "direction": [
+          -24808,
+          60660,
+          0
+        ],
+        "velocity": [
+          -5817,
+          14224,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 24008,
+        "direction": [
+          -36052,
+          -54730,
+          0
+        ],
+        "velocity": [
+          -13208,
+          -20051,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          -20938,
+          62100,
+          0
+        ],
+        "speed": 20041
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          17091,
+          -63268,
+          0
+        ],
+        "speed": 292
+      },
+      "angle": 7913472,
+      "resultA": {
+        "speed": 17556,
+        "direction": [
+          11122,
+          64582,
+          0
+        ],
+        "velocity": [
+          2980,
+          17303,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 9412,
+        "direction": [
+          -64804,
+          9782,
+          0
+        ],
+        "velocity": [
+          -9307,
+          1405,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          -4821,
+          65358,
+          0
+        ],
+        "speed": 26548
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          52639,
+          39039,
+          0
+        ],
+        "speed": 4328
+      },
+      "angle": 9289728,
+      "resultA": {
+        "speed": 27528,
+        "direction": [
+          2370,
+          65470,
+          0
+        ],
+        "velocity": [
+          996,
+          27510,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 1628,
+        "direction": [
+          21214,
+          62113,
+          0
+        ],
+        "velocity": [
+          527,
+          1543,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          -37736,
+          -53581,
+          0
+        ],
+        "speed": 23831
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          63473,
+          -16313,
+          0
+        ],
+        "speed": 20909
+      },
+      "angle": 4849664,
+      "resultA": {
+        "speed": 27136,
+        "direction": [
+          -30382,
+          -58073,
+          0
+        ],
+        "velocity": [
+          -12580,
+          -24046,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 19116,
+        "direction": [
+          65493,
+          -2205,
+          0
+        ],
+        "velocity": [
+          19107,
+          -643,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          57022,
+          -32302,
+          0
+        ],
+        "speed": 4287
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          -29824,
+          -58356,
+          0
+        ],
+        "speed": 2804
+      },
+      "angle": 11796480,
+      "resultA": {
+        "speed": 4240,
+        "direction": [
+          65008,
+          -8424,
+          0
+        ],
+        "velocity": [
+          4206,
+          -545,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 4424,
+        "direction": [
+          -25969,
+          -60232,
+          0
+        ],
+        "velocity": [
+          -1753,
+          -4066,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          -59583,
+          27291,
+          0
+        ],
+        "speed": 8198
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          -62228,
+          -20557,
+          0
+        ],
+        "speed": 20121,
+        "diameter": 88473
+      },
+      "angle": 13893632,
+      "resultA": {
+        "speed": 8712,
+        "direction": [
+          -58322,
+          29894,
+          0
+        ],
+        "velocity": [
+          -7753,
+          3974,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 40136,
+        "direction": [
+          -61904,
+          -21527,
+          0
+        ],
+        "velocity": [
+          -37912,
+          -13184,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          9218,
+          64884,
+          0
+        ],
+        "speed": 8808
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          38390,
+          -53114,
+          0
+        ],
+        "speed": 27345
+      },
+      "angle": 15450112,
+      "resultA": {
+        "speed": 31516,
+        "direction": [
+          -47404,
+          45241,
+          0
+        ],
+        "velocity": [
+          -22800,
+          21760,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 53324,
+        "direction": [
+          49209,
+          -43247,
+          0
+        ],
+        "velocity": [
+          40056,
+          -35202,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          49360,
+          -43110,
+          0
+        ],
+        "speed": 11208
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          -48828,
+          43712,
+          0
+        ],
+        "speed": 13848
+      },
+      "angle": 4702208,
+      "resultA": {
+        "speed": 29416,
+        "direction": [
+          27126,
+          -59650,
+          0
+        ],
+        "velocity": [
+          12178,
+          -26778,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 31900,
+        "direction": [
+          -28865,
+          58820,
+          0
+        ],
+        "velocity": [
+          -14055,
+          28641,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          -45189,
+          47464,
+          0
+        ],
+        "speed": 15381
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          -64884,
+          -9218,
+          0
+        ],
+        "speed": 17461
+      },
+      "angle": 11698176,
+      "resultA": {
+        "speed": 25944,
+        "direction": [
+          -14479,
+          63902,
+          0
+        ],
+        "velocity": [
+          -5733,
+          25304,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 27700,
+        "direction": [
+          -52416,
+          -39313,
+          0
+        ],
+        "velocity": [
+          -22161,
+          -16621,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          -64939,
+          -8819,
+          0
+        ],
+        "speed": 25239
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          -57797,
+          -30893,
+          0
+        ],
+        "speed": 12326
+      },
+      "angle": 2686976,
+      "resultA": {
+        "speed": 29136,
+        "direction": [
+          -62946,
+          -18220,
+          0
+        ],
+        "velocity": [
+          -27988,
+          -8101,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 7968,
+        "direction": [
+          -64917,
+          -9105,
+          0
+        ],
+        "velocity": [
+          -7893,
+          -1107,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          -51911,
+          40002,
+          0
+        ],
+        "speed": 5064
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          -63854,
+          14751,
+          0
+        ],
+        "speed": 3474
+      },
+      "angle": 7618560,
+      "resultA": {
+        "speed": 4000,
+        "direction": [
+          -47497,
+          45235,
+          0
+        ],
+        "velocity": [
+          -2899,
+          2761,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 4632,
+        "direction": [
+          -63640,
+          15704,
+          0
+        ],
+        "velocity": [
+          -4498,
+          1110,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          44011,
+          -48558,
+          0
+        ],
+        "speed": 3936
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          7223,
+          -65136,
+          0
+        ],
+        "speed": 5106
+      },
+      "angle": 262144,
+      "resultA": {
+        "speed": 3164,
+        "direction": [
+          10356,
+          -64790,
+          0
+        ],
+        "velocity": [
+          500,
+          -3128,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 5564,
+        "direction": [
+          31860,
+          -57290,
+          0
+        ],
+        "velocity": [
+          2705,
+          -4864,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          -63268,
+          -17091,
+          0
+        ],
+        "speed": 20366
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          61971,
+          21319,
+          0
+        ],
+        "speed": 25688
+      },
+      "angle": 12189696,
+      "resultA": {
+        "speed": 21900,
+        "direction": [
+          -50230,
+          42094,
+          0
+        ],
+        "velocity": [
+          -16787,
+          14068,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 24084,
+        "direction": [
+          58263,
+          -29994,
+          0
+        ],
+        "velocity": [
+          21415,
+          -11024,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          22833,
+          61429,
+          0
+        ],
+        "speed": 27720
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          -65136,
+          -7223,
+          0
+        ],
+        "speed": 9212,
+        "diameter": 88473
+      },
+      "angle": 2588672,
+      "resultA": {
+        "speed": 13644,
+        "direction": [
+          -58920,
+          -28702,
+          0
+        ],
+        "velocity": [
+          -12268,
+          -5976,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 30144,
+        "direction": [
+          7854,
+          65056,
+          0
+        ],
+        "velocity": [
+          3613,
+          29927,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          -65491,
+          -2412,
+          0
+        ],
+        "speed": 17802
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          -32999,
+          -56621,
+          0
+        ],
+        "speed": 17011
+      },
+      "angle": 5111808,
+      "resultA": {
+        "speed": 20108,
+        "direction": [
+          -40227,
+          -51737,
+          0
+        ],
+        "velocity": [
+          -12344,
+          -15876,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 14020,
+        "direction": [
+          -65490,
+          2444,
+          0
+        ],
+        "velocity": [
+          -14012,
+          523,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          -54713,
+          -36074,
+          0
+        ],
+        "speed": 14083
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          63268,
+          17091,
+          0
+        ],
+        "speed": 21492
+      },
+      "angle": 5832704,
+      "resultA": {
+        "speed": 15928,
+        "direction": [
+          -29673,
+          -58444,
+          0
+        ],
+        "velocity": [
+          -7212,
+          -14205,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 20192,
+        "direction": [
+          52577,
+          39126,
+          0
+        ],
+        "velocity": [
+          16202,
+          12057,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          63053,
+          -17866,
+          0
+        ],
+        "speed": 27692
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          -22078,
+          -61705,
+          0
+        ],
+        "speed": 15607
+      },
+      "angle": 14958592,
+      "resultA": {
+        "speed": 11928,
+        "direction": [
+          58342,
+          29866,
+          0
+        ],
+        "velocity": [
+          10619,
+          5436,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 29700,
+        "direction": [
+          23748,
+          -61066,
+          0
+        ],
+        "velocity": [
+          10765,
+          -27681,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          -33692,
+          56212,
+          0
+        ],
+        "speed": 18413
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          -49886,
+          -42501,
+          0
+        ],
+        "speed": 13732
+      },
+      "angle": 13762560,
+      "resultA": {
+        "speed": 40316,
+        "direction": [
+          -30635,
+          57911,
+          0
+        ],
+        "velocity": [
+          -18852,
+          35638,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 28768,
+        "direction": [
+          -2433,
+          -65476,
+          0
+        ],
+        "velocity": [
+          -1068,
+          -28751,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          -15923,
+          -63571,
+          0
+        ],
+        "speed": 20508
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          8421,
+          64992,
+          0
+        ],
+        "speed": 11469
+      },
+      "angle": 7798784,
+      "resultA": {
+        "speed": 20500,
+        "direction": [
+          -13495,
+          -64131,
+          0
+        ],
+        "velocity": [
+          -4222,
+          -20064,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 11564,
+        "direction": [
+          4034,
+          65414,
+          0
+        ],
+        "velocity": [
+          712,
+          11543,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          61568,
+          22456,
+          0
+        ],
+        "speed": 25288
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          -65531,
+          -804,
+          0
+        ],
+        "speed": 3847
+      },
+      "angle": 4915200,
+      "resultA": {
+        "speed": 25224,
+        "direction": [
+          62447,
+          19843,
+          0
+        ],
+        "velocity": [
+          24040,
+          7639,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 4244,
+        "direction": [
+          -63789,
+          15086,
+          0
+        ],
+        "velocity": [
+          -4131,
+          977,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          -58172,
+          30181,
+          0
+        ],
+        "speed": 27194
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          63053,
+          17866,
+          0
+        ],
+        "speed": 23585
+      },
+      "angle": 6930432,
+      "resultA": {
+        "speed": 15800,
+        "direction": [
+          51669,
+          -40306,
+          0
+        ],
+        "velocity": [
+          12458,
+          -9718,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 31864,
+        "direction": [
+          -28600,
+          58963,
+          0
+        ],
+        "velocity": [
+          -13906,
+          28670,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          22456,
+          61568,
+          0
+        ],
+        "speed": 4100
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          -63268,
+          17091,
+          0
+        ],
+        "speed": 2016,
+        "diameter": 88473
+      },
+      "angle": 4358144,
+      "resultA": {
+        "speed": 2156,
+        "direction": [
+          47084,
+          45716,
+          0
+        ],
+        "velocity": [
+          1549,
+          1504,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 5276,
+        "direction": [
+          -50156,
+          42206,
+          0
+        ],
+        "velocity": [
+          -4038,
+          3398,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          -37075,
+          -54040,
+          0
+        ],
+        "speed": 12897
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          -44897,
+          -47740,
+          0
+        ],
+        "speed": 16310
+      },
+      "angle": 13565952,
+      "resultA": {
+        "speed": 12752,
+        "direction": [
+          -37970,
+          -53412,
+          0
+        ],
+        "velocity": [
+          -7389,
+          -10394,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 16424,
+        "direction": [
+          -44220,
+          -48374,
+          0
+        ],
+        "velocity": [
+          -11082,
+          -12123,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          -58356,
+          29824,
+          0
+        ],
+        "speed": 21337
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          -8819,
+          -64939,
+          0
+        ],
+        "speed": 25812
+      },
+      "angle": 3686400,
+      "resultA": {
+        "speed": 32884,
+        "direction": [
+          -49777,
+          -42597,
+          0
+        ],
+        "velocity": [
+          -24986,
+          -21382,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 6060,
+        "direction": [
+          27165,
+          59641,
+          0
+        ],
+        "velocity": [
+          2512,
+          5515,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          26925,
+          -59749,
+          0
+        ],
+        "speed": 25092
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          -42806,
+          -49624,
+          0
+        ],
+        "speed": 10639
+      },
+      "angle": 9338880,
+      "resultA": {
+        "speed": 28060,
+        "direction": [
+          48109,
+          -44482,
+          0
+        ],
+        "velocity": [
+          20604,
+          -19050,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 20940,
+        "direction": [
+          -53962,
+          -37181,
+          0
+        ],
+        "velocity": [
+          -17246,
+          -11883,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          -38390,
+          -53114,
+          0
+        ],
+        "speed": 13177
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          -57022,
+          -32302,
+          0
+        ],
+        "speed": 22686
+      },
+      "angle": 13090816,
+      "resultA": {
+        "speed": 11888,
+        "direction": [
+          -44648,
+          -47977,
+          0
+        ],
+        "velocity": [
+          -8099,
+          -8703,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 23404,
+        "direction": [
+          -54202,
+          -36843,
+          0
+        ],
+        "velocity": [
+          -19359,
+          -13159,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          61971,
+          -21319,
+          0
+        ],
+        "speed": 9262
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          -13966,
+          64030,
+          0
+        ],
+        "speed": 14683
+      },
+      "angle": 12812288,
+      "resultA": {
+        "speed": 16744,
+        "direction": [
+          28162,
+          59165,
+          0
+        ],
+        "velocity": [
+          7197,
+          15120,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 4100,
+        "direction": [
+          -25080,
+          -60549,
+          0
+        ],
+        "velocity": [
+          -1569,
+          -3788,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          -60998,
+          -23960,
+          0
+        ],
+        "speed": 5750
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          -45768,
+          -46906,
+          0
+        ],
+        "speed": 6767
+      },
+      "angle": 3309568,
+      "resultA": {
+        "speed": 7364,
+        "direction": [
+          -53984,
+          -37182,
+          0
+        ],
+        "velocity": [
+          -6066,
+          -4178,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 4872,
+        "direction": [
+          -53967,
+          -37247,
+          0
+        ],
+        "velocity": [
+          -4012,
+          -2769,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          402,
+          -65534,
+          0
+        ],
+        "speed": 4437
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          -4420,
+          -65386,
+          0
+        ],
+        "speed": 26273
+      },
+      "angle": 7634944,
+      "resultA": {
+        "speed": 7164,
+        "direction": [
+          39837,
+          -52068,
+          0
+        ],
+        "velocity": [
+          4355,
+          -5692,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 25692,
+        "direction": [
+          -15560,
+          -63663,
+          0
+        ],
+        "velocity": [
+          -6100,
+          -24958,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          -25450,
+          60392,
+          0
+        ],
+        "speed": 24918
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          6423,
+          -65220,
+          0
+        ],
+        "speed": 15214,
+        "diameter": 88473
+      },
+      "angle": 114688,
+      "resultA": {
+        "speed": 29896,
+        "direction": [
+          -43057,
+          49381,
+          0
+        ],
+        "velocity": [
+          -19648,
+          22534,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 32540,
+        "direction": [
+          26083,
+          -60117,
+          0
+        ],
+        "velocity": [
+          12953,
+          -29854,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          -65524,
+          -1206,
+          0
+        ],
+        "speed": 9865
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          52639,
+          39039,
+          0
+        ],
+        "speed": 10060
+      },
+      "angle": 11501568,
+      "resultA": {
+        "speed": 12428,
+        "direction": [
+          -25762,
+          60269,
+          0
+        ],
+        "velocity": [
+          -4886,
+          11431,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 6420,
+        "direction": [
+          31665,
+          -57380,
+          0
+        ],
+        "velocity": [
+          3102,
+          -5621,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          19792,
+          62475,
+          0
+        ],
+        "speed": 16945
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          -6423,
+          -65220,
+          0
+        ],
+        "speed": 13250
+      },
+      "angle": 9879552,
+      "resultA": {
+        "speed": 35428,
+        "direction": [
+          42071,
+          50246,
+          0
+        ],
+        "velocity": [
+          22746,
+          27166,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 30720,
+        "direction": [
+          -40370,
+          -51615,
+          0
+        ],
+        "velocity": [
+          -18928,
+          -24200,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          -61971,
+          21319,
+          0
+        ],
+        "speed": 3676
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          -65136,
+          7223,
+          0
+        ],
+        "speed": 22351
+      },
+      "angle": 6225920,
+      "resultA": {
+        "speed": 10564,
+        "direction": [
+          37001,
+          -54098,
+          0
+        ],
+        "velocity": [
+          5965,
+          -8721,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 33988,
+        "direction": [
+          -61027,
+          23863,
+          0
+        ],
+        "velocity": [
+          -31657,
+          12379,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          -25079,
+          60547,
+          0
+        ],
+        "speed": 22096
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          -18638,
+          -62829,
+          0
+        ],
+        "speed": 15221
+      },
+      "angle": 6225920,
+      "resultA": {
+        "speed": 10880,
+        "direction": [
+          65535,
+          632,
+          0
+        ],
+        "velocity": [
+          10880,
+          105,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 24344,
+        "direction": [
+          -63693,
+          15381,
+          0
+        ],
+        "velocity": [
+          -23665,
+          5715,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          2412,
+          -65491,
+          0
+        ],
+        "speed": 26304
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          31600,
+          -57414,
+          0
+        ],
+        "speed": 17307
+      },
+      "angle": 14221312,
+      "resultA": {
+        "speed": 22380,
+        "direction": [
+          -5367,
+          -65309,
+          0
+        ],
+        "velocity": [
+          -1833,
+          -22307,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 22148,
+        "direction": [
+          32980,
+          -56641,
+          0
+        ],
+        "velocity": [
+          11146,
+          -19142,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          53348,
+          38064,
+          0
+        ],
+        "speed": 4375
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          -63571,
+          15923,
+          0
+        ],
+        "speed": 8898
+      },
+      "angle": 16629760,
+      "resultA": {
+        "speed": 9008,
+        "direction": [
+          -61244,
+          23307,
+          0
+        ],
+        "velocity": [
+          -8419,
+          3204,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 3664,
+        "direction": [
+          59881,
+          26792,
+          0
+        ],
+        "velocity": [
+          3348,
+          1498,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          -65043,
+          -8022,
+          0
+        ],
+        "speed": 3472
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          -8022,
+          65043,
+          0
+        ],
+        "speed": 6272
+      },
+      "angle": 15794176,
+      "resultA": {
+        "speed": 3508,
+        "direction": [
+          -65125,
+          -7641,
+          0
+        ],
+        "velocity": [
+          -3486,
+          -409,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 6248,
+        "direction": [
+          -7636,
+          65111,
+          0
+        ],
+        "velocity": [
+          -728,
+          6208,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          -55152,
+          35400,
+          0
+        ],
+        "speed": 19366
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          -39362,
+          52398,
+          0
+        ],
+        "speed": 8582,
+        "diameter": 88473
+      },
+      "angle": 7618560,
+      "resultA": {
+        "speed": 14900,
+        "direction": [
+          -51829,
+          40113,
+          0
+        ],
+        "velocity": [
+          -11786,
+          9122,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 21128,
+        "direction": [
+          -45969,
+          46712,
+          0
+        ],
+        "velocity": [
+          -14821,
+          15061,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          23586,
+          -61144,
+          0
+        ],
+        "speed": 4896
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          64939,
+          -8819,
+          0
+        ],
+        "speed": 1468
+      },
+      "angle": 32768,
+      "resultA": {
+        "speed": 4832,
+        "direction": [
+          21388,
+          -61981,
+          0
+        ],
+        "velocity": [
+          1577,
+          -4570,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 1648,
+        "direction": [
+          65177,
+          -7795,
+          0
+        ],
+        "velocity": [
+          1639,
+          -196,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          35738,
+          -54933,
+          0
+        ],
+        "speed": 13037
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          804,
+          -65531,
+          0
+        ],
+        "speed": 21750
+      },
+      "angle": 6324224,
+      "resultA": {
+        "speed": 15708,
+        "direction": [
+          37801,
+          -53534,
+          0
+        ],
+        "velocity": [
+          9061,
+          -12832,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 19916,
+        "direction": [
+          -5548,
+          -65291,
+          0
+        ],
+        "velocity": [
+          -1686,
+          -19845,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          -2412,
+          -65491,
+          0
+        ],
+        "speed": 18383
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          -35400,
+          -55152,
+          0
+        ],
+        "speed": 16098
+      },
+      "angle": 13746176,
+      "resultA": {
+        "speed": 12096,
+        "direction": [
+          -21114,
+          -62047,
+          0
+        ],
+        "velocity": [
+          -3897,
+          -11452,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 21184,
+        "direction": [
+          -16937,
+          -63300,
+          0
+        ],
+        "velocity": [
+          -5476,
+          -20467,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          -15533,
+          -63668,
+          0
+        ],
+        "speed": 16361
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          26925,
+          -59749,
+          0
+        ],
+        "speed": 18668
+      },
+      "angle": 10338304,
+      "resultA": {
+        "speed": 10844,
+        "direction": [
+          11868,
+          -64449,
+          0
+        ],
+        "velocity": [
+          1964,
+          -10665,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 22324,
+        "direction": [
+          5363,
+          -65316,
+          0
+        ],
+        "velocity": [
+          1827,
+          -22250,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          60392,
+          -25450,
+          0
+        ],
+        "speed": 2436
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          2412,
+          65491,
+          0
+        ],
+        "speed": 27315
+      },
+      "angle": 13516800,
+      "resultA": {
+        "speed": 25144,
+        "direction": [
+          -18023,
+          62984,
+          0
+        ],
+        "velocity": [
+          -6917,
+          24174,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 10396,
+        "direction": [
+          64083,
+          13716,
+          0
+        ],
+        "velocity": [
+          10166,
+          2176,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          14751,
+          63854,
+          0
+        ],
+        "speed": 672
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          65294,
+          -5622,
+          0
+        ],
+        "speed": 531
+      },
+      "angle": 6422528,
+      "resultA": {
+        "speed": 700,
+        "direction": [
+          63756,
+          16383,
+          0
+        ],
+        "velocity": [
+          681,
+          175,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 432,
+        "direction": [
+          -152,
+          65687,
+          0
+        ],
+        "velocity": [
+          -1,
+          433,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          -61144,
+          -23586,
+          0
+        ],
+        "speed": 79
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          -25820,
+          60235,
+          0
+        ],
+        "speed": 16580
+      },
+      "angle": 4997120,
+      "resultA": {
+        "speed": 16308,
+        "direction": [
+          19108,
+          -62698,
+          0
+        ],
+        "velocity": [
+          4755,
+          -15602,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 32836,
+        "direction": [
+          -22669,
+          61471,
+          0
+        ],
+        "velocity": [
+          -11362,
+          30811,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          63762,
+          -15142,
+          0
+        ],
+        "speed": 8254
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          25079,
+          60547,
+          0
+        ],
+        "speed": 27626,
+        "diameter": 88473
+      },
+      "angle": 14909440,
+      "resultA": {
+        "speed": 17536,
+        "direction": [
+          -40084,
+          51845,
+          0
+        ],
+        "velocity": [
+          -10728,
+          13876,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 53248,
+        "direction": [
+          49096,
+          43387,
+          0
+        ],
+        "velocity": [
+          39901,
+          35261,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          -51166,
+          -40950,
+          0
+        ],
+        "speed": 17952
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          -64884,
+          9218,
+          0
+        ],
+        "speed": 3181
+      },
+      "angle": 7356416,
+      "resultA": {
+        "speed": 15964,
+        "direction": [
+          -35812,
+          -54882,
+          0
+        ],
+        "velocity": [
+          -8725,
+          -13371,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 8832,
+        "direction": [
+          -62632,
+          19291,
+          0
+        ],
+        "velocity": [
+          -8441,
+          2600,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          -60075,
+          -26189,
+          0
+        ],
+        "speed": 3460
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          18253,
+          -62942,
+          0
+        ],
+        "speed": 23503
+      },
+      "angle": 9519104,
+      "resultA": {
+        "speed": 3172,
+        "direction": [
+          -60142,
+          -26136,
+          0
+        ],
+        "velocity": [
+          -2911,
+          -1265,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 23544,
+        "direction": [
+          17492,
+          -63154,
+          0
+        ],
+        "velocity": [
+          6285,
+          -22691,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          -58718,
+          29105,
+          0
+        ],
+        "speed": 27424
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          -48288,
+          -44308,
+          0
+        ],
+        "speed": 10849
+      },
+      "angle": 16564224,
+      "resultA": {
+        "speed": 44628,
+        "direction": [
+          -62387,
+          19980,
+          0
+        ],
+        "velocity": [
+          -42504,
+          13613,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 13252,
+        "direction": [
+          49151,
+          -43366,
+          0
+        ],
+        "velocity": [
+          9939,
+          -8769,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          65136,
+          7223,
+          0
+        ],
+        "speed": 11322
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          -4821,
+          65358,
+          0
+        ],
+        "speed": 25383
+      },
+      "angle": 7127040,
+      "resultA": {
+        "speed": 32448,
+        "direction": [
+          62999,
+          -18063,
+          0
+        ],
+        "velocity": [
+          31195,
+          -8944,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 41668,
+        "direction": [
+          -34293,
+          55823,
+          0
+        ],
+        "velocity": [
+          -21811,
+          35505,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          -60547,
+          -25079,
+          0
+        ],
+        "speed": 7119
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          42806,
+          49624,
+          0
+        ],
+        "speed": 24020
+      },
+      "angle": 9469952,
+      "resultA": {
+        "speed": 21560,
+        "direction": [
+          60127,
+          26063,
+          0
+        ],
+        "velocity": [
+          19785,
+          8576,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 12700,
+        "direction": [
+          -55080,
+          35532,
+          0
+        ],
+        "velocity": [
+          -10674,
+          6886,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          -13966,
+          -64030,
+          0
+        ],
+        "speed": 1223
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          2814,
+          -65475,
+          0
+        ],
+        "speed": 4803
+      },
+      "angle": 2244608,
+      "resultA": {
+        "speed": 3472,
+        "direction": [
+          -34598,
+          -55701,
+          0
+        ],
+        "velocity": [
+          -1833,
+          -2951,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 3524,
+        "direction": [
+          33064,
+          -56590,
+          0
+        ],
+        "velocity": [
+          1778,
+          -3043,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          -59583,
+          -27291,
+          0
+        ],
+        "speed": 1758
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          -39682,
+          52155,
+          0
+        ],
+        "speed": 12196
+      },
+      "angle": 16285696,
+      "resultA": {
+        "speed": 8908,
+        "direction": [
+          -65377,
+          4590,
+          0
+        ],
+        "velocity": [
+          -8887,
+          624,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 8348,
+        "direction": [
+          -762,
+          65528,
+          0
+        ],
+        "velocity": [
+          -97,
+          8348,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          37736,
+          -53581,
+          0
+        ],
+        "speed": 12561
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          -46340,
+          46340,
+          0
+        ],
+        "speed": 9170,
+        "diameter": 88473
+      },
+      "angle": 10158080,
+      "resultA": {
+        "speed": 12576,
+        "direction": [
+          43881,
+          -48681,
+          0
+        ],
+        "velocity": [
+          8421,
+          -9342,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 18584,
+        "direction": [
+          -49927,
+          42457,
+          0
+        ],
+        "velocity": [
+          -14158,
+          12040,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          36074,
+          -54713,
+          0
+        ],
+        "speed": 8975
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          -32651,
+          56822,
+          0
+        ],
+        "speed": 22855
+      },
+      "angle": 4259840,
+      "resultA": {
+        "speed": 35736,
+        "direction": [
+          10307,
+          -64695,
+          0
+        ],
+        "velocity": [
+          5623,
+          -35294,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 49120,
+        "direction": [
+          -16102,
+          63520,
+          0
+        ],
+        "velocity": [
+          -12070,
+          47617,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          33346,
+          -56417,
+          0
+        ],
+        "speed": 20768
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          -60075,
+          26189,
+          0
+        ],
+        "speed": 24602
+      },
+      "angle": 9388032,
+      "resultA": {
+        "speed": 31240,
+        "direction": [
+          61750,
+          -21955,
+          0
+        ],
+        "velocity": [
+          29438,
+          -10466,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 41492,
+        "direction": [
+          -65412,
+          3818,
+          0
+        ],
+        "velocity": [
+          -41423,
+          2418,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          62942,
+          18253,
+          0
+        ],
+        "speed": 19752
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          -51416,
+          40636,
+          0
+        ],
+        "speed": 20461
+      },
+      "angle": 5226496,
+      "resultA": {
+        "speed": 29496,
+        "direction": [
+          58856,
+          -28831,
+          0
+        ],
+        "velocity": [
+          26492,
+          -12977,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 39076,
+        "direction": [
+          -39530,
+          52254,
+          0
+        ],
+        "velocity": [
+          -23575,
+          31164,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          63943,
+          -14359,
+          0
+        ],
+        "speed": 25280
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          62942,
+          -18253,
+          0
+        ],
+        "speed": 3934
+      },
+      "angle": 14548992,
+      "resultA": {
+        "speed": 14976,
+        "direction": [
+          57557,
+          31345,
+          0
+        ],
+        "velocity": [
+          13153,
+          7163,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 20592,
+        "direction": [
+          48647,
+          -43901,
+          0
+        ],
+        "velocity": [
+          15290,
+          -13798,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          -63162,
+          -17479,
+          0
+        ],
+        "speed": 15631
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          -49360,
+          43110,
+          0
+        ],
+        "speed": 22058
+      },
+      "angle": 10747904,
+      "resultA": {
+        "speed": 9024,
+        "direction": [
+          -47412,
+          45255,
+          0
+        ],
+        "velocity": [
+          -6529,
+          6232,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 25480,
+        "direction": [
+          -64668,
+          10562,
+          0
+        ],
+        "velocity": [
+          -25150,
+          4108,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          37075,
+          54040,
+          0
+        ],
+        "speed": 9695
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          48288,
+          -44308,
+          0
+        ],
+        "speed": 1774
+      },
+      "angle": 13647872,
+      "resultA": {
+        "speed": 14500,
+        "direction": [
+          12939,
+          64249,
+          0
+        ],
+        "velocity": [
+          2863,
+          14216,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 8396,
+        "direction": [
+          30656,
+          -57927,
+          0
+        ],
+        "velocity": [
+          3928,
+          -7422,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "a": {
+        "species": 0,
+        "direction": [
+          9218,
+          -64884,
+          0
+        ],
+        "speed": 3512
+      },
+      "b": {
+        "species": 2,
+        "direction": [
+          -46906,
+          -45768,
+          0
+        ],
+        "speed": 12611
+      },
+      "angle": 3407872,
+      "resultA": {
+        "speed": 10884,
+        "direction": [
+          -10314,
+          -64733,
+          0
+        ],
+        "velocity": [
+          -1713,
+          -10752,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      },
+      "resultB": {
+        "speed": 6988,
+        "direction": [
+          -63967,
+          -14386,
+          0
+        ],
+        "velocity": [
+          -6821,
+          -1534,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "slopes": [
+    {
+      "actor": {
+        "species": 2,
+        "diameter": 88473,
+        "direction": [
+          24707,
+          60700,
+          0
+        ],
+        "speed": 26820,
+        "temporary": [
+          899,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": -2097152,
+      "sine": -46340,
+      "cosine": 46340,
+      "tangent": -65536,
+      "result": {
+        "speed": 26820,
+        "direction": [
+          17408,
+          60700,
+          -17408
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          3059,
+          0,
+          -3059
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          -57797,
+          -30893,
+          0
+        ],
+        "speed": 1087,
+        "temporary": [
+          -141,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": -2097152,
+      "sine": -46340,
+      "cosine": 46340,
+      "tangent": -65536,
+      "result": {
+        "speed": 1087,
+        "direction": [
+          -40704,
+          -30893,
+          40704
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          1112,
+          0,
+          -1112
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          36743,
+          54266,
+          0
+        ],
+        "speed": 14813,
+        "temporary": [
+          -9,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": -2097152,
+      "sine": -46340,
+      "cosine": 46340,
+      "tangent": -65536,
+      "result": {
+        "speed": 14813,
+        "direction": [
+          25856,
+          54266,
+          -25856
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          1205,
+          0,
+          -1205
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 2,
+        "diameter": 88473,
+        "direction": [
+          -29105,
+          -58718,
+          0
+        ],
+        "speed": 23111,
+        "temporary": [
+          -447,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": -2097152,
+      "sine": -46340,
+      "cosine": 46340,
+      "tangent": -65536,
+      "result": {
+        "speed": 23111,
+        "direction": [
+          -20480,
+          -58718,
+          20480
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          2107,
+          0,
+          -2107
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          53811,
+          37406,
+          0
+        ],
+        "speed": 15513,
+        "temporary": [
+          690,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": -2097152,
+      "sine": -46340,
+      "cosine": 46340,
+      "tangent": -65536,
+      "result": {
+        "speed": 15513,
+        "direction": [
+          37888,
+          37406,
+          -37888
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          1699,
+          0,
+          -1699
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          -61839,
+          -21699,
+          0
+        ],
+        "speed": 18595,
+        "temporary": [
+          -7,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": -2097152,
+      "sine": -46340,
+      "cosine": 46340,
+      "tangent": -65536,
+      "result": {
+        "speed": 18595,
+        "direction": [
+          -43520,
+          -21699,
+          43520
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          1207,
+          0,
+          -1207
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 2,
+        "diameter": 88473,
+        "direction": [
+          -65179,
+          -6823,
+          0
+        ],
+        "speed": 8885,
+        "temporary": [
+          572,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": -2097152,
+      "sine": -46340,
+      "cosine": 46340,
+      "tangent": -65536,
+      "result": {
+        "speed": 8885,
+        "direction": [
+          -46080,
+          -6823,
+          46080
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          2828,
+          0,
+          -2828
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          -43412,
+          49095,
+          0
+        ],
+        "speed": 11143,
+        "temporary": [
+          -586,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": -2097152,
+      "sine": -46340,
+      "cosine": 46340,
+      "tangent": -65536,
+      "result": {
+        "speed": 11143,
+        "direction": [
+          -30464,
+          49095,
+          30464
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          797,
+          0,
+          -797
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          -18638,
+          -62829,
+          0
+        ],
+        "speed": 4671,
+        "temporary": [
+          -148,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": -2097152,
+      "sine": -46340,
+      "cosine": 46340,
+      "tangent": -65536,
+      "result": {
+        "speed": 4671,
+        "direction": [
+          -13056,
+          -62829,
+          13056
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          1107,
+          0,
+          -1107
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 2,
+        "diameter": 88473,
+        "direction": [
+          -65412,
+          -4018,
+          0
+        ],
+        "speed": 4659,
+        "temporary": [
+          776,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": -2097152,
+      "sine": -46340,
+      "cosine": 46340,
+      "tangent": -65536,
+      "result": {
+        "speed": 4659,
+        "direction": [
+          -46080,
+          -4018,
+          46080
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          2972,
+          0,
+          -2972
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          -61839,
+          21699,
+          0
+        ],
+        "speed": 24736,
+        "temporary": [
+          688,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": -2097152,
+      "sine": -46340,
+      "cosine": 46340,
+      "tangent": -65536,
+      "result": {
+        "speed": 24736,
+        "direction": [
+          -43520,
+          21699,
+          43520
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          1698,
+          0,
+          -1698
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          -63943,
+          14359,
+          0
+        ],
+        "speed": 1086,
+        "temporary": [
+          -235,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": -2097152,
+      "sine": -46340,
+      "cosine": 46340,
+      "tangent": -65536,
+      "result": {
+        "speed": 1086,
+        "direction": [
+          -45056,
+          14359,
+          45056
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          1045,
+          0,
+          -1045
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 2,
+        "diameter": 88473,
+        "direction": [
+          -57986,
+          30538,
+          0
+        ],
+        "speed": 19919,
+        "temporary": [
+          356,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": -2097152,
+      "sine": -46340,
+      "cosine": 46340,
+      "tangent": -65536,
+      "result": {
+        "speed": 19919,
+        "direction": [
+          -40960,
+          30538,
+          40960
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          2675,
+          0,
+          -2675
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          -34036,
+          -56004,
+          0
+        ],
+        "speed": 15276,
+        "temporary": [
+          234,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": -2097152,
+      "sine": -46340,
+      "cosine": 46340,
+      "tangent": -65536,
+      "result": {
+        "speed": 15276,
+        "direction": [
+          -24064,
+          -56004,
+          24064
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          1377,
+          0,
+          -1377
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          -19408,
+          62596,
+          0
+        ],
+        "speed": 10378,
+        "temporary": [
+          886,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": -2097152,
+      "sine": -46340,
+      "cosine": 46340,
+      "tangent": -65536,
+      "result": {
+        "speed": 10378,
+        "direction": [
+          -13568,
+          62596,
+          13568
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          1838,
+          0,
+          -1838
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 2,
+        "diameter": 88473,
+        "direction": [
+          -33692,
+          56212,
+          0
+        ],
+        "speed": 14955,
+        "temporary": [
+          -870,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": -2097152,
+      "sine": -46340,
+      "cosine": 46340,
+      "tangent": -65536,
+      "result": {
+        "speed": 14955,
+        "direction": [
+          -23808,
+          56212,
+          23808
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          1808,
+          0,
+          -1808
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          -21319,
+          -61971,
+          0
+        ],
+        "speed": 26907,
+        "temporary": [
+          372,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": -2097152,
+      "sine": -46340,
+      "cosine": 46340,
+      "tangent": -65536,
+      "result": {
+        "speed": 26907,
+        "direction": [
+          -14848,
+          -61971,
+          14848
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          1475,
+          0,
+          -1475
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          63943,
+          -14359,
+          0
+        ],
+        "speed": 19962,
+        "temporary": [
+          490,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          6554
+        ]
+      },
+      "angle": -2097152,
+      "sine": -46340,
+      "cosine": 46340,
+      "tangent": -65536,
+      "result": {
+        "speed": 19962,
+        "direction": [
+          63943,
+          -14359,
+          0
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          490,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          -2424
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 2,
+        "diameter": 88473,
+        "direction": [
+          -13966,
+          64030,
+          0
+        ],
+        "speed": 20512,
+        "temporary": [
+          -893,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": -524288,
+      "sine": -12785,
+      "cosine": 64276,
+      "tangent": -13035,
+      "result": {
+        "speed": 20512,
+        "direction": [
+          -13568,
+          64030,
+          2698
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          52,
+          0,
+          -11
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          65531,
+          804,
+          0
+        ],
+        "speed": 21928,
+        "temporary": [
+          -603,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": -524288,
+      "sine": -12785,
+      "cosine": 64276,
+      "tangent": -13035,
+      "result": {
+        "speed": 21928,
+        "direction": [
+          64256,
+          804,
+          -12781
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          -128,
+          0,
+          25
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          -13179,
+          -64197,
+          0
+        ],
+        "speed": 1096,
+        "temporary": [
+          -215,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": -524288,
+      "sine": -12785,
+      "cosine": 64276,
+      "tangent": -13035,
+      "result": {
+        "speed": 1096,
+        "direction": [
+          -12800,
+          -64197,
+          2545
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          253,
+          0,
+          -51
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 2,
+        "diameter": 88473,
+        "direction": [
+          21319,
+          61971,
+          0
+        ],
+        "speed": 18144,
+        "temporary": [
+          -412,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": -524288,
+      "sine": -12785,
+      "cosine": 64276,
+      "tangent": -13035,
+      "result": {
+        "speed": 18144,
+        "direction": [
+          20736,
+          61971,
+          -4125
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          523,
+          0,
+          -105
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          64501,
+          11600,
+          0
+        ],
+        "speed": 2598,
+        "temporary": [
+          -78,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": -524288,
+      "sine": -12785,
+      "cosine": 64276,
+      "tangent": -13035,
+      "result": {
+        "speed": 2598,
+        "direction": [
+          63232,
+          11600,
+          -12577
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          387,
+          0,
+          -77
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          -29824,
+          58356,
+          0
+        ],
+        "speed": 27324,
+        "temporary": [
+          -82,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": -524288,
+      "sine": -12785,
+      "cosine": 64276,
+      "tangent": -13035,
+      "result": {
+        "speed": 27324,
+        "direction": [
+          -29184,
+          58356,
+          5804
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          383,
+          0,
+          -77
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 2,
+        "diameter": 88473,
+        "direction": [
+          -3617,
+          65436,
+          0
+        ],
+        "speed": 20573,
+        "temporary": [
+          -277,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": -524288,
+      "sine": -12785,
+      "cosine": 64276,
+      "tangent": -13035,
+      "result": {
+        "speed": 20573,
+        "direction": [
+          -3328,
+          65436,
+          661
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          656,
+          0,
+          -131
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          -1608,
+          -65516,
+          0
+        ],
+        "speed": 24833,
+        "temporary": [
+          -29,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": -524288,
+      "sine": -12785,
+      "cosine": 64276,
+      "tangent": -13035,
+      "result": {
+        "speed": 24833,
+        "direction": [
+          -1536,
+          -65516,
+          305
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          435,
+          0,
+          -87
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          2814,
+          65475,
+          0
+        ],
+        "speed": 2030,
+        "temporary": [
+          173,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": -524288,
+      "sine": -12785,
+      "cosine": 64276,
+      "tangent": -13035,
+      "result": {
+        "speed": 2030,
+        "direction": [
+          2560,
+          65475,
+          -510
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          633,
+          0,
+          -126
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 2,
+        "diameter": 88473,
+        "direction": [
+          -31247,
+          57606,
+          0
+        ],
+        "speed": 13031,
+        "temporary": [
+          654,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": -524288,
+      "sine": -12785,
+      "cosine": 64276,
+      "tangent": -13035,
+      "result": {
+        "speed": 13031,
+        "direction": [
+          -30464,
+          57606,
+          6059
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          1569,
+          0,
+          -313
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          45189,
+          47464,
+          0
+        ],
+        "speed": 7596,
+        "temporary": [
+          -975,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": -524288,
+      "sine": -12785,
+      "cosine": 64276,
+      "tangent": -13035,
+      "result": {
+        "speed": 7596,
+        "direction": [
+          44288,
+          47464,
+          -8809
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          -493,
+          0,
+          98
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          64501,
+          11600,
+          0
+        ],
+        "speed": 13557,
+        "temporary": [
+          -518,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": -524288,
+      "sine": -12785,
+      "cosine": 64276,
+      "tangent": -13035,
+      "result": {
+        "speed": 13557,
+        "direction": [
+          63232,
+          11600,
+          -12577
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          -45,
+          0,
+          8
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 2,
+        "diameter": 88473,
+        "direction": [
+          -63571,
+          15923,
+          0
+        ],
+        "speed": 2256,
+        "temporary": [
+          516,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": -524288,
+      "sine": -12785,
+      "cosine": 64276,
+      "tangent": -13035,
+      "result": {
+        "speed": 2256,
+        "direction": [
+          -62208,
+          15923,
+          12373
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          1434,
+          0,
+          -286
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          -49095,
+          -43412,
+          0
+        ],
+        "speed": 8224,
+        "temporary": [
+          -317,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": -524288,
+      "sine": -12785,
+      "cosine": 64276,
+      "tangent": -13035,
+      "result": {
+        "speed": 8224,
+        "direction": [
+          -48128,
+          -43412,
+          9572
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          153,
+          0,
+          -31
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          -51416,
+          40636,
+          0
+        ],
+        "speed": 10133,
+        "temporary": [
+          186,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": -524288,
+      "sine": -12785,
+      "cosine": 64276,
+      "tangent": -13035,
+      "result": {
+        "speed": 10133,
+        "direction": [
+          -50176,
+          40636,
+          9979
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          646,
+          0,
+          -129
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 2,
+        "diameter": 88473,
+        "direction": [
+          59414,
+          27656,
+          0
+        ],
+        "speed": 21066,
+        "temporary": [
+          71,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": -524288,
+      "sine": -12785,
+      "cosine": 64276,
+      "tangent": -13035,
+      "result": {
+        "speed": 21066,
+        "direction": [
+          58112,
+          27656,
+          -11559
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          997,
+          0,
+          -199
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          804,
+          -65531,
+          0
+        ],
+        "speed": 13666,
+        "temporary": [
+          29,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": -524288,
+      "sine": -12785,
+      "cosine": 64276,
+      "tangent": -13035,
+      "result": {
+        "speed": 13666,
+        "direction": [
+          768,
+          -65531,
+          -153
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          492,
+          0,
+          -98
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          54713,
+          -36074,
+          0
+        ],
+        "speed": 7775,
+        "temporary": [
+          423,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          6554
+        ]
+      },
+      "angle": -524288,
+      "sine": -12785,
+      "cosine": 64276,
+      "tangent": -13035,
+      "result": {
+        "speed": 7775,
+        "direction": [
+          54713,
+          -36074,
+          0
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          423,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          -2424
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 2,
+        "diameter": 88473,
+        "direction": [
+          35061,
+          -55368,
+          0
+        ],
+        "speed": 19164,
+        "temporary": [
+          42,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": 524288,
+      "sine": 12785,
+      "cosine": 64276,
+      "tangent": 13035,
+      "result": {
+        "speed": 19164,
+        "direction": [
+          34304,
+          -55368,
+          6823
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          -885,
+          0,
+          -177
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          -18253,
+          62942,
+          0
+        ],
+        "speed": 1267,
+        "temporary": [
+          -423,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": 524288,
+      "sine": 12785,
+      "cosine": 64276,
+      "tangent": 13035,
+      "result": {
+        "speed": 1267,
+        "direction": [
+          -17664,
+          62942,
+          -3514
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          -878,
+          0,
+          -175
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          -56621,
+          -32999,
+          0
+        ],
+        "speed": 7144,
+        "temporary": [
+          -690,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": 524288,
+      "sine": 12785,
+      "cosine": 64276,
+      "tangent": 13035,
+      "result": {
+        "speed": 7144,
+        "direction": [
+          -55296,
+          -32999,
+          -10999
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          -1140,
+          0,
+          -227
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 2,
+        "diameter": 88473,
+        "direction": [
+          -25820,
+          60235,
+          0
+        ],
+        "speed": 8169,
+        "temporary": [
+          -792,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": 524288,
+      "sine": 12785,
+      "cosine": 64276,
+      "tangent": 13035,
+      "result": {
+        "speed": 8169,
+        "direction": [
+          -25088,
+          60235,
+          -4990
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          -1703,
+          0,
+          -339
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          -4420,
+          -65386,
+          0
+        ],
+        "speed": 1074,
+        "temporary": [
+          -373,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": 524288,
+      "sine": 12785,
+      "cosine": 64276,
+      "tangent": 13035,
+      "result": {
+        "speed": 1074,
+        "direction": [
+          -4096,
+          -65386,
+          -815
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          -829,
+          0,
+          -165
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          -9616,
+          64826,
+          0
+        ],
+        "speed": 1099,
+        "temporary": [
+          -140,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": 524288,
+      "sine": 12785,
+      "cosine": 64276,
+      "tangent": 13035,
+      "result": {
+        "speed": 1099,
+        "direction": [
+          -9216,
+          64826,
+          -1834
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          -601,
+          0,
+          -120
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 2,
+        "diameter": 88473,
+        "direction": [
+          -50914,
+          41263,
+          0
+        ],
+        "speed": 9160,
+        "temporary": [
+          967,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": 524288,
+      "sine": 12785,
+      "cosine": 64276,
+      "tangent": 13035,
+      "result": {
+        "speed": 9160,
+        "direction": [
+          -49920,
+          41263,
+          -9930
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          22,
+          0,
+          4
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          64197,
+          13179,
+          0
+        ],
+        "speed": 17517,
+        "temporary": [
+          -514,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": 524288,
+      "sine": 12785,
+      "cosine": 64276,
+      "tangent": 13035,
+      "result": {
+        "speed": 17517,
+        "direction": [
+          62720,
+          13179,
+          12474
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          -968,
+          0,
+          -193
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          -47740,
+          44897,
+          0
+        ],
+        "speed": 8469,
+        "temporary": [
+          -577,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": 524288,
+      "sine": 12785,
+      "cosine": 64276,
+      "tangent": 13035,
+      "result": {
+        "speed": 8469,
+        "direction": [
+          -46592,
+          44897,
+          -9268
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          -1029,
+          0,
+          -205
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 2,
+        "diameter": 88473,
+        "direction": [
+          28745,
+          58895,
+          0
+        ],
+        "speed": 16191,
+        "temporary": [
+          208,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": 524288,
+      "sine": 12785,
+      "cosine": 64276,
+      "tangent": 13035,
+      "result": {
+        "speed": 16191,
+        "direction": [
+          28160,
+          58895,
+          5600
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          -722,
+          0,
+          -144
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          -40950,
+          51166,
+          0
+        ],
+        "speed": 15868,
+        "temporary": [
+          636,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": 524288,
+      "sine": 12785,
+      "cosine": 64276,
+      "tangent": 13035,
+      "result": {
+        "speed": 15868,
+        "direction": [
+          -39936,
+          51166,
+          -7944
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          160,
+          0,
+          31
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          -5622,
+          65294,
+          0
+        ],
+        "speed": 8388,
+        "temporary": [
+          -267,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": 524288,
+      "sine": 12785,
+      "cosine": 64276,
+      "tangent": 13035,
+      "result": {
+        "speed": 8388,
+        "direction": [
+          -5376,
+          65294,
+          -1070
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          -725,
+          0,
+          -145
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 2,
+        "diameter": 88473,
+        "direction": [
+          61429,
+          -22833,
+          0
+        ],
+        "speed": 18111,
+        "temporary": [
+          353,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": 524288,
+      "sine": 12785,
+      "cosine": 64276,
+      "tangent": 13035,
+      "result": {
+        "speed": 18111,
+        "direction": [
+          60160,
+          -22833,
+          11965
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          -580,
+          0,
+          -116
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          11600,
+          64501,
+          0
+        ],
+        "speed": 25313,
+        "temporary": [
+          347,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": 524288,
+      "sine": 12785,
+      "cosine": 64276,
+      "tangent": 13035,
+      "result": {
+        "speed": 25313,
+        "direction": [
+          11264,
+          64501,
+          2240
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          -123,
+          0,
+          -25
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          -10013,
+          64766,
+          0
+        ],
+        "speed": 12073,
+        "temporary": [
+          -73,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": 524288,
+      "sine": 12785,
+      "cosine": 64276,
+      "tangent": 13035,
+      "result": {
+        "speed": 12073,
+        "direction": [
+          -9728,
+          64766,
+          -1935
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          -535,
+          0,
+          -107
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 2,
+        "diameter": 88473,
+        "direction": [
+          -65412,
+          -4018,
+          0
+        ],
+        "speed": 19211,
+        "temporary": [
+          -271,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": 524288,
+      "sine": 12785,
+      "cosine": 64276,
+      "tangent": 13035,
+      "result": {
+        "speed": 19211,
+        "direction": [
+          -64000,
+          -4018,
+          -12730
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          -1192,
+          0,
+          -238
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          56822,
+          -32651,
+          0
+        ],
+        "speed": 13379,
+        "temporary": [
+          804,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": 524288,
+      "sine": 12785,
+      "cosine": 64276,
+      "tangent": 13035,
+      "result": {
+        "speed": 13379,
+        "direction": [
+          55552,
+          -32651,
+          11049
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          325,
+          0,
+          64
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          -63268,
+          -17091,
+          0
+        ],
+        "speed": 12314,
+        "temporary": [
+          -860,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          6554
+        ]
+      },
+      "angle": 524288,
+      "sine": 12785,
+      "cosine": 64276,
+      "tangent": 13035,
+      "result": {
+        "speed": 12314,
+        "direction": [
+          -63268,
+          -17091,
+          0
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          -860,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          -2424
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 2,
+        "diameter": 88473,
+        "direction": [
+          -2814,
+          65475,
+          0
+        ],
+        "speed": 17575,
+        "temporary": [
+          -327,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": 2097152,
+      "sine": 46340,
+      "cosine": 46340,
+      "tangent": 65536,
+      "result": {
+        "speed": 17575,
+        "direction": [
+          -1792,
+          65475,
+          -1792
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          -2654,
+          0,
+          -2654
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          15533,
+          63668,
+          0
+        ],
+        "speed": 8435,
+        "temporary": [
+          -422,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": 2097152,
+      "sine": 46340,
+      "cosine": 46340,
+      "tangent": 65536,
+      "result": {
+        "speed": 8435,
+        "direction": [
+          10752,
+          63668,
+          10752
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          -1510,
+          0,
+          -1510
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          -65436,
+          -3617,
+          0
+        ],
+        "speed": 20276,
+        "temporary": [
+          794,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": 2097152,
+      "sine": 46340,
+      "cosine": 46340,
+      "tangent": 65536,
+      "result": {
+        "speed": 20276,
+        "direction": [
+          -46080,
+          -3617,
+          -46080
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          -650,
+          0,
+          -650
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 2,
+        "diameter": 88473,
+        "direction": [
+          15533,
+          63668,
+          0
+        ],
+        "speed": 27806,
+        "temporary": [
+          938,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": 2097152,
+      "sine": 46340,
+      "cosine": 46340,
+      "tangent": 65536,
+      "result": {
+        "speed": 27806,
+        "direction": [
+          10752,
+          63668,
+          10752
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          -1759,
+          0,
+          -1759
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          38390,
+          -53114,
+          0
+        ],
+        "speed": 16081,
+        "temporary": [
+          256,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": 2097152,
+      "sine": 46340,
+      "cosine": 46340,
+      "tangent": 65536,
+      "result": {
+        "speed": 16081,
+        "direction": [
+          27136,
+          -53114,
+          27136
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          -1030,
+          0,
+          -1030
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          46624,
+          46055,
+          0
+        ],
+        "speed": 27940,
+        "temporary": [
+          521,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": 2097152,
+      "sine": 46340,
+      "cosine": 46340,
+      "tangent": 65536,
+      "result": {
+        "speed": 27940,
+        "direction": [
+          32768,
+          46055,
+          32768
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          -843,
+          0,
+          -843
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 2,
+        "diameter": 88473,
+        "direction": [
+          -62596,
+          19408,
+          0
+        ],
+        "speed": 25076,
+        "temporary": [
+          789,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": 2097152,
+      "sine": 46340,
+      "cosine": 46340,
+      "tangent": 65536,
+      "result": {
+        "speed": 25076,
+        "direction": [
+          -44032,
+          19408,
+          -44032
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          -1865,
+          0,
+          -1865
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          -59070,
+          28383,
+          0
+        ],
+        "speed": 27758,
+        "temporary": [
+          646,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": 2097152,
+      "sine": 46340,
+      "cosine": 46340,
+      "tangent": 65536,
+      "result": {
+        "speed": 27758,
+        "direction": [
+          -41728,
+          28383,
+          -41728
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          -755,
+          0,
+          -755
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          50660,
+          -41575,
+          0
+        ],
+        "speed": 1549,
+        "temporary": [
+          316,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": 2097152,
+      "sine": 46340,
+      "cosine": 46340,
+      "tangent": 65536,
+      "result": {
+        "speed": 1549,
+        "direction": [
+          35584,
+          -41575,
+          35584
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          -988,
+          0,
+          -988
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 2,
+        "diameter": 88473,
+        "direction": [
+          -31600,
+          -57414,
+          0
+        ],
+        "speed": 20974,
+        "temporary": [
+          907,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": 2097152,
+      "sine": 46340,
+      "cosine": 46340,
+      "tangent": 65536,
+      "result": {
+        "speed": 20974,
+        "direction": [
+          -22272,
+          -57414,
+          -22272
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          -1781,
+          0,
+          -1781
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          -45480,
+          -47186,
+          0
+        ],
+        "speed": 27719,
+        "temporary": [
+          695,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": 2097152,
+      "sine": 46340,
+      "cosine": 46340,
+      "tangent": 65536,
+      "result": {
+        "speed": 27719,
+        "direction": [
+          -32000,
+          -47186,
+          -32000
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          -720,
+          0,
+          -720
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          -65505,
+          2010,
+          0
+        ],
+        "speed": 17983,
+        "temporary": [
+          996,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": 2097152,
+      "sine": 46340,
+      "cosine": 46340,
+      "tangent": 65536,
+      "result": {
+        "speed": 17983,
+        "direction": [
+          -46080,
+          2010,
+          -46080
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          -507,
+          0,
+          -507
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 2,
+        "diameter": 88473,
+        "direction": [
+          25079,
+          -60547,
+          0
+        ],
+        "speed": 9381,
+        "temporary": [
+          -304,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": 2097152,
+      "sine": 46340,
+      "cosine": 46340,
+      "tangent": 65536,
+      "result": {
+        "speed": 9381,
+        "direction": [
+          17664,
+          -60547,
+          17664
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          -2637,
+          0,
+          -2637
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          63854,
+          14751,
+          0
+        ],
+        "speed": 17866,
+        "temporary": [
+          -968,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": 2097152,
+      "sine": 46340,
+      "cosine": 46340,
+      "tangent": 65536,
+      "result": {
+        "speed": 17866,
+        "direction": [
+          45056,
+          14751,
+          45056
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          -1896,
+          0,
+          -1896
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          29824,
+          58356,
+          0
+        ],
+        "speed": 22710,
+        "temporary": [
+          -46,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": 2097152,
+      "sine": 46340,
+      "cosine": 46340,
+      "tangent": 65536,
+      "result": {
+        "speed": 22710,
+        "direction": [
+          20992,
+          58356,
+          20992
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          -1244,
+          0,
+          -1244
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 2,
+        "diameter": 88473,
+        "direction": [
+          50146,
+          42194,
+          0
+        ],
+        "speed": 1742,
+        "temporary": [
+          -639,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": 2097152,
+      "sine": 46340,
+      "cosine": 46340,
+      "tangent": 65536,
+      "result": {
+        "speed": 1742,
+        "direction": [
+          35328,
+          42194,
+          35328
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          -2874,
+          0,
+          -2874
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          -19024,
+          -62714,
+          0
+        ],
+        "speed": 7926,
+        "temporary": [
+          961,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "angle": 2097152,
+      "sine": 46340,
+      "cosine": 46340,
+      "tangent": 65536,
+      "result": {
+        "speed": 7926,
+        "direction": [
+          -13312,
+          -62714,
+          -13312
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          -532,
+          0,
+          -532
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          20175,
+          -62353,
+          0
+        ],
+        "speed": 287,
+        "temporary": [
+          916,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          6554
+        ]
+      },
+      "angle": 2097152,
+      "sine": 46340,
+      "cosine": 46340,
+      "tangent": 65536,
+      "result": {
+        "speed": 287,
+        "direction": [
+          20175,
+          -62353,
+          0
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          916,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          -2424
+        ]
+      }
+    }
+  ],
+  "defenses": [
+    {
+      "species": 0,
+      "grounded": true,
+      "random": 0,
+      "state": 2,
+      "mask": 2,
+      "deadline": 183
+    },
+    {
+      "species": 0,
+      "grounded": true,
+      "random": 1,
+      "state": 8192,
+      "mask": 32,
+      "deadline": 100
+    },
+    {
+      "species": 0,
+      "grounded": true,
+      "random": 2,
+      "state": 2,
+      "mask": 2,
+      "deadline": 183
+    },
+    {
+      "species": 0,
+      "grounded": true,
+      "random": 3,
+      "state": 8192,
+      "mask": 32,
+      "deadline": 100
+    },
+    {
+      "species": 0,
+      "grounded": true,
+      "random": 4,
+      "state": 2,
+      "mask": 2,
+      "deadline": 183
+    },
+    {
+      "species": 0,
+      "grounded": true,
+      "random": 5,
+      "state": 8192,
+      "mask": 32,
+      "deadline": 100
+    },
+    {
+      "species": 0,
+      "grounded": true,
+      "random": 6,
+      "state": 2,
+      "mask": 2,
+      "deadline": 183
+    },
+    {
+      "species": 0,
+      "grounded": true,
+      "random": 7,
+      "state": 8192,
+      "mask": 32,
+      "deadline": 100
+    },
+    {
+      "species": 0,
+      "grounded": true,
+      "random": 8,
+      "state": 2,
+      "mask": 2,
+      "deadline": 183
+    },
+    {
+      "species": 0,
+      "grounded": true,
+      "random": 9,
+      "state": 8192,
+      "mask": 32,
+      "deadline": 100
+    },
+    {
+      "species": 0,
+      "grounded": true,
+      "random": 10,
+      "state": 2,
+      "mask": 2,
+      "deadline": 183
+    },
+    {
+      "species": 0,
+      "grounded": true,
+      "random": 11,
+      "state": 8192,
+      "mask": 32,
+      "deadline": 100
+    },
+    {
+      "species": 0,
+      "grounded": true,
+      "random": 12,
+      "state": 2,
+      "mask": 2,
+      "deadline": 183
+    },
+    {
+      "species": 0,
+      "grounded": true,
+      "random": 13,
+      "state": 8192,
+      "mask": 32,
+      "deadline": 100
+    },
+    {
+      "species": 0,
+      "grounded": true,
+      "random": 14,
+      "state": 2,
+      "mask": 2,
+      "deadline": 183
+    },
+    {
+      "species": 0,
+      "grounded": true,
+      "random": 15,
+      "state": 8192,
+      "mask": 32,
+      "deadline": 100
+    },
+    {
+      "species": 0,
+      "grounded": false,
+      "random": 0,
+      "state": 2,
+      "mask": 2,
+      "deadline": 183
+    },
+    {
+      "species": 0,
+      "grounded": false,
+      "random": 1,
+      "state": 1,
+      "mask": 0,
+      "deadline": 100
+    },
+    {
+      "species": 0,
+      "grounded": false,
+      "random": 2,
+      "state": 2,
+      "mask": 2,
+      "deadline": 183
+    },
+    {
+      "species": 0,
+      "grounded": false,
+      "random": 3,
+      "state": 1,
+      "mask": 0,
+      "deadline": 100
+    },
+    {
+      "species": 0,
+      "grounded": false,
+      "random": 4,
+      "state": 2,
+      "mask": 2,
+      "deadline": 183
+    },
+    {
+      "species": 0,
+      "grounded": false,
+      "random": 5,
+      "state": 1,
+      "mask": 0,
+      "deadline": 100
+    },
+    {
+      "species": 0,
+      "grounded": false,
+      "random": 6,
+      "state": 2,
+      "mask": 2,
+      "deadline": 183
+    },
+    {
+      "species": 0,
+      "grounded": false,
+      "random": 7,
+      "state": 1,
+      "mask": 0,
+      "deadline": 100
+    },
+    {
+      "species": 0,
+      "grounded": false,
+      "random": 8,
+      "state": 2,
+      "mask": 2,
+      "deadline": 183
+    },
+    {
+      "species": 0,
+      "grounded": false,
+      "random": 9,
+      "state": 1,
+      "mask": 0,
+      "deadline": 100
+    },
+    {
+      "species": 0,
+      "grounded": false,
+      "random": 10,
+      "state": 2,
+      "mask": 2,
+      "deadline": 183
+    },
+    {
+      "species": 0,
+      "grounded": false,
+      "random": 11,
+      "state": 1,
+      "mask": 0,
+      "deadline": 100
+    },
+    {
+      "species": 0,
+      "grounded": false,
+      "random": 12,
+      "state": 2,
+      "mask": 2,
+      "deadline": 183
+    },
+    {
+      "species": 0,
+      "grounded": false,
+      "random": 13,
+      "state": 1,
+      "mask": 0,
+      "deadline": 100
+    },
+    {
+      "species": 0,
+      "grounded": false,
+      "random": 14,
+      "state": 2,
+      "mask": 2,
+      "deadline": 183
+    },
+    {
+      "species": 0,
+      "grounded": false,
+      "random": 15,
+      "state": 1,
+      "mask": 0,
+      "deadline": 100
+    },
+    {
+      "species": 2,
+      "grounded": true,
+      "random": 0,
+      "state": 2,
+      "mask": 2,
+      "deadline": 183
+    },
+    {
+      "species": 2,
+      "grounded": true,
+      "random": 1,
+      "state": 262144,
+      "mask": 32,
+      "deadline": 183
+    },
+    {
+      "species": 2,
+      "grounded": true,
+      "random": 2,
+      "state": 262144,
+      "mask": 32,
+      "deadline": 183
+    },
+    {
+      "species": 2,
+      "grounded": true,
+      "random": 3,
+      "state": 262144,
+      "mask": 32,
+      "deadline": 183
+    },
+    {
+      "species": 2,
+      "grounded": true,
+      "random": 4,
+      "state": 262144,
+      "mask": 32,
+      "deadline": 183
+    },
+    {
+      "species": 2,
+      "grounded": true,
+      "random": 5,
+      "state": 262144,
+      "mask": 32,
+      "deadline": 183
+    },
+    {
+      "species": 2,
+      "grounded": true,
+      "random": 6,
+      "state": 262144,
+      "mask": 32,
+      "deadline": 183
+    },
+    {
+      "species": 2,
+      "grounded": true,
+      "random": 7,
+      "state": 262144,
+      "mask": 32,
+      "deadline": 183
+    },
+    {
+      "species": 2,
+      "grounded": true,
+      "random": 8,
+      "state": 2,
+      "mask": 2,
+      "deadline": 183
+    },
+    {
+      "species": 2,
+      "grounded": true,
+      "random": 9,
+      "state": 262144,
+      "mask": 32,
+      "deadline": 183
+    },
+    {
+      "species": 2,
+      "grounded": true,
+      "random": 10,
+      "state": 262144,
+      "mask": 32,
+      "deadline": 183
+    },
+    {
+      "species": 2,
+      "grounded": true,
+      "random": 11,
+      "state": 262144,
+      "mask": 32,
+      "deadline": 183
+    },
+    {
+      "species": 2,
+      "grounded": true,
+      "random": 12,
+      "state": 262144,
+      "mask": 32,
+      "deadline": 183
+    },
+    {
+      "species": 2,
+      "grounded": true,
+      "random": 13,
+      "state": 262144,
+      "mask": 32,
+      "deadline": 183
+    },
+    {
+      "species": 2,
+      "grounded": true,
+      "random": 14,
+      "state": 262144,
+      "mask": 32,
+      "deadline": 183
+    },
+    {
+      "species": 2,
+      "grounded": true,
+      "random": 15,
+      "state": 262144,
+      "mask": 32,
+      "deadline": 183
+    },
+    {
+      "species": 2,
+      "grounded": false,
+      "random": 0,
+      "state": 2,
+      "mask": 2,
+      "deadline": 183
+    },
+    {
+      "species": 2,
+      "grounded": false,
+      "random": 1,
+      "state": 262144,
+      "mask": 32,
+      "deadline": 183
+    },
+    {
+      "species": 2,
+      "grounded": false,
+      "random": 2,
+      "state": 262144,
+      "mask": 32,
+      "deadline": 183
+    },
+    {
+      "species": 2,
+      "grounded": false,
+      "random": 3,
+      "state": 262144,
+      "mask": 32,
+      "deadline": 183
+    },
+    {
+      "species": 2,
+      "grounded": false,
+      "random": 4,
+      "state": 262144,
+      "mask": 32,
+      "deadline": 183
+    },
+    {
+      "species": 2,
+      "grounded": false,
+      "random": 5,
+      "state": 262144,
+      "mask": 32,
+      "deadline": 183
+    },
+    {
+      "species": 2,
+      "grounded": false,
+      "random": 6,
+      "state": 262144,
+      "mask": 32,
+      "deadline": 183
+    },
+    {
+      "species": 2,
+      "grounded": false,
+      "random": 7,
+      "state": 262144,
+      "mask": 32,
+      "deadline": 183
+    },
+    {
+      "species": 2,
+      "grounded": false,
+      "random": 8,
+      "state": 2,
+      "mask": 2,
+      "deadline": 183
+    },
+    {
+      "species": 2,
+      "grounded": false,
+      "random": 9,
+      "state": 262144,
+      "mask": 32,
+      "deadline": 183
+    },
+    {
+      "species": 2,
+      "grounded": false,
+      "random": 10,
+      "state": 262144,
+      "mask": 32,
+      "deadline": 183
+    },
+    {
+      "species": 2,
+      "grounded": false,
+      "random": 11,
+      "state": 262144,
+      "mask": 32,
+      "deadline": 183
+    },
+    {
+      "species": 2,
+      "grounded": false,
+      "random": 12,
+      "state": 262144,
+      "mask": 32,
+      "deadline": 183
+    },
+    {
+      "species": 2,
+      "grounded": false,
+      "random": 13,
+      "state": 262144,
+      "mask": 32,
+      "deadline": 183
+    },
+    {
+      "species": 2,
+      "grounded": false,
+      "random": 14,
+      "state": 262144,
+      "mask": 32,
+      "deadline": 183
+    },
+    {
+      "species": 2,
+      "grounded": false,
+      "random": 15,
+      "state": 262144,
+      "mask": 32,
+      "deadline": 183
+    },
+    {
+      "species": 5,
+      "grounded": true,
+      "random": 0,
+      "state": 2,
+      "mask": 2,
+      "deadline": 183
+    },
+    {
+      "species": 5,
+      "grounded": true,
+      "random": 1,
+      "state": 2097152,
+      "mask": 32,
+      "deadline": 100
+    },
+    {
+      "species": 5,
+      "grounded": true,
+      "random": 2,
+      "state": 2097152,
+      "mask": 32,
+      "deadline": 100
+    },
+    {
+      "species": 5,
+      "grounded": true,
+      "random": 3,
+      "state": 2097152,
+      "mask": 32,
+      "deadline": 100
+    },
+    {
+      "species": 5,
+      "grounded": true,
+      "random": 4,
+      "state": 2,
+      "mask": 2,
+      "deadline": 183
+    },
+    {
+      "species": 5,
+      "grounded": true,
+      "random": 5,
+      "state": 2097152,
+      "mask": 32,
+      "deadline": 100
+    },
+    {
+      "species": 5,
+      "grounded": true,
+      "random": 6,
+      "state": 2097152,
+      "mask": 32,
+      "deadline": 100
+    },
+    {
+      "species": 5,
+      "grounded": true,
+      "random": 7,
+      "state": 2097152,
+      "mask": 32,
+      "deadline": 100
+    },
+    {
+      "species": 5,
+      "grounded": true,
+      "random": 8,
+      "state": 2,
+      "mask": 2,
+      "deadline": 183
+    },
+    {
+      "species": 5,
+      "grounded": true,
+      "random": 9,
+      "state": 2097152,
+      "mask": 32,
+      "deadline": 100
+    },
+    {
+      "species": 5,
+      "grounded": true,
+      "random": 10,
+      "state": 2097152,
+      "mask": 32,
+      "deadline": 100
+    },
+    {
+      "species": 5,
+      "grounded": true,
+      "random": 11,
+      "state": 2097152,
+      "mask": 32,
+      "deadline": 100
+    },
+    {
+      "species": 5,
+      "grounded": true,
+      "random": 12,
+      "state": 2,
+      "mask": 2,
+      "deadline": 183
+    },
+    {
+      "species": 5,
+      "grounded": true,
+      "random": 13,
+      "state": 2097152,
+      "mask": 32,
+      "deadline": 100
+    },
+    {
+      "species": 5,
+      "grounded": true,
+      "random": 14,
+      "state": 2097152,
+      "mask": 32,
+      "deadline": 100
+    },
+    {
+      "species": 5,
+      "grounded": true,
+      "random": 15,
+      "state": 2097152,
+      "mask": 32,
+      "deadline": 100
+    },
+    {
+      "species": 5,
+      "grounded": false,
+      "random": 0,
+      "state": 2,
+      "mask": 2,
+      "deadline": 183
+    },
+    {
+      "species": 5,
+      "grounded": false,
+      "random": 1,
+      "state": 1,
+      "mask": 0,
+      "deadline": 100
+    },
+    {
+      "species": 5,
+      "grounded": false,
+      "random": 2,
+      "state": 1,
+      "mask": 0,
+      "deadline": 100
+    },
+    {
+      "species": 5,
+      "grounded": false,
+      "random": 3,
+      "state": 1,
+      "mask": 0,
+      "deadline": 100
+    },
+    {
+      "species": 5,
+      "grounded": false,
+      "random": 4,
+      "state": 2,
+      "mask": 2,
+      "deadline": 183
+    },
+    {
+      "species": 5,
+      "grounded": false,
+      "random": 5,
+      "state": 1,
+      "mask": 0,
+      "deadline": 100
+    },
+    {
+      "species": 5,
+      "grounded": false,
+      "random": 6,
+      "state": 1,
+      "mask": 0,
+      "deadline": 100
+    },
+    {
+      "species": 5,
+      "grounded": false,
+      "random": 7,
+      "state": 1,
+      "mask": 0,
+      "deadline": 100
+    },
+    {
+      "species": 5,
+      "grounded": false,
+      "random": 8,
+      "state": 2,
+      "mask": 2,
+      "deadline": 183
+    },
+    {
+      "species": 5,
+      "grounded": false,
+      "random": 9,
+      "state": 1,
+      "mask": 0,
+      "deadline": 100
+    },
+    {
+      "species": 5,
+      "grounded": false,
+      "random": 10,
+      "state": 1,
+      "mask": 0,
+      "deadline": 100
+    },
+    {
+      "species": 5,
+      "grounded": false,
+      "random": 11,
+      "state": 1,
+      "mask": 0,
+      "deadline": 100
+    },
+    {
+      "species": 5,
+      "grounded": false,
+      "random": 12,
+      "state": 2,
+      "mask": 2,
+      "deadline": 183
+    },
+    {
+      "species": 5,
+      "grounded": false,
+      "random": 13,
+      "state": 1,
+      "mask": 0,
+      "deadline": 100
+    },
+    {
+      "species": 5,
+      "grounded": false,
+      "random": 14,
+      "state": 1,
+      "mask": 0,
+      "deadline": 100
+    },
+    {
+      "species": 5,
+      "grounded": false,
+      "random": 15,
+      "state": 1,
+      "mask": 0,
+      "deadline": 100
+    },
+    {
+      "species": 8,
+      "grounded": true,
+      "random": 0,
+      "state": 2,
+      "mask": 2,
+      "deadline": 183
+    },
+    {
+      "species": 8,
+      "grounded": true,
+      "random": 1,
+      "state": 65536,
+      "mask": 32,
+      "deadline": 100
+    },
+    {
+      "species": 8,
+      "grounded": true,
+      "random": 2,
+      "state": 65536,
+      "mask": 32,
+      "deadline": 100
+    },
+    {
+      "species": 8,
+      "grounded": true,
+      "random": 3,
+      "state": 65536,
+      "mask": 32,
+      "deadline": 100
+    },
+    {
+      "species": 8,
+      "grounded": true,
+      "random": 4,
+      "state": 2,
+      "mask": 2,
+      "deadline": 183
+    },
+    {
+      "species": 8,
+      "grounded": true,
+      "random": 5,
+      "state": 65536,
+      "mask": 32,
+      "deadline": 100
+    },
+    {
+      "species": 8,
+      "grounded": true,
+      "random": 6,
+      "state": 65536,
+      "mask": 32,
+      "deadline": 100
+    },
+    {
+      "species": 8,
+      "grounded": true,
+      "random": 7,
+      "state": 65536,
+      "mask": 32,
+      "deadline": 100
+    },
+    {
+      "species": 8,
+      "grounded": true,
+      "random": 8,
+      "state": 2,
+      "mask": 2,
+      "deadline": 183
+    },
+    {
+      "species": 8,
+      "grounded": true,
+      "random": 9,
+      "state": 65536,
+      "mask": 32,
+      "deadline": 100
+    },
+    {
+      "species": 8,
+      "grounded": true,
+      "random": 10,
+      "state": 65536,
+      "mask": 32,
+      "deadline": 100
+    },
+    {
+      "species": 8,
+      "grounded": true,
+      "random": 11,
+      "state": 65536,
+      "mask": 32,
+      "deadline": 100
+    },
+    {
+      "species": 8,
+      "grounded": true,
+      "random": 12,
+      "state": 2,
+      "mask": 2,
+      "deadline": 183
+    },
+    {
+      "species": 8,
+      "grounded": true,
+      "random": 13,
+      "state": 65536,
+      "mask": 32,
+      "deadline": 100
+    },
+    {
+      "species": 8,
+      "grounded": true,
+      "random": 14,
+      "state": 65536,
+      "mask": 32,
+      "deadline": 100
+    },
+    {
+      "species": 8,
+      "grounded": true,
+      "random": 15,
+      "state": 65536,
+      "mask": 32,
+      "deadline": 100
+    },
+    {
+      "species": 8,
+      "grounded": false,
+      "random": 0,
+      "state": 2,
+      "mask": 2,
+      "deadline": 183
+    },
+    {
+      "species": 8,
+      "grounded": false,
+      "random": 1,
+      "state": 65536,
+      "mask": 32,
+      "deadline": 100
+    },
+    {
+      "species": 8,
+      "grounded": false,
+      "random": 2,
+      "state": 65536,
+      "mask": 32,
+      "deadline": 100
+    },
+    {
+      "species": 8,
+      "grounded": false,
+      "random": 3,
+      "state": 65536,
+      "mask": 32,
+      "deadline": 100
+    },
+    {
+      "species": 8,
+      "grounded": false,
+      "random": 4,
+      "state": 2,
+      "mask": 2,
+      "deadline": 183
+    },
+    {
+      "species": 8,
+      "grounded": false,
+      "random": 5,
+      "state": 65536,
+      "mask": 32,
+      "deadline": 100
+    },
+    {
+      "species": 8,
+      "grounded": false,
+      "random": 6,
+      "state": 65536,
+      "mask": 32,
+      "deadline": 100
+    },
+    {
+      "species": 8,
+      "grounded": false,
+      "random": 7,
+      "state": 65536,
+      "mask": 32,
+      "deadline": 100
+    },
+    {
+      "species": 8,
+      "grounded": false,
+      "random": 8,
+      "state": 2,
+      "mask": 2,
+      "deadline": 183
+    },
+    {
+      "species": 8,
+      "grounded": false,
+      "random": 9,
+      "state": 65536,
+      "mask": 32,
+      "deadline": 100
+    },
+    {
+      "species": 8,
+      "grounded": false,
+      "random": 10,
+      "state": 65536,
+      "mask": 32,
+      "deadline": 100
+    },
+    {
+      "species": 8,
+      "grounded": false,
+      "random": 11,
+      "state": 65536,
+      "mask": 32,
+      "deadline": 100
+    },
+    {
+      "species": 8,
+      "grounded": false,
+      "random": 12,
+      "state": 2,
+      "mask": 2,
+      "deadline": 183
+    },
+    {
+      "species": 8,
+      "grounded": false,
+      "random": 13,
+      "state": 65536,
+      "mask": 32,
+      "deadline": 100
+    },
+    {
+      "species": 8,
+      "grounded": false,
+      "random": 14,
+      "state": 65536,
+      "mask": 32,
+      "deadline": 100
+    },
+    {
+      "species": 8,
+      "grounded": false,
+      "random": 15,
+      "state": 65536,
+      "mask": 32,
+      "deadline": 100
+    }
+  ],
+  "charges": [
+    {
+      "current": 0,
+      "target": 0,
+      "remaining": 30,
+      "speed": 28180,
+      "direction": [
+        65536,
+        0
+      ],
+      "resultRemaining": 30,
+      "active": true
+    },
+    {
+      "current": 0,
+      "target": 0,
+      "remaining": 16,
+      "speed": 28180,
+      "direction": [
+        65536,
+        0
+      ],
+      "resultRemaining": 16,
+      "active": true
+    },
+    {
+      "current": 0,
+      "target": 0,
+      "remaining": 15,
+      "speed": 1000,
+      "direction": [
+        65536,
+        0
+      ],
+      "resultRemaining": 15,
+      "active": false
+    },
+    {
+      "current": 0,
+      "target": 2097152,
+      "remaining": 30,
+      "speed": 28180,
+      "direction": [
+        46340,
+        46340
+      ],
+      "resultRemaining": 30,
+      "active": true
+    },
+    {
+      "current": 0,
+      "target": 2097152,
+      "remaining": 16,
+      "speed": 28180,
+      "direction": [
+        46340,
+        46340
+      ],
+      "resultRemaining": 16,
+      "active": true
+    },
+    {
+      "current": 0,
+      "target": 2097152,
+      "remaining": 15,
+      "speed": 1000,
+      "direction": [
+        65536,
+        0
+      ],
+      "resultRemaining": 15,
+      "active": false
+    },
+    {
+      "current": 0,
+      "target": 4194304,
+      "remaining": 30,
+      "speed": 28180,
+      "direction": [
+        46340,
+        -46340
+      ],
+      "resultRemaining": 30,
+      "active": true
+    },
+    {
+      "current": 0,
+      "target": 4194304,
+      "remaining": 16,
+      "speed": 28180,
+      "direction": [
+        46340,
+        -46340
+      ],
+      "resultRemaining": 16,
+      "active": true
+    },
+    {
+      "current": 0,
+      "target": 4194304,
+      "remaining": 15,
+      "speed": 1000,
+      "direction": [
+        65536,
+        0
+      ],
+      "resultRemaining": 15,
+      "active": false
+    },
+    {
+      "current": 0,
+      "target": 12582912,
+      "remaining": 30,
+      "speed": 28180,
+      "direction": [
+        65536,
+        0
+      ],
+      "resultRemaining": 30,
+      "active": true
+    },
+    {
+      "current": 0,
+      "target": 12582912,
+      "remaining": 16,
+      "speed": 28180,
+      "direction": [
+        65536,
+        0
+      ],
+      "resultRemaining": 16,
+      "active": true
+    },
+    {
+      "current": 0,
+      "target": 12582912,
+      "remaining": 15,
+      "speed": 1000,
+      "direction": [
+        65536,
+        0
+      ],
+      "resultRemaining": 15,
+      "active": false
+    },
+    {
+      "current": 2097152,
+      "target": 0,
+      "remaining": 30,
+      "speed": 28180,
+      "direction": [
+        65536,
+        0
+      ],
+      "resultRemaining": 30,
+      "active": true
+    },
+    {
+      "current": 2097152,
+      "target": 0,
+      "remaining": 16,
+      "speed": 28180,
+      "direction": [
+        65536,
+        0
+      ],
+      "resultRemaining": 16,
+      "active": true
+    },
+    {
+      "current": 2097152,
+      "target": 0,
+      "remaining": 15,
+      "speed": 1000,
+      "direction": [
+        65536,
+        0
+      ],
+      "resultRemaining": 15,
+      "active": false
+    },
+    {
+      "current": 2097152,
+      "target": 2097152,
+      "remaining": 30,
+      "speed": 28180,
+      "direction": [
+        46340,
+        46340
+      ],
+      "resultRemaining": 30,
+      "active": true
+    },
+    {
+      "current": 2097152,
+      "target": 2097152,
+      "remaining": 16,
+      "speed": 28180,
+      "direction": [
+        46340,
+        46340
+      ],
+      "resultRemaining": 16,
+      "active": true
+    },
+    {
+      "current": 2097152,
+      "target": 2097152,
+      "remaining": 15,
+      "speed": 1000,
+      "direction": [
+        65536,
+        0
+      ],
+      "resultRemaining": 15,
+      "active": false
+    },
+    {
+      "current": 2097152,
+      "target": 4194304,
+      "remaining": 30,
+      "speed": 28180,
+      "direction": [
+        0,
+        65536
+      ],
+      "resultRemaining": 30,
+      "active": true
+    },
+    {
+      "current": 2097152,
+      "target": 4194304,
+      "remaining": 16,
+      "speed": 28180,
+      "direction": [
+        0,
+        65536
+      ],
+      "resultRemaining": 16,
+      "active": true
+    },
+    {
+      "current": 2097152,
+      "target": 4194304,
+      "remaining": 15,
+      "speed": 1000,
+      "direction": [
+        65536,
+        0
+      ],
+      "resultRemaining": 15,
+      "active": false
+    },
+    {
+      "current": 2097152,
+      "target": 12582912,
+      "remaining": 30,
+      "speed": 28180,
+      "direction": [
+        65536,
+        0
+      ],
+      "resultRemaining": 30,
+      "active": true
+    },
+    {
+      "current": 2097152,
+      "target": 12582912,
+      "remaining": 16,
+      "speed": 28180,
+      "direction": [
+        65536,
+        0
+      ],
+      "resultRemaining": 16,
+      "active": true
+    },
+    {
+      "current": 2097152,
+      "target": 12582912,
+      "remaining": 15,
+      "speed": 1000,
+      "direction": [
+        65536,
+        0
+      ],
+      "resultRemaining": 15,
+      "active": false
+    },
+    {
+      "current": 6291456,
+      "target": 0,
+      "remaining": 30,
+      "speed": 28180,
+      "direction": [
+        -65536,
+        0
+      ],
+      "resultRemaining": 30,
+      "active": true
+    },
+    {
+      "current": 6291456,
+      "target": 0,
+      "remaining": 16,
+      "speed": 28180,
+      "direction": [
+        -65536,
+        0
+      ],
+      "resultRemaining": 16,
+      "active": true
+    },
+    {
+      "current": 6291456,
+      "target": 0,
+      "remaining": 15,
+      "speed": 1000,
+      "direction": [
+        65536,
+        0
+      ],
+      "resultRemaining": 15,
+      "active": false
+    },
+    {
+      "current": 6291456,
+      "target": 2097152,
+      "remaining": 30,
+      "speed": 28180,
+      "direction": [
+        -65536,
+        0
+      ],
+      "resultRemaining": 30,
+      "active": true
+    },
+    {
+      "current": 6291456,
+      "target": 2097152,
+      "remaining": 16,
+      "speed": 28180,
+      "direction": [
+        -65536,
+        0
+      ],
+      "resultRemaining": 16,
+      "active": true
+    },
+    {
+      "current": 6291456,
+      "target": 2097152,
+      "remaining": 15,
+      "speed": 1000,
+      "direction": [
+        65536,
+        0
+      ],
+      "resultRemaining": 15,
+      "active": false
+    },
+    {
+      "current": 6291456,
+      "target": 4194304,
+      "remaining": 30,
+      "speed": 28180,
+      "direction": [
+        0,
+        65536
+      ],
+      "resultRemaining": 30,
+      "active": true
+    },
+    {
+      "current": 6291456,
+      "target": 4194304,
+      "remaining": 16,
+      "speed": 28180,
+      "direction": [
+        0,
+        65536
+      ],
+      "resultRemaining": 16,
+      "active": true
+    },
+    {
+      "current": 6291456,
+      "target": 4194304,
+      "remaining": 15,
+      "speed": 1000,
+      "direction": [
+        65536,
+        0
+      ],
+      "resultRemaining": 15,
+      "active": false
+    },
+    {
+      "current": 6291456,
+      "target": 12582912,
+      "remaining": 30,
+      "speed": 28180,
+      "direction": [
+        0,
+        65536
+      ],
+      "resultRemaining": 30,
+      "active": true
+    },
+    {
+      "current": 6291456,
+      "target": 12582912,
+      "remaining": 16,
+      "speed": 28180,
+      "direction": [
+        0,
+        65536
+      ],
+      "resultRemaining": 16,
+      "active": true
+    },
+    {
+      "current": 6291456,
+      "target": 12582912,
+      "remaining": 15,
+      "speed": 1000,
+      "direction": [
+        65536,
+        0
+      ],
+      "resultRemaining": 15,
+      "active": false
+    },
+    {
+      "current": 14680064,
+      "target": 0,
+      "remaining": 30,
+      "speed": 28180,
+      "direction": [
+        65536,
+        0
+      ],
+      "resultRemaining": 30,
+      "active": true
+    },
+    {
+      "current": 14680064,
+      "target": 0,
+      "remaining": 16,
+      "speed": 28180,
+      "direction": [
+        65536,
+        0
+      ],
+      "resultRemaining": 16,
+      "active": true
+    },
+    {
+      "current": 14680064,
+      "target": 0,
+      "remaining": 15,
+      "speed": 1000,
+      "direction": [
+        65536,
+        0
+      ],
+      "resultRemaining": 15,
+      "active": false
+    },
+    {
+      "current": 14680064,
+      "target": 2097152,
+      "remaining": 30,
+      "speed": 28180,
+      "direction": [
+        65536,
+        0
+      ],
+      "resultRemaining": 30,
+      "active": true
+    },
+    {
+      "current": 14680064,
+      "target": 2097152,
+      "remaining": 16,
+      "speed": 28180,
+      "direction": [
+        65536,
+        0
+      ],
+      "resultRemaining": 16,
+      "active": true
+    },
+    {
+      "current": 14680064,
+      "target": 2097152,
+      "remaining": 15,
+      "speed": 1000,
+      "direction": [
+        65536,
+        0
+      ],
+      "resultRemaining": 15,
+      "active": false
+    },
+    {
+      "current": 14680064,
+      "target": 4194304,
+      "remaining": 30,
+      "speed": 28180,
+      "direction": [
+        65536,
+        0
+      ],
+      "resultRemaining": 30,
+      "active": true
+    },
+    {
+      "current": 14680064,
+      "target": 4194304,
+      "remaining": 16,
+      "speed": 28180,
+      "direction": [
+        65536,
+        0
+      ],
+      "resultRemaining": 16,
+      "active": true
+    },
+    {
+      "current": 14680064,
+      "target": 4194304,
+      "remaining": 15,
+      "speed": 1000,
+      "direction": [
+        65536,
+        0
+      ],
+      "resultRemaining": 15,
+      "active": false
+    },
+    {
+      "current": 14680064,
+      "target": 12582912,
+      "remaining": 30,
+      "speed": 28180,
+      "direction": [
+        0,
+        -65536
+      ],
+      "resultRemaining": 30,
+      "active": true
+    },
+    {
+      "current": 14680064,
+      "target": 12582912,
+      "remaining": 16,
+      "speed": 28180,
+      "direction": [
+        0,
+        -65536
+      ],
+      "resultRemaining": 16,
+      "active": true
+    },
+    {
+      "current": 14680064,
+      "target": 12582912,
+      "remaining": 15,
+      "speed": 1000,
+      "direction": [
+        65536,
+        0
+      ],
+      "resultRemaining": 15,
+      "active": false
+    }
+  ],
+  "scope": "Actual isolated 0x4227d0/0x427f10/0x411230/0x417310 x86 execution; ordinary unshielded contacts and partial AI. No game startup."
+}

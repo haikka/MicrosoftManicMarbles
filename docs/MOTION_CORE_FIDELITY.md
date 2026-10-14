@@ -72,3 +72,7 @@ The browser now includes that gentle rim-ejection rule. It is not an invented up
 The 216-scenario stress matrix checks integer/finite position, displacement, pending forces, normalized direction, valid 3D scalar caps, live capture ownership/age and completion across all arenas/characters/difficulties/seeds/input patterns. Detailed results are in FULL_PHYSICS_MATRIX.json. Tests verify bounded implementation stability, not original-runtime equivalence.
 
 Next priorities are the complete surface-cell/slope translation, original per-player body-contact iteration and special contact callbacks, projectile constructor/3D integration details, and native AI. A running original copy remains necessary to measure cadence and compare the combined experience.
+
+## Follow-up in build 0.10.0
+
+ORDERED_CONTACT_SURFACE_AI.md records the subsequent ordinary-contact/per-player ordering port, native lookup generation, shared slope routine, charge tracking and defensive AI selection. The remaining-work paragraph above describes the 0.9.0 checkpoint; shield/special contacts, complete surfaces and full AI still remain.
