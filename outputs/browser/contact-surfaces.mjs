@@ -26,3 +26,35 @@ export function nativeDistance(x,y){
  if(!y)return {distance:ax,angle:x>=0?0:0x800000};if(!x)return {distance:ay,angle:y>=0?0x400000:0xc00000};
  const component=Math.abs(ax<ay?nativeSin(angle):nativeCos(angle));return {distance:component>0x100?Math.trunc((ax<ay?ay:ax)*65536/component):Math.abs(ax<ay?y:x),angle};
 }
+// 0x422d70: direction changes now; the extra force is queued for next update.
+export function nativeReflection(actor,angle,factor=0x8000){
+ const direction=[...actor.direction],pending=[...(actor.pending??[0,0,0])];
+ if(angle===0)direction[0]=Math.abs(direction[0]);
+ else if(angle===0x800000)direction[0]=-Math.abs(direction[0]);
+ else if(angle===0x400000)direction[1]=Math.abs(direction[1]);
+ else if(angle===0xc00000)direction[1]=-Math.abs(direction[1]);
+ else{const reflected=angle*2+0x800000-actor.heading,scale=direction[2]<0x290?65536:fixedSqrt((nativeMul(direction[0],direction[0])+nativeMul(direction[1],direction[1]))|0);direction[0]=nativeMul(nativeCos(reflected),scale);direction[1]=nativeMul(nativeSin(reflected),scale);}
+ if(factor){const force=factor<0?factor:nativeMul(factor,actor.speed);pending[0]-=nativeMul(force,nativeCos(angle));pending[1]-=nativeMul(force,nativeSin(angle));}
+ return {direction,pending,speed:actor.speed,velocity:[...(actor.velocity??[0,0,0])]};
+}
+export function nativeBodyResponse(a,b,angle){
+ const shieldA=(a.flags&0x10)&&(a.active&0x800),shieldB=(b.flags&8)&&(b.active&0x800);
+ const unchanged=p=>({direction:[...p.direction],pending:[...(p.pending??[0,0,0])],speed:p.speed,velocity:[...(p.velocity??[0,0,0])]});
+ if(shieldA)return {a:unchanged(a),b:nativeReflection(b,angle),reflected:'b'};
+ if(shieldB)return {a:nativeReflection(a,angle),b:unchanged(b),reflected:'a'};
+ const result=nativeOrdinaryContact(a,b,angle);result.a.pending=[...(a.pending??[0,0,0])];result.b.pending=[...(b.pending??[0,0,0])];return result;
+}
+// 0x421060, including the original asymmetric left-leaf numerator.
+export function nativeTrapHeight(x,doorAngle,tiltAngle){
+ const tiltCos=nativeCos(tiltAngle),tiltTan=Math.trunc(nativeSin(tiltAngle)*65536/tiltCos),left=x<0;
+ const angle=left?doorAngle-tiltAngle:doorAngle+tiltAngle,cosine=nativeCos(angle);
+ const ratio=cosine<0x100?0x1f40000:Math.trunc(nativeSin(left?doorAngle:angle)*65536/cosine);
+ return nativeMul(left?-131072:131072,tiltTan)-nativeMul(left?x+131072:131072-x,ratio);
+}
+// Grounded portion of 0x421240. Pressure mutates the shared angle per player.
+export function nativeTrapPressure(actor,temporary,doorAngle,tiltAngle,tick){
+ const x=actor.position[0];let contribution=nativeMul(Math.abs(x+131072),(doorAngle>>6)+0x4a3d);
+ contribution=tick<180?0:Math.max(0x4ccc,contribution);const angle=doorAngle+contribution;
+ const slope=tiltAngle+(x<0?-angle:angle),sine=nativeSin(slope),cosine=nativeCos(slope),tangent=Math.abs(cosine)>0x100?Math.trunc(sine*65536/cosine):0x3e70000;
+ return {angle,...nativeSlope(actor,temporary,{sine,cosine,tangent})};
+}

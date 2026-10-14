@@ -45,3 +45,7 @@ MMB is the main PE executable; the compressed EX_ is a CD launcher stub. Active 
 ## Build 0.10.0 progress
 
 Native lookup initialization, ordinary contact response, shared slope math, charge tracking and defensive AI choices now have isolated x86 fixtures. Ordinary contact ordering and Bumpers slope mapping were integrated. This resolves selected formulas, not the whole original frame. Asymmetric shield dispatch, complete trap/platform surface mapping, native navigation/attack/difficulty/RNG order and runtime cadence remain open; see ORDERED_CONTACT_SURFACE_AI.md.
+
+## Build 0.11.0 progress
+
+The original list walker corrected the previous collision-call ordering. Shield ground-response dispatch, full pair callbacks, Trap Door height and grounded pressure now have native execution fixtures. Remaining surface work is concentrated in airborne/lip branches, Second Chance state, platform sides, bumpers and glass; general AI and full runtime validation remain open. See SHIELD_TRAP_FIDELITY.md.

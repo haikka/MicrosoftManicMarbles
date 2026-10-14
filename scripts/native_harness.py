@@ -2,7 +2,7 @@
 import struct
 import pefile
 from unicorn import Uc,UC_ARCH_X86,UC_MODE_32
-from unicorn.x86_const import UC_X86_REG_ESP,UC_X86_REG_EAX
+from unicorn.x86_const import UC_X86_REG_ESP,UC_X86_REG_EAX,UC_X86_REG_EIP
 class NativeHarness:
  def __init__(self,exe):
   self.pe=pefile.PE(str(exe));self.u=Uc(UC_ARCH_X86,UC_MODE_32);base=self.pe.OPTIONAL_HEADER.ImageBase
@@ -14,6 +14,7 @@ class NativeHarness:
   self.reset_fpu();self.w(0x21f000,0x100010)
   for n,a in enumerate(args):self.w(0x21f004+n*4,a)
   self.u.reg_write(UC_X86_REG_ESP,0x21f000);self.u.emu_start(entry,0x100010,count=2000000)
+  if self.u.reg_read(UC_X86_REG_EIP)!=0x100010:raise RuntimeError(f'Native call {entry:#x} did not return within instruction limit')
   value=self.u.reg_read(UC_X86_REG_EAX);return value if value<0x80000000 else value-0x100000000
  def trig(self):
   self.call(0x43b610);self.reset_fpu();self.w(0x44fe2c,0);self.u.reg_write(UC_X86_REG_ESP,0x21f000);self.u.emu_start(0x41d6c9,0x41d735,count=2000000)

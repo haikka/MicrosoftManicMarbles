@@ -1,5 +1,7 @@
 # Ordered contacts, surfaces and defensive AI — build 0.10.0
 
+> Superseded in part by SHIELD_TRAP_FIDELITY.md (0.11.0): the ordinary formula remains verified, but the 0.10.0 caller checked both directions and reversed the separation interpretation. The original walker checks only later objects and calls their callback with `(later, current)`. See the follow-up for the correction and new shield/trap work.
+
 This pass continues the remaining work recorded in MOTION_CORE_FIDELITY.md. It ports ordinary contacts, the shared slope routine, charge tracking and part of the defensive AI. It does **not** finish all surface cells, shield contacts or the complete AI state machine. The browser remains a hybrid reconstruction of the supplied trial.
 
 ## Evidence and verification scope
