@@ -25,7 +25,7 @@ export class Renderer {
   // Border rail colors communicate the same safe/danger categories as the readme.
   const wall=(a,b,safe=true)=>{const za=this.height(w,...a),zb=this.height(w,...b);this.poly([this.project(...a,za),this.project(...b,zb),this.project(...b,zb+.32),this.project(...a,za+.32)],safe?'#467347':'#9b8122','#a9bd7a');};
   if(!w.nuke){if(w.arena===1){for(let x=-8;x<8;x+=2)wall([x,-8],[x+2,-8]);for(let x=-8;x<-4;x+=2)wall([x,8],[x+2,8]);for(let x=4;x<8;x+=2)wall([x,8],[x+2,8]);}
-   if(w.arena===5){wall([-3,-8],[3,-8]);wall([-3,8],[3,8]);wall([-8,-3],[-8,3]);wall([8,-3],[8,3]);}
+   if(w.arena===5){wall([-6,-8],[6,-8]);wall([-6,8],[6,8]);wall([-8,-6],[-8,6]);wall([8,-6],[8,6]);}
    if(w.arena===8){wall([-8,-8],[8,-8]);wall([-8,-8],[-8,8]);wall([8,-8],[8,8]);}}
   const items=[];
   for(const p of w.players)if(p.alive){items.push({y:p.y/Q,draw:()=>this.player(p,w)});}

@@ -183,3 +183,7 @@ Normal now follows the native wrapper switch to skill1 when only two CPUs remain
 ## Build0.19.0: nuke motion and scene end
 
 Original fixed-point bomb flight, blast-entry direction/speed, forced actor callback and103-update end controller are translated and tested against native execution. Generic gravity-fall/removal no longer determines nuke results. Native mesh/lighting/camera, combined capture cleanup and original whole-scene scoring/scheduling remain incomplete. See NUKE_FIDELITY.md and the persistent FIDELITY_RECOVERY_STATUS.md.
+
+## Build0.20.0: perimeter and forced fall
+
+Native arena boundary predicates, base cell dispatch, reflection and forced-fall motion/removal replace the browser0.8 wall bounce, post-movement clamps and invented Four Corners180-tick protection. Live fallen actors retain source contact eligibility; descending contact overwrites pending forces. Geometry/actor/input scheduling and projectile/arena details remain partial. See PERIMETER_FALL_FIDELITY.md.

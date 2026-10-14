@@ -2,11 +2,11 @@
 
 Goal: exhaust meaningful evidence-backed improvements recoverable from available files. A Git checkpoint is an intermediate result, not a reason to stop the investigation.
 
-Initial baseline: v0.18.0 / 42a629f. Current working checkpoint: v0.19.0 (nuke physics/end timing). Original files remain unchanged. Automated x86 helper comparisons are sampled proofs; no complete Windows runtime trace exists yet.
+Initial baseline: v0.18.0 / 42a629f. Current working checkpoint: v0.20.0 (perimeter/fall/contact). Original files remain unchanged. Automated x86 helper comparisons are sampled proofs; no complete Windows runtime trace exists yet.
 
 | Area | Current evidence / integration | Next defensible investigation | Status |
 |---|---|---|---|
-| Physics/math/contact | Native tables, normalization, ordered/asymmetric contact and selected surfaces integrated | Remaining perimeter grid, fall callbacks, nuke physics and combined scheduling | Nuke translated; next: perimeter/fall grid |
+| Physics/math/contact | Native tables, normalization, ordered/asymmetric contact and selected surfaces integrated | Remaining perimeter grid, fall callbacks, nuke physics and combined scheduling | Nuke and base perimeter/fall translated; next: combined scheduling |
 | Abilities/projectiles | Trial callbacks, impulses, holding, reflection and capture partly recovered | Milk vertical/contact branches, projectile/arena contacts, eligibility/animation transitions | Next: milk vertical/contact |
 | Controls/aim | Keyboard adaptation and native input masks; directional acquisition partial | Original 0x416c90 target priority and action eligibility | Pending audit |
 | AI | Both root skill branches, boundary hazards and CPU-duel switch sampled and integrated on Normal | Live object initialization/extents/order, wrapper paths, escape entries and difficulty mapping | Pending audit |
@@ -18,3 +18,7 @@ Initial baseline: v0.18.0 / 42a629f. Current working checkpoint: v0.19.0 (nuke p
 Each area must receive a concrete assessment before declaring the goal complete. A blocked sub-experiment does not block other work. Record failed recovery paths, residual approximations and what evidence would unlock them.
 
 Nuke recovery:160 native entries,480 actor callbacks,128 flight samples and103 scene-controller list updates.168 tests and216 stability scenarios pass. See NUKE_FIDELITY.md. Goal remains active after checkpointing.
+
+Perimeter/fall recovery:480 boundary samples,972 base cells,480 fall updates and108 full fallen-player pair callbacks.175 tests and216 stability scenarios pass. Whole-frame manager/input/deletion order remains partial. Next: projectile/arena callbacks and milk vertical interaction. Goal remains active.
+
+Runtime tool check: no Wine, wine64 or QEMU executable currently on PATH. This is a limitation of the current environment, not proof that native runtime observation is impossible; installation/configuration feasibility still needs assessment.

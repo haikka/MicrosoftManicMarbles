@@ -81,3 +81,7 @@ Skill1 root delegation and the CPU-only duel switch now have native fixtures and
 ## Build0.19.0 progress
 
 Nuke entry/forced motion, fixed-point flight and separate scene end now have native fixtures and integration. Native actor motion does not use the former generic falling acceleration. Residual nuke mesh/lighting/camera, capture/effect scheduling and score/exit validation remain; perimeter/fall grids, projectile contacts and live hazards are next investigations. See NUKE_FIDELITY.md and FIDELITY_RECOVERY_STATUS.md.
+
+## Build0.20.0 progress
+
+Base perimeter grids, probes/reflection, native forced-fall motion/removal and live falling contacts now have original-code fixtures and integration. Generic floor-null, post-wall clamps and0.8 restitution assumptions were removed. Full inter-object/input scheduling, Second Chance entry, projectile/arena contacts, live hazards and cadence remain ongoing. See PERIMETER_FALL_FIDELITY.md.

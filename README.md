@@ -75,7 +75,7 @@ Development tests require Node.js with the built-in test runner and MockTimers s
 node --test tests/*.test.mjs
 ```
 
-There are currently 168 tests. See [DEVELOPMENT.md](docs/DEVELOPMENT.md) for the optional original-archive extraction and decompiler workflows. Those require tools and original files that are not needed to run the browser game.
+There are currently 175 tests. See [DEVELOPMENT.md](docs/DEVELOPMENT.md) for the optional original-archive extraction and decompiler workflows. Those require tools and original files that are not needed to run the browser game.
 
 ## Checkpoints and rollback
 

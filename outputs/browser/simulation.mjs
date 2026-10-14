@@ -3,6 +3,7 @@
    are native-backed translations. The whole x86 engine is not ported. */
 import tables from './tables.mjs';
 import {nativeNukeEntry,nativeNukeActor,nativeNukeFlight,nativeNukeEnd} from './nuke-physics.mjs';
+import {nativeBoundary,nativeExteriorCallback,nativeFallActor} from './perimeter-physics.mjs';
 import {nativePlatformTop,nativePlatformSide,nativePlatformUpdate,nativeGlassImpact,nativeGlassPhase} from './platform-glass.mjs';
 import {nativeTrapSurface,nativeDoorControl,nativeTiltControl,nativeBumperContact} from './arena-surfaces.mjs';
 import {nativeBodyResponse,nativeTrapHeight,nativeSlope,nativeDistance} from './contact-surfaces.mjs';
@@ -34,7 +35,7 @@ export class World {
  rand(){this.seed=(Math.imul(this.seed,214013)+2531011)>>>0;return (this.seed>>>16)&32767;}
  event(sound){this.events.push({type:'sound',name:sound});}
  floor(x,y,radius=0){
-  if(Math.abs(x)>8*Q||Math.abs(y)>8*Q)return null;
+  if(this.arena===1&&nativeExteriorCallback(1,x,y))return 0;
   if(this.arena===1)return Math.max(0,Math.abs(x)-4*Q);
   if(this.arena===5){for(const e of this.elevators)if(x>=e.x-Q&&x<e.x+Q&&y>=e.y-Q&&y<e.y+Q)return e.height;return 0;}
   const tiltAngle=this.tiltAngle;
@@ -51,7 +52,7 @@ export class World {
    if(cpuCount){const result=nativeDuelControl(this.aiDuel,live.length,cpuCount,this.tick);this.aiDuel=result.context;if(result.lowerSkill)for(const p of live)p.ai.skill=1;}
   }
  }
- aiActor(p){return {id:p.id,speed:p.motion.speed,floor:this.floor(p.x,p.y,p.radius)??-3*Q,defenseReset:stat(p)[18],defenseWindow:stat(p)[19],position:[p.x,p.y,p.z],velocity:[p.vx,p.vy],skill:p.ai.skill,...(p.ai.hazard??{hazardPosition:[p.x,p.y],hazard:0x1f0000,previousHazard:0x1f0000})};}
+ aiActor(p){return {id:p.id,speed:p.motion.speed,floor:p.forcedFloor??this.floor(p.x,p.y,p.radius)??-3*Q,defenseReset:stat(p)[18],defenseWindow:stat(p)[19],position:[p.x,p.y,p.z],velocity:[p.vx,p.vy],skill:p.ai.skill,...(p.ai.hazard??{hazardPosition:[p.x,p.y],hazard:0x1f0000,previousHazard:0x1f0000})};}
  aiTarget(p){const live=this.players.reduce((mask,t)=>t.alive?mask|(1<<t.slot):mask,0),distances=this.players.map(t=>nativeAIDistance([p.x,p.y],[t.x,t.y]));return nativeTargetChoice(p.slot,3,live,p.ai.target,0,distances);}
  aiInput(p){return this.difficulty==='normal'?this.nativeAIInput(p):this.legacyAIInput(p);}
  nativeAIInput(p){
@@ -62,7 +63,7 @@ export class World {
   else if(!defensive&&!threat&&!hazardReaction&&this.arena===8&&this.door.angle>.25&&Math.abs(p.x)<fixed(2.8)&&Math.abs(p.y)<fixed(2.8))avoid=[p.x+(p.x>=0?1:-1)*4*Q,p.y*2];
   if(avoid){Object.assign(i,nativeMaskInput(nativeSteering(actor,avoid,0x12,this.tick)));a.state='avoid';}
   else{
-   const actors=this.players.map(t=>({position:[t.x,t.y,t.z],floor:this.floor(t.x,t.y)??-3*Q,hazardPosition:t.ai.hazard?.hazardPosition??[0,0],alive:t.alive,charging:t.chargeActive,chargeTarget:t.aimTarget}));
+   const actors=this.players.map(t=>({position:[t.x,t.y,t.z],floor:t.forcedFloor??this.floor(t.x,t.y)??-3*Q,hazardPosition:t.ai.hazard?.hazardPosition??[0,0],alive:t.alive,charging:t.chargeActive,chargeTarget:t.aimTarget}));
    a.navigation=nativeNavigation(a.navigation,actor,actors,p.slot,this.arena,p.cool,this.tick,this.frameRandom,()=>this.rand(),stat(p)[14],stat(p)[15]);
    Object.assign(i,nativeMaskInput(a.navigation.mask));a.state=({1:'roam',2:'jump',4:'defensive-approach',16:'pursuit',512:'approach',64:'charge',2048:'escape',4096:'timed-goal',8192:'flatten',32768:'offense',65536:'brakes',262144:'enlarge',2097152:'shield'})[a.navigation.state];a.target=a.navigation.target;a.until=a.navigation.deadline;
   }
@@ -108,7 +109,7 @@ export class World {
   if(this.finished)return;this.tick++;this.frameRandom=this.rand();this.events=[];
   this.effects=this.effects.filter(e=>--e.life>0);
   this.updateAIHazards();
-  for(const p of this.players){p.input=p.slot===0?{...blank(),...human}:p.alive?this.aiInput(p):blank();}
+  for(const p of this.players){p.input=p.slot===0?{...blank(),...human}:p.alive&&!p.falling?this.aiInput(p):blank();}
   this.updateArena();
   for(const p of this.players)if(p.alive)this.updatePlayer(p);
   this.updateEffects();
@@ -117,8 +118,6 @@ export class World {
   if(this.arena===1)this.updateGlass();
   if(this.tick===3900){this.nukeObject={x:0,y:this.arena===8?4*Q:0,z:10*Q,amplitude:0x11a9};this.events.push({type:'soundLoop',name:'TICK',on:true});}
   this.updateNuke();
-  // Resolve solid-wall constraints after all contact/projectile responses.
-  for(const p of this.players)if(p.alive&&!p.falling){this.boundary(p,false);this.syncMotion(p);}
   const alive=this.players.filter(p=>p.alive);if(!this.nuke&&(alive.length===0||(alive.length===1&&!alive[0].falling))){this.finished=true;this.winner=alive.length?alive[0].slot:-1;this.events.push({type:'roundEnd',winner:this.winner});}
  }
  updateNuke(){const n=this.nukeObject;if(!n)return;
@@ -130,7 +129,7 @@ export class World {
   this.nuke=true;this.nukeEnding={phase:0,delay:0,closing:false,finished:false};this.event('BOOM');this.effects.push({type:'nuke',x:0,y:0,life:80});
   // Capture cleanup remains a browser adaptation pending original combined effect traces.
   this.captures=[];
-  for(const p of this.players)if(p.alive){const entry=nativeNukeEntry([p.x,p.y,p.z],this.rand());p.nukeMotion={position:[p.x,p.y,p.z],speed:entry.speed,direction:entry.direction,temporary:[p.lastTemporary?.x??0,p.lastTemporary?.y??0,p.lastTemporary?.z??0],pending:[p.pending.x,p.pending.y,p.pending.z]};p.nukeFrameBase=p.frame-Math.floor(p.phase/Q);p.motion={speed:entry.speed,dir:{x:entry.direction[0],y:entry.direction[1],z:entry.direction[2]}};p.motionCapped=false;p.captured=null;p.chargeHeld=false;p.chargeActive=false;p.falling=true;p.fallKind='nuke';p.lastImpact={tick:this.tick,kind:'nuke'};}
+  for(const p of this.players)if(p.alive){const entry=nativeNukeEntry([p.x,p.y,p.z],this.rand());p.nukeMotion={position:[p.x,p.y,p.z],speed:entry.speed,direction:entry.direction,temporary:[p.lastTemporary?.x??0,p.lastTemporary?.y??0,p.lastTemporary?.z??0],pending:[p.pending.x,p.pending.y,p.pending.z]};p.forcedFloor=entry.floor;p.nukeFrameBase=p.frame-Math.floor(p.phase/Q);p.motion={speed:entry.speed,dir:{x:entry.direction[0],y:entry.direction[1],z:entry.direction[2]}};p.motionCapped=false;p.captured=null;p.chargeHeld=false;p.chargeActive=false;p.falling=true;p.fallKind='nuke';p.lastImpact={tick:this.tick,kind:'nuke'};}
  }
  updateArena(){
   if(this.arena===8&&this.pendingTilt){this.tiltAngle=nativeTiltControl(this.tiltAngle,this.pendingTilt);this.tilt=nativeSin(this.tiltAngle)/nativeCos(this.tiltAngle);this.pendingTilt=0;}
@@ -151,14 +150,16 @@ export class World {
   if(this.arena===8){if(p.second===0){if(i.x)this.pendingTilt=i.x;}else{const control=nativeDoorControl(p.doorCounter,i.charge);p.doorCounter=control.counter;this.door.rawAngle+=control.increment;if(i.charge&&!p.prev.charge)this.event('DOOR');}}
   p.prev={...i};
  }
+ beginFall(p){p.fallMotion={position:[p.x,p.y,p.z],speed:p.motion.speed,direction:[p.motion.dir.x,p.motion.dir.y,p.motion.dir.z],temporary:[p.lastTemporary?.x??0,p.lastTemporary?.y??0,p.lastTemporary?.z??0],pending:[p.pending.x,p.pending.y,p.pending.z],remove:false};}
  updatePlayer(p){
+  if(p.pendingRemoval){this.eliminate(p);return;}
+  if(p.falling&&p.fallKind!=='nuke'){if(!p.fallMotion){this.syncMotion(p);this.beginFall(p);}p.forcedFloor=-99*Q;p.fallMotion.position=[p.x,p.y,p.z];p.fallMotion.speed=p.motion.speed;p.fallMotion.direction=[p.motion.dir.x,p.motion.dir.y,p.motion.dir.z];p.fallMotion.pending=[p.pending.x,p.pending.y,p.pending.z];p.fallMotion=nativeFallActor(p.fallMotion);[p.x,p.y,p.z]=p.fallMotion.position;[p.vx,p.vy,p.vz]=p.fallMotion.velocity;p.pendingRemoval=p.fallMotion.remove;p.motionVelocity={x:p.vx,y:p.vy,z:p.vz};return;}
   if(p.fallKind==='nuke'&&p.nukeMotion){p.nukeMotion.pending=[p.pending.x,p.pending.y,p.pending.z];p.nukeMotion=nativeNukeActor(p.nukeMotion);[p.x,p.y,p.z]=p.nukeMotion.position;[p.vx,p.vy,p.vz]=p.nukeMotion.velocity;[p.pending.x,p.pending.y,p.pending.z]=p.nukeMotion.pending;p.phase=(p.phase+0x16666)%(12*Q);p.frame=p.nukeFrameBase+Math.floor(p.phase/Q);return;}
   this.syncMotion(p);p.heading=nativeDistance(p.motion.dir.x,p.motion.dir.y).angle;const i=p.input,s=stat(p),previousDefTime=p.defTime,impulse=p.pending;p.pending={x:0,y:0,z:0};for(let j=0;j<4;j++)p.cool[j]=Math.max(0,p.cool[j]-1);p.defTime=Math.max(0,p.defTime-1);p.offTime=Math.max(0,p.offTime-1);
   if((p.id===0||p.id===5)&&previousDefTime>0&&p.defTime===0){p.radius=0xe666/2;if(p.id===5)p.cool[2]=Math.min(p.cool[2],s[14]-s[15]);}
   if(p.prev.jump&&!i.jump){p.cool[1]=Math.min(p.cool[1],s[10]-s[11]);if(p.cool[1]<s[10]-10&&p.motion.dir.z>0)p.motion.dir.z=0;}
   if(p.prev.offense&&!i.offense){if(p.id!==8)p.cool[2]=Math.min(p.cool[2],s[14]-s[15]);p.offTime=0;}
   if(p.prev.defense&&!i.defense){p.defTime=0;if(p.id===0||p.id===5)p.radius=0xe666/2;if(p.id===5)p.cool[2]=Math.min(p.cool[2],s[14]-s[15]);if(p.id===0||p.id===2)p.cool[3]=Math.min(p.cool[3],s[18]-s[19]);}
-  if(p.falling){this.resizePlayer(p);const trapFall=p.fallKind==='trap';p.vz+=GRAVITY*(trapFall?2:1);p.z+=p.vz;p.x+=p.vx;p.y+=p.vy;if(p.z<(trapFall?-10:-7)*Q)this.eliminate(p);p.prev={...i};return;}
   let ground=this.floor(p.x,p.y,p.radius);let grounded=ground!==null&&p.z<=ground+0x3333;
   if(i.charge&&!p.prev.charge&&p.cool[0]===0){this.aimAt(p,i);p.chargeHeld=true;}
   if(p.chargeHeld)this.aimAt(p,i);
@@ -178,8 +179,10 @@ export class World {
    if(p.id===8&&p.defTime>0&&(p.cool[3]&1)===0){p.pending.x-=Math.trunc(p.vx/2);p.pending.y-=Math.trunc(p.vy/2);}
 
   }
+  const exterior=nativeExteriorCallback(this.arena,p.x,p.y);this.applyBoundary(p);
   const coefficients=this.surfaceCoefficients(p),doorCell=this.arena===8&&p.x>=-2*Q&&p.x<2*Q&&p.y>=-2*Q&&p.y<2*Q;
-  if(platform){const result=nativePlatformTop(this.nativeActor(p),platform);[p.x,p.y,p.z]=result.position;[p.pending.x,p.pending.y,p.pending.z]=result.pending;ground=result.floor;if(result.raise){platform.mode='rising';this.event('ELEVUP');}}
+  if(exterior){if(p.z<(exterior==='drop4'?4*Q:1)){p.falling=true;p.fallKind='edge';this.event('FALLING');}else p.pending.z+=GRAVITY;}
+  else if(platform){const result=nativePlatformTop(this.nativeActor(p),platform);[p.x,p.y,p.z]=result.position;[p.pending.x,p.pending.y,p.pending.z]=result.pending;ground=result.floor;if(result.raise){platform.mode='rising';this.event('ELEVUP');}}
   else if(doorCell){
    const state={opening:1,open:2,closing:-1},result=nativeTrapSurface({...this.nativeActor(p),temporary:[impulse.x,impulse.y,impulse.z]},this.door.rawAngle,this.tiltAngle,this.tick,state[this.door.state]);
    this.door.rawAngle=result.angle;this.door.state=result.doorState===1?'opening':result.doorState===2?'open':'closing';
@@ -187,7 +190,7 @@ export class World {
    if(result.falling){p.falling=true;p.fallKind='trap';this.event('FALLING');}
   }else if(coefficients){
    if(this.arena===8)p.motion.speed=Math.max(0,p.motion.speed-s[4]);
-   const result=nativeSlope(this.nativeActor(p),[impulse.x,impulse.y,impulse.z],coefficients);
+   const result=nativeSlope({...this.nativeActor(p),floor:ground},[impulse.x,impulse.y,impulse.z],coefficients);
    p.motion.dir={x:result.direction[0],y:result.direction[1],z:result.direction[2]};[impulse.x,impulse.y,impulse.z]=result.temporary;p.pending.z+=result.pending[2];p.z=result.z;
   }else{if(!platform)p.motion.speed=Math.max(0,p.motion.speed-s[4]);if(ground===null||p.z>ground)p.pending.z+=GRAVITY;}
   // 0x421d10 walks only later list nodes and calls their callback(other, current).
@@ -207,36 +210,16 @@ export class World {
   // 0x4155b0 clamps downward displacement to the current floor before movement.
   if(ground!==null&&p.vz<ground-p.z)p.vz=ground-p.z;
   p.x+=p.vx;p.y+=p.vy;p.z+=p.vz;
-  this.boundary(p);
-  const floor=this.floor(p.x,p.y,p.radius);
-  if(floor===null){if(p.z<-1.5*Q){p.falling=true;p.fallKind=this.arena===8?'trap':'edge';this.event('FALLING');}}
-  else if(this.arena===1&&p.z<floor){if(floor-p.z<fixed(.8)){p.z=floor;p.vz=0;}else {p.x-=p.vx*2;p.y-=p.vy*2;p.vx=-Math.round(p.vx*.8);p.vy=-Math.round(p.vy*.8);}}
-  if(this.arena===1&&grounded&&p.vz<=0&&floor!==null&&p.z<=floor){p.z=floor;p.vz=0;}
-  this.normalizeMotion(p);this.animate(p,p.motion.speed);p.prev={...i};
+  this.normalizeMotion(p);this.animate(p,p.motion.speed);p.prev={...i};if(p.falling)this.beginFall(p);
  }
  resizePlayer(p){if(p.id!==2||!p.enlarging)return;const diameter=p.radius*2,target=p.defTime>0?0x15999:0xe666;p.radius=Math.round((p.defTime>0?Math.min(target,diameter+0x5a1):Math.max(target,diameter-0x5a1))/2);if(!p.defTime&&p.radius*2<=0xe666+1)p.enlarging=false;}
  glassContact(p,n){const g=this.glassPanels[n];if(!g.active)return;this.syncMotion(p);const result=nativeGlassImpact(this.nativeActor(p),g);if(!result.hit)return;[p.x,p.y,p.z]=result.position;p.motion.dir={x:result.direction[0],y:result.direction[1],z:result.direction[2]};[p.pending.x,p.pending.y,p.pending.z]=result.pending;g.damage=result.damage;this.glass[n]=g.damage;p.lastImpact={tick:this.tick,kind:'glass'};}
  normalizeMotion(p,cap=true){p.motion=nativeNormalize(p.vx,p.vy,p.vz,p.motion.dir);p.motionCapped=cap;if(cap)p.motion.speed=Math.min(MAX_SPEED,p.motion.speed);p.motionVelocity={x:p.vx,y:p.vy,z:p.vz};}
  syncMotion(p){if(p.vx!==p.motionVelocity.x||p.vy!==p.motionVelocity.y||p.vz!==p.motionVelocity.z)this.normalizeMotion(p,false);}
  limitSpeed(p){this.syncMotion(p);p.motion.speed=Math.min(MAX_SPEED,p.motion.speed);}
- boundary(p,damageGlass=true){
-  const r=p.radius,limit=8*Q-r;
-  if(this.nuke&&this.tick>3900)return;
-  const hitX=()=>{p.x=clamp(p.x,-limit,limit);if((p.x>=limit&&p.vx>0)||(p.x<=-limit&&p.vx<0))p.vx=-Math.round(p.vx*.8);};
-  const hitY=()=>{p.y=clamp(p.y,-limit,limit);if((p.y>=limit&&p.vy>0)||(p.y<=-limit&&p.vy<0))p.vy=-Math.round(p.vy*.8);};
-  if(this.arena===1){
-   if(p.y< -limit)hitY();
-   // Glass panels are dispatched before movement, including neighboring overlaps.
-   if(p.y>limit&&(p.x< -4*Q||p.x>=4*Q)&&Math.abs(p.x)<8*Q)hitY();
-  }else if(this.arena===5){
-   if(Math.abs(p.x)>limit&&Math.abs(p.y)<3*Q)hitX();
-   if(Math.abs(p.y)>limit&&Math.abs(p.x)<3*Q)hitY();
-   // Reconstructed open corner edges, initially protected during grace period.
-   if(this.tick<=180){if(Math.abs(p.x)>limit)hitX();if(Math.abs(p.y)>limit)hitY();}
-  }else{if(Math.abs(p.x)>limit)hitX();if(Math.abs(p.y)>limit)hitY();}
- }
+ applyBoundary(p){const result=nativeBoundary(this.nativeActor(p),this.arena);[p.x,p.y,p.z]=result.position;p.motion.dir={x:result.direction[0],y:result.direction[1],z:result.direction[2]};return result.mask;}
  animate(p,speed){const sector=(Math.floor((Math.atan2(p.vy,p.vx)*128/Math.PI+256+15)/32))&7,base=tables.directionFrames[sector*2],sign=tables.directionFrames[sector*2+1];p.phase=(p.phase+tables.phaseRates[Math.min(15,speed>>11)]*sign+12*Q)%(12*Q);p.frame=base+Math.floor(p.phase/Q);}
- nativeActor(p){return {flags:stat(p)[0],active:p.defTime>0?0x800:0,heading:p.heading,pending:[p.pending.x,p.pending.y,p.pending.z],species:p.id,diameter:Math.round(p.radius*2),direction:[p.motion.dir.x,p.motion.dir.y,p.motion.dir.z],speed:p.motion.speed,velocity:[p.vx,p.vy,p.vz],position:[p.x,p.y,p.z],floor:this.floor(p.x,p.y,p.radius)??-3*Q};}
+ nativeActor(p){return {flags:stat(p)[0],active:p.defTime>0?0x800:0,heading:p.heading,pending:[p.pending.x,p.pending.y,p.pending.z],species:p.id,diameter:Math.round(p.radius*2),direction:[p.motion.dir.x,p.motion.dir.y,p.motion.dir.z],speed:p.motion.speed,velocity:[p.vx,p.vy,p.vz],position:[p.x,p.y,p.z],floor:p.forcedFloor??this.floor(p.x,p.y,p.radius)??-3*Q};}
  surfaceCoefficients(p){
   let angle=null;
   if(this.arena===1&&(p.x>=4*Q||p.x< -4*Q))angle=p.x>=4*Q?0x200000:-0x200000;
@@ -247,14 +230,14 @@ export class World {
  applyContactMotion(p,result){if(result.pending)[p.pending.x,p.pending.y,p.pending.z]=result.pending;p.vx=result.velocity[0];p.vy=result.velocity[1];p.vz=result.velocity[2];p.motion={speed:result.speed,dir:{x:result.direction[0],y:result.direction[1],z:result.direction[2]}};p.motionVelocity={x:p.vx,y:p.vy,z:p.vz};p.motionCapped=false;}
  endCharge(p){p.chargeActive=false;p.cool[0]=Math.min(p.cool[0],stat(p)[6]-stat(p)[7]);}
  collide(a,b){
-  if(!a.alive||!b.alive||a.falling||b.falling||Math.abs(a.z-b.z)>a.radius+b.radius)return;
+  if(!a.alive||!b.alive||Math.abs(a.z-b.z)>a.radius+b.radius)return;
   if((a.id===0&&a.defTime)||(b.id===0&&b.defTime))return;
   this.syncMotion(a);this.syncMotion(b);const dx=a.x-b.x,dy=a.y-b.y,{distance:d,angle}=nativeDistance(dx,dy),sum=a.radius+b.radius;if(d>sum)return;
-  const floorA=this.floor(a.x,a.y,a.radius),floorB=this.floor(b.x,b.y,b.radius);
+  const floorA=a.forcedFloor??this.floor(a.x,a.y,a.radius),floorB=b.forcedFloor??this.floor(b.x,b.y,b.radius);
   if((a.motion.dir.z<0&&(floorA===null||a.z>floorA))||(b.motion.dir.z<0&&(floorB===null||b.z>floorB))){
    const higher=a.z>b.z?a:b,lower=higher===a?b:a,angle=nativeHeading(higher.x-lower.x,higher.y-lower.y),planar=(d+1)>>3,vertical=(0xffff-d)>>3;
-   this.queueImpulse(higher,mul(nativeCos(angle),planar),mul(nativeSin(angle),planar));higher.pending.z=vertical;
-   this.queueImpulse(lower,-higher.pending.x,-higher.pending.y);lower.pending.z=-vertical;
+   higher.pending.x=nativeMul(nativeCos(angle),planar);higher.pending.y=nativeMul(nativeSin(angle),planar);higher.pending.z=vertical;
+   lower.pending.x=(-higher.pending.x)|0;lower.pending.y=(-higher.pending.y)|0;lower.pending.z=(-vertical)|0;
    a.lastImpact={tick:this.tick,kind:'marble',source:b.slot};b.lastImpact={tick:this.tick,kind:'marble',source:a.slot};this.events.push({type:'collision',a:a.slot,b:b.slot,descending:true});this.event('CLACK');return;
   }
   // 0x421e40 separates callback argument 2, even for an active shield.

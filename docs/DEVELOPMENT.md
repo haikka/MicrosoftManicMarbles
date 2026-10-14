@@ -88,3 +88,5 @@ Defensive root evidence: `work/venv/bin/python scripts/emulate_ai_defense.py` ru
 CPU-only duel evidence: `work/venv/bin/python scripts/emulate_ai_low_skill.py` samples actual skill1 root delegation; `work/venv/bin/python scripts/emulate_ai_duel_wrapper.py` samples actual wrapper/device/count/skill transitions. Only rand returns are supplied. See AI_DUEL_FIDELITY.md.
 
 Nuke evidence: `work/venv/bin/python scripts/emulate_nuke_physics.py` and `work/venv/bin/python scripts/emulate_nuke_lifecycle.py` execute native physics/list scheduling with documented presentation stubs. The persistent recovery ledger is FIDELITY_RECOVERY_STATUS.md.
+
+Perimeter/fall evidence: `scripts/emulate_perimeters.py`, `scripts/emulate_fall_physics.py` and `scripts/emulate_fall_contacts.py` execute native probes, base table constructors, forced-fall integration and complete contact callbacks. Run with the existing optional venv. See PERIMETER_FALL_FIDELITY.md.
