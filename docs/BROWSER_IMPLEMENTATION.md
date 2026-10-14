@@ -109,3 +109,7 @@ See FULL_PHYSICS_AUDIT.md for the comprehensive current audit and the fidelity l
 ## Build 0.8.2 — projectile tracking and fixed-angle helpers
 
 See PROJECTILE_FIDELITY.md for recovered bubble/milk planar tracking, shared bubble speed samples, reflected impact-heading semantics and Trap Door forced falls. The new fixed-math.mjs is included before simulation.mjs in standalone packaging. The current test suite has 72 tests; capture dynamics, native AI and full contact/update ordering remain incomplete.
+
+## Build 0.8.3 — capture and contact scheduling
+
+CAPTURE_COLLISION_FIDELITY.md documents impulse-based capture with retained victim controls, pending offense forces, descending contact response, floor/jump timing, shield/offense interaction and the CPU-charge pause correction. The suite has 88 tests. Full object ordering, three-dimensional normalization/friction and surface grid behavior still require further recovery.

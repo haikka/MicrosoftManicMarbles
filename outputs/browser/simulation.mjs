@@ -17,10 +17,10 @@ const stat=p=>p.spec.stats_raw;
 function norm(x,y){const d=hypot(x,y);return d?[Math.round(x*Q/d),Math.round(y*Q/d)]:[Q,0];}
 export class World {
  constructor({arena=1,character=0,seed=1996,difficulty='normal'}={}){
-  this.arena=Number(arena);this.seed=seed>>>0;this.difficulty=difficulty;this.tick=0;this.frameRandom=0;this.events=[];this.projectiles=[];this.effects=[];this.winner=null;this.finished=false;this.nuke=false;this.nukeObject=null;this.tilt=0;this.deaths=[];this.door={angle:0,rawAngle:0,state:'opening',hold:0,forced:0};this.glass=Array(8).fill(0);this.bumpers=[{x:0,y:fixed(-4)},{x:0,y:fixed(4)}];
+  this.arena=Number(arena);this.seed=seed>>>0;this.difficulty=difficulty;this.tick=0;this.frameRandom=0;this.events=[];this.projectiles=[];this.captures=[];this.effects=[];this.winner=null;this.finished=false;this.nuke=false;this.nukeObject=null;this.tilt=0;this.deaths=[];this.door={angle:0,rawAngle:0,state:'opening',hold:0,forced:0};this.glass=Array(8).fill(0);this.bumpers=[{x:0,y:fixed(-4)},{x:0,y:fixed(4)}];
   this.elevators=[[0,0],[5,5],[-5,5],[-5,-5],[5,-5]].map(([x,y])=>({x:fixed(x),y:fixed(y),height:0,target:0,hold:0}));
   const ids=[character,...CHARACTER_IDS.filter(id=>id!==character)],spawn=[[-3,-3],[3,3],[3,-3],[-3,3]];
-  this.players=ids.map((id,slot)=>({slot,id,spec:CHARACTERS.find(c=>c.id===id),x:fixed(spawn[slot][0]),y:fixed(spawn[slot][1]),z:0,vx:0,vy:0,vz:0,alive:true,falling:false,radius:Math.round((0xe666-0x170a)/2),aim:slot%2?Math.PI:0,aimTarget:-1,chargeHeld:false,cool:[0,0,0,0],defTime:0,offTime:0,enlarging:false,prev:blank(),input:blank(),phase:0,frame:0,ai:{state:'seek',until:0,target:-1},captured:null,second:-1}));
+  this.players=ids.map((id,slot)=>({slot,id,spec:CHARACTERS.find(c=>c.id===id),x:fixed(spawn[slot][0]),y:fixed(spawn[slot][1]),z:0,vx:0,vy:0,vz:0,alive:true,falling:false,radius:Math.round((0xe666-0x170a)/2),aim:slot%2?Math.PI:0,aimTarget:-1,chargeHeld:false,cool:[0,0,0,0],defTime:0,offTime:0,enlarging:false,prev:blank(),input:blank(),phase:0,frame:0,ai:{state:'seek',until:0,target:-1},captured:null,pending:{x:0,y:0,z:0},second:-1}));
   for(const p of this.players)p.z=this.floor(p.x,p.y)??0;
  }
  rand(){this.seed=(Math.imul(this.seed,214013)+2531011)>>>0;return (this.seed>>>16)&32767;}
@@ -61,16 +61,18 @@ export class World {
   for(const p of this.players)if(p.alive)this.updatePlayer(p);
   for(let a=0;a<4;a++)for(let b=a+1;b<4;b++)this.collide(this.players[a],this.players[b]);
   this.updateProjectiles();
+  this.updateCaptures();
   if(this.tick===3900){this.nukeObject={x:0,y:this.arena===8?4*Q:0,z:10*Q,amplitude:0x11a9};this.events.push({type:'soundLoop',name:'TICK',on:true});}
   this.updateNuke();
   // Resolve solid-wall constraints after all contact/projectile responses.
-  for(const p of this.players)if(p.alive&&!p.falling&&!p.captured){this.boundary(p,false);this.limitSpeed(p);}
+  for(const p of this.players)if(p.alive&&!p.falling){this.boundary(p,false);this.limitSpeed(p);}
   const alive=this.players.filter(p=>p.alive);if(alive.length===0||(alive.length===1&&!alive[0].falling)){this.finished=true;this.winner=alive.length?alive[0].slot:-1;this.events.push({type:'roundEnd',winner:this.winner});}
  }
  updateNuke(){const n=this.nukeObject;if(!n||this.nuke)return;const movement=Math.round(Math.sin(this.tick*Math.PI/32)*n.amplitude);n.x+=movement;n.z+=Math.abs(movement)-0xe14;if(movement===0)n.amplitude-=Math.trunc(n.amplitude/4);
   if(n.z-2*Q>(this.floor(0,0)??0))return;
   this.nuke=true;this.events.push({type:'soundLoop',name:'TICK',on:false});this.event('BOOM');this.effects.push({type:'nuke',x:0,y:0,life:80});
-  for(const p of this.players)if(p.alive){const angle=Math.abs(p.x)<0x100?(p.y>0?Math.PI/2:-Math.PI/2):Math.atan2(p.y,p.x),component=Math.round(Math.cos(angle)*0xa147);p.vx=p.vy=component;p.vz=0x3333+(this.rand()&0x1fff);p.captured=null;p.chargeHeld=false;p.falling=true;p.fallKind='nuke';p.lastImpact={tick:this.tick,kind:'nuke'};}
+  this.captures=[];
+  for(const p of this.players)if(p.alive){const angle=Math.abs(p.x)<0x100?(p.y>0?Math.PI/2:-Math.PI/2):Math.atan2(p.y,p.x),component=Math.round(Math.cos(angle)*0xa147);p.vx=p.vy=component;p.vz=0x3333+(this.rand()&0x1fff);p.captured=null;p.pending={x:0,y:0,z:0};p.chargeHeld=false;p.falling=true;p.fallKind='nuke';p.lastImpact={tick:this.tick,kind:'nuke'};}
  }
  updateArena(){
   if(this.arena===5){for(const e of this.elevators){const occupied=this.players.some(p=>p.alive&&!p.falling&&Math.abs(p.x-e.x)<Q&&Math.abs(p.y-e.y)<Q&&p.z<e.height+Q/3);
@@ -94,20 +96,17 @@ export class World {
   p.prev={...i};
  }
  updatePlayer(p){
-  const i=p.input,s=stat(p),previousDefTime=p.defTime;for(let j=0;j<4;j++)p.cool[j]=Math.max(0,p.cool[j]-1);p.defTime=Math.max(0,p.defTime-1);p.offTime=Math.max(0,p.offTime-1);
-  if((p.id===0||p.id===5)&&previousDefTime>0&&p.defTime===0)p.radius=0xe666/2;
+  const i=p.input,s=stat(p),previousDefTime=p.defTime,impulse=p.pending;p.pending={x:0,y:0,z:0};for(let j=0;j<4;j++)p.cool[j]=Math.max(0,p.cool[j]-1);p.defTime=Math.max(0,p.defTime-1);p.offTime=Math.max(0,p.offTime-1);
+  if((p.id===0||p.id===5)&&previousDefTime>0&&p.defTime===0){p.radius=0xe666/2;if(p.id===5)p.cool[2]=Math.min(p.cool[2],s[14]-s[15]);}
   if(p.prev.jump&&!i.jump){p.cool[1]=Math.min(p.cool[1],s[10]-s[11]);if(p.cool[1]<s[10]-10&&p.vz>0)p.vz=0;}
   if(p.prev.offense&&!i.offense){if(p.id!==8)p.cool[2]=Math.min(p.cool[2],s[14]-s[15]);p.offTime=0;}
-  if(p.prev.defense&&!i.defense){p.defTime=0;if(p.id===0||p.id===5)p.radius=0xe666/2;if(p.id===0||p.id===2)p.cool[3]=Math.min(p.cool[3],s[18]-s[19]);}
-  if(p.captured){this.resizePlayer(p);const owner=this.players[p.captured.owner];p.captured.time--;p.vx=p.vy=0;p.z+=clamp(fixed(2.2)-p.z,-fixed(.08),fixed(.08));
-   if(owner?.alive){p.x+=owner.input.x*fixed(.065);p.y+=owner.input.y*fixed(.065);}
-   if(p.captured.time<=0||!owner?.alive){p.captured=null;p.vz=0;}p.prev={...i};return;}
+  if(p.prev.defense&&!i.defense){p.defTime=0;if(p.id===0||p.id===5)p.radius=0xe666/2;if(p.id===5)p.cool[2]=Math.min(p.cool[2],s[14]-s[15]);if(p.id===0||p.id===2)p.cool[3]=Math.min(p.cool[3],s[18]-s[19]);}
   if(p.falling){this.resizePlayer(p);const trapFall=p.fallKind==='trap';p.vz+=GRAVITY*(trapFall?2:1);p.z+=p.vz;p.x+=p.vx;p.y+=p.vy;if(p.z<(trapFall?-10:-7)*Q)this.eliminate(p);p.prev={...i};return;}
   const ground=this.floor(p.x,p.y,p.radius);let grounded=ground!==null&&p.z<=ground+0x3333;
   if(i.charge&&!p.prev.charge&&p.cool[0]===0){this.aimAt(p,i);p.chargeHeld=true;}
   if(p.chargeHeld)this.aimAt(p,i);
   if(!i.charge&&p.chargeHeld){p.chargeHeld=false;p.vx=Math.round(Math.cos(p.aim)*s[5]);p.vy=Math.round(Math.sin(p.aim)*s[5]);p.cool[0]=s[6];this.event('CHARGE');}
-  if(i.jump&&!p.prev.jump&&p.cool[1]===0&&grounded){p.vz+=s[9];p.cool[1]=s[10];grounded=false;this.event('JUMP');}
+  if(i.jump&&!p.prev.jump&&p.cool[1]===0&&grounded){p.vz+=s[9];p.cool[1]=s[10];this.event('JUMP');}
   if(i.offense&&!p.prev.offense&&p.cool[2]===0){this.aimAt(p,i);this.offense(p);p.cool[2]=s[14];}
   if(i.defense&&!p.prev.defense&&p.cool[3]===0){p.cool[3]=s[18];p.defTime=s[19];if(p.id===2){p.enlarging=true;p.vx=Math.round(p.vx*.75);p.vy=Math.round(p.vy*.75);}this.event({0:'FLATTEN',2:'BIG',5:'SHIELD',8:'BRAKES'}[p.id]);}
   this.resizePlayer(p);
@@ -121,12 +120,13 @@ export class World {
    if(this.arena===1&&grounded&&Math.abs(p.x)>4*Q)p.vx-=Math.sign(p.x)*850;
    if(this.arena===8&&grounded)p.vx-=Math.round(this.tilt*1800);
   }
-  this.limitSpeed(p);p.x+=p.vx;p.y+=p.vy;if(!grounded)p.vz+=GRAVITY;p.z+=p.vz;
+  p.vx+=impulse.x;p.vy+=impulse.y;p.vz+=impulse.z;
+  this.limitSpeed(p);p.x+=p.vx;p.y+=p.vy;if(ground===null||p.z>ground)p.vz+=GRAVITY;p.z+=p.vz;
   this.boundary(p);
   const floor=this.floor(p.x,p.y,p.radius);
   if(floor===null){if(p.z<-1.5*Q){p.falling=true;p.fallKind=this.arena===8?'trap':'edge';this.event('FALLING');}}
   else if(p.z<floor){if(floor-p.z<fixed(.8)){p.z=floor;p.vz=0;}else {p.x-=p.vx*2;p.y-=p.vy*2;p.vx=-Math.round(p.vx*.8);p.vy=-Math.round(p.vy*.8);}}
-  if(grounded&&p.vz<=0&&floor!==null&&Math.abs(p.z-floor)<fixed(.8)){p.z=floor;p.vz=0;}
+  if(grounded&&p.vz<=0&&floor!==null&&p.z<=floor){p.z=floor;p.vz=0;}
   if(this.arena===5)this.platformSides(p);
   if(this.arena===1)for(const b of this.bumpers){if(Math.abs(p.z-(this.floor(b.x,b.y)??0))>Q)continue;const dx=p.x-b.x,dy=p.y-b.y,d=hypot(dx,dy);if(d<p.radius+Q){const [nx,ny]=norm(dx,dy);p.x=b.x+mul(nx,p.radius+fixed(1.01));p.y=b.y+mul(ny,p.radius+fixed(1.01));p.vx=mul(nx,fixed(.36));p.vy=mul(ny,fixed(.36));this.event('BUMPER1');p.lastImpact={tick:this.tick,kind:'bumper'};this.effects.push({type:'hit',x:b.x,y:b.y,life:8});}}
   const speed=hypot(p.vx,p.vy);if(speed>MAX_SPEED){p.vx=Math.round(p.vx*MAX_SPEED/speed);p.vy=Math.round(p.vy*MAX_SPEED/speed);}
@@ -155,9 +155,16 @@ export class World {
  }
  animate(p,speed){const sector=(Math.floor((Math.atan2(p.vy,p.vx)*128/Math.PI+256+15)/32))&7,base=tables.directionFrames[sector*2],sign=tables.directionFrames[sector*2+1];p.phase=(p.phase+tables.phaseRates[Math.min(15,speed>>11)]*sign+12*Q)%(12*Q);p.frame=base+Math.floor(p.phase/Q);}
  collide(a,b){
-  if(!a.alive||!b.alive||a.falling||b.falling||a.captured||b.captured||Math.abs(a.z-b.z)>a.radius+b.radius)return;
+  if(!a.alive||!b.alive||a.falling||b.falling||Math.abs(a.z-b.z)>a.radius+b.radius)return;
   if((a.id===0&&a.defTime)||(b.id===0&&b.defTime))return;
   const dx=b.x-a.x,dy=b.y-a.y,d=hypot(dx,dy),sum=a.radius+b.radius;if(d>=sum)return;
+  const floorA=this.floor(a.x,a.y,a.radius),floorB=this.floor(b.x,b.y,b.radius);
+  if((a.vz<0&&(floorA===null||a.z>floorA))||(b.vz<0&&(floorB===null||b.z>floorB))){
+   const higher=a.z>b.z?a:b,lower=higher===a?b:a,angle=nativeHeading(higher.x-lower.x,higher.y-lower.y),planar=(d+1)>>3,vertical=(0xffff-d)>>3;
+   this.queueImpulse(higher,mul(nativeCos(angle),planar),mul(nativeSin(angle),planar));higher.pending.z=vertical;
+   this.queueImpulse(lower,-higher.pending.x,-higher.pending.y);lower.pending.z=-vertical;
+   a.lastImpact={tick:this.tick,kind:'marble',source:b.slot};b.lastImpact={tick:this.tick,kind:'marble',source:a.slot};this.events.push({type:'collision',a:a.slot,b:b.slot,descending:true});this.event('CLACK');return;
+  }
   const [nx,ny]=norm(dx,dy),overlap=sum-d+131,shieldA=a.id===5&&a.defTime>0,shieldB=b.id===5&&b.defTime>0;
   if(shieldA&&!shieldB){b.x+=mul(nx,overlap);b.y+=mul(ny,overlap);}else if(shieldB&&!shieldA){a.x-=mul(nx,overlap);a.y-=mul(ny,overlap);}else{a.x-=mul(nx,Math.ceil(overlap/2));a.y-=mul(ny,Math.ceil(overlap/2));b.x+=mul(nx,Math.ceil(overlap/2));b.y+=mul(ny,Math.ceil(overlap/2));}
   const factorA=a.id===2&&a.radius*2>0xe666?2:1,factorB=b.id===2&&b.radius*2>0xe666?2:1;
@@ -177,7 +184,23 @@ export class World {
   if(this.tick%4===0)this.effects.push({type:'scream',x:p.x,y:p.y,angle:p.aim,life:16});
   const targets=this.players.filter(t=>t!==p&&t.alive&&!t.falling&&!(t.id===5&&t.defTime));
   let best=null,dist=Infinity;for(const t of targets){const dx=t.x-p.x,dy=t.y-p.y,d=hypot(dx,dy),angle=Math.atan2(dy,dx)-p.aim;if(Math.cos(angle)>Math.cos(Math.PI/8)&&best===null){best=t;dist=d;}}
-  if(best&&dist<17*Q){const force=tables.screamForces[clamp((dist-Q)>>17,0,8)];best.vx+=Math.round(Math.cos(p.aim)*force);best.vy+=Math.round(Math.sin(p.aim)*force);best.lastImpact={tick:this.tick,kind:'scream',source:p.slot};}
+  if(best&&dist<17*Q){const force=tables.screamForces[clamp((dist-Q)>>17,0,8)];this.queueImpulse(best,mul(nativeCos(radiansToTurn(p.aim)),force),mul(nativeSin(radiansToTurn(p.aim)),force));best.lastImpact={tick:this.tick,kind:'scream',source:p.slot};}
+ }
+ queueImpulse(p,x,y){p.pending.x=x;p.pending.y=y;}
+ capturePlayer(p,owner,age=0){const capture={owner,target:p.slot,time:90-age,readyTick:this.tick+1};this.captures.push(capture);p.captured=capture;return capture;}
+ updateCaptures(){
+  const keep=[];
+  for(const c of this.captures){const owner=this.players[c.owner],p=this.players[c.target];
+   if(!owner?.alive||!p?.alive){continue;}
+   if(this.tick<=c.readyTick){keep.push(c);continue;}
+   if(--c.time<0)continue;
+   p.pending.x+=(owner.input.x||0)*0x28f;p.pending.y+=(owner.input.y||0)*0x28f;
+   const floor=this.floor(p.x,p.y,p.radius);
+   if(p.z-(p.falling?-99*Q:(floor??-3*Q))<2*Q)p.pending.z+=0xa3d;else p.vz=Math.trunc(p.vz/4);
+   keep.push(c);
+  }
+  this.captures=keep;
+  for(const p of this.players)p.captured=keep.filter(c=>c.target===p.slot).at(-1)??null;
  }
  trackProjectile(shot,targetSlot){
   const target=this.players[targetSlot];if(!target?.alive)return;
@@ -203,12 +226,12 @@ export class World {
     const dz=shot.z-p.z,vertical=shot.kind==='milk'&&!shield?(dz>=0&&dz<=p.radius):Math.abs(dz)<=contactRadius;
     const planar=shot.kind==='milk'&&!shield?(Math.abs(p.x-shot.x)<=p.radius&&Math.abs(p.y-shot.y)<=p.radius):hypot(p.x-shot.x,p.y-shot.y)<=contactRadius;
     if(shot.ignoreShield===p.slot&&(!vertical||!planar))shot.ignoreShield=null;
-    if(!p.alive||p.slot===shot.creator||p.falling||p.captured||!vertical||!planar)continue;
+    if(!p.alive||p.slot===shot.creator||p.falling||!vertical||!planar)continue;
     if(shot.ignoreShield===p.slot)continue;
     if(p.id===0&&p.defTime){continue;}
     if(shield){shot.dx=-shot.dx;shot.dy=-shot.dy;shot.vz=-shot.vz;shot.ignoreShield=p.slot;shot.target=shot.creator;this.event('SHIELD');break;}
-    if(shot.kind==='bubble'){p.captured={owner:shot.creator,time:Math.max(1,90-shot.age)};p.chargeHeld=false;this.event('BUBBLE');}
-    else {p.vx+=mul(nativeCos(shot.angle??nativeHeading(shot.dx,shot.dy)),shot.force);p.vy+=mul(nativeSin(shot.angle??nativeHeading(shot.dx,shot.dy)),shot.force);this.event('CLACK');}
+    if(shot.kind==='bubble'){this.capturePlayer(p,shot.creator,shot.age);this.event('BUBBLE');}
+    else {this.queueImpulse(p,mul(nativeCos(shot.angle??nativeHeading(shot.dx,shot.dy)),shot.force),mul(nativeSin(shot.angle??nativeHeading(shot.dx,shot.dy)),shot.force));this.event('CLACK');}
     p.lastImpact={tick:this.tick,kind:shot.kind,source:shot.owner};shot.life=0;this.effects.push({type:'hit',x:p.x,y:p.y,life:12});break;
    }
    if(shot.life>0&&shot.kind==='milk'&&(this.tick&1))this.trackProjectile(shot,shot.target);
@@ -216,5 +239,6 @@ export class World {
   }this.projectiles=this.projectiles.filter(s=>s.life>0);
  }
  eliminate(p){const before=this.players.filter(t=>t.alive).length;p.alive=false;p.falling=false;p.second=before>=3?this.deaths.length:-1;this.deaths.push(p.slot);this.events.push({type:'eliminated',slot:p.slot});}
+ cancelHumanCharge(){const p=this.players[0];p.chargeHeld=false;p.prev.charge=false;}
  snapshot(){return {tick:this.tick,arena:this.arena,seed:this.seed,winner:this.winner,players:this.players.map(p=>({id:p.id,x:p.x,y:p.y,z:p.z,vx:p.vx,vy:p.vy,vz:p.vz,alive:p.alive,lastImpact:p.lastImpact?{...p.lastImpact}:null,cool:[...p.cool],ai:p.ai.state})),door:{...this.door},glass:[...this.glass]};}
 }

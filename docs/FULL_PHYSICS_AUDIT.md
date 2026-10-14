@@ -72,3 +72,7 @@ COOLDOWN_AUDIT.md corrects a species-dispatch mistake in this audit: milk releas
 ## Follow-up 0.8.2
 
 PROJECTILE_FIDELITY.md documents recovered bubble/milk planar homing, per-update bubble speed samples, quantized angle/vector helpers, stored impact direction and Trap Door forced-fall gravity/deletion. The current suite has 72 tests. Capture dynamics and deferred-impulse integration remain unresolved; earlier homing/fall limitations in this historical audit are narrowed by that follow-up.
+
+## Follow-up 0.8.3
+
+CAPTURE_COLLISION_FIDELITY.md supersedes the earlier capture-freeze/charge-cancellation assumptions and newly translates capture steering/lift impulses, victim controls/contacts, descending collision forces, jump/floor gravity timing and Bertha's shield/offense-counter interaction. The current suite has 88 tests.

@@ -67,3 +67,7 @@ The source and standalone bundles include the new math module. Regression tests 
 0x432eb0 supplies directional pending impulses of ±0x28f (655), lift impulse 0xa3d while the victim is less than 2 units above its floor, and vertical-direction damping above that height. It marks sprite flag 0x80 through 0x433060 and retains the victim object rather than substituting an entirely new player-update callback. Our current direct displacement of 0.065 units/update and target height 2.2 remain approximations.
 
 Those new findings are recorded for the next integration-order work. Replacing the capture block requires tracing how pending impulses, the still-running victim controls, direction normalization, object iteration and multiple bubble attachments combine. Simply inserting the recovered numbers into the existing teleport-style block would not reproduce the original mechanism. Current capture movement, victim-control suppression and contact exclusions are not newly certified by this checkpoint.
+
+## Follow-up 0.8.3
+
+The capture mechanism described as pending work above has now been partially translated. CAPTURE_COLLISION_FIDELITY.md records queued steering/lift, retained victim controls and contacts, release momentum, stacked attachments and remaining integration limits. Projectile/scream impact force now writes pending fields rather than immediately changing velocity.
