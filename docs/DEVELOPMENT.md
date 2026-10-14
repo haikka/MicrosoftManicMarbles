@@ -86,3 +86,5 @@ Ordinary root AI evidence: `work/venv/bin/python scripts/emulate_ai_navigation.p
 Defensive root evidence: `work/venv/bin/python scripts/emulate_ai_defense.py` runs640 isolated state samples plus160 threat/hazard preemption samples, supplying only deterministic rand returns. See AI_DEFENSE_FIDELITY.md for scope and native quirks.
 
 CPU-only duel evidence: `work/venv/bin/python scripts/emulate_ai_low_skill.py` samples actual skill1 root delegation; `work/venv/bin/python scripts/emulate_ai_duel_wrapper.py` samples actual wrapper/device/count/skill transitions. Only rand returns are supplied. See AI_DUEL_FIDELITY.md.
+
+Nuke evidence: `work/venv/bin/python scripts/emulate_nuke_physics.py` and `work/venv/bin/python scripts/emulate_nuke_lifecycle.py` execute native physics/list scheduling with documented presentation stubs. The persistent recovery ledger is FIDELITY_RECOVERY_STATUS.md.

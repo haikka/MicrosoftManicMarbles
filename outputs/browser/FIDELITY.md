@@ -179,3 +179,7 @@ Normal now translates root threat/hazard preemption and jump, flatten, enlarge, 
 ## Build 0.18.0: CPU-only duel controller
 
 Normal now follows the native wrapper switch to skill1 when only two CPUs remain, and translates its separate jump/charge/approach controller. 384 controller samples and26 real-wrapper ticks match native fields, masks and RNG counts. The stored+300 value is not a waiting condition in this branch; switching occurs on the next sample. This is not an Easy-difficulty mapping. Wrapper scheduling, live object hazards, escape entry and other timing/projectile/animation gaps remain. See AI_DUEL_FIDELITY.md.
+
+## Build0.19.0: nuke motion and scene end
+
+Original fixed-point bomb flight, blast-entry direction/speed, forced actor callback and103-update end controller are translated and tested against native execution. Generic gravity-fall/removal no longer determines nuke results. Native mesh/lighting/camera, combined capture cleanup and original whole-scene scoring/scheduling remain incomplete. See NUKE_FIDELITY.md and the persistent FIDELITY_RECOVERY_STATUS.md.

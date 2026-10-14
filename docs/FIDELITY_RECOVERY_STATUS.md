@@ -1,0 +1,20 @@
+# Persistent fidelity recovery status
+
+Goal: exhaust meaningful evidence-backed improvements recoverable from available files. A Git checkpoint is an intermediate result, not a reason to stop the investigation.
+
+Initial baseline: v0.18.0 / 42a629f. Current working checkpoint: v0.19.0 (nuke physics/end timing). Original files remain unchanged. Automated x86 helper comparisons are sampled proofs; no complete Windows runtime trace exists yet.
+
+| Area | Current evidence / integration | Next defensible investigation | Status |
+|---|---|---|---|
+| Physics/math/contact | Native tables, normalization, ordered/asymmetric contact and selected surfaces integrated | Remaining perimeter grid, fall callbacks, nuke physics and combined scheduling | Nuke translated; next: perimeter/fall grid |
+| Abilities/projectiles | Trial callbacks, impulses, holding, reflection and capture partly recovered | Milk vertical/contact branches, projectile/arena contacts, eligibility/animation transitions | Next: milk vertical/contact |
+| Controls/aim | Keyboard adaptation and native input masks; directional acquisition partial | Original 0x416c90 target priority and action eligibility | Pending audit |
+| AI | Both root skill branches, boundary hazards and CPU-duel switch sampled and integrated on Normal | Live object initialization/extents/order, wrapper paths, escape entries and difficulty mapping | Pending audit |
+| Timing/runtime | Fixed36Hz is provisional; isolated native execution available | Inspect original timing/Windows launch feasibility; collect actual trace if feasible | Pending feasibility check |
+| Arena/environment | Door/tilt/platform/bumper/glass callbacks sampled | Complete boundary/fall grids, Second Chance movement/lifecycle and glass fragments | Pending audit |
+| Rendering/animation | Original sprites/palettes with browser projection | Raster/lighting/eligibility and frame timing | Pending audit |
+| Audio/UI/rules | Original screens/media mostly integrated; keyboard/UI adaptations documented | Mixer/animation gates and rare round endings | Pending audit |
+
+Each area must receive a concrete assessment before declaring the goal complete. A blocked sub-experiment does not block other work. Record failed recovery paths, residual approximations and what evidence would unlock them.
+
+Nuke recovery:160 native entries,480 actor callbacks,128 flight samples and103 scene-controller list updates.168 tests and216 stability scenarios pass. See NUKE_FIDELITY.md. Goal remains active after checkpointing.

@@ -2,6 +2,7 @@
    Spatial state uses signed 16.16 integers; selected math/contact/AI helpers
    are native-backed translations. The whole x86 engine is not ported. */
 import tables from './tables.mjs';
+import {nativeNukeEntry,nativeNukeActor,nativeNukeFlight,nativeNukeEnd} from './nuke-physics.mjs';
 import {nativePlatformTop,nativePlatformSide,nativePlatformUpdate,nativeGlassImpact,nativeGlassPhase} from './platform-glass.mjs';
 import {nativeTrapSurface,nativeDoorControl,nativeTiltControl,nativeBumperContact} from './arena-surfaces.mjs';
 import {nativeBodyResponse,nativeTrapHeight,nativeSlope,nativeDistance} from './contact-surfaces.mjs';
@@ -118,13 +119,18 @@ export class World {
   this.updateNuke();
   // Resolve solid-wall constraints after all contact/projectile responses.
   for(const p of this.players)if(p.alive&&!p.falling){this.boundary(p,false);this.syncMotion(p);}
-  const alive=this.players.filter(p=>p.alive);if(alive.length===0||(alive.length===1&&!alive[0].falling)){this.finished=true;this.winner=alive.length?alive[0].slot:-1;this.events.push({type:'roundEnd',winner:this.winner});}
+  const alive=this.players.filter(p=>p.alive);if(!this.nuke&&(alive.length===0||(alive.length===1&&!alive[0].falling))){this.finished=true;this.winner=alive.length?alive[0].slot:-1;this.events.push({type:'roundEnd',winner:this.winner});}
  }
- updateNuke(){const n=this.nukeObject;if(!n||this.nuke)return;const movement=Math.round(Math.sin(this.tick*Math.PI/32)*n.amplitude);n.x+=movement;n.z+=Math.abs(movement)-0xe14;if(movement===0)n.amplitude-=Math.trunc(n.amplitude/4);
-  if(n.z-2*Q>(this.floor(0,0)??0))return;
-  this.nuke=true;this.events.push({type:'soundLoop',name:'TICK',on:false});this.event('BOOM');this.effects.push({type:'nuke',x:0,y:0,life:80});
+ updateNuke(){const n=this.nukeObject;if(!n)return;
+  if(this.nuke){this.nukeEnding=nativeNukeEnd(this.nukeEnding);if(this.nukeEnding.finished&&!this.finished){this.finished=true;this.winner=-1;this.events.push({type:'roundEnd',winner:-1});}return;}
+  // Native impact tests the current position before its flight movement.
+  if(n.z-2*Q>(this.floor(0,0)??0)){Object.assign(n,nativeNukeFlight(n,this.tick).state);return;}
+  this.events.push({type:'soundLoop',name:'TICK',on:false});
+  if(this.players.filter(p=>p.alive).length<2){this.nukeObject=null;return;}
+  this.nuke=true;this.nukeEnding={phase:0,delay:0,closing:false,finished:false};this.event('BOOM');this.effects.push({type:'nuke',x:0,y:0,life:80});
+  // Capture cleanup remains a browser adaptation pending original combined effect traces.
   this.captures=[];
-  for(const p of this.players)if(p.alive){const angle=Math.abs(p.x)<0x100?(p.y>0?Math.PI/2:-Math.PI/2):Math.atan2(p.y,p.x),component=Math.round(Math.cos(angle)*0xa147);p.vx=p.vy=component;p.vz=0x3333+(this.rand()&0x1fff);p.captured=null;p.pending={x:0,y:0,z:0};p.chargeHeld=false;p.chargeActive=false;p.falling=true;p.fallKind='nuke';p.lastImpact={tick:this.tick,kind:'nuke'};}
+  for(const p of this.players)if(p.alive){const entry=nativeNukeEntry([p.x,p.y,p.z],this.rand());p.nukeMotion={position:[p.x,p.y,p.z],speed:entry.speed,direction:entry.direction,temporary:[p.lastTemporary?.x??0,p.lastTemporary?.y??0,p.lastTemporary?.z??0],pending:[p.pending.x,p.pending.y,p.pending.z]};p.nukeFrameBase=p.frame-Math.floor(p.phase/Q);p.motion={speed:entry.speed,dir:{x:entry.direction[0],y:entry.direction[1],z:entry.direction[2]}};p.motionCapped=false;p.captured=null;p.chargeHeld=false;p.chargeActive=false;p.falling=true;p.fallKind='nuke';p.lastImpact={tick:this.tick,kind:'nuke'};}
  }
  updateArena(){
   if(this.arena===8&&this.pendingTilt){this.tiltAngle=nativeTiltControl(this.tiltAngle,this.pendingTilt);this.tilt=nativeSin(this.tiltAngle)/nativeCos(this.tiltAngle);this.pendingTilt=0;}
@@ -146,6 +152,7 @@ export class World {
   p.prev={...i};
  }
  updatePlayer(p){
+  if(p.fallKind==='nuke'&&p.nukeMotion){p.nukeMotion.pending=[p.pending.x,p.pending.y,p.pending.z];p.nukeMotion=nativeNukeActor(p.nukeMotion);[p.x,p.y,p.z]=p.nukeMotion.position;[p.vx,p.vy,p.vz]=p.nukeMotion.velocity;[p.pending.x,p.pending.y,p.pending.z]=p.nukeMotion.pending;p.phase=(p.phase+0x16666)%(12*Q);p.frame=p.nukeFrameBase+Math.floor(p.phase/Q);return;}
   this.syncMotion(p);p.heading=nativeDistance(p.motion.dir.x,p.motion.dir.y).angle;const i=p.input,s=stat(p),previousDefTime=p.defTime,impulse=p.pending;p.pending={x:0,y:0,z:0};for(let j=0;j<4;j++)p.cool[j]=Math.max(0,p.cool[j]-1);p.defTime=Math.max(0,p.defTime-1);p.offTime=Math.max(0,p.offTime-1);
   if((p.id===0||p.id===5)&&previousDefTime>0&&p.defTime===0){p.radius=0xe666/2;if(p.id===5)p.cool[2]=Math.min(p.cool[2],s[14]-s[15]);}
   if(p.prev.jump&&!i.jump){p.cool[1]=Math.min(p.cool[1],s[10]-s[11]);if(p.cool[1]<s[10]-10&&p.motion.dir.z>0)p.motion.dir.z=0;}
@@ -192,6 +199,7 @@ export class World {
    p.x=result.position[0];p.y=result.position[1];ground=result.floor;p.motion.dir={x:result.direction[0],y:result.direction[1],z:result.direction[2]};[p.pending.x,p.pending.y,p.pending.z]=result.pending;if(result.bumperFlags===1)this.event((this.frameRandom&1)?'BUMPER1':'BUMPER2');p.lastImpact={tick:this.tick,kind:'bumper'};
   }
 
+  p.lastTemporary={...impulse};
   p.vx=nativeMul(p.motion.dir.x,p.motion.speed)+impulse.x;
   p.vy=nativeMul(p.motion.dir.y,p.motion.speed)+impulse.y;
   p.vz=nativeMul(p.motion.dir.z,p.motion.speed)+impulse.z;

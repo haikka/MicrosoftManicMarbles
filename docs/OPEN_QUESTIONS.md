@@ -77,3 +77,7 @@ Normal now integrates original root threat/hazard preemption and defensive/jump 
 ## Build0.18.0 progress
 
 Skill1 root delegation and the CPU-only duel switch now have native fixtures and Normal integration. Both root skill paths are translated; original menu difficulty mapping, full outer wrapper/actor scheduling, live hazard-object context, escape triggers, global RNG and earlier physics/projectile/animation/runtime gaps remain. Continue only where evidence supports a meaningful improvement. See AI_DUEL_FIDELITY.md.
+
+## Build0.19.0 progress
+
+Nuke entry/forced motion, fixed-point flight and separate scene end now have native fixtures and integration. Native actor motion does not use the former generic falling acceleration. Residual nuke mesh/lighting/camera, capture/effect scheduling and score/exit validation remain; perimeter/fall grids, projectile contacts and live hazards are next investigations. See NUKE_FIDELITY.md and FIDELITY_RECOVERY_STATUS.md.
