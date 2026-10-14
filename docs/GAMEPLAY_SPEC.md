@@ -102,3 +102,7 @@ At tick 3900, a code-created object named “nuke” in debug strings appears (`
 **F:** gameplay is 320×240 indexed color; menus use 640×480 16-bit display mode with indexed source art. Arena geometry is transformed/projected and software-rasterized; marbles use projected, animated sprites. Four normal rolling strips ×12 frames are recovered for each active character. Eight movement-angle sectors select strip and direction. Sprite index 0 is transparent after load-time palette remapping. Per-level/per-roster palettes, shade lookup tables, ordered rendering, jump deformation and shadows are part of the original look.
 
 **F:** music loops change with surviving players: 4 -> SONG1, 3 -> SONG2, 2 or 1 -> SONG3. WAV samples and rates are available. Playback cadence and presentation should remain original; no replacement compositions or procedural visual redesign is needed.
+
+### Browser build 0.16.0 AI integration
+
+Normal difficulty now integrates the recovered ordinary roaming/pursuit/approach/charge/offense branches of0x40fa50 and original arena waypoint data, verified against360 actual x86 updates. Defensive/exceptional routing, live hazard-object extents, startup/global RNG order and native difficulty mapping remain incomplete. Easy/Hard retain the prior browser controller; escape fallbacks remain adaptations on Normal. See AI_NAVIGATION_FIDELITY.md for the exact scope and evidence.

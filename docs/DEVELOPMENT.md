@@ -80,3 +80,5 @@ Run `work/venv/bin/python scripts/emulate_platform_glass.py` for elevator top/si
 Run `work/venv/bin/python scripts/emulate_ai_controls.py` for original steering, target/distance and charge/offense input fixtures. AI_CONTROL_FIDELITY.md distinguishes helpers integrated into the current hybrid policy from the still-unported root state machine and hazard search.
 
 AI hazard evidence: `work/venv/bin/python scripts/emulate_ai_hazards.py` executes original search/clamp and combined steering without API hooks. See AI_HAZARD_FIDELITY.md for sample coverage, excluded native fault cases and integration limits.
+
+Ordinary root AI evidence: `work/venv/bin/python scripts/emulate_ai_navigation.py` runs real0x40fa50 and its called routines with only deterministic rand returns supplied. See AI_NAVIGATION_FIDELITY.md for scope, Normal integration and remaining Easy/Hard adaptation.

@@ -1,0 +1,10 @@
+import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';
+import {nativeNavigation,NATIVE_WAYPOINTS} from '../outputs/browser/native-ai.mjs';
+const evidence=JSON.parse(fs.readFileSync(new URL('./fixtures/native-ai-navigation.json',import.meta.url)));
+test('360 ordinary root-controller updates match original x86 masks, fields and random-call counts',()=>{for(const c of evidence.cases){let calls=0;const after=nativeNavigation(c.before,c.actor,c.actors,c.slot,c.arena,c.cool,c.tick,c.frameRandom,()=>c.randoms[calls++]);assert.deepEqual(after,c.after,JSON.stringify(c));assert.equal(calls,c.calls,JSON.stringify(c));}});
+test('navigation uses the original four-point arena tables',()=>assert.deepEqual(NATIVE_WAYPOINTS,evidence.waypoints));
+
+import {World,Q} from '../outputs/browser/simulation.mjs';
+import {nativeMaskInput} from '../outputs/browser/native-ai.mjs';
+test('Normal difficulty routes a sampled original roaming update through the live world',()=>{const c=evidence.cases.find(c=>c.arena===1&&c.slot===1&&c.before.state===1&&c.before.deadline<c.tick);const w=new World({arena:c.arena}),p=w.players[c.slot];w.tick=c.tick;w.frameRandom=c.frameRandom;let calls=0;w.rand=()=>c.randoms[calls++];for(let j=0;j<4;j++){const t=w.players[j],a=c.actors[j];[t.x,t.y,t.z]=a.position;t.alive=a.alive;t.ai.hazard={hazardPosition:a.hazardPosition,hazard:0x1f0000,previousHazard:0x1f0000};}p.vx=c.actor.velocity[0];p.vy=c.actor.velocity[1];p.cool=[...c.cool];p.ai.navigation={...c.before,goal:[...c.before.goal]};assert.deepEqual(w.aiInput(p),nativeMaskInput(c.after.mask));assert.deepEqual(p.ai.navigation,c.after);assert.equal(calls,c.calls);});
+test('CPUs start with recovered arena waypoints and the original 45–76 tick roaming deadlines',()=>{for(const arena of [1,5,8]){const w=new World({arena});for(const p of w.players){assert.equal(p.ai.navigation.state,1);assert.deepEqual(p.ai.navigation.goal,NATIVE_WAYPOINTS[arena][p.ai.navigation.index]);assert.ok(p.ai.navigation.deadline>=45&&p.ai.navigation.deadline<=76);}}});

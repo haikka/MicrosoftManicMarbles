@@ -5,7 +5,7 @@ import tables from './tables.mjs';
 import {nativePlatformTop,nativePlatformSide,nativePlatformUpdate,nativeGlassImpact,nativeGlassPhase} from './platform-glass.mjs';
 import {nativeTrapSurface,nativeDoorControl,nativeTiltControl,nativeBumperContact} from './arena-surfaces.mjs';
 import {nativeBodyResponse,nativeTrapHeight,nativeSlope,nativeDistance} from './contact-surfaces.mjs';
-import {nativeDefenseChoice,nativeChargeTracking,nativeSteering,nativeAIDistance,nativeTargetChoice,nativeActionReady,nativeChargeDecision,nativeOffenseDecision,nativeMaskInput,nativeChargeStart,nativeOffenseStart,nativeHazardContext,NATIVE_ARENA_HAZARD_FLAGS} from './native-ai.mjs';
+import {nativeDefenseChoice,nativeChargeTracking,nativeSteering,nativeAIDistance,nativeTargetChoice,nativeActionReady,nativeChargeDecision,nativeOffenseDecision,nativeMaskInput,nativeChargeStart,nativeOffenseStart,nativeHazardContext,NATIVE_ARENA_HAZARD_FLAGS,nativeNavigation,NATIVE_WAYPOINTS} from './native-ai.mjs';
 import {nativeHeading,nativeCos,nativeSin,radiansToTurn,turnToRadians,nativeNormalize,nativeMul} from './fixed-math.mjs';
 export const Q=65536, GRAVITY=-2424, MAX_SPEED=0x7333;
 export const CHARACTER_IDS=[0,2,5,8];
@@ -26,6 +26,9 @@ export class World {
   const ids=[character,...CHARACTER_IDS.filter(id=>id!==character)],spawn=[[-3,-3],[3,3],[3,-3],[-3,3]];
   this.players=ids.map((id,slot)=>({slot,id,spec:CHARACTERS.find(c=>c.id===id),x:fixed(spawn[slot][0]),y:fixed(spawn[slot][1]),z:0,vx:0,vy:0,vz:0,alive:true,falling:false,radius:Math.round((0xe666-0x170a)/2),aim:slot%2?Math.PI:0,aimTarget:-1,heading:0,doorCounter:90,secondObjectId:null,chargeHeld:false,chargeActive:false,motionCapped:true,cool:[0,0,0,0],defTime:0,offTime:0,enlarging:false,prev:blank(),input:blank(),phase:0,frame:0,ai:{state:'seek',until:0,target:-1},captured:null,pending:{x:0,y:0,z:0},motion:{speed:0,dir:{x:0,y:0,z:0}},motionVelocity:{x:0,y:0,z:0},second:-1}));
   for(const p of this.players)p.z=this.floor(p.x,p.y)??0;
+  if(this.difficulty==='normal'){const initialRandom=this.rand();
+   for(const p of this.players){const index=initialRandom&3;p.ai.navigation={state:1,index,target:0,goal:[...NATIVE_WAYPOINTS[this.arena][index]],deadline:45+(this.rand()&31)};}
+  }
  }
  rand(){this.seed=(Math.imul(this.seed,214013)+2531011)>>>0;return (this.seed>>>16)&32767;}
  event(sound){this.events.push({type:'sound',name:sound});}
@@ -46,7 +49,22 @@ export class World {
  }
  aiActor(p){return {position:[p.x,p.y,p.z],velocity:[p.vx,p.vy],skill:4,...(p.ai.hazard??{hazardPosition:[p.x,p.y],hazard:0x1f0000,previousHazard:0x1f0000})};}
  aiTarget(p){const live=this.players.reduce((mask,t)=>t.alive?mask|(1<<t.slot):mask,0),distances=this.players.map(t=>nativeAIDistance([p.x,p.y],[t.x,t.y]));return nativeTargetChoice(p.slot,3,live,p.ai.target,0,distances);}
- aiInput(p){
+ aiInput(p){return this.difficulty==='normal'?this.nativeAIInput(p):this.legacyAIInput(p);}
+ nativeAIInput(p){
+  const i=blank(),a=p.ai;if(!this.players.some(t=>t!==p&&t.alive))return i;
+  const actor=this.aiActor(p),edge=Math.max(Math.abs(p.x),Math.abs(p.y));let avoid=null;
+  // Retained browser escape fallback until native exceptional/defensive routing is ported.
+  if(edge>fixed(6.4)||p.falling)avoid=[-p.vx*16,-p.vy*16];
+  else if(this.arena===8&&this.door.angle>.25&&Math.abs(p.x)<fixed(2.8)&&Math.abs(p.y)<fixed(2.8))avoid=[p.x+(p.x>=0?1:-1)*4*Q,p.y*2];
+  if(avoid){Object.assign(i,nativeMaskInput(nativeSteering(actor,avoid,0x12,this.tick)));a.state='avoid';}
+  else if(!a.nativeDefense){
+   const actors=this.players.map(t=>({position:[t.x,t.y,t.z],floor:this.floor(t.x,t.y)??-3*Q,hazardPosition:t.ai.hazard?.hazardPosition??[0,0],alive:t.alive}));
+   a.navigation=nativeNavigation(a.navigation,actor,actors,p.slot,this.arena,p.cool,this.tick,this.frameRandom,()=>this.rand(),stat(p)[14],stat(p)[15]);
+   Object.assign(i,nativeMaskInput(a.navigation.mask));a.state=({1:'roam',16:'pursuit',512:'approach',64:'charge',32768:'offense'})[a.navigation.state];a.target=a.navigation.target;a.until=a.navigation.deadline;
+  }
+  i.defense=p.defTime>0;this.applyAIDefense(p,i);return i;
+ }
+ legacyAIInput(p){
   const i=blank(),a=p.ai,others=this.players.filter(t=>t!==p&&t.alive);if(!others.length)return i;
   const current=others.find(t=>t.slot===a.target),lostActionTarget=!current&&(a.state==='charge'||a.offenseActive||p.offTime>0||(p.id===8&&p.prev.offense));
   if(!current||(this.tick>=a.until&&a.state!=='charge'&&!a.offenseActive)){a.target=this.aiTarget(p);a.until=this.tick+45+(this.rand()&31);a.state='seek';a.offenseActive=false;}
@@ -71,13 +89,16 @@ export class World {
   if(a.state==='avoid')i.charge=false;
   i.defense=p.defTime>0;
   if(ready&&!i.charge&&!i.offense)i.jump=(d<1.5*Q||a.state==='avoid')&&this.rand()%50===0;
+  this.applyAIDefense(p,i);
+  return i;
+ }
+ applyAIDefense(p,i){const a=p.ai;
   const attacker=this.players.find(t=>t!==p&&t.alive&&t.chargeActive&&t.aimTarget===p.slot);
-  if(attacker&&nativeDistance(attacker.x-p.x,attacker.y-p.y).distance<=4*Q){const choice=nativeDefenseChoice(p.id,p.cool,p.z<=(this.floor(p.x,p.y)??0),this.frameRandom);if(choice){a.nativeDefense={...choice,started:this.tick,until:choice.duration===null?null:this.tick+choice.duration};a.offenseActive=false;a.state='seek';i.charge=i.offense=i.jump=false;}}
+  if(attacker&&nativeDistance(attacker.x-p.x,attacker.y-p.y).distance<=4*Q){const choice=nativeDefenseChoice(p.id,p.cool,p.z<=(this.floor(p.x,p.y)??0),this.frameRandom);if(choice){a.nativeDefense={...choice,started:this.tick,until:choice.duration===null?null:this.tick+choice.duration};a.offenseActive=false;a.state='seek';if(this.difficulty==='normal'){a.navigation={...a.navigation,state:1,deadline:this.tick+45+(this.frameRandom&31)};}i.charge=i.offense=i.jump=false;}}
   if(a.nativeDefense){const action=a.nativeDefense,ground=this.floor(p.x,p.y)??0;
    const expired=this.tick>action.started&&(action.mask===2?(this.tick>action.until&&p.z<=ground+Q/4):p.id===2?this.tick>action.until:(p.cool[3]>0&&p.cool[3]<stat(p)[18]-stat(p)[19])||(p.id===8&&p.motion.speed<0x148));
    if(expired)a.nativeDefense=null;else if(action.mask===2)i.jump=true;else i.defense=true;
   }
-  return i;
  }
  step(human=blank()){
   if(this.finished)return;this.tick++;this.frameRandom=this.rand();this.events=[];

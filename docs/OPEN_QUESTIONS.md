@@ -65,3 +65,7 @@ Native CPU steering/braking, target-distance/nearest choice, charge-entry gate/d
 ## Build 0.15.0 progress
 
 Native boundary/object hazard search and combined steering are now translated and sampled against x86. Boundary flags and all-actor pre-control sampling are integrated. Live hazard-object extents and initialization/list order, full waypoint/pursuit/root transitions, native RNG scheduling/difficulty, perimeter/projectile/animation and original-runtime cadence remain open. Six synthetic discontinuous contexts fault original steering; the report preserves them separately. See AI_HAZARD_FIDELITY.md.
+
+## Build 0.16.0 progress
+
+Normal difficulty now integrates verified ordinary root states1/0x10/0x200/0x40/0x8000: original waypoint loops, pursuit offset, approach/action entry, and post-action transitions. 360 root samples match fields, masks and random-call counts. Full defensive/exceptional routing, live hazard-object extents, original difficulty/global RNG mapping, frame scheduling and earlier physics/projectile/animation/runtime gaps remain open. Easy/Hard retain prior browser policy. See AI_NAVIGATION_FIDELITY.md.

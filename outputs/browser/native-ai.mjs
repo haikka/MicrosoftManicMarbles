@@ -88,3 +88,44 @@ export function nativeHazardContext(position,flags,objects=[],previous={hazard:0
  }
  return result;
 }
+
+export const NATIVE_WAYPOINTS={1:[[-393216,327680],[393216,327680],[229376,-196608],[-163840,-393216]],5:[[-393216,-65536],[0,-458752],[393216,0],[0,327680]],8:[[0,-458752],[458752,0],[0,458752],[-458752,0]]};
+export const nativePlanarMetric=(a,b)=>{const dx=Math.abs(a[0]-b[0]),dy=Math.abs(a[1]-b[1]);return dx+dy-(Math.min(dx,dy)>>1);};
+export function nativePursuitGoal(target){
+ const dx=target.position[0]-target.hazardPosition[0],dy=target.position[1]-target.hazardPosition[1],length=fixedSqrt((nativeMul(dx,dx)+nativeMul(dy,dy))|0),reciprocal=length<0x100?0:Math.trunc(0x100000000/length);
+ return [(target.position[0]+nativeMul(dx,reciprocal)*2)|0,(target.position[1]+nativeMul(dy,reciprocal)*2)|0];
+}
+// Ordinary branches of 0x40fa50. Threat/defense and exceptional states are separate.
+export function nativeNavigation(context,actor,actors,slot,arena,cool,tick,frameRandom,random,reset=60,window=20){
+ const next={...context,goal:[...context.goal],mask:0},points=NATIVE_WAYPOINTS[arena],live=actors.reduce((mask,a,n)=>a?.alive?mask|(1<<n):mask,0),distances=actors.map(a=>nativeAIDistance(actor.position,a.position));
+ const choose=mode=>nativeTargetChoice(slot,mode,live,next.target,mode===2?random():0,distances);
+ const roam=()=>{next.state=1;next.index=frameRandom&3;next.goal=[...points[next.index]];next.deadline=tick+45+(random()&31);};
+ const approach=mode=>{next.state=0x200;next.target=choose(mode);next.deadline=tick+300;};
+ const pursue=mode=>{next.state=0x10;next.target=choose(mode);next.deadline=tick+120;};
+ const target=actors[next.target]?.alive?actors[next.target]:null;
+ const charge=()=>{const start=nativeChargeStart(cool,tick,frameRandom);if(start){next.state=start.state;next.deadline=start.deadline;next.index=0;}};
+ const offense=()=>{const start=nativeOffenseStart(cool,next.mask);if(start){next.state=start.state;next.target=choose(1);next.mask=start.mask;}};
+ switch(context.state){
+ case 1:
+  if(nativePlanarMetric(actor.position,next.goal)<0x20000){next.index=(next.index+1)&3;next.goal=[...points[next.index]];}
+  next.mask=nativeSteering(actor,next.goal,0x12,tick);
+  if(tick>next.deadline){if((random()&255)>219){if((random()&255)>139)roam();else approach(2);}else pursue(3);}
+  break;
+ case 0x10:
+  if(!target){roam();break;}
+  {const goal=nativePursuitGoal(target);next.mask=nativeSteering(actor,goal,0x12,tick);if(tick>next.deadline)roam();else if(nativePlanarMetric(actor.position,goal)<0x30000)charge();}
+  break;
+ case 0x200:
+  if(target)next.mask=nativeSteering(actor,target.position,0x12,tick);
+  if(!target||distances[next.target]<0x38000||tick>next.deadline){if((random()&255)>199)charge();else offense();}
+  break;
+ case 0x40:
+  {const decision=nativeChargeDecision(actor,target?[...target.position,target.floor??0]:null,tick,next.deadline);next.mask=decision.mask;if(decision.result!==0){if((random()&255)>179)roam();else approach(2);}else next.index=1;}
+  break;
+ case 0x8000:
+  {const decision=nativeOffenseDecision(actor,target?.position??null,cool[2],reset,window,tick);next.mask=decision.mask;if(decision.result!==0)pursue(3);}
+  break;
+ default:roam();
+ }
+ return next;
+}

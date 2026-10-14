@@ -167,3 +167,7 @@ Replaced CPU steering/dead-zone guesses with native goal-to-input/braking. Added
 ## Build 0.15.0: AI hazard context
 
 Native 0x40f480 hazard search and 0x40f9d0 rectangle clamp are translated and checked against 400 x86 samples. Live boundary context is sampled for all actors before CPU controls; normal steering now uses flags0x12 and can turn away from a hazard as distance decreases. Original arena flags: Bumpers6, Four Corners8, Trap Door0. The object search is tested but live object extents/list membership remain unbound; the existing Trap Door/edge fallback and action-selection policy remain hybrid. See AI_HAZARD_FIDELITY.md.
+
+## Build 0.16.0: ordinary native AI navigation
+
+Normal difficulty now translates original0x40fa50 roaming, pursuit, approach, charge and offense transitions using recovered arena waypoints, deadlines and branch random calls. 360 actual x86 root updates match masks/fields/RNG counts. Easy/Hard retain the prior browser policy until native difficulty mapping is recovered. Defense/preemption, escape overrides and live object-hazard extents remain partial; this is not a complete AI port. See AI_NAVIGATION_FIDELITY.md.
