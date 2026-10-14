@@ -2,6 +2,7 @@
    Spatial state uses signed 16.16 integers; selected math/contact/AI helpers
    are native-backed translations. The whole x86 engine is not ported. */
 import tables from './tables.mjs';
+import {nativePlatformTop,nativePlatformSide,nativePlatformUpdate,nativeGlassImpact,nativeGlassPhase} from './platform-glass.mjs';
 import {nativeTrapSurface,nativeDoorControl,nativeTiltControl,nativeBumperContact} from './arena-surfaces.mjs';
 import {nativeBodyResponse,nativeTrapHeight,nativeSlope,nativeDistance} from './contact-surfaces.mjs';
 import {nativeDefenseChoice,nativeChargeTracking} from './native-ai.mjs';
@@ -20,8 +21,8 @@ const stat=p=>p.spec.stats_raw;
 function norm(x,y){const d=hypot(x,y);return d?[Math.round(x*Q/d),Math.round(y*Q/d)]:[Q,0];}
 export class World {
  constructor({arena=1,character=0,seed=1996,difficulty='normal'}={}){
-  this.arena=Number(arena);this.seed=seed>>>0;this.difficulty=difficulty;this.tick=0;this.frameRandom=0;this.nextObjectId=0;this.events=[];this.projectiles=[];this.captures=[];this.effects=[];this.winner=null;this.finished=false;this.nuke=false;this.nukeObject=null;this.tilt=0;this.tiltAngle=0;this.pendingTilt=0;this.deaths=[];this.door={angle:0,rawAngle:0,state:'opening',hold:0};this.glass=Array(8).fill(0);this.bumpers=[{x:0,y:fixed(-4)},{x:0,y:fixed(4)}];
-  this.elevators=[[0,0],[5,5],[-5,5],[-5,-5],[5,-5]].map(([x,y])=>({x:fixed(x),y:fixed(y),height:0,target:0,hold:0}));
+  this.arena=Number(arena);this.seed=seed>>>0;this.difficulty=difficulty;this.tick=0;this.frameRandom=0;this.nextObjectId=0;this.events=[];this.projectiles=[];this.captures=[];this.effects=[];this.winner=null;this.finished=false;this.nuke=false;this.nukeObject=null;this.tilt=0;this.tiltAngle=0;this.pendingTilt=0;this.deaths=[];this.door={angle:0,rawAngle:0,state:'opening',hold:0};this.glass=Array(8).fill(0);this.glassPanels=Array.from({length:8},(_,n)=>({x:(n-4)*Q,y:8*Q,normal:0x400000,damage:0,phase:0,step:0x4000,frameCount:4,active:true}));this.bumpers=[{x:0,y:fixed(-4)},{x:0,y:fixed(4)}];
+  this.elevators=[[0,0],[5,5],[-5,5],[-5,-5],[5,-5]].map(([x,y])=>({x:fixed(x),y:fixed(y),height:0,target:0x24000,kind:-1,mode:'rising'}));
   const ids=[character,...CHARACTER_IDS.filter(id=>id!==character)],spawn=[[-3,-3],[3,3],[3,-3],[-3,3]];
   this.players=ids.map((id,slot)=>({slot,id,spec:CHARACTERS.find(c=>c.id===id),x:fixed(spawn[slot][0]),y:fixed(spawn[slot][1]),z:0,vx:0,vy:0,vz:0,alive:true,falling:false,radius:Math.round((0xe666-0x170a)/2),aim:slot%2?Math.PI:0,aimTarget:-1,heading:0,doorCounter:90,secondObjectId:null,chargeHeld:false,chargeActive:false,motionCapped:true,cool:[0,0,0,0],defTime:0,offTime:0,enlarging:false,prev:blank(),input:blank(),phase:0,frame:0,ai:{state:'seek',until:0,target:-1},captured:null,pending:{x:0,y:0,z:0},motion:{speed:0,dir:{x:0,y:0,z:0}},motionVelocity:{x:0,y:0,z:0},second:-1}));
   for(const p of this.players)p.z=this.floor(p.x,p.y)??0;
@@ -71,6 +72,8 @@ export class World {
   for(const p of this.players)if(p.alive)this.updatePlayer(p);
   this.updateEffects();
   if(this.arena===8)this.updateDoor();
+  if(this.arena===5)this.updateElevators();
+  if(this.arena===1)this.updateGlass();
   if(this.tick===3900){this.nukeObject={x:0,y:this.arena===8?4*Q:0,z:10*Q,amplitude:0x11a9};this.events.push({type:'soundLoop',name:'TICK',on:true});}
   this.updateNuke();
   // Resolve solid-wall constraints after all contact/projectile responses.
@@ -85,11 +88,10 @@ export class World {
  }
  updateArena(){
   if(this.arena===8&&this.pendingTilt){this.tiltAngle=nativeTiltControl(this.tiltAngle,this.pendingTilt);this.tilt=nativeSin(this.tiltAngle)/nativeCos(this.tiltAngle);this.pendingTilt=0;}
-  if(this.arena===5){for(const e of this.elevators){const occupied=this.players.some(p=>p.alive&&!p.falling&&Math.abs(p.x-e.x)<Q&&Math.abs(p.y-e.y)<Q&&p.z<e.height+Q/3);
-   if(this.tick>180&&occupied&&e.height===0&&e.target===0){e.target=0x24000;e.hold=100;this.event('ELEVUP');}
-   e.height+=clamp(e.target-e.height,-0x4000,0x4000);
-  }}
  }
+ updateElevators(){for(const e of [...this.elevators].reverse()){Object.assign(e,nativePlatformUpdate(e));e.target=['rising','raise_finish','raised'].includes(e.mode)?0x24000:0;}}
+ updateGlass(){for(let n=7;n>=0;n--){const g=this.glassPanels[n];if(!g.active)continue;const previous=g.phase>>16;Object.assign(g,nativeGlassPhase(g));if(!g.active)this.event('YIKES');else if((g.phase>>16)!==previous&&[1,2].includes(g.phase>>16))this.event('GLASS');}}
+
  updateDoor(){const d=this.door,max=0x380000;
   if(d.state==='opening'){if(d.rawAngle>0x1c0000)d.rawAngle+=0x30000;if(d.rawAngle>max)d.state='open';}
   else if(d.state==='open'){if(++d.hold>120){d.state='closing';d.hold=0;this.event('CREAK');}}
@@ -99,7 +101,7 @@ export class World {
  secondChance(p){
   if(p.second<0)return;const i=p.input;
   if(this.arena===1){const b=this.bumpers[p.second];if(b){b.x=clamp(b.x+i.x*fixed(.035),-3*Q,3*Q);b.y=clamp(b.y+i.y*fixed(.035),p.second?Q:-7*Q,p.second?7*Q:-Q);}}
-  if(this.arena===5){for(let n=1;n<5;n++){if(((n<3&&i.charge&&!p.prev.charge)||(n>=3&&i.offense&&!p.prev.offense))){const e=this.elevators[n];e.target=e.target?0:0x24000;e.hold=120;this.event(e.target?'ELEVUP':'ELEVDOWN');}}}
+  if(this.arena===5){for(let n=1;n<5;n++){if(((n<3&&i.charge&&!p.prev.charge)||(n>=3&&i.offense&&!p.prev.offense))){const e=this.elevators[n];e.mode=['rising','raise_finish','raised'].includes(e.mode)?'lowering':'rising';this.event(e.mode==='rising'?'ELEVUP':'ELEVDOWN');}}}
   if(this.arena===8){if(p.second===0){if(i.x)this.pendingTilt=i.x;}else{const control=nativeDoorControl(p.doorCounter,i.charge);p.doorCounter=control.counter;this.door.rawAngle+=control.increment;if(i.charge&&!p.prev.charge)this.event('DOOR');}}
   p.prev={...i};
  }
@@ -129,13 +131,9 @@ export class World {
    if(p.id===8&&p.defTime>0&&(p.cool[3]&1)===0){p.pending.x-=Math.trunc(p.vx/2);p.pending.y-=Math.trunc(p.vy/2);}
 
   }
-  if(platform&&p.z<=platform.height&&platform.height===0x24000&&platform.target===0x24000){
-   const dx=p.x-platform.x,dy=p.y-platform.y;
-   if(Math.abs(dx)>=0xb333)p.pending.x=Math.trunc((dx-Math.sign(dx)*0xb333)/16);
-   else if(Math.abs(dy)>=0xb333)p.pending.y=Math.trunc((dy-Math.sign(dy)*0xb333)/16);
-  }
   const coefficients=this.surfaceCoefficients(p),doorCell=this.arena===8&&p.x>=-2*Q&&p.x<2*Q&&p.y>=-2*Q&&p.y<2*Q;
-  if(doorCell){
+  if(platform){const result=nativePlatformTop(this.nativeActor(p),platform);[p.x,p.y,p.z]=result.position;[p.pending.x,p.pending.y,p.pending.z]=result.pending;ground=result.floor;if(result.raise){platform.mode='rising';this.event('ELEVUP');}}
+  else if(doorCell){
    const state={opening:1,open:2,closing:-1},result=nativeTrapSurface({...this.nativeActor(p),temporary:[impulse.x,impulse.y,impulse.z]},this.door.rawAngle,this.tiltAngle,this.tick,state[this.door.state]);
    this.door.rawAngle=result.angle;this.door.state=result.doorState===1?'opening':result.doorState===2?'open':'closing';
    [p.x,p.y,p.z]=result.position;p.motion.dir={x:result.direction[0],y:result.direction[1],z:result.direction[2]};[impulse.x,impulse.y,impulse.z]=result.temporary;[p.pending.x,p.pending.y,p.pending.z]=result.pending;
@@ -147,6 +145,8 @@ export class World {
   }else{if(!platform)p.motion.speed=Math.max(0,p.motion.speed-s[4]);if(ground===null||p.z>ground)p.pending.z+=GRAVITY;}
   // 0x421d10 walks only later list nodes and calls their callback(other, current).
   for(const other of this.players)if(other.slot>p.slot)this.collide(other,p);
+  if(this.arena===5&&!p.falling)for(const e of [...this.elevators].reverse())if(e.kind!==0x5002&&e.kind!==-1){const result=nativePlatformSide(this.nativeActor(p),e,this.tick);if(!result.hit)continue;[p.x,p.y,p.z]=result.position;p.motion.dir={x:result.direction[0],y:result.direction[1],z:result.direction[2]};if(result.lower){e.mode='lowering';this.event('ELEVDOWN');}}
+  if(this.arena===1&&!p.falling)for(let n=7;n>=0;n--)this.glassContact(p,n);
   if(this.arena===1&&!p.falling)for(const bumper of this.bumpers){
    const result=nativeBumperContact(this.nativeActor(p),{...bumper,diameter:2*Q,force:-13107});if(!result.hit)continue;
    p.x=result.position[0];p.y=result.position[1];ground=result.floor;p.motion.dir={x:result.direction[0],y:result.direction[1],z:result.direction[2]};[p.pending.x,p.pending.y,p.pending.z]=result.pending;if(result.bumperFlags===1)this.event((this.frameRandom&1)?'BUMPER1':'BUMPER2');p.lastImpact={tick:this.tick,kind:'bumper'};
@@ -162,13 +162,12 @@ export class World {
   this.boundary(p);
   const floor=this.floor(p.x,p.y,p.radius);
   if(floor===null){if(p.z<-1.5*Q){p.falling=true;p.fallKind=this.arena===8?'trap':'edge';this.event('FALLING');}}
-  else if(this.arena!==8&&p.z<floor){if(floor-p.z<fixed(.8)){p.z=floor;p.vz=0;}else {p.x-=p.vx*2;p.y-=p.vy*2;p.vx=-Math.round(p.vx*.8);p.vy=-Math.round(p.vy*.8);}}
-  if(this.arena!==8&&grounded&&p.vz<=0&&floor!==null&&p.z<=floor){p.z=floor;p.vz=0;}
-  if(this.arena===5)this.platformSides(p);
+  else if(this.arena===1&&p.z<floor){if(floor-p.z<fixed(.8)){p.z=floor;p.vz=0;}else {p.x-=p.vx*2;p.y-=p.vy*2;p.vx=-Math.round(p.vx*.8);p.vy=-Math.round(p.vy*.8);}}
+  if(this.arena===1&&grounded&&p.vz<=0&&floor!==null&&p.z<=floor){p.z=floor;p.vz=0;}
   this.normalizeMotion(p);this.animate(p,p.motion.speed);p.prev={...i};
  }
  resizePlayer(p){if(p.id!==2||!p.enlarging)return;const diameter=p.radius*2,target=p.defTime>0?0x15999:0xe666;p.radius=Math.round((p.defTime>0?Math.min(target,diameter+0x5a1):Math.max(target,diameter-0x5a1))/2);if(!p.defTime&&p.radius*2<=0xe666+1)p.enlarging=false;}
- platformSides(p){for(const e of this.elevators){if(p.z>=e.height||e.height<=0)continue;const dx=p.x-e.x,dy=p.y-e.y,edge=Q+p.radius;if(Math.abs(dx)>=edge||Math.abs(dy)>=edge)continue;if(edge-Math.abs(dx)<=edge-Math.abs(dy)){const sign=Math.sign(dx)||1;p.x=e.x+sign*edge;if(p.vx*sign<0)p.vx=-p.vx;}else{const sign=Math.sign(dy)||1;p.y=e.y+sign*edge;if(p.vy*sign<0)p.vy=-p.vy;}if(this.tick>300&&e.target>0){e.target=0;e.hold=0;this.event('ELEVDOWN');}}}
+ glassContact(p,n){const g=this.glassPanels[n];if(!g.active)return;this.syncMotion(p);const result=nativeGlassImpact(this.nativeActor(p),g);if(!result.hit)return;[p.x,p.y,p.z]=result.position;p.motion.dir={x:result.direction[0],y:result.direction[1],z:result.direction[2]};[p.pending.x,p.pending.y,p.pending.z]=result.pending;g.damage=result.damage;this.glass[n]=g.damage;p.lastImpact={tick:this.tick,kind:'glass'};}
  normalizeMotion(p,cap=true){p.motion=nativeNormalize(p.vx,p.vy,p.vz,p.motion.dir);p.motionCapped=cap;if(cap)p.motion.speed=Math.min(MAX_SPEED,p.motion.speed);p.motionVelocity={x:p.vx,y:p.vy,z:p.vz};}
  syncMotion(p){if(p.vx!==p.motionVelocity.x||p.vy!==p.motionVelocity.y||p.vz!==p.motionVelocity.z)this.normalizeMotion(p,false);}
  limitSpeed(p){this.syncMotion(p);p.motion.speed=Math.min(MAX_SPEED,p.motion.speed);}
@@ -179,10 +178,8 @@ export class World {
   const hitY=()=>{p.y=clamp(p.y,-limit,limit);if((p.y>=limit&&p.vy>0)||(p.y<=-limit&&p.vy<0))p.vy=-Math.round(p.vy*.8);};
   if(this.arena===1){
    if(p.y< -limit)hitY();
-   if(p.y>limit){const idx=Math.floor(p.x/Q)+4;
-    if(idx>=0&&idx<8){if(this.glass[idx]<=0x13334&&p.z<this.floor(p.x,limit)+Q){const dmg=p.id===2&&p.defTime?Math.min(hypot(p.vx,p.vy)*2+0x147a,0x8000):Math.min(hypot(p.vx,p.vy)+0x28f,0x8000);if(damageGlass&&p.vy>0){this.glass[idx]+=dmg;this.event('GLASS');}hitY();}}
-    else if(Math.abs(p.x)<8*Q)hitY();
-   }
+   // Glass panels are dispatched before movement, including neighboring overlaps.
+   if(p.y>limit&&(p.x< -4*Q||p.x>=4*Q)&&Math.abs(p.x)<8*Q)hitY();
   }else if(this.arena===5){
    if(Math.abs(p.x)>limit&&Math.abs(p.y)<3*Q)hitX();
    if(Math.abs(p.y)>limit&&Math.abs(p.x)<3*Q)hitY();

@@ -53,3 +53,7 @@ The original list walker corrected the previous collision-call ordering. Shield 
 ## Build 0.12.0 progress
 
 The sampled Trap Door airborne/lip/forced-fall branches and following integration, held-door counter, tilt increments/limits and bumper ground/top/jump-clearance responses now match original-code fixtures. These rules are integrated; generic immediate Trap Door floor snapping was removed. Platform sides, glass/bumper lifecycle and projectile interactions, general AI, action transitions and runtime cadence remain open. See ARENA_EDGE_FIDELITY.md.
+
+## Build 0.13.0 progress
+
+Native platform top/side/state callbacks and glass impact/crack/break phases now have fixtures and runtime translations. Removed the invented elevator occupancy delay and the overriding Four Corners post-movement floor correction. General AI, perimeter/fall grids, remaining projectile contacts, animation eligibility, glass fragments/deformation and runtime cadence remain open. See PLATFORM_GLASS_FIDELITY.md.

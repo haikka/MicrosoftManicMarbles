@@ -74,3 +74,5 @@ After original PE extraction and installing the analysis requirements, run `work
 Run `work/venv/bin/python scripts/emulate_shield_trap.py` for the subsequent shield/full-pair callback, list-order and Trap Door height/pressure fixtures. See SHIELD_TRAP_FIDELITY.md for the exact execution scope.
 
 Run `work/venv/bin/python scripts/emulate_arena_edges.py` for the full sampled Trap Door contact/integration branches, held door/tilt controls and bumper contact fixtures. See ARENA_EDGE_FIDELITY.md for harness setup and scope.
+
+Run `work/venv/bin/python scripts/emulate_platform_glass.py` for elevator top/side/update and north-panel glass impact/phase fixtures. The report PLATFORM_GLASS_FIDELITY.md lists the limited presentation/cosmetic hooks used by that harness.

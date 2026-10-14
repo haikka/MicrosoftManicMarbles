@@ -1,5 +1,7 @@
 # Arena edge and Second Chance fidelity — build 0.12.0
 
+> Follow-up: PLATFORM_GLASS_FIDELITY.md (0.13.0) translates platform tops/sides/state updates and glass impact/phase behavior. The remaining-work list below describes the 0.12.0 checkpoint.
+
 This pass translates the remaining sampled branches of the Trap Door surface callback, the held door and tilt controls, and Bumpers marble-contact response. It also removes a browser floor correction that overrode the native Trap Door result. The complete Windows game has not been run for comparison.
 
 ## Trap Door airborne and lip contacts
