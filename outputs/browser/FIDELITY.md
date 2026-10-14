@@ -175,3 +175,7 @@ Normal difficulty now translates original0x40fa50 roaming, pursuit, approach, ch
 ## Build 0.17.0: defensive and exceptional AI states
 
 Normal now translates root threat/hazard preemption and jump, flatten, enlarge, brake, shield, escape-goal and timed-goal controls, verified against800 actual x86 updates. The generic browser defense timer wrapper is removed on Normal; Easy/Hard retain it. Shield fall-through and target-index-zero quirks are source observations. Original escape entry, live object extents, skill1, difficulty and combined scheduling remain incomplete. See AI_DEFENSE_FIDELITY.md.
+
+## Build 0.18.0: CPU-only duel controller
+
+Normal now follows the native wrapper switch to skill1 when only two CPUs remain, and translates its separate jump/charge/approach controller. 384 controller samples and26 real-wrapper ticks match native fields, masks and RNG counts. The stored+300 value is not a waiting condition in this branch; switching occurs on the next sample. This is not an Easy-difficulty mapping. Wrapper scheduling, live object hazards, escape entry and other timing/projectile/animation gaps remain. See AI_DUEL_FIDELITY.md.

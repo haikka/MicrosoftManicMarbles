@@ -73,3 +73,7 @@ Normal difficulty now integrates verified ordinary root states1/0x10/0x200/0x40/
 ## Build 0.17.0 progress
 
 Normal now integrates original root threat/hazard preemption and defensive/jump completion, with800 x86 samples. Escape/timed-goal controls are translated, but outer wrapper/entry triggers and live hazard-object extents remain pending. Skill1, original difficulty/global RNG, aim/flag/floor scheduling and earlier physics/projectile/animation/runtime gaps remain open. See AI_DEFENSE_FIDELITY.md.
+
+## Build0.18.0 progress
+
+Skill1 root delegation and the CPU-only duel switch now have native fixtures and Normal integration. Both root skill paths are translated; original menu difficulty mapping, full outer wrapper/actor scheduling, live hazard-object context, escape triggers, global RNG and earlier physics/projectile/animation/runtime gaps remain. Continue only where evidence supports a meaningful improvement. See AI_DUEL_FIDELITY.md.

@@ -110,3 +110,7 @@ Normal difficulty now integrates the recovered ordinary roaming/pursuit/approach
 ### Browser build0.17.0 AI defense integration
 
 Normal now uses verified native threat/hazard reactions and root defensive/jump hold/release/follow-up rules, including source shield fall-through and flatten target-index behavior. Easy/Hard retain the browser wrapper. Escape/timed-goal control is ported, but entry/wrapper, live object hazards and skill1/difficulty mapping remain incomplete. See AI_DEFENSE_FIDELITY.md.
+
+### Browser build0.18.0 CPU-only duel integration
+
+Normal now reproduces the original wrapper switch to internal skill1 when fewer than three live actors are all CPUs, followed on the next shared update by its recovered controller. Skill1 is not asserted to correspond to the Easy menu option. Exact wrapper traces and384 controller samples support this behavior; original full-frame scheduling remains unverified. See AI_DUEL_FIDELITY.md.

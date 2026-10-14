@@ -97,6 +97,7 @@ export function nativePursuitGoal(target){
 }
 // Skill >= 2 branches of 0x40fa50, including threat/defense and exceptional states.
 export function nativeNavigation(context,actor,actors,slot,arena,cool,tick,frameRandom,random,reset=60,window=20){
+ if(actor.skill===1)return nativeLowSkillNavigation(context,actor,actors,slot,arena,cool,tick,frameRandom,random);
  const next={...context,goal:[...context.goal],mask:0},points=NATIVE_WAYPOINTS[arena],live=actors.reduce((mask,a,n)=>a?.alive?mask|(1<<n):mask,0),distances=actors.map(a=>nativeAIDistance(actor.position,a.position));
  const choose=mode=>nativeTargetChoice(slot,mode,live,next.target,mode===2?random():0,distances);
  const roam=()=>{next.state=1;next.index=frameRandom&3;next.goal=[...points[next.index]];next.deadline=tick+45+(random()&31);};
@@ -162,4 +163,33 @@ export function nativeNavigation(context,actor,actors,slot,arena,cool,tick,frame
  default:roam();
  }
  return next;
+}
+
+// 0x4115c0: the separate controller selected when the original skill field is 1.
+export function nativeLowSkillNavigation(context,actor,actors,slot,arena,cool,tick,frameRandom,random){
+ const next={...context,goal:[...context.goal],mask:0},live=actors.reduce((mask,a,n)=>a.alive?mask|(1<<n):mask,0),distances=actors.map(a=>nativeAIDistance(actor.position,a.position)),target=actors[next.target]?.alive?actors[next.target]:null;
+ const charge=()=>{const start=nativeChargeStart(cool,tick,frameRandom);if(start){next.state=start.state;next.deadline=start.deadline;next.index=0;}};
+ const jump=()=>{if(nativeActionReady(cool)){next.state=2;next.deadline=tick+60;next.mask|=2;}};
+ const approach=()=>{next.state=0x200;next.target=nativeTargetChoice(slot,2,live,next.target,random(),distances);next.deadline=tick+300;};
+ if(next.state===2){
+  const landed=actor.position[2]<=(actor.floor??0)+0x4000&&tick>next.deadline;
+  if(!landed)next.mask|=nativeSteering(actor,next.goal,0x12,tick)|2;
+  if(landed||(frameRandom&15)===0){if((random()&15)===0)jump();else if((tick&31)!==0)approach();else charge();}
+ }else if(next.state===0x40){
+  const decision=nativeChargeDecision(actor,target?[...target.position,target.floor??0]:null,tick,next.deadline);next.mask|=decision.mask;if(decision.result===0)next.index=1;
+  else if((frameRandom&31)===0)charge();else if((random()&31)!==0)approach();else jump();
+ }else if(next.state===0x200){
+  if(target)next.mask|=nativeSteering(actor,target.position,4,tick);
+  if(!target||distances[next.target]<0x38000||tick>next.deadline)charge();
+ }else if((frameRandom&31)===0)charge();
+ return next;
+}
+
+// 0x40efa0 shared once-per-tick CPU-only duel switch. The stored +300 deadline
+// is not compared in this branch: the skill change happens on the next sample.
+export function nativeDuelControl(context,liveCount,cpuCount,tick){
+ const next={...context};let lowerSkill=false;
+ if(next.deadline===0){if(liveCount===cpuCount&&liveCount<3)next.deadline=tick+300;}
+ else if(!next.marked){next.marked=true;lowerSkill=true;}
+ return {context:next,lowerSkill};
 }
