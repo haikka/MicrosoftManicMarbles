@@ -39,7 +39,7 @@ Controls and help are available inside the game. Developer setup and alternative
 - The late-round nuke consequences and parts of Second Chance behavior are reconstructed. The round-end hold/fade and keyboard/mouse adaptations are new presentation choices.
 - There is no multiplayer, original joystick/force-feedback support, complete original Windows logic port or original-runtime equivalence test.
 
-Read the [fidelity ledger](outputs/browser/FIDELITY.md) and [ability audit](docs/ABILITY_AUDIT.md) before treating any implemented interaction as an exact recovery. Tests establish browser behavior, not equivalence to the 1996 executable.
+Read the [fidelity ledger](outputs/browser/FIDELITY.md) and [full physics audit](docs/FULL_PHYSICS_AUDIT.md) before treating any implemented interaction as an exact recovery. Tests establish browser behavior, not equivalence to the 1996 executable.
 
 ## Source and documentation
 
@@ -75,7 +75,7 @@ Development tests require Node.js with the built-in test runner and MockTimers s
 node --test tests/*.test.mjs
 ```
 
-There are currently 33 tests. See [DEVELOPMENT.md](docs/DEVELOPMENT.md) for the optional original-archive extraction and decompiler workflows. Those require tools and original files that are not needed to run the browser game.
+There are currently 60 tests. See [DEVELOPMENT.md](docs/DEVELOPMENT.md) for the optional original-archive extraction and decompiler workflows. Those require tools and original files that are not needed to run the browser game.
 
 ## Checkpoints and rollback
 

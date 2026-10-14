@@ -1,4 +1,4 @@
-# Browser reconstruction — build 0.2
+# Browser reconstruction — build 0.8.0
 
 The user authorized implementation after the initial investigation, including new behavior where original recovery is impractical, with explicit disclosure. The resulting build is playable with a keyboard and uses original-derived media and recovered constants. It is **not** a completed literal port of the native game.
 
@@ -88,7 +88,7 @@ All artwork/gameplay screens share an 800px responsive footprint. Selection sett
 
 ## Build 0.7.1 — remove Quick Setup
 
-Removed the alternate selection cards, mode state and toggle row. Selection and biography artwork rectangles now match exactly in browser checks: top164.79, left174.55, width798.18, height598.64 CSS pixels at the tested viewport. Mouse Back and B release return correctly, with no captured errors. This is a UI-only change; gameplay rules are unchanged.
+Removed the alternate selection cards, mode state and toggle row. Selection and biography artwork rectangles now match exactly in browser checks: top164.79, left174.55, width798.18, height608.64 CSS pixels at the tested viewport. Mouse Back and B release return correctly, with no captured errors. This is a UI-only change; gameplay rules are unchanged.
 
 ## Build 0.7.2 — character input and artwork prompt
 
@@ -101,3 +101,7 @@ Space confirms character/level selection and suppresses native focused-button ac
 ## Build 0.7.4 — collision audit
 
 See COLLISION_AUDIT.md and scripts/audit_collisions.mjs for reproducible pre/post cases. Corrected late speed limiting, post-contact solid-wall penetration and inward velocity being reflected outward. Added small collision flashes and recent-impact HUD provenance. Original special collision response/order remain approximate; no global strength increase was made. All33 tests pass.
+
+## Build 0.8.0 mechanics audit
+
+See FULL_PHYSICS_AUDIT.md for the comprehensive current audit and the fidelity ledger for present behavior. Earlier sections preserve the initial implementation record rather than a claim that all those mechanics remain unchanged. The current suite has 60 passing tests and scripts/audit_physics_matrix.mjs covers 216 arena/character/difficulty/seed/control combinations. Original-runtime comparisons are still required.

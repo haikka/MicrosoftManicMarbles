@@ -1,5 +1,7 @@
 # Collision and launch audit — build 0.7.4
 
+> Historical audit of the pre-0.8 browser model. The current mechanics and corrections are documented in [FULL_PHYSICS_AUDIT.md](FULL_PHYSICS_AUDIT.md). Measurements below describe the earlier implementation.
+
 ## Reproduced browser defects
 
 Compared against the retained Git tag v0.7.3 using `node scripts/audit_collisions.mjs`. Results are saved in `analysis/collision_audit.json` and `outputs/COLLISION_AUDIT.json`.

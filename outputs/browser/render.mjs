@@ -16,7 +16,7 @@ export class Renderer {
   for(let y=-8;y<8;y+=2)for(let x=-8;x<8;x+=2){if(w.arena===8&&x>=-2&&x<2&&y>=-2&&y<2)continue;
    const coords=[[x,y],[x+2,y],[x+2,y+2],[x,y+2]],points=coords.map(([a,b])=>this.project(a,b,this.height(w,a,b))),uv=coords.map(([a,b])=>({x:(a+8)*16,y:(8-b)*16}));this.quad(tex,points,uv);
   }
-  if(w.arena===8){const a=w.door.angle*Math.PI*.47;for(const sign of [-1,1]){const hinge=sign*2,inner=hinge-sign*2*Math.cos(a),z=-2*Math.sin(a);const coords=[[hinge,-2,0],[inner,-2,z],[inner,2,z],[hinge,2,0]];this.quad(tex,coords.map(([x,y,z])=>this.project(x,y,z+x*w.tilt)),[{x:(hinge+8)*16,y:160},{x:128,y:160},{x:128,y:96},{x:(hinge+8)*16,y:96}]);}}
+  if(w.arena===8){const a=w.door.rawAngle/0x1000000*2*Math.PI;for(const sign of [-1,1]){const hinge=sign*2,inner=hinge-sign*2*Math.cos(a),z=-2*Math.sin(a);const coords=[[hinge,-2,0],[inner,-2,z],[inner,2,z],[hinge,2,0]];this.quad(tex,coords.map(([x,y,z])=>this.project(x,y,z+x*w.tilt)),[{x:(hinge+8)*16,y:160},{x:128,y:160},{x:128,y:96},{x:(hinge+8)*16,y:96}]);}}
   // Elevator dimensions and 64x64 face textures recovered from 0x40d730 / 0x44ac90.
   if(w.arena===5){for(const e of w.elevators){const x=e.x/Q,y=e.y/Q,z=e.height/Q;
    for(const pair of [[[x-1,y-1],[x-1,y+1]],[[x-1,y+1],[x+1,y+1]],[[x+1,y+1],[x+1,y-1]]]){const [a,b]=pair;this.quad(this.images.elevatorSide,[this.project(...a,0),this.project(...b,0),this.project(...b,z),this.project(...a,z)],[{x:0,y:63},{x:63,y:63},{x:63,y:0},{x:0,y:0}]);}
@@ -36,6 +36,7 @@ export class Renderer {
   }});}
 
   items.sort((a,b)=>a.y-b.y);for(const item of items)item.draw();
+  if(w.nukeObject&&!w.nuke){const n=w.nukeObject,s=this.project(n.x/Q,n.y/Q,n.z/Q);c.strokeStyle='#ffe88a';c.lineWidth=2;c.beginPath();c.arc(s.x,s.y,Math.max(2,6*s.s),0,Math.PI*2);c.stroke();}
   for(const shot of w.projectiles){const s=this.project(shot.x/Q,shot.y/Q,shot.z/Q+.3);c.strokeStyle=shot.kind==='bubble'?'#b6f8ff':shot.kind==='milk'?'#fffde2':'#ebaa65';c.fillStyle=c.strokeStyle;c.beginPath();c.arc(s.x,s.y,(shot.kind==='bubble'?4:2)*s.s,0,Math.PI*2);shot.kind==='bubble'?c.stroke():c.fill();}
   if(w.arena===1){for(let i=0;i<8;i++)if(w.glass[i]<=0x13334){const x=i-4,points=[[x,8,0],[x+1,8,0],[x+1,8,1],[x,8,1]].map(v=>this.project(...v));this.poly(points,'#a7e0e333','#b2e6e6');if(w.glass[i]>0x3334){c.strokeStyle='#e6ffff';c.beginPath();c.moveTo(points[0].x,points[0].y);c.lineTo(points[2].x,points[2].y);c.stroke();}}}
   for(const e of w.effects){const s=this.project(e.x/Q,e.y/Q,.5);c.strokeStyle=e.type==='nuke'?'#fff4b0':e.type==='scream'?'#e6c7ff':'#fafad5';c.lineWidth=1;

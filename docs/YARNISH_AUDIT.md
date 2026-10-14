@@ -1,5 +1,7 @@
 # Wiggly Squiggly's Yarnish spit — targeted evaluation
 
+> Historical audit of the pre-0.8 browser model. The current mechanics and corrections are documented in [FULL_PHYSICS_AUDIT.md](FULL_PHYSICS_AUDIT.md). Measurements below describe the earlier implementation.
+
 ## Conclusion
 
 Do **not** increase hit area or impact strength by default on the evidence available. The original force is already used and direct hits have substantial effect in controlled browser simulation. The implemented hit area is slightly larger than the recovered planar contact envelope, and its vertical tolerance is substantially more generous. The whole attack is still only partly faithful: projectile trajectory/lifetime, aiming and deferred-impulse processing remain approximate.

@@ -1,5 +1,7 @@
 # Ability interaction audit — build 0.4
 
+> Historical audit of the pre-0.8 browser model. The current mechanics and corrections are documented in [FULL_PHYSICS_AUDIT.md](FULL_PHYSICS_AUDIT.md). Measurements below describe the earlier implementation.
+
 This audits the implemented browser mechanics, with targeted original-code comparisons. It does **not** establish full equivalence to the Windows game. No general ability-strength increase was made.
 
 ## Findings and corrections
