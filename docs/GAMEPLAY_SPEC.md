@@ -106,3 +106,7 @@ At tick 3900, a code-created object named “nuke” in debug strings appears (`
 ### Browser build 0.16.0 AI integration
 
 Normal difficulty now integrates the recovered ordinary roaming/pursuit/approach/charge/offense branches of0x40fa50 and original arena waypoint data, verified against360 actual x86 updates. Defensive/exceptional routing, live hazard-object extents, startup/global RNG order and native difficulty mapping remain incomplete. Easy/Hard retain the prior browser controller; escape fallbacks remain adaptations on Normal. See AI_NAVIGATION_FIDELITY.md for the exact scope and evidence.
+
+### Browser build0.17.0 AI defense integration
+
+Normal now uses verified native threat/hazard reactions and root defensive/jump hold/release/follow-up rules, including source shield fall-through and flatten target-index behavior. Easy/Hard retain the browser wrapper. Escape/timed-goal control is ported, but entry/wrapper, live object hazards and skill1/difficulty mapping remain incomplete. See AI_DEFENSE_FIDELITY.md.

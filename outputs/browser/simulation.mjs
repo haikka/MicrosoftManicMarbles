@@ -47,22 +47,22 @@ export class World {
   // Object rectangles remain unbound until their live native extents are recovered.
   for(const p of this.players)if(p.alive)p.ai.hazard=nativeHazardContext([p.x,p.y],NATIVE_ARENA_HAZARD_FLAGS[this.arena],[],p.ai.hazard??{hazard:0,hazardPosition:[0,0]});
  }
- aiActor(p){return {position:[p.x,p.y,p.z],velocity:[p.vx,p.vy],skill:4,...(p.ai.hazard??{hazardPosition:[p.x,p.y],hazard:0x1f0000,previousHazard:0x1f0000})};}
+ aiActor(p){return {id:p.id,speed:p.motion.speed,floor:this.floor(p.x,p.y,p.radius)??-3*Q,defenseReset:stat(p)[18],defenseWindow:stat(p)[19],position:[p.x,p.y,p.z],velocity:[p.vx,p.vy],skill:4,...(p.ai.hazard??{hazardPosition:[p.x,p.y],hazard:0x1f0000,previousHazard:0x1f0000})};}
  aiTarget(p){const live=this.players.reduce((mask,t)=>t.alive?mask|(1<<t.slot):mask,0),distances=this.players.map(t=>nativeAIDistance([p.x,p.y],[t.x,t.y]));return nativeTargetChoice(p.slot,3,live,p.ai.target,0,distances);}
  aiInput(p){return this.difficulty==='normal'?this.nativeAIInput(p):this.legacyAIInput(p);}
  nativeAIInput(p){
   const i=blank(),a=p.ai;if(!this.players.some(t=>t!==p&&t.alive))return i;
-  const actor=this.aiActor(p),edge=Math.max(Math.abs(p.x),Math.abs(p.y));let avoid=null;
-  // Retained browser escape fallback until native exceptional/defensive routing is ported.
-  if(edge>fixed(6.4)||p.falling)avoid=[-p.vx*16,-p.vy*16];
-  else if(this.arena===8&&this.door.angle>.25&&Math.abs(p.x)<fixed(2.8)&&Math.abs(p.y)<fixed(2.8))avoid=[p.x+(p.x>=0?1:-1)*4*Q,p.y*2];
+  const actor=this.aiActor(p),edge=Math.max(Math.abs(p.x),Math.abs(p.y)),defensive=[2,4,0x800,0x1000,0x2000,0x10000,0x40000,0x200000].includes(a.navigation.state),threat=this.players.some(t=>t!==p&&t.alive&&t.chargeActive&&t.aimTarget===p.slot),hazardReaction=actor.hazard<0x8000&&actor.previousHazard>actor.hazard;let avoid=null;
+  // Retained browser escape fallback until native hazard-object context and escape entry are ported.
+  if(!defensive&&!threat&&!hazardReaction&&(edge>fixed(6.4)||p.falling))avoid=[-p.vx*16,-p.vy*16];
+  else if(!defensive&&!threat&&!hazardReaction&&this.arena===8&&this.door.angle>.25&&Math.abs(p.x)<fixed(2.8)&&Math.abs(p.y)<fixed(2.8))avoid=[p.x+(p.x>=0?1:-1)*4*Q,p.y*2];
   if(avoid){Object.assign(i,nativeMaskInput(nativeSteering(actor,avoid,0x12,this.tick)));a.state='avoid';}
-  else if(!a.nativeDefense){
-   const actors=this.players.map(t=>({position:[t.x,t.y,t.z],floor:this.floor(t.x,t.y)??-3*Q,hazardPosition:t.ai.hazard?.hazardPosition??[0,0],alive:t.alive}));
+  else{
+   const actors=this.players.map(t=>({position:[t.x,t.y,t.z],floor:this.floor(t.x,t.y)??-3*Q,hazardPosition:t.ai.hazard?.hazardPosition??[0,0],alive:t.alive,charging:t.chargeActive,chargeTarget:t.aimTarget}));
    a.navigation=nativeNavigation(a.navigation,actor,actors,p.slot,this.arena,p.cool,this.tick,this.frameRandom,()=>this.rand(),stat(p)[14],stat(p)[15]);
-   Object.assign(i,nativeMaskInput(a.navigation.mask));a.state=({1:'roam',16:'pursuit',512:'approach',64:'charge',32768:'offense'})[a.navigation.state];a.target=a.navigation.target;a.until=a.navigation.deadline;
+   Object.assign(i,nativeMaskInput(a.navigation.mask));a.state=({1:'roam',2:'jump',4:'defensive-approach',16:'pursuit',512:'approach',64:'charge',2048:'escape',4096:'timed-goal',8192:'flatten',32768:'offense',65536:'brakes',262144:'enlarge',2097152:'shield'})[a.navigation.state];a.target=a.navigation.target;a.until=a.navigation.deadline;
   }
-  i.defense=p.defTime>0;this.applyAIDefense(p,i);return i;
+  return i;
  }
  legacyAIInput(p){
   const i=blank(),a=p.ai,others=this.players.filter(t=>t!==p&&t.alive);if(!others.length)return i;
@@ -94,7 +94,7 @@ export class World {
  }
  applyAIDefense(p,i){const a=p.ai;
   const attacker=this.players.find(t=>t!==p&&t.alive&&t.chargeActive&&t.aimTarget===p.slot);
-  if(attacker&&nativeDistance(attacker.x-p.x,attacker.y-p.y).distance<=4*Q){const choice=nativeDefenseChoice(p.id,p.cool,p.z<=(this.floor(p.x,p.y)??0),this.frameRandom);if(choice){a.nativeDefense={...choice,started:this.tick,until:choice.duration===null?null:this.tick+choice.duration};a.offenseActive=false;a.state='seek';if(this.difficulty==='normal'){a.navigation={...a.navigation,state:1,deadline:this.tick+45+(this.frameRandom&31)};}i.charge=i.offense=i.jump=false;}}
+  if(attacker&&nativeDistance(attacker.x-p.x,attacker.y-p.y).distance<=4*Q){const choice=nativeDefenseChoice(p.id,p.cool,p.z<=(this.floor(p.x,p.y)??0),this.frameRandom);if(choice){a.nativeDefense={...choice,started:this.tick,until:choice.duration===null?null:this.tick+choice.duration};a.offenseActive=false;a.state='seek';i.charge=i.offense=i.jump=false;}}
   if(a.nativeDefense){const action=a.nativeDefense,ground=this.floor(p.x,p.y)??0;
    const expired=this.tick>action.started&&(action.mask===2?(this.tick>action.until&&p.z<=ground+Q/4):p.id===2?this.tick>action.until:(p.cool[3]>0&&p.cool[3]<stat(p)[18]-stat(p)[19])||(p.id===8&&p.motion.speed<0x148));
    if(expired)a.nativeDefense=null;else if(action.mask===2)i.jump=true;else i.defense=true;

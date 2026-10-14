@@ -82,3 +82,5 @@ Run `work/venv/bin/python scripts/emulate_ai_controls.py` for original steering,
 AI hazard evidence: `work/venv/bin/python scripts/emulate_ai_hazards.py` executes original search/clamp and combined steering without API hooks. See AI_HAZARD_FIDELITY.md for sample coverage, excluded native fault cases and integration limits.
 
 Ordinary root AI evidence: `work/venv/bin/python scripts/emulate_ai_navigation.py` runs real0x40fa50 and its called routines with only deterministic rand returns supplied. See AI_NAVIGATION_FIDELITY.md for scope, Normal integration and remaining Easy/Hard adaptation.
+
+Defensive root evidence: `work/venv/bin/python scripts/emulate_ai_defense.py` runs640 isolated state samples plus160 threat/hazard preemption samples, supplying only deterministic rand returns. See AI_DEFENSE_FIDELITY.md for scope and native quirks.

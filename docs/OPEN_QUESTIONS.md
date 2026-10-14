@@ -69,3 +69,7 @@ Native boundary/object hazard search and combined steering are now translated an
 ## Build 0.16.0 progress
 
 Normal difficulty now integrates verified ordinary root states1/0x10/0x200/0x40/0x8000: original waypoint loops, pursuit offset, approach/action entry, and post-action transitions. 360 root samples match fields, masks and random-call counts. Full defensive/exceptional routing, live hazard-object extents, original difficulty/global RNG mapping, frame scheduling and earlier physics/projectile/animation/runtime gaps remain open. Easy/Hard retain prior browser policy. See AI_NAVIGATION_FIDELITY.md.
+
+## Build 0.17.0 progress
+
+Normal now integrates original root threat/hazard preemption and defensive/jump completion, with800 x86 samples. Escape/timed-goal controls are translated, but outer wrapper/entry triggers and live hazard-object extents remain pending. Skill1, original difficulty/global RNG, aim/flag/floor scheduling and earlier physics/projectile/animation/runtime gaps remain open. See AI_DEFENSE_FIDELITY.md.

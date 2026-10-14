@@ -1,0 +1,9 @@
+import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';
+import {nativeNavigation} from '../outputs/browser/native-ai.mjs';
+const evidence=JSON.parse(fs.readFileSync(new URL('./fixtures/native-ai-defense.json',import.meta.url)));
+test('800 jump, defensive, escape, timed-goal and preemption root updates match original x86 fields, masks and RNG calls',()=>{for(const c of evidence.cases){let calls=0;const after=nativeNavigation(c.before,c.actor,c.actors,c.slot,c.arena,c.cool,c.tick,c.frameRandom,()=>c.randoms[calls++]);assert.deepEqual(after,c.after,JSON.stringify(c));assert.equal(calls,c.calls,JSON.stringify(c));}});
+
+import {World,Q} from '../outputs/browser/simulation.mjs';
+test('a decreasing close boundary hazard triggers native defense ahead of the browser escape fallback',()=>{const w=new World({arena:1}),p=w.players[1];p.x=7.5*Q;p.y=0;p.z=w.floor(p.x,p.y);w.updateAIHazards();p.x=7.75*Q;p.z=w.floor(p.x,p.y);w.updateAIHazards();w.frameRandom=1;assert.equal(w.aiInput(p).defense,true);assert.equal(p.ai.navigation.state,0x40000);assert.equal(p.ai.navigation.deadline,60);});
+test('CPU shield entry emits defense but follows the original same-update return to roaming',()=>{const w=new World({arena:8}),a=w.players[0],p=w.players[2];a.x=0;a.y=p.y=5*Q;p.x=2*Q;p.z=0;a.chargeActive=true;a.aimTarget=p.slot;w.frameRandom=1;assert.equal(w.aiInput(p).defense,true);assert.equal(p.ai.navigation.state,1);p.cool[3]=p.spec.stats_raw[18];assert.equal(w.aiInput(p).defense,false);});
+test('native jumping continues beyond its deadline while above the landing threshold',()=>{const w=new World({arena:8}),p=w.players[1];p.x=0;p.y=5*Q;p.ai.navigation.state=2;p.ai.navigation.deadline=60;p.cool[1]=1;w.tick=61;p.z=0x4001;assert.equal(w.aiInput(p).jump,true);p.z=0x4000;w.rand=()=>255;assert.equal(w.aiInput(p).jump,false);assert.equal(p.ai.navigation.state,0x200);});

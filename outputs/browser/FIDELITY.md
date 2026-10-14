@@ -171,3 +171,7 @@ Native 0x40f480 hazard search and 0x40f9d0 rectangle clamp are translated and ch
 ## Build 0.16.0: ordinary native AI navigation
 
 Normal difficulty now translates original0x40fa50 roaming, pursuit, approach, charge and offense transitions using recovered arena waypoints, deadlines and branch random calls. 360 actual x86 root updates match masks/fields/RNG counts. Easy/Hard retain the prior browser policy until native difficulty mapping is recovered. Defense/preemption, escape overrides and live object-hazard extents remain partial; this is not a complete AI port. See AI_NAVIGATION_FIDELITY.md.
+
+## Build 0.17.0: defensive and exceptional AI states
+
+Normal now translates root threat/hazard preemption and jump, flatten, enlarge, brake, shield, escape-goal and timed-goal controls, verified against800 actual x86 updates. The generic browser defense timer wrapper is removed on Normal; Easy/Hard retain it. Shield fall-through and target-index-zero quirks are source observations. Original escape entry, live object extents, skill1, difficulty and combined scheduling remain incomplete. See AI_DEFENSE_FIDELITY.md.
