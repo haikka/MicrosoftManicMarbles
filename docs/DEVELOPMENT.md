@@ -72,3 +72,5 @@ This uses Unicorn to execute the original normalization helper and its float-to-
 After original PE extraction and installing the analysis requirements, run `work/venv/bin/python scripts/emulate_contact_surfaces.py`. It uses the memory-only harness to generate lookup tables and contact/slope/defensive-AI/charge fixtures. It writes tracked runtime math-tables.mjs and fixtures, so review the diff. Stored fixtures ship with ordinary tests; Windows, Unicorn and the original executable are not required to play or run those tests. See ORDERED_CONTACT_SURFACE_AI.md for exact addresses and limits.
 
 Run `work/venv/bin/python scripts/emulate_shield_trap.py` for the subsequent shield/full-pair callback, list-order and Trap Door height/pressure fixtures. See SHIELD_TRAP_FIDELITY.md for the exact execution scope.
+
+Run `work/venv/bin/python scripts/emulate_arena_edges.py` for the full sampled Trap Door contact/integration branches, held door/tilt controls and bumper contact fixtures. See ARENA_EDGE_FIDELITY.md for harness setup and scope.

@@ -49,3 +49,7 @@ Native lookup initialization, ordinary contact response, shared slope math, char
 ## Build 0.11.0 progress
 
 The original list walker corrected the previous collision-call ordering. Shield ground-response dispatch, full pair callbacks, Trap Door height and grounded pressure now have native execution fixtures. Remaining surface work is concentrated in airborne/lip branches, Second Chance state, platform sides, bumpers and glass; general AI and full runtime validation remain open. See SHIELD_TRAP_FIDELITY.md.
+
+## Build 0.12.0 progress
+
+The sampled Trap Door airborne/lip/forced-fall branches and following integration, held-door counter, tilt increments/limits and bumper ground/top/jump-clearance responses now match original-code fixtures. These rules are integrated; generic immediate Trap Door floor snapping was removed. Platform sides, glass/bumper lifecycle and projectile interactions, general AI, action transitions and runtime cadence remain open. See ARENA_EDGE_FIDELITY.md.

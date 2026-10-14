@@ -1,5 +1,7 @@
 # Shield dispatch and Trap Door surfaces — build 0.11.0
 
+> Follow-up: ARENA_EDGE_FIDELITY.md (0.12.0) translates the remaining sampled Trap Door airborne/lip branches, Second Chance controls and bumper contacts. The remaining-work list below describes the 0.11.0 checkpoint.
+
 This pass corrects the collision-list interpretation in 0.10.0, replaces the symmetric browser shield response with the original participant-dependent branches, and integrates the recovered Trap Door height and grounded pressure/slope calculations. It remains a partial port of the trial, not a complete Windows-runtime match.
 
 ## Collision ordering: correction to the previous checkpoint
