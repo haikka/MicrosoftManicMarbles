@@ -69,3 +69,7 @@ Clicking Sound on/off during play now returns focus to the canvas. Previously th
 The 216-scenario deterministic stress script now also checks pending XYZ fields and live attachment owner/victim/age validity. Reports are in FULL_PHYSICS_MATRIX.json. Binary instruction windows and executable digest are recorded by scripts/audit_projectile_sources.py in analysis/projectile_source_evidence.json.
 
 Tests demonstrate internal behavior and bounded stability, not equivalence to the Windows game. Native timing remains unmeasured; AI, full three-dimensional normalization, mixed-object ordering, ground separation, special surface callbacks and effect rendering remain the main fidelity gaps.
+
+## Follow-up 0.9.0
+
+MOTION_CORE_FIDELITY.md supersedes the direct-vector friction/damping and immediate airborne-gravity interpretation in this report. The original 3D normalization helper has been translated and checked against isolated x86 executions. Capture now modifies normalized vertical direction with its speed scalar retained. Projectile/capture callbacks run in shared creation order. Braking and gravity enter next-update pending fields; native body collision iteration and surface coverage remain incomplete.

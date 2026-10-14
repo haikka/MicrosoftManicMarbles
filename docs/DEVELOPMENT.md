@@ -56,3 +56,13 @@ python3 -m http.server 8765 --bind 127.0.0.1 --directory outputs/browser
 Visit http://127.0.0.1:8765/. If this port is occupied, use another port in the command and URL. Source modules need HTTP; opening index.html directly with file:// can block module/audio loading. The server process must remain running while the source game is in use. These details are troubleshooting information, not additional launch steps for the Mac launcher.
 
 The generated standalone HTML is an alternative artifact; direct file playback has not been verified. Neither packaging nor running tests is required to launch the included source game.
+
+## Isolated native math verification
+
+After extracting the original PE and installing scripts/requirements.txt, run:
+
+```sh
+work/venv/bin/python scripts/emulate_native_normalization.py
+```
+
+This uses Unicorn to execute the original normalization helper and its float-to-integer conversion in a memory-only x86 harness. It writes analysis/native_normalization_vectors.json and tests/fixtures/native-normalization.json. No Windows startup, installer, imports or whole-game execution occurs. The stored 270 fixtures ship with the tests, so ordinary development and browser play do not require Unicorn or the original executable. See MOTION_CORE_FIDELITY.md for the limited verification scope.

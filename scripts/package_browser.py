@@ -24,6 +24,7 @@ html=(out/'PLAY_MARBLES.html').read_text().replace('href="FIDELITY.md"','href="B
 with zipfile.ZipFile(out/'MARBLES_BROWSER_SOURCE.zip','w',zipfile.ZIP_DEFLATED) as z:
  for p in app.rglob('*'):
   if p.is_file():z.write(p,'marbles-browser/'+str(p.relative_to(app)))
- for p in (root/'tests').glob('*.mjs'):z.writestr('tests/'+p.name,p.read_text().replace('../outputs/browser/','../marbles-browser/'))
+ for p in (root/'tests').rglob('*'):
+  if p.is_file() and p.suffix in ['.mjs','.json']:z.writestr('tests/'+str(p.relative_to(root/'tests')),p.read_text().replace('../outputs/browser/','../marbles-browser/'))
  z.writestr('README.md','Open marbles-browser/README.md for launch instructions. Run tests with: node --test tests/*.test.mjs\n')
 print('Offline HTML:',(out/'PLAY_MARBLES.html').stat().st_size,'bytes')

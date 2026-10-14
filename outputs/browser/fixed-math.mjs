@@ -16,3 +16,12 @@ export function nativeHeading(x,y){
  const a=angles[ax*64+ay];
  return x>0?(y>0?a:TURN-a):(y>0?0x800000-a:0x800000+a);
 }
+// Signed x86 IMUL/SHRD fixed-point result, including the low 32-bit wrap.
+export function nativeMul(a,b){const product=(a|0)*(b|0);return Number.isSafeInteger(product)?Math.floor(product/65536)|0:Number(BigInt.asIntN(32,(BigInt(a|0)*BigInt(b|0))>>16n));}
+export function nativeNormalize(x,y,z,previous={x:0,y:0,z:0}){
+ const sx=x<<6,sy=y<<6,sz=z<<6,sum=(nativeMul(sx,sx)+nativeMul(sy,sy)+nativeMul(sz,sz))|0;
+ const root=sum>=0?Math.trunc(Math.sqrt(sum)):0,scaled=root<<8;
+ if(!scaled)return {speed:0,dir:{...previous}};
+ const reciprocal=Math.trunc(0x100000000/scaled);
+ return {speed:scaled>>6,dir:{x:nativeMul(sx,reciprocal),y:nativeMul(sy,reciprocal),z:nativeMul(sz,reciprocal)}};
+}

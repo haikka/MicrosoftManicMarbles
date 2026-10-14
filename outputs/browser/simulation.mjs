@@ -2,7 +2,7 @@
    Spatial state uses signed 16.16 integers. Normalization/trigonometry and ordering
    are reconstructed, not an instruction-exact port of the x86 engine. */
 import tables from './tables.mjs';
-import {nativeHeading,nativeCos,nativeSin,radiansToTurn,turnToRadians} from './fixed-math.mjs';
+import {nativeHeading,nativeCos,nativeSin,radiansToTurn,turnToRadians,nativeNormalize,nativeMul} from './fixed-math.mjs';
 export const Q=65536, GRAVITY=-2424, MAX_SPEED=0x7333;
 export const CHARACTER_IDS=[0,2,5,8];
 export const CHARACTERS=tables.characters;
@@ -17,10 +17,10 @@ const stat=p=>p.spec.stats_raw;
 function norm(x,y){const d=hypot(x,y);return d?[Math.round(x*Q/d),Math.round(y*Q/d)]:[Q,0];}
 export class World {
  constructor({arena=1,character=0,seed=1996,difficulty='normal'}={}){
-  this.arena=Number(arena);this.seed=seed>>>0;this.difficulty=difficulty;this.tick=0;this.frameRandom=0;this.events=[];this.projectiles=[];this.captures=[];this.effects=[];this.winner=null;this.finished=false;this.nuke=false;this.nukeObject=null;this.tilt=0;this.deaths=[];this.door={angle:0,rawAngle:0,state:'opening',hold:0,forced:0};this.glass=Array(8).fill(0);this.bumpers=[{x:0,y:fixed(-4)},{x:0,y:fixed(4)}];
+  this.arena=Number(arena);this.seed=seed>>>0;this.difficulty=difficulty;this.tick=0;this.frameRandom=0;this.nextObjectId=0;this.events=[];this.projectiles=[];this.captures=[];this.effects=[];this.winner=null;this.finished=false;this.nuke=false;this.nukeObject=null;this.tilt=0;this.deaths=[];this.door={angle:0,rawAngle:0,state:'opening',hold:0,forced:0};this.glass=Array(8).fill(0);this.bumpers=[{x:0,y:fixed(-4)},{x:0,y:fixed(4)}];
   this.elevators=[[0,0],[5,5],[-5,5],[-5,-5],[5,-5]].map(([x,y])=>({x:fixed(x),y:fixed(y),height:0,target:0,hold:0}));
   const ids=[character,...CHARACTER_IDS.filter(id=>id!==character)],spawn=[[-3,-3],[3,3],[3,-3],[-3,3]];
-  this.players=ids.map((id,slot)=>({slot,id,spec:CHARACTERS.find(c=>c.id===id),x:fixed(spawn[slot][0]),y:fixed(spawn[slot][1]),z:0,vx:0,vy:0,vz:0,alive:true,falling:false,radius:Math.round((0xe666-0x170a)/2),aim:slot%2?Math.PI:0,aimTarget:-1,chargeHeld:false,cool:[0,0,0,0],defTime:0,offTime:0,enlarging:false,prev:blank(),input:blank(),phase:0,frame:0,ai:{state:'seek',until:0,target:-1},captured:null,pending:{x:0,y:0,z:0},second:-1}));
+  this.players=ids.map((id,slot)=>({slot,id,spec:CHARACTERS.find(c=>c.id===id),x:fixed(spawn[slot][0]),y:fixed(spawn[slot][1]),z:0,vx:0,vy:0,vz:0,alive:true,falling:false,radius:Math.round((0xe666-0x170a)/2),aim:slot%2?Math.PI:0,aimTarget:-1,chargeHeld:false,cool:[0,0,0,0],defTime:0,offTime:0,enlarging:false,prev:blank(),input:blank(),phase:0,frame:0,ai:{state:'seek',until:0,target:-1},captured:null,pending:{x:0,y:0,z:0},motion:{speed:0,dir:{x:0,y:0,z:0}},motionVelocity:{x:0,y:0,z:0},second:-1}));
   for(const p of this.players)p.z=this.floor(p.x,p.y)??0;
  }
  rand(){this.seed=(Math.imul(this.seed,214013)+2531011)>>>0;return (this.seed>>>16)&32767;}
@@ -28,7 +28,7 @@ export class World {
  floor(x,y,radius=0){
   if(Math.abs(x)>8*Q||Math.abs(y)>8*Q)return null;
   if(this.arena===1)return Math.max(0,Math.abs(x)-4*Q);
-  if(this.arena===5){for(const e of this.elevators)if(Math.abs(x-e.x)<Q&&Math.abs(y-e.y)<Q)return e.height;return 0;}
+  if(this.arena===5){for(const e of this.elevators)if(x>=e.x-Q&&x<e.x+Q&&y>=e.y-Q&&y<e.y+Q)return e.height;return 0;}
   const gap=4*Q*(1-Math.cos(this.door.rawAngle/0x1000000*2*Math.PI));if(Math.abs(y)<2*Q&&Math.abs(x)+radius<gap)return null;
   return Math.round(x*this.tilt)||0;
  }
@@ -60,8 +60,7 @@ export class World {
   this.updateArena();
   for(const p of this.players)if(p.alive)this.updatePlayer(p);
   for(let a=0;a<4;a++)for(let b=a+1;b<4;b++)this.collide(this.players[a],this.players[b]);
-  this.updateProjectiles();
-  this.updateCaptures();
+  this.updateEffects();
   if(this.tick===3900){this.nukeObject={x:0,y:this.arena===8?4*Q:0,z:10*Q,amplitude:0x11a9};this.events.push({type:'soundLoop',name:'TICK',on:true});}
   this.updateNuke();
   // Resolve solid-wall constraints after all contact/projectile responses.
@@ -96,32 +95,45 @@ export class World {
   p.prev={...i};
  }
  updatePlayer(p){
-  const i=p.input,s=stat(p),previousDefTime=p.defTime,impulse=p.pending;p.pending={x:0,y:0,z:0};for(let j=0;j<4;j++)p.cool[j]=Math.max(0,p.cool[j]-1);p.defTime=Math.max(0,p.defTime-1);p.offTime=Math.max(0,p.offTime-1);
+  this.syncMotion(p);const i=p.input,s=stat(p),previousDefTime=p.defTime,impulse=p.pending;p.pending={x:0,y:0,z:0};for(let j=0;j<4;j++)p.cool[j]=Math.max(0,p.cool[j]-1);p.defTime=Math.max(0,p.defTime-1);p.offTime=Math.max(0,p.offTime-1);
   if((p.id===0||p.id===5)&&previousDefTime>0&&p.defTime===0){p.radius=0xe666/2;if(p.id===5)p.cool[2]=Math.min(p.cool[2],s[14]-s[15]);}
-  if(p.prev.jump&&!i.jump){p.cool[1]=Math.min(p.cool[1],s[10]-s[11]);if(p.cool[1]<s[10]-10&&p.vz>0)p.vz=0;}
+  if(p.prev.jump&&!i.jump){p.cool[1]=Math.min(p.cool[1],s[10]-s[11]);if(p.cool[1]<s[10]-10&&p.motion.dir.z>0)p.motion.dir.z=0;}
   if(p.prev.offense&&!i.offense){if(p.id!==8)p.cool[2]=Math.min(p.cool[2],s[14]-s[15]);p.offTime=0;}
   if(p.prev.defense&&!i.defense){p.defTime=0;if(p.id===0||p.id===5)p.radius=0xe666/2;if(p.id===5)p.cool[2]=Math.min(p.cool[2],s[14]-s[15]);if(p.id===0||p.id===2)p.cool[3]=Math.min(p.cool[3],s[18]-s[19]);}
   if(p.falling){this.resizePlayer(p);const trapFall=p.fallKind==='trap';p.vz+=GRAVITY*(trapFall?2:1);p.z+=p.vz;p.x+=p.vx;p.y+=p.vy;if(p.z<(trapFall?-10:-7)*Q)this.eliminate(p);p.prev={...i};return;}
   const ground=this.floor(p.x,p.y,p.radius);let grounded=ground!==null&&p.z<=ground+0x3333;
   if(i.charge&&!p.prev.charge&&p.cool[0]===0){this.aimAt(p,i);p.chargeHeld=true;}
   if(p.chargeHeld)this.aimAt(p,i);
-  if(!i.charge&&p.chargeHeld){p.chargeHeld=false;p.vx=Math.round(Math.cos(p.aim)*s[5]);p.vy=Math.round(Math.sin(p.aim)*s[5]);p.cool[0]=s[6];this.event('CHARGE');}
-  if(i.jump&&!p.prev.jump&&p.cool[1]===0&&grounded){p.vz+=s[9];p.cool[1]=s[10];this.event('JUMP');}
+  if(!i.charge&&p.chargeHeld){p.chargeHeld=false;p.motion.speed=s[5];p.motion.dir.x=nativeCos(radiansToTurn(p.aim));p.motion.dir.y=nativeSin(radiansToTurn(p.aim));p.cool[0]=s[6];this.event('CHARGE');}
+  if(i.jump&&!p.prev.jump&&p.cool[1]===0&&grounded){impulse.z+=s[9];p.cool[1]=s[10];this.event('JUMP');}
   if(i.offense&&!p.prev.offense&&p.cool[2]===0){this.aimAt(p,i);this.offense(p);p.cool[2]=s[14];}
-  if(i.defense&&!p.prev.defense&&p.cool[3]===0){p.cool[3]=s[18];p.defTime=s[19];if(p.id===2){p.enlarging=true;p.vx=Math.round(p.vx*.75);p.vy=Math.round(p.vy*.75);}this.event({0:'FLATTEN',2:'BIG',5:'SHIELD',8:'BRAKES'}[p.id]);}
+  if(i.defense&&!p.prev.defense&&p.cool[3]===0){p.cool[3]=s[18];p.defTime=s[19];if(p.id===2){p.enlarging=true;p.motion.speed-=Math.trunc(p.motion.speed/4);}this.event({0:'FLATTEN',2:'BIG',5:'SHIELD',8:'BRAKES'}[p.id]);}
   this.resizePlayer(p);
   if(p.id===2&&p.offTime>0&&i.offense){this.aimAt(p,i);this.scream(p);}
   const flatten=p.id===0&&p.defTime>0;
-  if(flatten){p.vx=p.vy=0;}
+  const platform=this.arena===5?this.elevators.find(e=>p.x>=e.x-Q&&p.x<e.x+Q&&p.y>=e.y-Q&&p.y<e.y+Q):null;
+  if(flatten){p.motion.dir.x=p.motion.dir.y=0;}
   else{
-   let speed=hypot(p.vx,p.vy),newSpeed=Math.max(0,speed-s[4]);if(speed){p.vx=Math.floor(p.vx*newSpeed/speed);p.vy=Math.floor(p.vy*newSpeed/speed);}
-   if(!p.chargeHeld){if(i.x*p.vx<s[3])p.vx+=i.x*s[2];if(i.y*p.vy<s[3])p.vy+=i.y*s[2];}
-   if(p.id===8&&p.defTime>0&&(p.cool[3]&1)===0){p.vx-=Math.trunc(p.vx/2);p.vy-=Math.trunc(p.vy/2);}
-   if(this.arena===1&&grounded&&Math.abs(p.x)>4*Q)p.vx-=Math.sign(p.x)*850;
-   if(this.arena===8&&grounded)p.vx-=Math.round(this.tilt*1800);
+   if(!i.charge){if(i.x*p.vx<s[3])impulse.x+=i.x*s[2];if(i.y*p.vy<s[3])impulse.y+=i.y*s[2];}
+   // Brakes write next-update impulses; they do not scale today's motion directly.
+   if(p.id===8&&p.defTime>0&&(p.cool[3]&1)===0){p.pending.x-=Math.trunc(p.vx/2);p.pending.y-=Math.trunc(p.vy/2);}
+   if(this.arena===1&&grounded&&Math.abs(p.x)>4*Q)impulse.x-=Math.sign(p.x)*850;
+   if(this.arena===8&&grounded)impulse.x-=Math.round(this.tilt*1800);
   }
-  p.vx+=impulse.x;p.vy+=impulse.y;p.vz+=impulse.z;
-  this.limitSpeed(p);p.x+=p.vx;p.y+=p.vy;if(ground===null||p.z>ground)p.vz+=GRAVITY;p.z+=p.vz;
+  if(platform&&p.z<=platform.height&&platform.height===0x24000&&platform.target===0x24000){
+   const dx=p.x-platform.x,dy=p.y-platform.y;
+   if(Math.abs(dx)>=0xb333)p.pending.x=Math.trunc((dx-Math.sign(dx)*0xb333)/16);
+   else if(Math.abs(dy)>=0xb333)p.pending.y=Math.trunc((dy-Math.sign(dy)*0xb333)/16);
+  }
+  if(!platform)p.motion.speed=Math.max(0,p.motion.speed-s[4]);
+  if(ground===null||p.z>ground)p.pending.z+=GRAVITY;
+  p.vx=nativeMul(p.motion.dir.x,p.motion.speed)+impulse.x;
+  p.vy=nativeMul(p.motion.dir.y,p.motion.speed)+impulse.y;
+  p.vz=nativeMul(p.motion.dir.z,p.motion.speed)+impulse.z;
+  if(flatten)p.vx=p.vy=0;
+  // 0x4155b0 clamps downward displacement to the current floor before movement.
+  if(ground!==null&&p.vz<ground-p.z)p.vz=ground-p.z;
+  p.x+=p.vx;p.y+=p.vy;p.z+=p.vz;
   this.boundary(p);
   const floor=this.floor(p.x,p.y,p.radius);
   if(floor===null){if(p.z<-1.5*Q){p.falling=true;p.fallKind=this.arena===8?'trap':'edge';this.event('FALLING');}}
@@ -129,12 +141,13 @@ export class World {
   if(grounded&&p.vz<=0&&floor!==null&&p.z<=floor){p.z=floor;p.vz=0;}
   if(this.arena===5)this.platformSides(p);
   if(this.arena===1)for(const b of this.bumpers){if(Math.abs(p.z-(this.floor(b.x,b.y)??0))>Q)continue;const dx=p.x-b.x,dy=p.y-b.y,d=hypot(dx,dy);if(d<p.radius+Q){const [nx,ny]=norm(dx,dy);p.x=b.x+mul(nx,p.radius+fixed(1.01));p.y=b.y+mul(ny,p.radius+fixed(1.01));p.vx=mul(nx,fixed(.36));p.vy=mul(ny,fixed(.36));this.event('BUMPER1');p.lastImpact={tick:this.tick,kind:'bumper'};this.effects.push({type:'hit',x:b.x,y:b.y,life:8});}}
-  const speed=hypot(p.vx,p.vy);if(speed>MAX_SPEED){p.vx=Math.round(p.vx*MAX_SPEED/speed);p.vy=Math.round(p.vy*MAX_SPEED/speed);}
-  this.animate(p,speed);p.prev={...i};
+  this.normalizeMotion(p);this.animate(p,p.motion.speed);p.prev={...i};
  }
  resizePlayer(p){if(p.id!==2||!p.enlarging)return;const diameter=p.radius*2,target=p.defTime>0?0x15999:0xe666;p.radius=Math.round((p.defTime>0?Math.min(target,diameter+0x5a1):Math.max(target,diameter-0x5a1))/2);if(!p.defTime&&p.radius*2<=0xe666+1)p.enlarging=false;}
  platformSides(p){for(const e of this.elevators){if(p.z>=e.height||e.height<=0)continue;const dx=p.x-e.x,dy=p.y-e.y,edge=Q+p.radius;if(Math.abs(dx)>=edge||Math.abs(dy)>=edge)continue;if(edge-Math.abs(dx)<=edge-Math.abs(dy)){const sign=Math.sign(dx)||1;p.x=e.x+sign*edge;if(p.vx*sign<0)p.vx=-p.vx;}else{const sign=Math.sign(dy)||1;p.y=e.y+sign*edge;if(p.vy*sign<0)p.vy=-p.vy;}if(this.tick>300&&e.target>0){e.target=0;e.hold=0;this.event('ELEVDOWN');}}}
- limitSpeed(p){const speed=hypot(p.vx,p.vy);if(speed>MAX_SPEED){p.vx=Math.round(p.vx*MAX_SPEED/speed);p.vy=Math.round(p.vy*MAX_SPEED/speed);}}
+ normalizeMotion(p){p.motion=nativeNormalize(p.vx,p.vy,p.vz,p.motion.dir);p.motion.speed=Math.min(MAX_SPEED,p.motion.speed);p.motionVelocity={x:p.vx,y:p.vy,z:p.vz};}
+ syncMotion(p){if(p.vx!==p.motionVelocity.x||p.vy!==p.motionVelocity.y||p.vz!==p.motionVelocity.z)this.normalizeMotion(p);}
+ limitSpeed(p){this.syncMotion(p);p.motion.speed=Math.min(MAX_SPEED,p.motion.speed);}
  boundary(p,damageGlass=true){
   const r=p.radius,limit=8*Q-r;
   if(this.nuke&&this.tick>3900)return;
@@ -178,7 +191,7 @@ export class World {
  offense(p){
   if(p.id===2){p.offTime=stat(p)[15];this.event('SCREAM');return;}
   const kind={0:'spit',5:'bubble',8:'milk'}[p.id],speed={spit:0x6147,bubble:0x4a3d,milk:0x570a}[kind];
-  this.projectiles.push({kind,force:stat(p)[13],owner:p.slot,creator:p.slot,target:p.aimTarget??-1,angle:radiansToTurn(p.aim),age:0,radius:{spit:0x7333/2,bubble:0x9999/2,milk:0xe666/2}[kind],vz:kind==='spit'?0x1999:0,x:p.x,y:p.y,z:p.z+(kind==='milk'?0x4ccc:0),dx:nativeCos(radiansToTurn(p.aim)),dy:nativeSin(radiansToTurn(p.aim)),speed,life:kind==='bubble'?60:75});this.event({0:'SPIT',5:'BUBBLE',8:'MOO'}[p.id]);
+  this.projectiles.push({objectId:this.nextObjectId++,kind,force:stat(p)[13],owner:p.slot,creator:p.slot,target:p.aimTarget??-1,angle:radiansToTurn(p.aim),age:0,radius:{spit:0x7333/2,bubble:0x9999/2,milk:0xe666/2}[kind],vz:kind==='spit'?0x1999:0,x:p.x,y:p.y,z:p.z+(kind==='milk'?0x4ccc:0),dx:nativeCos(radiansToTurn(p.aim)),dy:nativeSin(radiansToTurn(p.aim)),speed,life:kind==='bubble'?60:75});this.event({0:'SPIT',5:'BUBBLE',8:'MOO'}[p.id]);
  }
  scream(p){
   if(this.tick%4===0)this.effects.push({type:'scream',x:p.x,y:p.y,angle:p.aim,life:16});
@@ -187,20 +200,19 @@ export class World {
   if(best&&dist<17*Q){const force=tables.screamForces[clamp((dist-Q)>>17,0,8)];this.queueImpulse(best,mul(nativeCos(radiansToTurn(p.aim)),force),mul(nativeSin(radiansToTurn(p.aim)),force));best.lastImpact={tick:this.tick,kind:'scream',source:p.slot};}
  }
  queueImpulse(p,x,y){p.pending.x=x;p.pending.y=y;}
- capturePlayer(p,owner,age=0){const capture={owner,target:p.slot,time:90-age,readyTick:this.tick+1};this.captures.push(capture);p.captured=capture;return capture;}
- updateCaptures(){
-  const keep=[];
-  for(const c of this.captures){const owner=this.players[c.owner],p=this.players[c.target];
-   if(!owner?.alive||!p?.alive){continue;}
-   if(this.tick<=c.readyTick){keep.push(c);continue;}
-   if(--c.time<0)continue;
+ capturePlayer(p,owner,age=0,objectId=this.nextObjectId++){const capture={objectId,owner,target:p.slot,time:90-age,readyTick:this.tick+1};this.captures.push(capture);p.captured=capture;return capture;}
+ updateCaptures(attachments=this.captures){
+  const expired=new Set();
+  for(const c of attachments){const owner=this.players[c.owner],p=this.players[c.target];
+   if(!owner?.alive||!p?.alive){expired.add(c);continue;}
+   if(this.tick<=c.readyTick)continue;
+   if(--c.time<0){expired.add(c);continue;}
    p.pending.x+=(owner.input.x||0)*0x28f;p.pending.y+=(owner.input.y||0)*0x28f;
    const floor=this.floor(p.x,p.y,p.radius);
-   if(p.z-(p.falling?-99*Q:(floor??-3*Q))<2*Q)p.pending.z+=0xa3d;else p.vz=Math.trunc(p.vz/4);
-   keep.push(c);
+   if(p.z-(p.falling?-99*Q:(floor??-3*Q))<2*Q)p.pending.z+=0xa3d;else{this.syncMotion(p);p.motion.dir.z-=Math.trunc(p.motion.dir.z*3/4);p.vz=nativeMul(p.motion.dir.z,p.motion.speed);p.motionVelocity.z=p.vz;}
   }
-  this.captures=keep;
-  for(const p of this.players)p.captured=keep.filter(c=>c.target===p.slot).at(-1)??null;
+  this.captures=this.captures.filter(c=>!expired.has(c));
+  for(const p of this.players)p.captured=this.captures.filter(c=>c.target===p.slot).at(-1)??null;
  }
  trackProjectile(shot,targetSlot){
   const target=this.players[targetSlot];if(!target?.alive)return;
@@ -208,8 +220,9 @@ export class World {
   shot.angle=Math.abs(old-next)>0x2a0000?old:next;
   shot.dx=nativeCos(shot.angle);shot.dy=nativeSin(shot.angle);
  }
- updateProjectiles(){
-  shots:for(const shot of this.projectiles){
+ updateEffects(){for(const object of [...this.projectiles,...this.captures].sort((a,b)=>a.objectId-b.objectId)){if(object.kind)this.updateProjectiles([object]);else this.updateCaptures([object]);}}
+ updateProjectiles(shots=this.projectiles){
+  shots:for(const shot of shots){
    const creator=this.players[shot.creator??shot.owner];
    if(shot.life<=0||!creator?.alive){shot.life=0;continue;}
    if(shot.kind==='milk'&&(!creator.input.offense||creator.cool[2]<=stat(creator)[14]-stat(creator)[15])){shot.life=0;continue;}
@@ -230,7 +243,7 @@ export class World {
     if(shot.ignoreShield===p.slot)continue;
     if(p.id===0&&p.defTime){continue;}
     if(shield){shot.dx=-shot.dx;shot.dy=-shot.dy;shot.vz=-shot.vz;shot.ignoreShield=p.slot;shot.target=shot.creator;this.event('SHIELD');break;}
-    if(shot.kind==='bubble'){this.capturePlayer(p,shot.creator,shot.age);this.event('BUBBLE');}
+    if(shot.kind==='bubble'){this.capturePlayer(p,shot.creator,shot.age,shot.objectId);this.event('BUBBLE');}
     else {this.queueImpulse(p,mul(nativeCos(shot.angle??nativeHeading(shot.dx,shot.dy)),shot.force),mul(nativeSin(shot.angle??nativeHeading(shot.dx,shot.dy)),shot.force));this.event('CLACK');}
     p.lastImpact={tick:this.tick,kind:shot.kind,source:shot.owner};shot.life=0;this.effects.push({type:'hit',x:p.x,y:p.y,life:12});break;
    }

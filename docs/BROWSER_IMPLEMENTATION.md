@@ -113,3 +113,7 @@ See PROJECTILE_FIDELITY.md for recovered bubble/milk planar tracking, shared bub
 ## Build 0.8.3 — capture and contact scheduling
 
 CAPTURE_COLLISION_FIDELITY.md documents impulse-based capture with retained victim controls, pending offense forces, descending contact response, floor/jump timing, shield/offense interaction and the CPU-charge pause correction. The suite has 88 tests. Full object ordering, three-dimensional normalization/friction and surface grid behavior still require further recovery.
+
+## Build 0.9.0 — native motion representation
+
+MOTION_CORE_FIDELITY.md records the translated 3D direction/speed normalization and friction, deferred gravity/braking, creation-order projectile/capture scheduler and recovered elevator-top/rim behavior. The suite has 97 tests, including comparison against 270 actual isolated x86 helper executions. This does not emulate or validate the complete original game.
