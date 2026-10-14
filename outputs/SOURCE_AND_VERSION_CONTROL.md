@@ -54,7 +54,7 @@ Decide explicitly how the recovered game media will accompany the repository: in
 
 ## Local Git is now active
 
-The project is a local Git repository on branch `main`, using the already-configured Git identity. Baseline commit `8b695b9`, tagged `v0.5.0`, preserves build 0.5 before the menu changes. The next checkpoint is tagged `v0.6.0`. Nothing has been uploaded and no remote is configured.
+The project is a local Git repository on branch `main`, using the already-configured Git identity. Baseline commit `8b695b9`, tagged `v0.5.0`, preserves build 0.5 before the menu changes. The next checkpoint is tagged `v0.6.0`. The user authorized upload to the private [haikka/MicrosoftManicMarbles](https://github.com/haikka/MicrosoftManicMarbles) repository, configured as `origin`. Source, runtime media, documentation and release tags are included; original distributions, temporary tools, authentication files and generated bundles remain excluded.
 
 You can open this entire project folder in a Git-aware editor or GitHub Desktop to inspect changes and history. The actual source remains in `outputs/browser/`; source relocation and formatting are still optional future steps, not completed work.
 
@@ -78,4 +78,4 @@ To undo a particular change after reviewing history, use `git revert <commit>` a
 
 [Git history backup](checkpoints/marbles-history.bundle) is a portable copy of committed history, usable with `git clone marbles-history.bundle marbles-restored`. It is a snapshot of history at this release, not an automatically updated remote backup. The ZIP checkpoint above remains separate.
 
-No further action from you is needed for local checkpointing. When you want GitHub hosting, choose the account/repository name and visibility; remote creation and pushing remain separate actions.
+Local checkpointing remains active. GitHub is the private remote backup; future pushes require user authorization. Visibility changes and public publication remain separate decisions.

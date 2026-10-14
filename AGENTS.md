@@ -7,5 +7,5 @@ These instructions are for coding agents changing the repository. The root READM
 - Start by inspecting git status. Preserve unrelated/uncommitted user work.
 - Make local Git checkpoints for completed requested changes: review the diff, run relevant tests (node --test tests/*.test.mjs for game logic), rebuild the standalone/source artifacts, and commit only the intended files. Report the commit in the final response. Never amend or reset prior checkpoints just to hide a mistake.
 - Baseline tag v0.5.0 preserves the version before original main-menu restoration. Use release tags for subsequent reviewed playable checkpoints.
-- Do not upload or push without user authorization. No remote is currently configured.
+- Do not upload or push without user authorization. The private `origin` remote is https://github.com/haikka/MicrosoftManicMarbles.git.
 - Keep work/, original distributions, extracted/decompiled bulk output and generated release bundles out of ordinary commits. Runtime assets needed to run the game are tracked in outputs/browser/assets/.

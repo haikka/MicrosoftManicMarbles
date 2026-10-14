@@ -81,6 +81,6 @@ There are currently 61 tests. See [DEVELOPMENT.md](docs/DEVELOPMENT.md) for the 
 
 Local Git tracks source, runtime assets, tests and documentation. Tags `v0.5.0`, `v0.6.0` and `v0.6.1` preserve earlier playable checkpoints. Inspect history with `git log --oneline --decorate`; use a separate checkout to review an older tag, or a revert commit to undo a reviewed change. Rebuild generated HTML after changing source versions.
 
-Temporary tools, the original distribution/extraction tree, bulk decompiler output and generated bundles are ignored. No GitHub remote has been configured. [The source/history guide](outputs/SOURCE_AND_VERSION_CONTROL.md) explains the saved ZIP and Git-bundle backups.
+Temporary tools, the original distribution/extraction tree, bulk decompiler output and generated bundles are ignored. The private GitHub repository is [haikka/MicrosoftManicMarbles](https://github.com/haikka/MicrosoftManicMarbles), configured as `origin`. [The source/history guide](outputs/SOURCE_AND_VERSION_CONTROL.md) explains the saved ZIP and Git-bundle backups.
 
 [AGENTS.md](AGENTS.md) contains instructions for coding agents working on this repository. It complements this human-facing README and remains a separate file so agents can discover the workflow reliably.
