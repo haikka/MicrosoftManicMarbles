@@ -32,3 +32,5 @@ test('sizing restores while a captured Schreck defense expires',()=>{const w=qui
 test('tap attacks can repeat after release without waiting the full hold counter',()=>{const w=quiet(),p=w.players[0];let shots=0;for(let n=0;n<24;n++){w.step({offense:n%4===0,x:1});shots+=w.events.filter(e=>e.type==='sound'&&e.name==='SPIT').length;}assert.equal(shots,6);assert.ok(p.cool[2]>=0);});
 
 test('CPU sustains milk and defenses through their active windows',()=>{const w=quiet(8),p=w.players[1];p.id=8;p.prev.offense=true;p.cool[2]=60;p.defTime=25;const input=World.prototype.aiInput.call(w,p);assert.equal(input.offense,true);assert.equal(input.defense,true);p.prev.offense=false;p.cool[2]=0;p.defTime=0;});
+
+test('milk release preserves cooldown while spit, scream and bubble use their callback remainders',()=>{for(const [id,remaining] of [[0,2],[2,40],[5,40],[8,71]]){const w=quiet(id);w.step({offense:true});w.step(idle);assert.equal(w.players[0].cool[2],remaining,`species ${id}`);}});

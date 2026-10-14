@@ -96,7 +96,7 @@ export class World {
   const i=p.input,s=stat(p),previousDefTime=p.defTime;for(let j=0;j<4;j++)p.cool[j]=Math.max(0,p.cool[j]-1);p.defTime=Math.max(0,p.defTime-1);p.offTime=Math.max(0,p.offTime-1);
   if((p.id===0||p.id===5)&&previousDefTime>0&&p.defTime===0)p.radius=0xe666/2;
   if(p.prev.jump&&!i.jump){p.cool[1]=Math.min(p.cool[1],s[10]-s[11]);if(p.cool[1]<s[10]-10&&p.vz>0)p.vz=0;}
-  if(p.prev.offense&&!i.offense){p.cool[2]=Math.min(p.cool[2],s[14]-s[15]);p.offTime=0;}
+  if(p.prev.offense&&!i.offense){if(p.id!==8)p.cool[2]=Math.min(p.cool[2],s[14]-s[15]);p.offTime=0;}
   if(p.prev.defense&&!i.defense){p.defTime=0;if(p.id===0||p.id===5)p.radius=0xe666/2;if(p.id===0||p.id===2)p.cool[3]=Math.min(p.cool[3],s[18]-s[19]);}
   if(p.captured){this.resizePlayer(p);const owner=this.players[p.captured.owner];p.captured.time--;p.vx=p.vy=0;p.z+=clamp(fixed(2.2)-p.z,-fixed(.08),fixed(.08));
    if(owner?.alive){p.x+=owner.input.x*fixed(.065);p.y+=owner.input.y*fixed(.065);}

@@ -104,4 +104,4 @@ See COLLISION_AUDIT.md and scripts/audit_collisions.mjs for reproducible pre/pos
 
 ## Build 0.8.0 mechanics audit
 
-See FULL_PHYSICS_AUDIT.md for the comprehensive current audit and the fidelity ledger for present behavior. Earlier sections preserve the initial implementation record rather than a claim that all those mechanics remain unchanged. The current suite has 60 passing tests and scripts/audit_physics_matrix.mjs covers 216 arena/character/difficulty/seed/control combinations. Original-runtime comparisons are still required.
+See FULL_PHYSICS_AUDIT.md for the comprehensive current audit and the fidelity ledger for present behavior. Earlier sections preserve the initial implementation record rather than a claim that all those mechanics remain unchanged. The current suite has 61 passing tests and scripts/audit_physics_matrix.mjs covers 216 arena/character/difficulty/seed/control combinations. Original-runtime comparisons are still required.

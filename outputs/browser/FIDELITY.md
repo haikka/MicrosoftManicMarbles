@@ -1,4 +1,4 @@
-# Fidelity ledger — playable browser build 0.8.0
+# Fidelity ledger — playable browser build 0.8.1
 
 This build is a **behavioral reconstruction of the supplied SideWinder trial**, not native x86 emulation or a completed source port. The original executable has not been run for comparison. The user authorized sensible keyboard controls and approximations where recovery is impractical, provided those changes are called out.
 
@@ -27,7 +27,7 @@ The distinction below applies to the implementation, not just the investigation.
 | Pair collision | Summed planar/vertical radii, approaching normal transfer; enlarged Schreck doubles effective velocity; shield holds its owner and reflects the other marble | Factors/reflection traced to 0x4227d0 / 0x422d70. Symmetric separation, floating-point normalization, deferred impulses and descending contacts still differ. |
 | Charge aim | Directional input acquires the first eligible target within a 22.5-degree half-sector; neutral input aims at the nearest opponent | Sector bounds recovered at 0x44c418; neutral targeting is still adapted. |
 | AI | Seeded seek/avoid/charge controller with counter-steering, attacks, defenses and jumps | A new controller, **not a port of `0x40fa50`**. Easy/normal/hard probability changes are newly chosen. Uses the CRT-style recurrence, but original call sequence and initial seed are not reproduced. |
-| Cooldowns | Recovered active windows and species-specific release counter remainders; jump release ends ascent, L release ends defense, K release ends scream/milk | Callback rules traced to 0x4175b0, 0x418570, 0x417170, 0x418d30 and 0x4187b0. Activation/exit animation scheduling is incomplete. |
+| Cooldowns | Recovered active windows and species-specific release counter remainders; jump release ends ascent, L release ends defense, K release ends scream/milk | Callback rules traced to 0x4175b0, 0x418570, 0x417170, 0x418d30 and 0x418110. Activation/exit animation scheduling is incomplete. |
 | Wiggly | Ballistic spit starts at player height with vz 0x1999 and half gravity; flatten stops planar motion and skips contacts | Speed, force and projectile radius recovered. Surface interactions, flight scheduling and special flatten art remain partial. |
 | Schreck | Held scream targets the first eligible opponent in the direction sector; enlargement grows only after activation and shrinks on exit | Force table, growth step/cap and enlarged effective velocity recovered. Vertical scream eligibility and special descending contacts remain incomplete. |
 | Bertha | Bubble captures for the remaining part of a 90-tick age; shield reflects projectiles at diameter 0x1cccc while retaining creator immunity | Age/reflection rules recovered. Capture lift height 2.2 and steering 0.065 units/tick are still new; native homing/attachment not ported. |
@@ -118,4 +118,8 @@ The browser now limits planar speed before movement/after contacts, rechecks sol
 
 Corrected directional counter-steering, release timing, unintended Schreck growth, collision height/mass assumptions, shield reflection/creator immunity, ballistic spit, held milk flight/contact volume, bubble age/cancelled charge, elevator side/return rules, trap angle law and nuke sequencing. No general attack-force multiplier was added. Outgoing ability hits are now identified in the HUD. A falling sole survivor must finish falling before a win/draw is resolved; that consistency rule is a browser choice pending original end-state tracing.
 
-60 regression tests and a 216-scenario stress matrix validate the browser model. They do not establish native equivalence. See FULL_PHYSICS_AUDIT.md for function-level evidence and remaining gaps.
+61 regression tests and a 216-scenario stress matrix validate the browser model. They do not establish native equivalence. See FULL_PHYSICS_AUDIT.md for function-level evidence and remaining gaps.
+
+## Build 0.8.1 — cooldown callback exception
+
+Wiggly release genuinely caps the remaining offense cooldown at 42−40=2 ticks (0x418570). Schreck and Bertha cap it at 40. Pete & Bessie’s actual callback 0x418110 only clears the active flag: milk now retains its 72-tick cooldown instead of incorrectly inheriting the two-tick cap. CPU attack probabilities remain a browser adaptation. See COOLDOWN_AUDIT.md.

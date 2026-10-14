@@ -12,7 +12,7 @@ Addresses below are virtual addresses in `marbles.mmb` (image base 0x400000). De
 |---|---|---|
 | Counter-steering | An absolute-speed gate prevented opposing input above the steering threshold. The gate now tests input direction times axis velocity, allowing braking against fast motion. | 0x415a60; species acceleration and steering table |
 | Jump | Release did not terminate ascent or shorten the reset counter. Release now applies the recovered counter remainder and upward-velocity cancellation. Holding Space produces a higher jump than tapping. | 0x4175b0; reset/window fields |
-| Offense release | All characters waited the full reset even after releasing K. Release now caps the remaining counter at reset minus window; scream/milk stop on release. Wiggly's released attack has a 2-tick remainder rather than a full 42-tick wait. | 0x418570, 0x417170, 0x418d30, 0x4187b0 |
+| Offense release | All characters waited the full reset even after releasing K. Release caps the remaining counter at reset minus window for Wiggly, Schreck and Bertha; Pete & Bessie retain their counter. Scream/milk stop on release. Wiggly's released attack has a 2-tick remainder rather than a full 42-tick wait. | 0x418570, 0x417170, 0x418d30, 0x418110 |
 | Defense | Active duration incorrectly used reset minus window. Defenses now use the 40-tick active window and end on L release; release reset rules vary by species. | Species-specific callbacks and fields 18/19 |
 | Enlargement | Schreck grew without activating Enlarge. Growth is now gated by activation, uses step 0x5a1/cap 0x16099, and shrinks toward diameter 0xe666 on exit, including during capture/falling. | Enlargement callbacks and character object size fields |
 | Marble contact | Unequal sizes used an incorrect vertical gate; invented mass ratios affected impulses. Contacts now use summed radii. Ordinary approaching normal transfer remains, while enlarged Schreck uses the original doubled effective velocity. | 0x4227d0 |
@@ -21,7 +21,7 @@ Addresses below are virtual addresses in `marbles.mmb` (image base 0x400000). De
 | Projectile validity | Expired/outside shots could still hit on the last update; creator death was ignored. These shots now expire before collision checks. | Projectile update/owner validity callbacks |
 | Shield vs projectile | Body radius was used instead of the larger shield radius, and reflection reassigned ownership. Reflection now uses diameter 0x1cccc, reverses direction/vertical velocity and retains original creator immunity. A reflected shot cannot hit its creator. | 0x433a40, 0x433860, 0x4325a0 |
 | Bubble | Capture was an arbitrary 95 ticks regardless of flight age; an armed charge survived capture. Capture now uses 90 minus projectile age and clears the charge. Invalid/dead owners release safely. Bubble diameter is 0x9999. | 0x432eb0, 0x433060, 0x43b740 |
-| Milk | Milk snapped to terrain, persisted after K release and used a generic circular hit volume. It retains launch height (player z +0x4ccc), requires held offense within its window, and tests the original square XY bounds and vertical interval. | 0x4353b0, 0x435780, 0x4187b0 |
+| Milk | Milk snapped to terrain, persisted after K release and used a generic circular hit volume. It retains launch height (player z +0x4ccc), requires held offense within its window, and tests the original square XY bounds and vertical interval. | 0x4353b0, 0x435780, 0x418110 |
 | Aim / scream | Target acquisition was nearest-first with a wider approximate cone. Directional acquisition now takes the first eligible slot within the recovered direction sector, with a 22.5-degree half-angle; scream uses the original distance-force table. | 0x44c418, 0x416c90, 0x44c3e8 |
 | Floors / elevators | Grounded marbles could hover above the floor; raised-platform side contact could enter the platform footprint. Floor settling and padded side separation/reflection now handle these cases. Elevators no longer automatically lower after an invented 100-tick hold; side contact after tick300 or Second Chance input lowers them, at cap 0x4000. | 0x40ccb0, 0x40d420 |
 | Projectile/platform contact | Raised platforms were ignored by projectiles. Spit/bubbles expire on side contact; milk reflects at the side. | 0x40ccb0; species surface callback routing |
@@ -48,7 +48,7 @@ The prior Yarnish force measurement was valid for the old browser model, but its
 
 ## Validation
 
-- `node --test tests/*.test.mjs`: **60 passing tests**, including 26 new audit regression groups. The initial audit subset exposed 14 failures before fixes. Existing tests that encoded wrong milk/shield/growth assumptions were corrected rather than preserved as a false specification.
+- `node --test tests/*.test.mjs`: **61 passing tests**, including 27 new audit regression groups. The initial audit subset exposed 14 failures before fixes. Existing tests that encoded wrong milk/shield/growth assumptions were corrected rather than preserved as a false specification.
 - `node scripts/audit_physics_matrix.mjs`: **216 deterministic scenarios** covering every arena and human character, three CPU difficulties, three seeds, CPU-only and scripted-input modes. Checks integer/finite positions and velocities, valid radii/counters, speed caps outside forced falling, door range, round completion and winner validity. Detailed output is `analysis/full_physics_matrix.json`, copied to `outputs/FULL_PHYSICS_MATRIX.json`.
 - Audio tests cover independently looping TICK and cleanup, without disturbing survivor music.
 - Standalone/source bundles are rebuilt from the editable modules. Browser smoke verification checks menu-to-game flow, controls/help and console errors; it cannot prove the original collision feel.
@@ -64,3 +64,7 @@ These are bounded regression and stability checks, not exhaustive state explorat
 5. **AI and presentation:** CPU policy/difficulty remain a new seek/avoid controller. Animation/effect scheduling, effect drawings, camera/rasterizer and sound mixing remain reconstructed. A correct constant does not certify the enclosing algorithm.
 
 The efficient next step is a controlled native run: record per-frame position/velocity, held/released input, object callbacks and contact impulses for isolated head-on/glancing/airborne collisions and each ability, then trap/platform/nuke sequences. Measure the scheduler first. Those traces can replace the remaining behavioral approximations with typed ports; adding general knockback now is not justified as a fidelity fix.
+
+## Follow-up 0.8.1
+
+COOLDOWN_AUDIT.md corrects a species-dispatch mistake in this audit: milk release had been attributed to 0x4187b0, but trial species 8 uses 0x418110. Its cooldown is now preserved. Wiggly’s two-tick release remainder is supported by both its actual callback table and release routine.
