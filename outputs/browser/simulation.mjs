@@ -5,7 +5,7 @@ import tables from './tables.mjs';
 import {nativePlatformTop,nativePlatformSide,nativePlatformUpdate,nativeGlassImpact,nativeGlassPhase} from './platform-glass.mjs';
 import {nativeTrapSurface,nativeDoorControl,nativeTiltControl,nativeBumperContact} from './arena-surfaces.mjs';
 import {nativeBodyResponse,nativeTrapHeight,nativeSlope,nativeDistance} from './contact-surfaces.mjs';
-import {nativeDefenseChoice,nativeChargeTracking} from './native-ai.mjs';
+import {nativeDefenseChoice,nativeChargeTracking,nativeSteering,nativeAIDistance,nativeTargetChoice,nativeActionReady,nativeChargeDecision,nativeOffenseDecision,nativeMaskInput,nativeChargeStart,nativeOffenseStart} from './native-ai.mjs';
 import {nativeHeading,nativeCos,nativeSin,radiansToTurn,turnToRadians,nativeNormalize,nativeMul} from './fixed-math.mjs';
 export const Q=65536, GRAVITY=-2424, MAX_SPEED=0x7333;
 export const CHARACTER_IDS=[0,2,5,8];
@@ -39,25 +39,35 @@ export class World {
  }
  aimAt(p,input){if(input.x||input.y){const requested=Math.atan2(input.y,input.x);const target=this.players.find(t=>t!==p&&t.alive&&!t.falling&&Math.cos(Math.atan2(t.y-p.y,t.x-p.x)-requested)>Math.cos(Math.PI/8));p.aimTarget=target?.slot??-1;p.aim=target?turnToRadians(nativeHeading(target.x-p.x,target.y-p.y)):requested;}else if(!p.chargeHeld){p.aimTarget=-1;const target=this.nearest(p);if(target)p.aim=turnToRadians(nativeHeading(target.x-p.x,target.y-p.y));}}
  nearest(p){return this.players.filter(t=>t!==p&&t.alive&&!t.falling).sort((a,b)=>hypot(a.x-p.x,a.y-p.y)-hypot(b.x-p.x,b.y-p.y))[0];}
+ aiActor(p){return {position:[p.x,p.y,p.z],velocity:[p.vx,p.vy],hazardPosition:[p.x,p.y],hazard:0x1f0000,previousHazard:0x1f0000,skill:4};}
+ aiTarget(p){const live=this.players.reduce((mask,t)=>t.alive?mask|(1<<t.slot):mask,0),distances=this.players.map(t=>nativeAIDistance([p.x,p.y],[t.x,t.y]));return nativeTargetChoice(p.slot,3,live,p.ai.target,0,distances);}
  aiInput(p){
-  const i=blank(),a=p.ai,others=this.players.filter(t=>t!==p&&t.alive&&!t.falling);if(!others.length)return i;
-  const current=others.find(t=>t.slot===a.target);
-  if(this.tick>=a.until||!current){a.target=this.nearest(p)?.slot??others[0].slot;a.until=this.tick+45+(this.rand()&31);a.state='seek';}
-  const target=this.players[a.target];let dx=target.x-p.x,dy=target.y-p.y,d=hypot(dx,dy);
+  const i=blank(),a=p.ai,others=this.players.filter(t=>t!==p&&t.alive);if(!others.length)return i;
+  const current=others.find(t=>t.slot===a.target),lostActionTarget=!current&&(a.state==='charge'||a.offenseActive||p.offTime>0||(p.id===8&&p.prev.offense));
+  if(!current||(this.tick>=a.until&&a.state!=='charge'&&!a.offenseActive)){a.target=this.aiTarget(p);a.until=this.tick+45+(this.rand()&31);a.state='seek';a.offenseActive=false;}
+  const target=this.players[a.target];let dx=target.x-p.x,dy=target.y-p.y,d=nativeAIDistance([p.x,p.y],[target.x,target.y]);
   const edge=Math.max(Math.abs(p.x),Math.abs(p.y));
   if(edge>fixed(6.4)||p.falling){a.state='avoid';dx=-p.x-p.vx*16;dy=-p.y-p.vy*16;}
   else if(this.arena===8&&this.door.angle>.25&&Math.abs(p.x)<fixed(2.8)&&Math.abs(p.y)<fixed(2.8)){a.state='avoid';dx=(p.x>=0?1:-1)*4*Q;dy=p.y;}
   else if(a.state==='avoid'){a.state='seek';}
-  const braking=a.state==='avoid'?18:7;i.x=Math.abs(dx-p.vx*braking)>Q/6?Math.sign(dx-p.vx*braking):0;i.y=Math.abs(dy-p.vy*braking)>Q/6?Math.sign(dy-p.vy*braking):0;
-  const chance=this.difficulty==='easy'?120:this.difficulty==='hard'?35:65;
-  if(a.state==='charge'){i.charge=this.tick<a.release;if(!i.charge){a.state='seek';a.until=this.tick+30;}}
-  else if(a.state==='seek'&&p.cool[0]===0&&d>2*Q&&d<6*Q&&this.rand()%chance===0){a.state='charge';a.release=this.tick+12+(this.rand()%18);i.charge=true;}
+  const actor=this.aiActor(p),goal=[p.x+dx,p.y+dy],steeringMask=nativeSteering(actor,goal,2,this.tick),steering=nativeMaskInput(steeringMask);i.x=steering.x;i.y=steering.y;
+  const ready=nativeActionReady(p.cool),chance=this.difficulty==='easy'?120:this.difficulty==='hard'?35:65;
+  const targetPosition=target?.alive?[target.x,target.y,target.z,this.floor(target.x,target.y)??-3*Q]:null;
+  const applyMask=mask=>Object.assign(i,nativeMaskInput(mask));
+  if(a.chargeExit){applyMask(0);a.chargeExit=false;}
+  else if(lostActionTarget)applyMask(0);
+  else if(a.state==='charge'){
+   const result=nativeChargeDecision(actor,targetPosition,this.tick,a.release);applyMask(result.mask);if(result.result!==0){a.state='seek';a.until=this.tick+30;a.chargeExit=!!(result.mask&1);}
+  }else if(a.offenseActive||p.offTime>0||(p.id===8&&p.prev.offense)){
+   const result=nativeOffenseDecision(actor,targetPosition,p.cool[2],stat(p)[14],stat(p)[15],this.tick);applyMask(result.mask);a.offenseActive=result.result===0;
+  }else if(a.state==='seek'&&ready&&d>2*Q&&d<6*Q&&this.rand()%chance===0){
+   a.state='charge';a.release=nativeChargeStart(p.cool,this.tick,this.frameRandom).deadline;
+  }else if(a.state!=='avoid'&&ready&&d<6*Q&&this.rand()%(this.difficulty==='easy'?14:5)===0){a.offenseActive=true;applyMask(nativeOffenseStart(p.cool,steeringMask).mask);}
   if(a.state==='avoid')i.charge=false;
-  i.offense=(d<6*Q&&a.state!=='avoid'&&this.rand()%(this.difficulty==='easy'?14:5)===0)||p.offTime>0||(p.id===8&&p.prev.offense&&p.cool[2]>stat(p)[14]-stat(p)[15]);
   i.defense=p.defTime>0;
-  i.jump=(d<1.5*Q||a.state==='avoid')&&this.rand()%50===0;
+  if(ready&&!i.charge&&!i.offense)i.jump=(d<1.5*Q||a.state==='avoid')&&this.rand()%50===0;
   const attacker=this.players.find(t=>t!==p&&t.alive&&t.chargeActive&&t.aimTarget===p.slot);
-  if(attacker&&nativeDistance(attacker.x-p.x,attacker.y-p.y).distance<=4*Q){const choice=nativeDefenseChoice(p.id,p.cool,p.z<=(this.floor(p.x,p.y)??0),this.frameRandom);if(choice)a.nativeDefense={...choice,started:this.tick,until:choice.duration===null?null:this.tick+choice.duration};}
+  if(attacker&&nativeDistance(attacker.x-p.x,attacker.y-p.y).distance<=4*Q){const choice=nativeDefenseChoice(p.id,p.cool,p.z<=(this.floor(p.x,p.y)??0),this.frameRandom);if(choice){a.nativeDefense={...choice,started:this.tick,until:choice.duration===null?null:this.tick+choice.duration};a.offenseActive=false;a.state='seek';i.charge=i.offense=i.jump=false;}}
   if(a.nativeDefense){const action=a.nativeDefense,ground=this.floor(p.x,p.y)??0;
    const expired=this.tick>action.started&&(action.mask===2?(this.tick>action.until&&p.z<=ground+Q/4):p.id===2?this.tick>action.until:(p.cool[3]>0&&p.cool[3]<stat(p)[18]-stat(p)[19])||(p.id===8&&p.motion.speed<0x148));
    if(expired)a.nativeDefense=null;else if(action.mask===2)i.jump=true;else i.defense=true;

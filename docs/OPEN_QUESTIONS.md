@@ -57,3 +57,7 @@ The sampled Trap Door airborne/lip/forced-fall branches and following integratio
 ## Build 0.13.0 progress
 
 Native platform top/side/state callbacks and glass impact/crack/break phases now have fixtures and runtime translations. Removed the invented elevator occupancy delay and the overriding Four Corners post-movement floor correction. General AI, perimeter/fall grids, remaining projectile contacts, animation eligibility, glass fragments/deformation and runtime cadence remain open. See PLATFORM_GLASS_FIDELITY.md.
+
+## Build 0.14.0 progress
+
+Native CPU steering/braking, target-distance/nearest choice, charge-entry gate/deadline and charge/offense input windows now have fixtures and runtime integration. Saved original arena navigation points. Remaining AI work is the full hazard-context search, waypoint/pursuit/root transitions, difficulty and RNG ordering; other perimeter/projectile/action-animation and runtime-validation gaps remain. See AI_CONTROL_FIDELITY.md.

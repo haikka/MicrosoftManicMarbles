@@ -76,3 +76,5 @@ Run `work/venv/bin/python scripts/emulate_shield_trap.py` for the subsequent shi
 Run `work/venv/bin/python scripts/emulate_arena_edges.py` for the full sampled Trap Door contact/integration branches, held door/tilt controls and bumper contact fixtures. See ARENA_EDGE_FIDELITY.md for harness setup and scope.
 
 Run `work/venv/bin/python scripts/emulate_platform_glass.py` for elevator top/side/update and north-panel glass impact/phase fixtures. The report PLATFORM_GLASS_FIDELITY.md lists the limited presentation/cosmetic hooks used by that harness.
+
+Run `work/venv/bin/python scripts/emulate_ai_controls.py` for original steering, target/distance and charge/offense input fixtures. AI_CONTROL_FIDELITY.md distinguishes helpers integrated into the current hybrid policy from the still-unported root state machine and hazard search.
