@@ -62,3 +62,29 @@ export const nativeMaskInput=mask=>({x:(mask&0x800?1:0)-(mask&0x400?1:0),y:(mask
 export const nativeChargeStart=(cool,tick,random)=>nativeActionReady(cool)?{state:0x40,deadline:tick+10+(random&15)}:null;
 
 export const nativeOffenseStart=(cool,mask)=>nativeActionReady(cool)?{state:0x8000,mask:mask|4}:null;
+
+// 0x40f480: snapshot the nearest arena hazard before any actor control updates.
+export const NATIVE_ARENA_HAZARD_FLAGS={1:6,5:8,8:0};
+export function nativeHazardContext(position,flags,objects=[],previous={hazard:0,hazardPosition:[0,0]}){
+ const [x,y]=position,B=0x80000;
+ const result={previousHazard:previous.hazard,hazard:0x1f0000,hazardPosition:[...previous.hazardPosition]};
+ const select=(distance,point)=>{if(distance<result.hazard){result.hazard=Math.max(0,distance);result.hazardPosition=point;}};
+ const metric=(dx,dy)=>dx+dy-(Math.min(dx,dy)>>1);
+ if(x< -B||x>B||y< -B||y>B){result.hazard=0;result.hazardPosition=[x,y];return result;}
+ if(flags&2)select(B-Math.abs(x),[x>0?B:-B,y]);
+ if(flags&4)select(B-Math.abs(y),[x,y>0?B:-B]);
+ if(flags&8){const px=x<0?-B:B,py=y<0?-B:B;select(metric(Math.abs(x-px),Math.abs(y-py)),[px,py]);}
+ if(flags&16){const py=y>0?B:-B;select(metric(Math.abs(x),Math.abs(y-py)),[0,py]);}
+ for(const object of objects.slice(0,10)){
+  const type=object.type;
+  if([0x5001,0x5002,0x5003,0x5004,0x8001].includes(type)){
+   const point=position.map((v,n)=>Math.max(object.position[n],Math.min(object.position[n]+object.size[n],v)));
+   const dx=Math.abs(x-point[0]),dy=Math.abs(y-point[1]);
+   if(type===0x5001||type===0x5004)select(2*(dx+dy)-(Math.min(dx,dy)&~1),point);
+   select(metric(dx,dy),point);
+  }
+  // Native scan checks the early-out even for an ignored object type.
+  if(result.hazard<0x8000)break;
+ }
+ return result;
+}

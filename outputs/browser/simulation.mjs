@@ -5,7 +5,7 @@ import tables from './tables.mjs';
 import {nativePlatformTop,nativePlatformSide,nativePlatformUpdate,nativeGlassImpact,nativeGlassPhase} from './platform-glass.mjs';
 import {nativeTrapSurface,nativeDoorControl,nativeTiltControl,nativeBumperContact} from './arena-surfaces.mjs';
 import {nativeBodyResponse,nativeTrapHeight,nativeSlope,nativeDistance} from './contact-surfaces.mjs';
-import {nativeDefenseChoice,nativeChargeTracking,nativeSteering,nativeAIDistance,nativeTargetChoice,nativeActionReady,nativeChargeDecision,nativeOffenseDecision,nativeMaskInput,nativeChargeStart,nativeOffenseStart} from './native-ai.mjs';
+import {nativeDefenseChoice,nativeChargeTracking,nativeSteering,nativeAIDistance,nativeTargetChoice,nativeActionReady,nativeChargeDecision,nativeOffenseDecision,nativeMaskInput,nativeChargeStart,nativeOffenseStart,nativeHazardContext,NATIVE_ARENA_HAZARD_FLAGS} from './native-ai.mjs';
 import {nativeHeading,nativeCos,nativeSin,radiansToTurn,turnToRadians,nativeNormalize,nativeMul} from './fixed-math.mjs';
 export const Q=65536, GRAVITY=-2424, MAX_SPEED=0x7333;
 export const CHARACTER_IDS=[0,2,5,8];
@@ -39,7 +39,12 @@ export class World {
  }
  aimAt(p,input){if(input.x||input.y){const requested=Math.atan2(input.y,input.x);const target=this.players.find(t=>t!==p&&t.alive&&!t.falling&&Math.cos(Math.atan2(t.y-p.y,t.x-p.x)-requested)>Math.cos(Math.PI/8));p.aimTarget=target?.slot??-1;p.aim=target?turnToRadians(nativeHeading(target.x-p.x,target.y-p.y)):requested;}else if(!p.chargeHeld){p.aimTarget=-1;const target=this.nearest(p);if(target)p.aim=turnToRadians(nativeHeading(target.x-p.x,target.y-p.y));}}
  nearest(p){return this.players.filter(t=>t!==p&&t.alive&&!t.falling).sort((a,b)=>hypot(a.x-p.x,a.y-p.y)-hypot(b.x-p.x,b.y-p.y))[0];}
- aiActor(p){return {position:[p.x,p.y,p.z],velocity:[p.vx,p.vy],hazardPosition:[p.x,p.y],hazard:0x1f0000,previousHazard:0x1f0000,skill:4};}
+ updateAIHazards(){
+  // Native 0x40efa0 samples every live actor before dispatching any input.
+  // Object rectangles remain unbound until their live native extents are recovered.
+  for(const p of this.players)if(p.alive)p.ai.hazard=nativeHazardContext([p.x,p.y],NATIVE_ARENA_HAZARD_FLAGS[this.arena],[],p.ai.hazard??{hazard:0,hazardPosition:[0,0]});
+ }
+ aiActor(p){return {position:[p.x,p.y,p.z],velocity:[p.vx,p.vy],skill:4,...(p.ai.hazard??{hazardPosition:[p.x,p.y],hazard:0x1f0000,previousHazard:0x1f0000})};}
  aiTarget(p){const live=this.players.reduce((mask,t)=>t.alive?mask|(1<<t.slot):mask,0),distances=this.players.map(t=>nativeAIDistance([p.x,p.y],[t.x,t.y]));return nativeTargetChoice(p.slot,3,live,p.ai.target,0,distances);}
  aiInput(p){
   const i=blank(),a=p.ai,others=this.players.filter(t=>t!==p&&t.alive);if(!others.length)return i;
@@ -50,7 +55,7 @@ export class World {
   if(edge>fixed(6.4)||p.falling){a.state='avoid';dx=-p.x-p.vx*16;dy=-p.y-p.vy*16;}
   else if(this.arena===8&&this.door.angle>.25&&Math.abs(p.x)<fixed(2.8)&&Math.abs(p.y)<fixed(2.8)){a.state='avoid';dx=(p.x>=0?1:-1)*4*Q;dy=p.y;}
   else if(a.state==='avoid'){a.state='seek';}
-  const actor=this.aiActor(p),goal=[p.x+dx,p.y+dy],steeringMask=nativeSteering(actor,goal,2,this.tick),steering=nativeMaskInput(steeringMask);i.x=steering.x;i.y=steering.y;
+  const actor=this.aiActor(p),goal=[p.x+dx,p.y+dy],steeringMask=nativeSteering(actor,goal,0x12,this.tick),steering=nativeMaskInput(steeringMask);i.x=steering.x;i.y=steering.y;
   const ready=nativeActionReady(p.cool),chance=this.difficulty==='easy'?120:this.difficulty==='hard'?35:65;
   const targetPosition=target?.alive?[target.x,target.y,target.z,this.floor(target.x,target.y)??-3*Q]:null;
   const applyMask=mask=>Object.assign(i,nativeMaskInput(mask));
@@ -77,6 +82,7 @@ export class World {
  step(human=blank()){
   if(this.finished)return;this.tick++;this.frameRandom=this.rand();this.events=[];
   this.effects=this.effects.filter(e=>--e.life>0);
+  this.updateAIHazards();
   for(const p of this.players){p.input=p.slot===0?{...blank(),...human}:p.alive?this.aiInput(p):blank();}
   this.updateArena();
   for(const p of this.players)if(p.alive)this.updatePlayer(p);

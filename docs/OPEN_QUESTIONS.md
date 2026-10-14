@@ -61,3 +61,7 @@ Native platform top/side/state callbacks and glass impact/crack/break phases now
 ## Build 0.14.0 progress
 
 Native CPU steering/braking, target-distance/nearest choice, charge-entry gate/deadline and charge/offense input windows now have fixtures and runtime integration. Saved original arena navigation points. Remaining AI work is the full hazard-context search, waypoint/pursuit/root transitions, difficulty and RNG ordering; other perimeter/projectile/action-animation and runtime-validation gaps remain. See AI_CONTROL_FIDELITY.md.
+
+## Build 0.15.0 progress
+
+Native boundary/object hazard search and combined steering are now translated and sampled against x86. Boundary flags and all-actor pre-control sampling are integrated. Live hazard-object extents and initialization/list order, full waypoint/pursuit/root transitions, native RNG scheduling/difficulty, perimeter/projectile/animation and original-runtime cadence remain open. Six synthetic discontinuous contexts fault original steering; the report preserves them separately. See AI_HAZARD_FIDELITY.md.

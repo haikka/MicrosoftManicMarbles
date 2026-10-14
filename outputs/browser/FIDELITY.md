@@ -163,3 +163,7 @@ Replaced the invented elevator occupancy delay with constructor-driven rising an
 ## Build 0.14.0 — CPU steering and action windows
 
 Replaced CPU steering/dead-zone guesses with native goal-to-input/braking. Added recovered nearest target selection/distance, all-counter action entry, frame-random charge deadline and charge/offense hold/release decisions. CPUs sustain offense through its active window and release on target loss, reducing independent rapid taps. 146 tests and 216 stress scenarios pass, including 886 new native helper cases. The root state machine, hazard search, routing and difficulty remain hybrid; see AI_CONTROL_FIDELITY.md.
+
+## Build 0.15.0: AI hazard context
+
+Native 0x40f480 hazard search and 0x40f9d0 rectangle clamp are translated and checked against 400 x86 samples. Live boundary context is sampled for all actors before CPU controls; normal steering now uses flags0x12 and can turn away from a hazard as distance decreases. Original arena flags: Bumpers6, Four Corners8, Trap Door0. The object search is tested but live object extents/list membership remain unbound; the existing Trap Door/edge fallback and action-selection policy remain hybrid. See AI_HAZARD_FIDELITY.md.
