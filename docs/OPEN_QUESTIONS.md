@@ -113,3 +113,7 @@ Recovered Wiggly flatten/unfold animation frames and callback-driven exit hop. C
 ## Combined original player updates (v0.28.0)
 
 171 complete Wiggly callbacks and576 four-character control updates verify sampled motion/counters/defense/contact state. Charges now retain the last held aim when J is released; changing direction on that release update no longer redirects them. Flatten animation runs after input and before contact, correcting the previous timing interpretation.200 tests pass. See PLAYER_CONTROL_FIDELITY.md.
+
+## Non-solid forced motion and runtime probe (v0.29.0)
+
+Forced fall/nuke movement now honors the original solid bit: non-solid flattened actors keep zero horizontal velocity, including after nuke replaces the animation callback. Updated native fixtures cover960 forced updates;201 tests pass. Wine11.0 CLI runs, but prefix initialization fails at Mach-port registration, so no original runtime trace was obtained. See NON_SOLID_FIDELITY.md and RUNTIME_FEASIBILITY.md.

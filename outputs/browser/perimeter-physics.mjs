@@ -26,6 +26,7 @@ import {nativeMul} from './fixed-math.mjs';
 export function nativeFallActor(state,gravity=-2424){
  const temporary=[...state.temporary];temporary[2]=(temporary[2]+2*gravity)|0;
  const velocity=state.direction.map((v,n)=>(nativeMul(v,state.speed)+temporary[n])|0);
+ if(state.solid===false)velocity[0]=velocity[1]=0;
  if(velocity[2]< -99*65536-state.position[2])velocity[2]= -99*65536-state.position[2];
  const position=state.position.map((v,n)=>(v+velocity[n])|0);
  return {position,speed:state.speed,direction:[...state.direction],velocity,temporary,pending:[...state.pending],remove:state.remove||position[2]< -0xa0000};

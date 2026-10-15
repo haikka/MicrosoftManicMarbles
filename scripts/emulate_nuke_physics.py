@@ -18,8 +18,8 @@ h.u.hook_add(UC_HOOK_CODE,hook);h.w(0x4db350,-2424);cases=[]
 for n in range(160):
  pos=[rng.randrange(-8*65536,8*65536),rng.randrange(-8*65536,8*65536),rng.randrange(-3*65536,3*65536)]
  if n<8:pos[:2]=[[0,0],[0,128],[0,-128],[128,0],[-128,0],[65536,0],[-65536,0],[0,65536]][n]
- actor={'position':pos,'direction':[65536,0,0],'speed':1000,'temporary':[rng.randrange(-1000,1001),rng.randrange(-1000,1001),rng.randrange(-3000,1001)]};randomValue=rng.randrange(32768)
- h.actor(0x202000,actor);h.w(0x20200c,0x20000000);h.w(0x202804,0x206000);h.w(0x202808,0x207000)
+ actor={'solid':bool(n%3),'position':pos,'direction':[65536,0,0],'speed':1000,'temporary':[rng.randrange(-1000,1001),rng.randrange(-1000,1001),rng.randrange(-3000,1001)]};randomValue=rng.randrange(32768)
+ h.actor(0x202000,actor);h.w(0x20200c,0x20000000 if actor['solid'] else 0);h.w(0x202804,0x206000);h.w(0x202808,0x207000)
  h.call(0x4160d0,[0x202000]);entry={**h.state(0x202000),'floor':h.r(0x2021ac),'callback':hex(h.r(0x20201c)&0xffffffff)};steps=[]
  for tick in range(3):
   

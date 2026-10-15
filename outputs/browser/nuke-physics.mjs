@@ -4,6 +4,7 @@ import {nativeHeading,nativeCos,nativeSin,nativeMul} from './fixed-math.mjs';
 export function nativeNukeEntry(position,random){const angle=nativeHeading(position[0],position[1]),component=nativeCos(angle);return {speed:0xa147,direction:[component,component,0x3333+(random&0x1fff)],floor:-99*65536};}
 export function nativeNukeActor(state,gravity=-2424){
  const velocity=state.direction.map((v,n)=>nativeMul(v,state.speed)+state.temporary[n]);
+ if(state.solid===false)velocity[0]=velocity[1]=0;
  if(velocity[2]< -99*65536-state.position[2])velocity[2]= -99*65536-state.position[2];
  return {position:state.position.map((v,n)=>(v+velocity[n])|0),speed:state.speed,direction:[...state.direction],velocity,temporary:[...state.temporary],pending:[state.pending[0],state.pending[1],(state.pending[2]+gravity)|0]};
 }
