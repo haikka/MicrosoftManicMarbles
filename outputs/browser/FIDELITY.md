@@ -1,8 +1,18 @@
-# Fidelity ledger — playable browser build 0.14.0
+# Fidelity ledger
 
 This build is a **behavioral reconstruction of the supplied SideWinder trial**, not native x86 emulation or a completed source port. The complete original Windows game has not been run for comparison; selected x86 helpers have been executed in isolation. The user authorized sensible keyboard controls and approximations where recovery is impractical, provided those changes are called out.
 
 The distinction below applies to the implementation, not just the investigation. A recovered parameter inside a new algorithm does not make that algorithm original.
+
+## Current state — v0.43.0
+
+Executable-backed translations now cover fixed-point math; ordinary and forced motion; ordered body/projectile contacts; the four active species’ action flags/counters and abilities; arena and Second Chance control callbacks; normal AI branches; nuke motion; ordinary camera matrix/projection/tracking; rolling/flatten frames; primary sprite bounds and squash/stretch. Native fixtures validate isolated helpers and selected full callback sequences, rather than every possible combined game state.
+
+Remaining limits include provisional36Hz cadence, browser keyboard/neutral-aim choices, full RNG/object scheduling, difficulty adaptations, introductory/winner/nuke cameras and shake, auxiliary layers, rasterization/clipping/palette variation and audio mixing. No full original-runtime comparison has succeeded. The dated build sections below and project reports contain the evidence and scope for each recovery.
+
+## Historical baseline — v0.14.0
+
+The following original inventory/approximation table describes the older baseline. Later dated build sections supersede it; it should not be read as the current implementation status.
 
 ## Directly recovered material
 
@@ -275,3 +285,7 @@ Player sprite rectangles now come from the original two projected mesh vertices 
 ## Build0.42.0: ordinary scene camera
 
 The original pan/zoom controller is integrated using previous player callbacks’ projected origins. Four survivors keep the opening pose; after tick199, three survivors pan and two pan/zoom.1,164 successive unhooked native callbacks match97 sequences, including integer rounding and the matrix-dirty quirk. Intro/winner/nuke cameras and shake remain partial. Physics, controls, AI and ability strength are unchanged. See CAMERA_TRACKING_FIDELITY.md.
+
+## Build0.43.0: primary sprite deformation
+
+Restored original squash/stretch for vertical motion, jump-start, Wiggly’s recent spit and Pete’s active brakes. Cached base rectangles precede enlargement mesh updates, fixing an early visual size change.2,041 ordinary and384 forced player callbacks match primary visual results;64 unhooked synthetic raster calls verify scale anchors and correct a one-pixel placement offset. Gameplay strength/physics are unchanged. Auxiliary layers, clipping/sampling and special cameras remain partial. See SPRITE_DEFORMATION_FIDELITY.md.

@@ -51,3 +51,20 @@ export function nativeTrackCamera(state,players,tick){
  if(tick<3&&players.length>0)dirty=true;
  return {eye,target,up,matrix:dirty?nativeCameraMatrix(eye,target,up):state.matrix.slice(),dirty};
 }
+
+// Primary sprite deformation0x419220 followed by0x419830. The scalar is
+// sampled before end-update normalization. Cleared scale flags retain values.
+export function nativePlayerDeformation({speciesFlags,z,floor,vz,jumpStarted,activeDefense,speed,offenseReset,offenseCounter},previous={scale:[0,0],scaled:false}){
+ let scale=previous.scale.slice(),scaled=false;
+ if(vz!==0&&z>floor+0x666){const x=Math.max(0xe0,Math.min(0x120,(nativeMul(vz,0xcc0000)>>16)+0x100));scale=[x,0x200-x];scaled=true;}
+ if(jumpStarted){scale=[0x136,0xca];scaled=true;}
+ if((speciesFlags&0x1bc620)===0x20000){if(offenseReset-5<offenseCounter){const x=offenseReset-offenseCounter+0x100;scale=[x,0x200-x];scaled=true;}else scaled=false;}
+ if((speciesFlags&0x429da)===0x40&&activeDefense){const x=Math.min(0x50,speed>>7)+0xe6;scale=[x,0x200-x];scaled=true;}
+ return {scale,scaled};
+}
+// Solid raster bounds from0x41a790. Scaling is anchored at the raw rectangle's
+// minimumX/minimumY; the final row reversal makes minimumY the displayed foot.
+export function nativeSpriteDisplayRect(quad,visual={scale:[0,0],scaled:false}){
+ let width=Math.abs(quad[1][0]-quad[0][0]),height=Math.abs(quad[2][1]-quad[1][1]);if(visual.scaled){width=Math.imul(visual.scale[0],width)>>8;height=Math.imul(visual.scale[1],height)>>8;}
+ return [Math.min(quad[0][0],quad[1][0]),240-Math.min(quad[1][1],quad[2][1])-height,width,height];
+}

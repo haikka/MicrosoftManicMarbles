@@ -15,7 +15,7 @@ test('visual mesh diameter stays separate from collision diameter through enlarg
 
 test('renderer draws the native rectangle and ignores collision radius for visual size',async()=>{
  const {Renderer}=await import('../outputs/browser/render.mjs'),calls=[],context={beginPath(){},ellipse(){},fill(){},drawImage(...args){calls.push(args);}},renderer=new Renderer({getContext:()=>context},{char8_0:{}}),world=new World({arena:8}),p=world.players[0];p.slot=1;
- const quad=nativePlayerQuad([p.x,p.y,p.z],p.meshDiameter),expected=[quad[0][0],239-quad[0][1],quad[1][0]-quad[0][0],quad[0][1]-quad[3][1]];
+ const quad=nativePlayerQuad([p.x,p.y,p.z],p.meshDiameter),expected=[quad[0][0],240-quad[0][1],quad[1][0]-quad[0][0],quad[0][1]-quad[3][1]];
  renderer.player(p,world);assert.deepEqual(calls.at(-1).slice(-4),expected);p.radius*=2;renderer.player(p,world);assert.deepEqual(calls.at(-1).slice(-4),expected);
  p.flatten={meshDiameter:0x11999};renderer.player(p,world);assert(calls.at(-1).at(-2)>expected[2]);
 });

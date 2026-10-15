@@ -2,7 +2,7 @@
    Spatial state uses signed 16.16 integers; selected math/contact/AI helpers
    are native-backed translations. The whole x86 engine is not ported. */
 import tables from './tables.mjs';
-import {NORMAL_CAMERA,NORMAL_CAMERA_MATRIX,nativeProject,nativeTrackCamera} from './camera.mjs';
+import {NORMAL_CAMERA,NORMAL_CAMERA_MATRIX,nativeProject,nativeTrackCamera,nativePlayerQuad,nativePlayerDeformation} from './camera.mjs';
 import {nativeNukeEntry,nativeNukeActor,nativeNukeFlight,nativeNukeEnd} from './nuke-physics.mjs';
 import {nativeEnlarge,nativeFlattenAnimation,nativeScreamPulse,nativeRollingAnimation,nativeEffectOrder,nativeSpawnDeferred,nativePassiveEffect} from './ability-physics.mjs';
 import {nativeSecondChanceBindings,nativeBumperControl,nativePlatformControl} from './second-chance.mjs';
@@ -165,8 +165,8 @@ export class World {
  updatePlayer(p){
   if(p.pendingRemoval){this.eliminate(p);return;}
   if(p.nukeEntryPending){p.nukeEntryPending=false;this.enterNukePlayer(p);return;}
-  if(p.falling&&p.fallKind!=='nuke'){if(!p.fallMotion){this.syncMotion(p);this.beginFall(p);}p.forcedFloor=-99*Q;p.fallMotion.position=[p.x,p.y,p.z];p.fallMotion.speed=p.motion.speed;p.fallMotion.direction=[p.motion.dir.x,p.motion.dir.y,p.motion.dir.z];p.fallMotion.pending=[p.pending.x,p.pending.y,p.pending.z];p.fallMotion=nativeFallActor({...p.fallMotion,solid:this.contactSolid(p)});[p.x,p.y,p.z]=p.fallMotion.position;[p.vx,p.vy,p.vz]=p.fallMotion.velocity;p.pendingRemoval=p.fallMotion.remove;p.motionVelocity={x:p.vx,y:p.vy,z:p.vz};this.resizePlayer(p);return;}
-  if(p.fallKind==='nuke'&&p.nukeMotion){p.nukeMotion.pending=[p.pending.x,p.pending.y,p.pending.z];p.nukeMotion=nativeNukeActor({...p.nukeMotion,solid:this.contactSolid(p)});[p.x,p.y,p.z]=p.nukeMotion.position;[p.vx,p.vy,p.vz]=p.nukeMotion.velocity;[p.pending.x,p.pending.y,p.pending.z]=p.nukeMotion.pending;this.resizePlayer(p);p.phase=(p.phase+0x16666)%(12*Q);p.frame=p.nukeFrameBase+Math.floor(p.phase/Q);return;}
+  if(p.falling&&p.fallKind!=='nuke'){if(!p.fallMotion){this.syncMotion(p);this.beginFall(p);}p.forcedFloor=-99*Q;p.fallMotion.position=[p.x,p.y,p.z];p.fallMotion.speed=p.motion.speed;p.fallMotion.direction=[p.motion.dir.x,p.motion.dir.y,p.motion.dir.z];p.fallMotion.pending=[p.pending.x,p.pending.y,p.pending.z];p.fallMotion=nativeFallActor({...p.fallMotion,solid:this.contactSolid(p)});[p.x,p.y,p.z]=p.fallMotion.position;[p.vx,p.vy,p.vz]=p.fallMotion.velocity;p.pendingRemoval=p.fallMotion.remove;p.motionVelocity={x:p.vx,y:p.vy,z:p.vz};this.updatePlayerPresentation(p,p.forcedFloor);this.resizePlayer(p);return;}
+  if(p.fallKind==='nuke'&&p.nukeMotion){p.nukeMotion.pending=[p.pending.x,p.pending.y,p.pending.z];p.nukeMotion=nativeNukeActor({...p.nukeMotion,solid:this.contactSolid(p)});[p.x,p.y,p.z]=p.nukeMotion.position;[p.vx,p.vy,p.vz]=p.nukeMotion.velocity;[p.pending.x,p.pending.y,p.pending.z]=p.nukeMotion.pending;this.updatePlayerPresentation(p,p.forcedFloor);this.resizePlayer(p);p.phase=(p.phase+0x16666)%(12*Q);p.frame=p.nukeFrameBase+Math.floor(p.phase/Q);return;}
   p.animationJump=false;p.chargeActive=false;this.syncMotion(p);const i=p.input,s=stat(p),previousDefTime=p.defTime,impulse=p.pending;p.pending={x:0,y:0,z:0};for(let j=0;j<4;j++)p.cool[j]=Math.max(0,p.cool[j]-1);p.defTime=Math.max(0,p.defTime-1);p.offTime=Math.max(0,p.offTime-1);
   if(previousDefTime>0&&p.defTime===0){if(p.id===0)this.closeFlatten(p);if(p.id===5){p.radius=0xe666/2;p.cool[2]=Math.min(p.cool[2],s[14]-s[15]);}}
   if(p.prev.jump&&!i.jump){p.cool[1]=Math.min(p.cool[1],s[10]-s[11]);if(p.cool[1]<s[10]-10&&p.motion.dir.z>0)p.motion.dir.z=0;}
@@ -223,8 +223,9 @@ export class World {
   // 0x4155b0 clamps downward displacement to the current floor before movement.
   if(ground!==null&&p.vz<ground-p.z)p.vz=ground-p.z;
   p.x+=p.vx;p.y+=p.vy;p.z+=p.vz;
-  this.resizePlayer(p);this.normalizeMotion(p);p.prev={...i};if(p.falling)this.beginFall(p);
+  this.updatePlayerPresentation(p,ground??0);this.resizePlayer(p);this.normalizeMotion(p);p.prev={...i};if(p.falling)this.beginFall(p);
  }
+ updatePlayerPresentation(p,floor){p.visual={...nativePlayerDeformation({speciesFlags:stat(p)[0],z:p.z,floor,vz:p.vz,jumpStarted:p.animationJump,activeDefense:!!this.nativeActor(p).active,speed:Math.max(0,p.motion.speed),offenseReset:stat(p)[14],offenseCounter:p.cool[2]},p.visual),quad:nativePlayerQuad([p.x,p.y,p.z],p.flatten?.meshDiameter??p.meshDiameter,this.camera.matrix)};}
  resizePlayer(p){if(p.id!==2)return;const s=stat(p),result=nativeEnlarge(Math.round(p.radius*2),p.cool[3],s[18],s[19],p.enlarging);if(p.enlarging)p.meshDiameter=result.meshDiameter;p.radius=result.diameter/2;p.enlarging=result.active;}
  glassContact(p,n){const g=this.glassPanels[n];if(!g.active)return;this.syncMotion(p);const result=nativeGlassImpact(this.nativeActor(p),g);if(!result.hit)return;[p.x,p.y,p.z]=result.position;p.motion.dir={x:result.direction[0],y:result.direction[1],z:result.direction[2]};[p.pending.x,p.pending.y,p.pending.z]=result.pending;g.damage=result.damage;this.glass[n]=g.damage;p.lastImpact={tick:this.tick,kind:'glass'};}
  normalizeMotion(p,cap=true){p.motion=nativeNormalize(p.vx,p.vy,p.vz,p.motion.dir);p.motionCapped=cap;if(cap)p.motion.speed=Math.min(MAX_SPEED,p.motion.speed);p.motionVelocity={x:p.vx,y:p.vy,z:p.vz};}

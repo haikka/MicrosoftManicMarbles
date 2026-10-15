@@ -78,3 +78,7 @@ Native look-at matrices and quantized projection match24 poses /2,736 vertices p
 ## v0.42.0 ordinary camera tracking
 
 1,164 unhooked native camera callbacks match eye/target/up/matrix and dirty flag, including the tick200 gate and stale-matrix X-reset quirk. Pre-player cached-vertex scheduling is integrated. Source/portable checks and the216-scenario physics matrix verify no physical retuning. Intro/winner/nuke camera paths, shake, deformation and secondary layers remain meaningful recovery work. Goal remains active. See CAMERA_TRACKING_FIDELITY.md.
+
+## v0.43.0 primary sprite deformation
+
+Recovered vertical-motion, jump, recent-spit and active-brakes squash/stretch, retained flags/counters in forced callbacks, and pre-enlargement projection order.2,425 player callbacks and64 unhooked synthetic sprite rasters match their scoped browser translations. Prior gameplay/audio/frame fields are unchanged. Auxiliary layers, clipping/sampling and special cameras remain meaningful work. Goal remains active. See SPRITE_DEFORMATION_FIDELITY.md.

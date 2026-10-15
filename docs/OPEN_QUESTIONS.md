@@ -147,3 +147,7 @@ v0.41.0 matches512 original player projection/rectangle callbacks and separates 
 ## Ordinary camera controller checkpoint
 
 v0.42.0 matches1,164 successive native scene-camera callbacks across97 sequences. The browser pans with three survivors and pans/zooms with two, after tick199, using cached first projected vertices before player updates. Intro/winner/nuke camera and shake remain open. See CAMERA_TRACKING_FIDELITY.md.
+
+## Primary sprite deformation checkpoint
+
+v0.43.0 matches primary quads, scale values/flags and mesh widths across2,041 ordinary and384 forced native player callbacks.64 unhooked synthetic raster calls establish scaling anchors and a corrected one-pixel row offset. Cached projection now precedes enlargement mesh updates. Auxiliary layers, real-sprite raster sampling/clipping and special camera paths remain open. See SPRITE_DEFORMATION_FIDELITY.md.
