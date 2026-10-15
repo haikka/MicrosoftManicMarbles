@@ -5,7 +5,7 @@ import base64,json,re,zipfile,shutil
 root=Path(__file__).resolve().parents[1];app=root/'outputs/browser';out=root/'outputs'
 assets={str(p.relative_to(app/'assets')):'data:'+('audio/wav' if p.suffix=='.wav' else 'image/png')+';base64,'+base64.b64encode(p.read_bytes()).decode() for p in (app/'assets').rglob('*') if p.is_file() and p.suffix in ['.png','.wav']}
 js='const BUNDLED_ASSETS='+json.dumps(assets)+';\nconst tables='+ (app/'assets/tables.json').read_text()+';\n'
-for name in ['math-tables.mjs','fixed-math.mjs','contact-surfaces.mjs','arena-surfaces.mjs','platform-glass.mjs','native-ai.mjs','nuke-physics.mjs','perimeter-physics.mjs','projectile-physics.mjs','target-acquisition.mjs','second-chance.mjs','ability-physics.mjs','simulation.mjs','camera.mjs','winner-sequence.mjs','render.mjs','audio.mjs','presentation.mjs','ui.mjs','app.mjs']:
+for name in ['math-tables.mjs','fixed-math.mjs','contact-surfaces.mjs','arena-surfaces.mjs','platform-glass.mjs','native-ai.mjs','nuke-physics.mjs','perimeter-physics.mjs','projectile-physics.mjs','target-acquisition.mjs','second-chance.mjs','ability-physics.mjs','simulation.mjs','camera.mjs','intro-camera.mjs','winner-sequence.mjs','render.mjs','audio.mjs','presentation.mjs','ui.mjs','app.mjs']:
  s=(app/name).read_text();s=re.sub(r'^import .*?;\n','',s,flags=re.M);s=re.sub(r'\bexport (?=(const|class|function)\b)','',s)
  s=s.replace('fetch(`assets/${name}.wav`)','fetch(BUNDLED_ASSETS[`${name}.wav`])')
  s=s.replace('im.src=`assets/${path}`','im.src=BUNDLED_ASSETS[path]')

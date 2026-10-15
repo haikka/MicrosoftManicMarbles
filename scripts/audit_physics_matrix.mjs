@@ -2,7 +2,7 @@ import {World,Q,MAX_SPEED} from '../outputs/browser/simulation.mjs';
 import fs from 'node:fs';
 const rows=[];
 for(const arena of [1,5,8])for(const character of [0,2,5,8])for(const difficulty of ['easy','normal','hard'])for(const seed of [1996,213,712])for(const mode of ['CPU','scripted']){
- const w=new World({arena,character,difficulty,seed});let checks=0,contacts=0,captures=0;
+ const w=new World({arena,character,difficulty,seed,intro:true});let checks=0,contacts=0,captures=0;
  for(let n=0;n<12000&&!w.finished;n++){
   const input=mode==='CPU'?w.aiInput(w.players[0]):{x:Math.sign(Math.sin(n/37)),y:Math.sign(Math.cos(n/29)),charge:n%80<15,jump:n%60<7,offense:character===2||character===8?n%35<20:n%8===0,defense:n%100<15};
   w.step(input);contacts+=w.events.filter(e=>e.type==='collision').length;

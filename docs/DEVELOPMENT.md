@@ -148,3 +148,7 @@ The first command creates116 original-code-decoded frames/four sheets under `ass
 ## Arena starts and complete input polling (v0.45.0)
 
 Run `work/venv/bin/python scripts/emulate_arena_spawns.py` and `work/venv/bin/python scripts/emulate_ai_input_poll.py` to regenerate the constructor/poll fixtures. The latter executes actual CRT RNG and logs all draws; no AI helper is stubbed. `tests/ai-input-poll-fidelity.test.mjs` compares the complete resulting CPU context and draw sequence. See AI_INPUT_STARTUP_FIDELITY.md for boundaries and unresolved lifecycle work.
+
+## First-round camera (v0.46.0)
+
+`work/venv/bin/python scripts/emulate_intro_camera.py` regenerates21 actual constructor/camera cases. `tests/intro-camera-fidelity.test.mjs` checks every callback plus live World input gating/CPU polling. The app passes `intro:true,roundCount:round-1`; ordinary isolated physics fixtures omit startup deliberately. See INTRO_CAMERA_FIDELITY.md.

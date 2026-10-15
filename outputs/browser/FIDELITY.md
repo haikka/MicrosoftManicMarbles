@@ -4,11 +4,11 @@ This build is a **behavioral reconstruction of the supplied SideWinder trial**, 
 
 The distinction below applies to the implementation, not just the investigation. A recovered parameter inside a new algorithm does not make that algorithm original.
 
-## Current state — v0.45.0
+## Current state — v0.46.0
 
 Executable-backed translations now cover fixed-point math; ordinary and forced motion; ordered body/projectile contacts; the four active species’ action flags/counters and abilities; arena and Second Chance control callbacks; normal AI branches; nuke motion; ordinary camera matrix/projection/tracking; rolling/flatten frames; primary sprite bounds and squash/stretch. Native fixtures validate isolated helpers and selected full callback sequences, rather than every possible combined game state.
 
-Remaining limits include provisional36Hz cadence, browser keyboard/neutral-aim choices, full RNG/object scheduling, difficulty adaptations, introductory/nuke cameras and shake, auxiliary layers, rasterization/clipping/palette variation and audio mixing. No full original-runtime comparison has succeeded. The dated build sections below and project reports contain the evidence and scope for each recovery.
+Remaining limits include provisional36Hz cadence, browser keyboard/neutral-aim choices, full RNG/object scheduling, difficulty adaptations, nuke cameras and shake, auxiliary layers, rasterization/clipping/palette variation and audio mixing. No full original-runtime comparison has succeeded. The dated build sections below and project reports contain the evidence and scope for each recovery.
 
 ## Historical baseline — v0.14.0
 
@@ -297,3 +297,7 @@ Wins now show the original rise, following camera, rectangle placement,112×112 
 ## v0.45.0 — arena starting positions and AI audit
 
 Replaced the shared browser spawn layout with the original arena-specific slot coordinates, verified by executing the player constructor. Openings now have the recovered spacing.1,040 complete original CPU input polls match decisions, state and1,434 random draws; no AI/attack-strength/cooldown retuning was justified. Full-scene RNG scheduling and the first-round character fly-in remain open. See the project report AI_INPUT_STARTUP_FIDELITY.md.
+
+## v0.46.0 — first-round character introduction
+
+Restored the original human-only first-round camera tour and character voice. Controls unlock at the recovered56th camera update while AI polling continues; later rounds skip the tour. All1,797 native camera callbacks across21 constructor/round/device cases match. The app now uses the original later-round initial target as well.36Hz and mixing remain adaptations; cold pre-update draw ordering, interrupted intros and complete scene/RNG integration remain partial. See INTRO_CAMERA_FIDELITY.md.
