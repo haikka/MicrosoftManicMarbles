@@ -3,7 +3,7 @@
    are native-backed translations. The whole x86 engine is not ported. */
 import tables from './tables.mjs';
 import {nativeNukeEntry,nativeNukeActor,nativeNukeFlight,nativeNukeEnd} from './nuke-physics.mjs';
-import {nativeEnlarge,nativeFlattenAnimation} from './ability-physics.mjs';
+import {nativeEnlarge,nativeFlattenAnimation,nativeScreamPulse} from './ability-physics.mjs';
 import {nativeSecondChanceBindings,nativeBumperControl,nativePlatformControl} from './second-chance.mjs';
 import {nativeTargetAcquisition} from './target-acquisition.mjs';
 import {nativeProjectileMotion,nativeMilkTracking,nativePlatformProjectile} from './projectile-physics.mjs';
@@ -257,11 +257,16 @@ export class World {
   this.projectiles.push({objectId:this.nextObjectId++,kind,force:stat(p)[13],owner:p.slot,creator:p.slot,target:p.aimTarget??-1,angle:radiansToTurn(p.aim),age:0,radius:{spit:0x7333/2,bubble:0x9999/2,milk:0xe666/2}[kind],vz:kind==='spit'?0x1999:0,pending:[0,0,kind==='spit'?0x1999:0],x:p.x,y:p.y,z:p.z+(kind==='milk'?0x4ccc:0),dx:nativeCos(radiansToTurn(p.aim)),dy:nativeSin(radiansToTurn(p.aim)),speed,life:kind==='bubble'?60:75});this.event({0:'SPIT',5:'BUBBLE',8:'MOO'}[p.id]);
  }
  scream(p){
-  if(this.tick%4===0)this.effects.push({type:'scream',x:p.x,y:p.y,angle:p.aim,life:16});
-  const targets=this.players.filter(t=>t!==p&&t.alive&&!t.falling&&!(t.id===5&&t.defTime));
-  let best=null,dist=Infinity;for(const t of targets){const dx=t.x-p.x,dy=t.y-p.y,d=hypot(dx,dy),angle=Math.atan2(dy,dx)-p.aim;if(Math.cos(angle)>Math.cos(Math.PI/8)&&best===null){best=t;dist=d;}}
-  if(best&&dist<17*Q){const force=tables.screamForces[clamp((dist-Q)>>17,0,8)];this.queueImpulse(best,mul(nativeCos(radiansToTurn(p.aim)),force),mul(nativeSin(radiansToTurn(p.aim)),force));best.lastImpact={tick:this.tick,kind:'scream',source:p.slot};}
+  const i=p.input,mask=(i.x>0?0x800:i.x<0?0x400:0)|(i.y>0?0x200:i.y<0?0x100:0);
+  // Neutral keyboard auto-aim is an adaptation; native pulses use held directions.
+  const effectiveMask=mask||[0x800,0xa00,0x200,0x600,0x400,0x500,0x100,0x900][Math.round((radiansToTurn(p.aim)&0xffffff)/0x200000)&7];
+  const actors=this.players.map(t=>({position:[t.x,t.y,t.z],pending:[t.pending.x,t.pending.y,t.pending.z],present:t.alive,blocksScream:!!(stat(t)[0]&0x10),activeDefense:t.defTime>0}));
+  const result=nativeScreamPulse(p.slot,effectiveMask,actors,p.screamFlags??0,this.tick);p.screamFlags=result.flags;
+  for(const [slot,force] of result.pending.entries())[this.players[slot].pending.x,this.players[slot].pending.y,this.players[slot].pending.z]=force;
+  if(result.target>=0){const target=this.players[result.target];p.aimTarget=result.target;p.aim=turnToRadians(nativeHeading(target.x-p.x,target.y-p.y));if(!(actors[result.target].blocksScream&&actors[result.target].activeDefense))target.lastImpact={tick:this.tick,kind:'scream',source:p.slot};}
+  if((this.tick&3)===0)this.effects.push({type:'scream',x:p.x,y:p.y,angle:p.aim,life:16});
  }
+
  queueImpulse(p,x,y){p.pending.x=x;p.pending.y=y;}
  capturePlayer(p,owner,age=0,objectId=this.nextObjectId++){const capture={objectId,owner,target:p.slot,time:90-age,readyTick:this.tick+1};this.captures.push(capture);p.captured=capture;return capture;}
  updateCaptures(attachments=this.captures){

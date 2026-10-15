@@ -227,3 +227,7 @@ Forced fall/nuke movement now honors the original solid bit: non-solid flattened
 ## Build0.30.0: live shield/contact/audio correction
 
 Actual constructor/list walks show that the shield sensor never receives the contact-enable flag. Removed the browser-only projectile reflection while preserving body shield response and scream exclusion.360 native projectile contacts now verify quantized grazing geometry;576 control updates also verify requested sound IDs. Removed synthetic projectile impact/capture cues. See LIVE_SHIELD_AUDIO_FIDELITY.md for scope and the correction to earlier reflection claims.
+
+## Build0.31.0: scream targeting and force
+
+640 native pulses recover strict sector/slot priority, airborne/falling eligibility, shield rejection after selection, quantized distance and the655 minimum force beyond17 units.320 directional cases also match live World integration. Neutral keyboard auto-aim and visual wave drawing remain adaptations. See SCREAM_FIDELITY.md.

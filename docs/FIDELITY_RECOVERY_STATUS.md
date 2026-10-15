@@ -2,7 +2,7 @@
 
 Goal: exhaust meaningful evidence-backed improvements recoverable from available files. A Git checkpoint is an intermediate result, not a reason to stop the investigation.
 
-Initial baseline: v0.18.0 / 42a629f. Current working checkpoint: v0.30.0 (live shield/projectile contact/audio). Original files remain unchanged. Automated x86 helper comparisons are sampled proofs; no complete Windows runtime trace exists yet.
+Initial baseline: v0.18.0 / 42a629f. Current working checkpoint: v0.31.0 (native scream pulse). Original files remain unchanged. Automated x86 helper comparisons are sampled proofs; no complete Windows runtime trace exists yet.
 
 | Area | Current evidence / integration | Next defensible investigation | Status |
 |---|---|---|---|
@@ -48,3 +48,5 @@ Non-solid forced motion: fall/nuke fixture sets now cover the native0x20000000 s
 Runtime feasibility: downloaded verified official Wine11.0 package inside work/, CLI reportswine-11.0. Prefix boot fails at Wine server Mach bootstrap registration, both project-local and short /private/tmp prefixes. The original game has not started. See RUNTIME_FEASIBILITY.md. This blocks that experiment, not other static recovery; goal remains active.
 
 Live shield/contact/audio:32 actual constructor/contact walks establish non-solid sensor membership, correcting the earlier assumption that its reflection callback was live.360 impact callbacks match quantized hit gates and pending forces;576 player callbacks also match sound requests. Browser-only projectile reflection and synthetic hit/capture cues removed. Full scheduling, scream targeting, renderer and rare rules remain under investigation; goal remains active.
+
+Scream recovery:640 native pulse cases and320 live browser directional comparisons. Strict sector/slot choice, shield after selection, quantized distance, airborne/falling eligibility and distant minimum force replace browser cone/range approximations. Neutral keyboard auto-aim remains explicit adaptation. Next: ordinary animation and manager ordering, rare rules and renderer assessment. Goal remains active.
