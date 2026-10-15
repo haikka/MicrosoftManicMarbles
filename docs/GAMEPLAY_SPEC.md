@@ -114,3 +114,7 @@ Normal now uses verified native threat/hazard reactions and root defensive/jump 
 ### Browser build0.18.0 CPU-only duel integration
 
 Normal now reproduces the original wrapper switch to internal skill1 when fewer than three live actors are all CPUs, followed on the next shared update by its recovered controller. Skill1 is not asserted to correspond to the Easy menu option. Exact wrapper traces and384 controller samples support this behavior; original full-frame scheduling remains unverified. See AI_DUEL_FIDELITY.md.
+
+## Original round-win presentation — confirmed code, not yet integrated
+
+The winner rises through20 and25 world-unit thresholds while the camera follows; its screen rectangle then moves/grows to a56-pixel square and switches to a separate112×112 character transformation animation. External animation lengths are34/22/35/25 frames for Wiggly/Schreck/Bertha/Pete-Bessie. Decoding is gated by more than41 CRT clock units; a more-than3000-unit final hold follows the last animation update. Actual displayed timing still depends on the unmeasured game cadence. The current browser hold/fade is an adaptation awaiting replacement. See WINNER_SEQUENCE_RECOVERY.md.

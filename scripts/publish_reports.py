@@ -6,3 +6,7 @@ root=Path(__file__).resolve().parents[1];out=root/'outputs';out.mkdir(exist_ok=T
 for p in (root/'docs').glob('*.md'):shutil.copy2(p,out/p.name)
 for name in ['asset_manifest','frame_manifest','character_tables','sound_ids','validation']:
  shutil.copy2(root/f'analysis/{name}.json',out/f'{name.upper()}.json')
+
+# Structured manifest for the independently decoded in-game winner animations.
+if (root/'analysis/native_winner_animation.json').exists():
+ shutil.copy2(root/'analysis/native_winner_animation.json',out/'WINNER_ANIMATION_MANIFEST.json')

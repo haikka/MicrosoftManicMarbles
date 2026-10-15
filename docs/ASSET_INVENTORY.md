@@ -73,3 +73,7 @@ After the extraction commands above, run `scripts/extract_tables.py`, `scripts/r
 ## Additional action-frame recovery (v0.27.0)
 
 analysis/action_frame_manifest.json catalogs42 valid entries48–71 from native table0x44d428 (only entries fitting each original sheet are cropped). Wiggly has identified flatten49–53 and spit54–56; Pete milk49–51; Bertha bubble/shield55. Other valid entries, including empty ones, remain unclassified. Runtime character sheets now include these original crops in three arena palettes. See outputs/ACTION_FRAME_GALLERY.png and FLATTEN_ACTION_FIDELITY.md.
+
+## Recovered in-game winner animations
+
+The external112×112 RLE victory streams are now split into116 original-code-decoded frames: Wiggly34, Schreck22, Bertha35, Pete/Bessie25. These differ from embedded VS trophy sheets. Frames/sheets are in `assets/victory/`; `analysis/native_winner_animation.json` records source/decoded/PNG hashes and stream offsets. Native0x41a600 verifies display row order. Gallery: `outputs/WINNER_ANIMATION_GALLERY.png`. Final live palette handling remains to be integrated, particularly Pete/Bessie index255. See WINNER_SEQUENCE_RECOVERY.md.

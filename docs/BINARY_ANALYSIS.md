@@ -148,3 +148,7 @@ At **tick `0xf3c` (3900)** the normal camera/rules callback calls `0x436640`, wh
 `0x4131b0` loads named WAV resources into DirectSound buffers; `0x42d460` uses table `0x44de30`. `analysis/sound_ids.json` gives all 26 gameplay indices. Example IDs: CHARGE2, SHIELD4, BUBBLE5, SPIT6, BIG7, MOO8, SCREAM9, JUMP13, BRAKES14, FLATTEN20, GLASS22, SONG1/2/3 at23/24/25. `0x42d600` starts music index `27-player_count`; `0x42d650` adjusts it as players die, clamped to25. Playback flag1 is passed through `0x4138d0` to the DirectSound buffer, supporting looping music. GUI/victory voices use a separate resource table at `0x44ded0`.
 
 Thus embedded music is active; external james*.wav and missing `characters\\*.wav`/`songs\\*.wav` strings are not by themselves missing live dependencies. A full file-access trace remains the best completeness check.
+
+## Original winner callback chain
+
+Executed1,396 coupled winner player/camera updates through0x416640 (rise),0x416530 (departure),0x416290 (screen placement),0x416220/0x416170 (external RLE display/clocked decoding) and0x4161f0 (three-second final hold), with original0x42dc50/0x42dbb0 camera follow/freeze. Allocation/file/clock/platform boundaries are controlled; projection and primary animation execute. Independent decoder/display and palette-sink experiments correlate116 frames and1,024 RGB entries. This sequence is recoverable but not yet substituted for the browser outro. See WINNER_SEQUENCE_RECOVERY.md for exact scope and timing caveats.

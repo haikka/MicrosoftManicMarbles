@@ -127,3 +127,16 @@ Recovered Wiggly flatten/unfold animation frames and callback-driven exit hop. C
 ## Non-solid forced motion and runtime probe (v0.29.0)
 
 Forced fall/nuke movement now honors the original solid bit: non-solid flattened actors keep zero horizontal velocity, including after nuke replaces the animation callback. Updated native fixtures cover960 forced updates;201 tests pass. Wine11.0 CLI runs, but prefix initialization fails at Mach-port registration, so no original runtime trace was obtained. See NON_SOLID_FIDELITY.md and RUNTIME_FEASIBILITY.md.
+
+## In-game winner sequence evidence
+
+Run the following with the optional analysis environment after extracting the original files:
+
+```sh
+work/venv/bin/python scripts/recover_victory_frames.py
+work/venv/bin/python scripts/emulate_winner_palette.py
+work/venv/bin/python scripts/emulate_winner_sequence.py
+node --test tests/winner-recovery-evidence.test.mjs
+```
+
+The first command creates116 original-code-decoded frames/four sheets under `assets/victory/` and a gallery in `outputs/`. The native sequence uses a controlled clock and documented platform/presentation boundaries. These reports support an upcoming winner-presentation port; they do not change the playable v0.43.0 outro. See WINNER_SEQUENCE_RECOVERY.md.
