@@ -261,7 +261,7 @@ export class World {
  offense(p){
   if(p.id===2){p.offTime=stat(p)[15];this.event('SCREAM');return;}
   const kind={0:'spit',5:'bubble',8:'milk'}[p.id],speed={spit:0x6147,bubble:0x4a3d,milk:0x570a}[kind];
-  this.projectiles.push({objectId:this.nextObjectId++,kind,force:stat(p)[13],owner:p.slot,creator:p.slot,target:p.aimTarget??-1,angle:radiansToTurn(p.aim),age:0,radius:{spit:0x7333/2,bubble:0x9999/2,milk:0xe666/2}[kind],vz:kind==='spit'?0x1999:0,pending:[0,0,kind==='spit'?0x1999:0],x:p.x,y:p.y,z:p.z+(kind==='milk'?0x4ccc:0),dx:nativeCos(radiansToTurn(p.aim)),dy:nativeSin(radiansToTurn(p.aim)),speed,life:kind==='bubble'?60:75});this.event({0:'SPIT',5:'BUBBLE',8:'MOO'}[p.id]);
+  this.projectiles.push({objectId:this.nextObjectId++,kind,force:stat(p)[13],owner:p.slot,creator:p.slot,target:p.aimTarget??-1,angle:radiansToTurn(p.aim),age:0,radius:{spit:0x7333/2,bubble:0x9999/2,milk:0xe666/2}[kind],vz:kind==='spit'?0x1999:0,pending:[0,0,kind==='spit'?0x1999:0],x:p.x,y:p.y,z:p.z+(kind==='milk'?0x4ccc:0),dx:nativeCos(radiansToTurn(p.aim)),dy:nativeSin(radiansToTurn(p.aim)),speed,life:kind==='bubble'?61:75});this.event({0:'SPIT',5:'BUBBLE',8:'MOO'}[p.id]);
  }
  scream(p){
   const i=p.input,mask=(i.x>0?0x800:i.x<0?0x400:0)|(i.y>0?0x200:i.y<0?0x100:0);
@@ -275,7 +275,7 @@ export class World {
  }
 
  queueImpulse(p,x,y){p.pending.x=x;p.pending.y=y;}
- capturePlayer(p,owner,age=0,objectId=this.nextObjectId++){const capture={objectId,owner,target:p.slot,time:90-age,readyTick:this.tick+1};this.captures.push(capture);p.captured=capture;return capture;}
+ capturePlayer(p,owner,age=0,objectId=this.nextObjectId++){const capture={objectId,owner,target:p.slot,time:90-age,readyTick:this.tick};this.captures.push(capture);p.captured=capture;return capture;}
  updateCaptures(attachments=this.captures){
   const expired=new Set();
   for(const c of attachments){const owner=this.players[c.owner],p=this.players[c.target];
@@ -296,14 +296,14 @@ export class World {
   shot.dx=nativeCos(shot.angle);shot.dy=nativeSin(shot.angle);
  }
  projectileContact(shot,p){
-  if(shot.contactSolid===false||(shot.life<=0&&!shot.hit)||!this.contactSolid(p))return false;
+  if(shot.contactSolid===false||(shot.life<=0&&!shot.hit&&!shot.removePending)||!this.contactSolid(p))return false;
   //0x421d10 may dispatch a deletion-marked spit again before its manager turn.
   // Shield sensor0x433a40 is non-solid; body geometry remains ordinary.
   const radius=shot.kind==='milk'?Math.trunc(p.radius):Math.trunc(p.radius+shot.radius),dx=p.x-shot.x,dy=p.y-shot.y,dz=shot.z-p.z;
   const vertical=shot.kind==='milk'?dz>=0&&dz<=radius:Math.abs(dz)<=radius;
   const planar=Math.abs(dx)<=radius&&Math.abs(dy)<=radius&&(shot.kind==='milk'||nativeDistance(dx,dy).distance<=radius);
   if(!p.alive||p.slot===shot.creator||!vertical||!planar)return false;
-  if(shot.kind==='bubble'){this.capturePlayer(p,shot.creator,shot.age??0,shot.objectId);shot.contactSolid=false;}
+  if(shot.kind==='bubble'){if(!shot.removePending)this.capturePlayer(p,shot.creator,shot.age??0,shot.objectId);shot.contactSolid=false;}
   else{p.pending.x=nativeMul(nativeCos(shot.angle??nativeHeading(shot.dx,shot.dy)),shot.force);p.pending.y=nativeMul(nativeSin(shot.angle??nativeHeading(shot.dx,shot.dy)),shot.force);if(shot.kind==='milk'){shot.target=p.slot;shot.contactSolid=false;}}
   shot.hit=true;shot.hitTarget=p.slot;shot.life=0;p.lastImpact={tick:this.tick,kind:shot.kind,source:shot.owner};this.effects.push({type:'hit',x:p.x,y:p.y,life:12});return true;
  }
@@ -314,19 +314,20 @@ export class World {
  updateProjectiles(shots=this.projectiles){
   shots:for(const shot of shots){
    const creator=this.players[shot.creator??shot.owner];
+   if(shot.removePending){shot.life=0;shot.deleted=true;continue;}
    if(shot.life<=0||!creator?.alive){shot.life=0;continue;}
    const milkReleased=shot.kind==='milk'&&(!creator.input.offense||creator.cool[2]<=stat(creator)[14]-stat(creator)[15]);
    shot.life--;shot.age=(shot.age??0)+1;
-   if(shot.kind==='bubble'){if(shot.age>=61){shot.life=0;continue;}if((this.tick&7)===0&&creator.aimTarget>=0)this.trackProjectile(shot,creator.aimTarget);shot.speed=0x2852+(this.frameRandom&0x1fff);}
+   if(shot.kind==='bubble'){if(shot.age>=61){shot.removePending=true;shot.life=0;continue;}if((this.tick&7)===0&&creator.aimTarget>=0)this.trackProjectile(shot,creator.aimTarget);shot.speed=0x2852+(this.frameRandom&0x1fff);}
    const motion=nativeProjectileMotion({position:[shot.x,shot.y,shot.z],direction:[shot.dx,shot.dy,shot.dz??0],speed:shot.speed,pending:shot.pending});[shot.x,shot.y,shot.z]=motion.position;[shot.dx,shot.dy,shot.dz]=motion.direction;shot.speed=motion.speed;shot.pending=motion.pending;shot.vz=motion.velocity[2];
    const floor=this.floor(shot.x,shot.y);
-   if(this.arena===5)for(const e of this.elevators){const result=nativePlatformProjectile({species:{spit:0x102,bubble:0x1be,milk:0x1bc}[shot.kind],position:[shot.x,shot.y,shot.z],direction:[shot.dx,shot.dy,shot.dz??0],diameter:Math.round(shot.radius*2)},e,this.tick,shot.angle,shot.target);[shot.x,shot.y,shot.z]=result.position;[shot.dx,shot.dy,shot.dz]=result.direction;shot.angle=result.angle;shot.target=result.target;if(result.lower){e.mode='lowering';this.event('ELEVDOWN');}if(result.remove){shot.life=0;continue shots;}}
+   if(this.arena===5)for(const e of this.elevators){const result=nativePlatformProjectile({species:{spit:0x102,bubble:0x1be,milk:0x1bc}[shot.kind],position:[shot.x,shot.y,shot.z],direction:[shot.dx,shot.dy,shot.dz??0],diameter:Math.round(shot.radius*2)},e,this.tick,shot.angle,shot.target);[shot.x,shot.y,shot.z]=result.position;[shot.dx,shot.dy,shot.dz]=result.direction;shot.angle=result.angle;shot.target=result.target;if(result.lower){e.mode='lowering';this.event('ELEVDOWN');}if(result.remove){shot.life=0;shot.removePending=true;continue shots;}}
 
-   if(nativeBoundaryMask(this.arena,shot.x,shot.y,Math.round(shot.radius*2))&255)shot.life=0;
-   if(shot.kind==='spit'){shot.pending[2]+=GRAVITY/2;if(floor!==null&&shot.z<floor)shot.life=0;}
-   if(shot.kind==='milk'){const target=this.players[shot.target],tracking=nativeMilkTracking({position:[shot.x,shot.y,shot.z],direction:[shot.dx,shot.dy,shot.dz??0]},shot.angle,target?.alive?{position:[target.x,target.y,target.z],pending:[target.pending.x,target.pending.y,target.pending.z]}:null,this.tick);shot.angle=tracking.angle;[shot.dx,shot.dy,shot.dz]=tracking.direction;if(target?.alive)[target.pending.x,target.pending.y,target.pending.z]=tracking.targetPending;if(milkReleased)shot.life=0;}
+   if(nativeBoundaryMask(this.arena,shot.x,shot.y,Math.round(shot.radius*2))&255)shot.removePending=true;
+   if(shot.kind==='spit'){shot.pending[2]+=GRAVITY/2;if(floor!==null&&shot.z<floor)shot.removePending=true;}
+   if(shot.kind==='milk'){const target=this.players[shot.target],tracking=nativeMilkTracking({position:[shot.x,shot.y,shot.z],direction:[shot.dx,shot.dy,shot.dz??0]},shot.angle,target?.alive?{position:[target.x,target.y,target.z],pending:[target.pending.x,target.pending.y,target.pending.z]}:null,this.tick);shot.angle=tracking.angle;[shot.dx,shot.dy,shot.dz]=tracking.direction;if(target?.alive)[target.pending.x,target.pending.y,target.pending.z]=tracking.targetPending;if(milkReleased)shot.removePending=true;}
    if(shot.life>0&&shot.kind==='bubble'&&floor!==null)shot.z=floor;
-  }this.projectiles=this.projectiles.filter(s=>s.life>0);
+  }this.projectiles=this.projectiles.filter(s=>s.life>0||s.removePending&&!s.deleted);
  }
  eliminate(p){const before=this.players.filter(t=>t.alive).length;p.alive=false;p.falling=false;p.second=before>=3?this.deaths.length:-1;if(p.second>=0)p.secondObjectId=this.nextObjectId++;this.deaths.push(p.slot);this.events.push({type:'eliminated',slot:p.slot});}
  cancelHumanCharge(){const p=this.players[0];p.chargeHeld=false;p.prev.charge=false;}

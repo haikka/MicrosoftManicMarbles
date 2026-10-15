@@ -1,0 +1,11 @@
+# Deferred projectile removal and capture transition
+
+Checkpoint v0.34.0. The actual manager/player/projectile fixture expands from54 to108 first updates by testing initially deletion-marked shots, plus18 second updates for live bubbles. It executes original0x439140, player callbacks, contact walker, hit callbacks, flight and bubble attachment transition/lift. Graphics and destructor cleanup retain the documented bypass limits. Original flags and the victim's attachment bit distinguish a recorded hit from an active capture.
+
+The browser now retains a projectile marked for removal by boundary, floor, milk release, platform or bubble expiry until its next effect-manager turn. It remains visible/contact-enabled in the intervening player phase if its solid flag was not cleared. At its manager turn it is removed without another flight update. This replaces eager end-of-flight removal. A deletion-marked bubble may record a target and clear contact membership, but its pending destructor takes precedence over the attachment initializer; it does not create a lasting capture. Spit retains its repeated pre-removal contacts, and milk still writes its hit force before removal.
+
+Bubble age60 remains live for the following player contact phase; age61's flight callback marks removal. The previous browser life counter removed the object one update too soon. The dedicated age gate now governs that interval.
+
+The second-update native traces expose and correct an extra capture delay. A live hit changes the bubble callback to initializer0x433060, which runs at its current manager turn. On the following update0x432eb0 queues steering/lift. Browser readyTick now suppresses only the current update, rather than also suppressing that following update. Queued lift still waits for the victim's subsequent integration to move it; this does not apply direct teleportation or stronger force.
+
+The108 first-update and18 second-update results agree with browser target positions, pending forces, projectile positions/target and active capture state. Remaining gaps include same-frame spawn traversal with cached next pointers, omitted visual/list nodes, full arena interleaving, orphan-source transitions and native attachment particles. This is scoped lifecycle recovery, not a full native scheduler or Windows runtime validation.

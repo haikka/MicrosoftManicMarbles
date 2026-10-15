@@ -2,7 +2,7 @@
 
 Goal: exhaust meaningful evidence-backed improvements recoverable from available files. A Git checkpoint is an intermediate result, not a reason to stop the investigation.
 
-Initial baseline: v0.18.0 / 42a629f. Current working checkpoint: v0.33.0 (player/projectile contact phase). Original files remain unchanged. Automated x86 helper comparisons are sampled proofs; no complete Windows runtime trace exists yet.
+Initial baseline: v0.18.0 / 42a629f. Current working checkpoint: v0.34.0 (deferred removal/capture transition). Original files remain unchanged. Automated x86 helper comparisons are sampled proofs; no complete Windows runtime trace exists yet.
 
 | Area | Current evidence / integration | Next defensible investigation | Status |
 |---|---|---|---|
@@ -54,3 +54,5 @@ Scream recovery:640 native pulse cases and320 live browser directional compariso
 Ordinary rolling recovery:640 native selector/phase pairs;576 full player updates now additionally compare base, step, phase, drift history/mask and heading with initialized scene tables. Pre-contact selection and jump-start cadence translated. Rendering projection/secondary layers and object scheduling remain open. Goal remains active.
 
 Player/projectile phase recovery:54 full native manager updates and80 original effect-list traversals. Hits now occur before victim integration with pre-flight projectile position; forces are consumed on the next player callback. Newer spit traverses first at1000; reprioritized200 effects remain FIFO.360 hit fixtures additionally verify contact/deletion flags. Cached-next spawn, deferred removal and arena/node combinations remain meaningful next work. Goal remains active.
+
+Deferred removal:108 combined native first updates plus18 bubble second updates. Pending-delete shots retain contact until their manager turn; marked bubbles cannot start lasting captures. Bubble age60 stays live, and capture steering/lift begins one update sooner, matching the attachment transition. Cached-next spawns, orphan sources, rare rules and renderer remain meaningful next work. Goal remains active.

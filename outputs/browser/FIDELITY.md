@@ -239,3 +239,7 @@ Replaced post-movement atan2 selection with original pre-contact normalized head
 ## Build0.33.0: player/projectile contact order
 
 54 actual manager/player/projectile updates establish hits during the player contact walk before movement, queued force consumption on the next update and no post-hit flight. Removed the browser-only post-flight player hit pass.80 original list traversals verify priority200 FIFO effects versus default1000 LIFO spit. Original hit fixtures also verify retained/cleared contact flags. Cached-next spawn/deletion scheduling remains incomplete; see PLAYER_PROJECTILE_ORDER_FIDELITY.md.
+
+## Build0.34.0: deferred removal and capture transition
+
+108 native combined first updates plus18 bubble second updates verify deletion-marked contacts, the inactive capture of an already-marked bubble and next-update steering/lift. Projectiles now await their next manager turn after flight marks removal. Bubble age60 remains live. Removed an extra browser capture delay. See PROJECTILE_REMOVAL_FIDELITY.md.

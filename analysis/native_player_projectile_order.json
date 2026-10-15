@@ -5,6 +5,7 @@
     {
       "kind": "spit",
       "targetMoving": false,
+      "marked": false,
       "offset": -65536,
       "result": {
         "targetPosition": [
@@ -23,6 +24,7 @@
           0
         ],
         "projectileTarget": -1,
+        "captured": false,
         "trace": [
           {
             "entry": "0x415e20",
@@ -70,6 +72,7 @@
     {
       "kind": "spit",
       "targetMoving": false,
+      "marked": false,
       "offset": -49152,
       "result": {
         "targetPosition": [
@@ -88,6 +91,7 @@
           0
         ],
         "projectileTarget": -1,
+        "captured": false,
         "trace": [
           {
             "entry": "0x415e20",
@@ -135,6 +139,7 @@
     {
       "kind": "spit",
       "targetMoving": false,
+      "marked": false,
       "offset": -36864,
       "result": {
         "targetPosition": [
@@ -153,6 +158,7 @@
           0
         ],
         "projectileTarget": 1,
+        "captured": false,
         "trace": [
           {
             "entry": "0x415e20",
@@ -190,6 +196,7 @@
     {
       "kind": "spit",
       "targetMoving": false,
+      "marked": false,
       "offset": -24576,
       "result": {
         "targetPosition": [
@@ -208,6 +215,7 @@
           0
         ],
         "projectileTarget": 1,
+        "captured": false,
         "trace": [
           {
             "entry": "0x415e20",
@@ -245,6 +253,7 @@
     {
       "kind": "spit",
       "targetMoving": false,
+      "marked": false,
       "offset": 0,
       "result": {
         "targetPosition": [
@@ -263,6 +272,7 @@
           0
         ],
         "projectileTarget": 1,
+        "captured": false,
         "trace": [
           {
             "entry": "0x415e20",
@@ -300,6 +310,7 @@
     {
       "kind": "spit",
       "targetMoving": false,
+      "marked": false,
       "offset": 24576,
       "result": {
         "targetPosition": [
@@ -318,6 +329,7 @@
           0
         ],
         "projectileTarget": 1,
+        "captured": false,
         "trace": [
           {
             "entry": "0x415e20",
@@ -355,6 +367,7 @@
     {
       "kind": "spit",
       "targetMoving": false,
+      "marked": false,
       "offset": 36864,
       "result": {
         "targetPosition": [
@@ -373,6 +386,7 @@
           0
         ],
         "projectileTarget": 1,
+        "captured": false,
         "trace": [
           {
             "entry": "0x415e20",
@@ -410,6 +424,7 @@
     {
       "kind": "spit",
       "targetMoving": false,
+      "marked": false,
       "offset": 49152,
       "result": {
         "targetPosition": [
@@ -428,6 +443,7 @@
           0
         ],
         "projectileTarget": -1,
+        "captured": false,
         "trace": [
           {
             "entry": "0x415e20",
@@ -475,6 +491,7 @@
     {
       "kind": "spit",
       "targetMoving": false,
+      "marked": false,
       "offset": 65536,
       "result": {
         "targetPosition": [
@@ -493,6 +510,7 @@
           0
         ],
         "projectileTarget": -1,
+        "captured": false,
         "trace": [
           {
             "entry": "0x415e20",
@@ -539,7 +557,521 @@
     },
     {
       "kind": "spit",
+      "targetMoving": false,
+      "marked": true,
+      "offset": -65536,
+      "result": {
+        "targetPosition": [
+          0,
+          0,
+          0
+        ],
+        "targetPending": [
+          0,
+          0,
+          0
+        ],
+        "projectilePosition": [
+          -65536,
+          0,
+          0
+        ],
+        "projectileTarget": -1,
+        "captured": false,
+        "trace": [
+          {
+            "entry": "0x415e20",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x4325a0",
+            "object": 2121728,
+            "other": 2105344
+          },
+          {
+            "entry": "0x415e20",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x4325a0",
+            "object": 2121728,
+            "other": 2113536
+          }
+        ]
+      }
+    },
+    {
+      "kind": "spit",
+      "targetMoving": false,
+      "marked": true,
+      "offset": -49152,
+      "result": {
+        "targetPosition": [
+          0,
+          0,
+          0
+        ],
+        "targetPending": [
+          0,
+          0,
+          0
+        ],
+        "projectilePosition": [
+          -49152,
+          0,
+          0
+        ],
+        "projectileTarget": -1,
+        "captured": false,
+        "trace": [
+          {
+            "entry": "0x415e20",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x4325a0",
+            "object": 2121728,
+            "other": 2105344
+          },
+          {
+            "entry": "0x415e20",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x4325a0",
+            "object": 2121728,
+            "other": 2113536
+          }
+        ]
+      }
+    },
+    {
+      "kind": "spit",
+      "targetMoving": false,
+      "marked": true,
+      "offset": -36864,
+      "result": {
+        "targetPosition": [
+          0,
+          0,
+          0
+        ],
+        "targetPending": [
+          23592,
+          0,
+          0
+        ],
+        "projectilePosition": [
+          -36864,
+          0,
+          0
+        ],
+        "projectileTarget": 1,
+        "captured": false,
+        "trace": [
+          {
+            "entry": "0x415e20",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x4325a0",
+            "object": 2121728,
+            "other": 2105344
+          },
+          {
+            "entry": "0x415e20",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x4325a0",
+            "object": 2121728,
+            "other": 2113536
+          }
+        ]
+      }
+    },
+    {
+      "kind": "spit",
+      "targetMoving": false,
+      "marked": true,
+      "offset": -24576,
+      "result": {
+        "targetPosition": [
+          0,
+          0,
+          0
+        ],
+        "targetPending": [
+          23592,
+          0,
+          0
+        ],
+        "projectilePosition": [
+          -24576,
+          0,
+          0
+        ],
+        "projectileTarget": 1,
+        "captured": false,
+        "trace": [
+          {
+            "entry": "0x415e20",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x4325a0",
+            "object": 2121728,
+            "other": 2105344
+          },
+          {
+            "entry": "0x415e20",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x4325a0",
+            "object": 2121728,
+            "other": 2113536
+          }
+        ]
+      }
+    },
+    {
+      "kind": "spit",
+      "targetMoving": false,
+      "marked": true,
+      "offset": 0,
+      "result": {
+        "targetPosition": [
+          0,
+          0,
+          0
+        ],
+        "targetPending": [
+          23592,
+          0,
+          0
+        ],
+        "projectilePosition": [
+          0,
+          0,
+          0
+        ],
+        "projectileTarget": 1,
+        "captured": false,
+        "trace": [
+          {
+            "entry": "0x415e20",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x4325a0",
+            "object": 2121728,
+            "other": 2105344
+          },
+          {
+            "entry": "0x415e20",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x4325a0",
+            "object": 2121728,
+            "other": 2113536
+          }
+        ]
+      }
+    },
+    {
+      "kind": "spit",
+      "targetMoving": false,
+      "marked": true,
+      "offset": 24576,
+      "result": {
+        "targetPosition": [
+          0,
+          0,
+          0
+        ],
+        "targetPending": [
+          23592,
+          0,
+          0
+        ],
+        "projectilePosition": [
+          24576,
+          0,
+          0
+        ],
+        "projectileTarget": 1,
+        "captured": false,
+        "trace": [
+          {
+            "entry": "0x415e20",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x4325a0",
+            "object": 2121728,
+            "other": 2105344
+          },
+          {
+            "entry": "0x415e20",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x4325a0",
+            "object": 2121728,
+            "other": 2113536
+          }
+        ]
+      }
+    },
+    {
+      "kind": "spit",
+      "targetMoving": false,
+      "marked": true,
+      "offset": 36864,
+      "result": {
+        "targetPosition": [
+          0,
+          0,
+          0
+        ],
+        "targetPending": [
+          23592,
+          0,
+          0
+        ],
+        "projectilePosition": [
+          36864,
+          0,
+          0
+        ],
+        "projectileTarget": 1,
+        "captured": false,
+        "trace": [
+          {
+            "entry": "0x415e20",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x4325a0",
+            "object": 2121728,
+            "other": 2105344
+          },
+          {
+            "entry": "0x415e20",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x4325a0",
+            "object": 2121728,
+            "other": 2113536
+          }
+        ]
+      }
+    },
+    {
+      "kind": "spit",
+      "targetMoving": false,
+      "marked": true,
+      "offset": 49152,
+      "result": {
+        "targetPosition": [
+          0,
+          0,
+          0
+        ],
+        "targetPending": [
+          0,
+          0,
+          0
+        ],
+        "projectilePosition": [
+          49152,
+          0,
+          0
+        ],
+        "projectileTarget": -1,
+        "captured": false,
+        "trace": [
+          {
+            "entry": "0x415e20",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x4325a0",
+            "object": 2121728,
+            "other": 2105344
+          },
+          {
+            "entry": "0x415e20",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x4325a0",
+            "object": 2121728,
+            "other": 2113536
+          }
+        ]
+      }
+    },
+    {
+      "kind": "spit",
+      "targetMoving": false,
+      "marked": true,
+      "offset": 65536,
+      "result": {
+        "targetPosition": [
+          0,
+          0,
+          0
+        ],
+        "targetPending": [
+          0,
+          0,
+          0
+        ],
+        "projectilePosition": [
+          65536,
+          0,
+          0
+        ],
+        "projectileTarget": -1,
+        "captured": false,
+        "trace": [
+          {
+            "entry": "0x415e20",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x4325a0",
+            "object": 2121728,
+            "other": 2105344
+          },
+          {
+            "entry": "0x415e20",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x4325a0",
+            "object": 2121728,
+            "other": 2113536
+          }
+        ]
+      }
+    },
+    {
+      "kind": "spit",
       "targetMoving": true,
+      "marked": false,
       "offset": -65536,
       "result": {
         "targetPosition": [
@@ -558,6 +1090,7 @@
           0
         ],
         "projectileTarget": -1,
+        "captured": false,
         "trace": [
           {
             "entry": "0x415e20",
@@ -605,6 +1138,7 @@
     {
       "kind": "spit",
       "targetMoving": true,
+      "marked": false,
       "offset": -49152,
       "result": {
         "targetPosition": [
@@ -623,6 +1157,7 @@
           0
         ],
         "projectileTarget": -1,
+        "captured": false,
         "trace": [
           {
             "entry": "0x415e20",
@@ -670,6 +1205,7 @@
     {
       "kind": "spit",
       "targetMoving": true,
+      "marked": false,
       "offset": -36864,
       "result": {
         "targetPosition": [
@@ -688,6 +1224,7 @@
           0
         ],
         "projectileTarget": 1,
+        "captured": false,
         "trace": [
           {
             "entry": "0x415e20",
@@ -725,6 +1262,7 @@
     {
       "kind": "spit",
       "targetMoving": true,
+      "marked": false,
       "offset": -24576,
       "result": {
         "targetPosition": [
@@ -743,6 +1281,7 @@
           0
         ],
         "projectileTarget": 1,
+        "captured": false,
         "trace": [
           {
             "entry": "0x415e20",
@@ -780,6 +1319,7 @@
     {
       "kind": "spit",
       "targetMoving": true,
+      "marked": false,
       "offset": 0,
       "result": {
         "targetPosition": [
@@ -798,6 +1338,7 @@
           0
         ],
         "projectileTarget": 1,
+        "captured": false,
         "trace": [
           {
             "entry": "0x415e20",
@@ -835,6 +1376,7 @@
     {
       "kind": "spit",
       "targetMoving": true,
+      "marked": false,
       "offset": 24576,
       "result": {
         "targetPosition": [
@@ -853,6 +1395,7 @@
           0
         ],
         "projectileTarget": 1,
+        "captured": false,
         "trace": [
           {
             "entry": "0x415e20",
@@ -890,6 +1433,7 @@
     {
       "kind": "spit",
       "targetMoving": true,
+      "marked": false,
       "offset": 36864,
       "result": {
         "targetPosition": [
@@ -908,6 +1452,7 @@
           0
         ],
         "projectileTarget": 1,
+        "captured": false,
         "trace": [
           {
             "entry": "0x415e20",
@@ -945,6 +1490,7 @@
     {
       "kind": "spit",
       "targetMoving": true,
+      "marked": false,
       "offset": 49152,
       "result": {
         "targetPosition": [
@@ -963,6 +1509,7 @@
           0
         ],
         "projectileTarget": -1,
+        "captured": false,
         "trace": [
           {
             "entry": "0x415e20",
@@ -1010,6 +1557,7 @@
     {
       "kind": "spit",
       "targetMoving": true,
+      "marked": false,
       "offset": 65536,
       "result": {
         "targetPosition": [
@@ -1028,6 +1576,7 @@
           0
         ],
         "projectileTarget": -1,
+        "captured": false,
         "trace": [
           {
             "entry": "0x415e20",
@@ -1068,6 +1617,519 @@
             "entry": "0x421d10",
             "object": 2121728,
             "other": null
+          }
+        ]
+      }
+    },
+    {
+      "kind": "spit",
+      "targetMoving": true,
+      "marked": true,
+      "offset": -65536,
+      "result": {
+        "targetPosition": [
+          2850,
+          0,
+          0
+        ],
+        "targetPending": [
+          0,
+          0,
+          0
+        ],
+        "projectilePosition": [
+          -65536,
+          0,
+          0
+        ],
+        "projectileTarget": -1,
+        "captured": false,
+        "trace": [
+          {
+            "entry": "0x415e20",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x4325a0",
+            "object": 2121728,
+            "other": 2105344
+          },
+          {
+            "entry": "0x415e20",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x4325a0",
+            "object": 2121728,
+            "other": 2113536
+          }
+        ]
+      }
+    },
+    {
+      "kind": "spit",
+      "targetMoving": true,
+      "marked": true,
+      "offset": -49152,
+      "result": {
+        "targetPosition": [
+          2850,
+          0,
+          0
+        ],
+        "targetPending": [
+          0,
+          0,
+          0
+        ],
+        "projectilePosition": [
+          -49152,
+          0,
+          0
+        ],
+        "projectileTarget": -1,
+        "captured": false,
+        "trace": [
+          {
+            "entry": "0x415e20",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x4325a0",
+            "object": 2121728,
+            "other": 2105344
+          },
+          {
+            "entry": "0x415e20",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x4325a0",
+            "object": 2121728,
+            "other": 2113536
+          }
+        ]
+      }
+    },
+    {
+      "kind": "spit",
+      "targetMoving": true,
+      "marked": true,
+      "offset": -36864,
+      "result": {
+        "targetPosition": [
+          2850,
+          0,
+          0
+        ],
+        "targetPending": [
+          23592,
+          0,
+          0
+        ],
+        "projectilePosition": [
+          -36864,
+          0,
+          0
+        ],
+        "projectileTarget": 1,
+        "captured": false,
+        "trace": [
+          {
+            "entry": "0x415e20",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x4325a0",
+            "object": 2121728,
+            "other": 2105344
+          },
+          {
+            "entry": "0x415e20",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x4325a0",
+            "object": 2121728,
+            "other": 2113536
+          }
+        ]
+      }
+    },
+    {
+      "kind": "spit",
+      "targetMoving": true,
+      "marked": true,
+      "offset": -24576,
+      "result": {
+        "targetPosition": [
+          2850,
+          0,
+          0
+        ],
+        "targetPending": [
+          23592,
+          0,
+          0
+        ],
+        "projectilePosition": [
+          -24576,
+          0,
+          0
+        ],
+        "projectileTarget": 1,
+        "captured": false,
+        "trace": [
+          {
+            "entry": "0x415e20",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x4325a0",
+            "object": 2121728,
+            "other": 2105344
+          },
+          {
+            "entry": "0x415e20",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x4325a0",
+            "object": 2121728,
+            "other": 2113536
+          }
+        ]
+      }
+    },
+    {
+      "kind": "spit",
+      "targetMoving": true,
+      "marked": true,
+      "offset": 0,
+      "result": {
+        "targetPosition": [
+          2850,
+          0,
+          0
+        ],
+        "targetPending": [
+          23592,
+          0,
+          0
+        ],
+        "projectilePosition": [
+          0,
+          0,
+          0
+        ],
+        "projectileTarget": 1,
+        "captured": false,
+        "trace": [
+          {
+            "entry": "0x415e20",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x4325a0",
+            "object": 2121728,
+            "other": 2105344
+          },
+          {
+            "entry": "0x415e20",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x4325a0",
+            "object": 2121728,
+            "other": 2113536
+          }
+        ]
+      }
+    },
+    {
+      "kind": "spit",
+      "targetMoving": true,
+      "marked": true,
+      "offset": 24576,
+      "result": {
+        "targetPosition": [
+          2850,
+          0,
+          0
+        ],
+        "targetPending": [
+          23592,
+          0,
+          0
+        ],
+        "projectilePosition": [
+          24576,
+          0,
+          0
+        ],
+        "projectileTarget": 1,
+        "captured": false,
+        "trace": [
+          {
+            "entry": "0x415e20",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x4325a0",
+            "object": 2121728,
+            "other": 2105344
+          },
+          {
+            "entry": "0x415e20",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x4325a0",
+            "object": 2121728,
+            "other": 2113536
+          }
+        ]
+      }
+    },
+    {
+      "kind": "spit",
+      "targetMoving": true,
+      "marked": true,
+      "offset": 36864,
+      "result": {
+        "targetPosition": [
+          2850,
+          0,
+          0
+        ],
+        "targetPending": [
+          23592,
+          0,
+          0
+        ],
+        "projectilePosition": [
+          36864,
+          0,
+          0
+        ],
+        "projectileTarget": 1,
+        "captured": false,
+        "trace": [
+          {
+            "entry": "0x415e20",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x4325a0",
+            "object": 2121728,
+            "other": 2105344
+          },
+          {
+            "entry": "0x415e20",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x4325a0",
+            "object": 2121728,
+            "other": 2113536
+          }
+        ]
+      }
+    },
+    {
+      "kind": "spit",
+      "targetMoving": true,
+      "marked": true,
+      "offset": 49152,
+      "result": {
+        "targetPosition": [
+          2850,
+          0,
+          0
+        ],
+        "targetPending": [
+          0,
+          0,
+          0
+        ],
+        "projectilePosition": [
+          49152,
+          0,
+          0
+        ],
+        "projectileTarget": -1,
+        "captured": false,
+        "trace": [
+          {
+            "entry": "0x415e20",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x4325a0",
+            "object": 2121728,
+            "other": 2105344
+          },
+          {
+            "entry": "0x415e20",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x4325a0",
+            "object": 2121728,
+            "other": 2113536
+          }
+        ]
+      }
+    },
+    {
+      "kind": "spit",
+      "targetMoving": true,
+      "marked": true,
+      "offset": 65536,
+      "result": {
+        "targetPosition": [
+          2850,
+          0,
+          0
+        ],
+        "targetPending": [
+          0,
+          0,
+          0
+        ],
+        "projectilePosition": [
+          65536,
+          0,
+          0
+        ],
+        "projectileTarget": -1,
+        "captured": false,
+        "trace": [
+          {
+            "entry": "0x415e20",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x4325a0",
+            "object": 2121728,
+            "other": 2105344
+          },
+          {
+            "entry": "0x415e20",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x4325a0",
+            "object": 2121728,
+            "other": 2113536
           }
         ]
       }
@@ -1075,6 +2137,7 @@
     {
       "kind": "milk",
       "targetMoving": false,
+      "marked": false,
       "offset": -65536,
       "result": {
         "targetPosition": [
@@ -1093,6 +2156,7 @@
           0
         ],
         "projectileTarget": -1,
+        "captured": false,
         "trace": [
           {
             "entry": "0x415e20",
@@ -1140,6 +2204,7 @@
     {
       "kind": "milk",
       "targetMoving": false,
+      "marked": false,
       "offset": -49152,
       "result": {
         "targetPosition": [
@@ -1158,6 +2223,7 @@
           0
         ],
         "projectileTarget": -1,
+        "captured": false,
         "trace": [
           {
             "entry": "0x415e20",
@@ -1205,6 +2271,7 @@
     {
       "kind": "milk",
       "targetMoving": false,
+      "marked": false,
       "offset": -36864,
       "result": {
         "targetPosition": [
@@ -1223,6 +2290,7 @@
           0
         ],
         "projectileTarget": -1,
+        "captured": false,
         "trace": [
           {
             "entry": "0x415e20",
@@ -1270,6 +2338,7 @@
     {
       "kind": "milk",
       "targetMoving": false,
+      "marked": false,
       "offset": -24576,
       "result": {
         "targetPosition": [
@@ -1288,6 +2357,7 @@
           0
         ],
         "projectileTarget": 1,
+        "captured": false,
         "trace": [
           {
             "entry": "0x415e20",
@@ -1325,6 +2395,7 @@
     {
       "kind": "milk",
       "targetMoving": false,
+      "marked": false,
       "offset": 0,
       "result": {
         "targetPosition": [
@@ -1343,6 +2414,7 @@
           0
         ],
         "projectileTarget": 1,
+        "captured": false,
         "trace": [
           {
             "entry": "0x415e20",
@@ -1380,6 +2452,7 @@
     {
       "kind": "milk",
       "targetMoving": false,
+      "marked": false,
       "offset": 24576,
       "result": {
         "targetPosition": [
@@ -1398,6 +2471,7 @@
           0
         ],
         "projectileTarget": 1,
+        "captured": false,
         "trace": [
           {
             "entry": "0x415e20",
@@ -1435,6 +2509,7 @@
     {
       "kind": "milk",
       "targetMoving": false,
+      "marked": false,
       "offset": 36864,
       "result": {
         "targetPosition": [
@@ -1453,6 +2528,7 @@
           0
         ],
         "projectileTarget": -1,
+        "captured": false,
         "trace": [
           {
             "entry": "0x415e20",
@@ -1500,6 +2576,7 @@
     {
       "kind": "milk",
       "targetMoving": false,
+      "marked": false,
       "offset": 49152,
       "result": {
         "targetPosition": [
@@ -1518,6 +2595,7 @@
           0
         ],
         "projectileTarget": -1,
+        "captured": false,
         "trace": [
           {
             "entry": "0x415e20",
@@ -1565,6 +2643,7 @@
     {
       "kind": "milk",
       "targetMoving": false,
+      "marked": false,
       "offset": 65536,
       "result": {
         "targetPosition": [
@@ -1583,6 +2662,7 @@
           0
         ],
         "projectileTarget": -1,
+        "captured": false,
         "trace": [
           {
             "entry": "0x415e20",
@@ -1629,7 +2709,521 @@
     },
     {
       "kind": "milk",
+      "targetMoving": false,
+      "marked": true,
+      "offset": -65536,
+      "result": {
+        "targetPosition": [
+          0,
+          0,
+          0
+        ],
+        "targetPending": [
+          0,
+          0,
+          0
+        ],
+        "projectilePosition": [
+          -65536,
+          0,
+          0
+        ],
+        "projectileTarget": -1,
+        "captured": false,
+        "trace": [
+          {
+            "entry": "0x415e20",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x435780",
+            "object": 2121728,
+            "other": 2105344
+          },
+          {
+            "entry": "0x415e20",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x435780",
+            "object": 2121728,
+            "other": 2113536
+          }
+        ]
+      }
+    },
+    {
+      "kind": "milk",
+      "targetMoving": false,
+      "marked": true,
+      "offset": -49152,
+      "result": {
+        "targetPosition": [
+          0,
+          0,
+          0
+        ],
+        "targetPending": [
+          0,
+          0,
+          0
+        ],
+        "projectilePosition": [
+          -49152,
+          0,
+          0
+        ],
+        "projectileTarget": -1,
+        "captured": false,
+        "trace": [
+          {
+            "entry": "0x415e20",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x435780",
+            "object": 2121728,
+            "other": 2105344
+          },
+          {
+            "entry": "0x415e20",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x435780",
+            "object": 2121728,
+            "other": 2113536
+          }
+        ]
+      }
+    },
+    {
+      "kind": "milk",
+      "targetMoving": false,
+      "marked": true,
+      "offset": -36864,
+      "result": {
+        "targetPosition": [
+          0,
+          0,
+          0
+        ],
+        "targetPending": [
+          0,
+          0,
+          0
+        ],
+        "projectilePosition": [
+          -36864,
+          0,
+          0
+        ],
+        "projectileTarget": -1,
+        "captured": false,
+        "trace": [
+          {
+            "entry": "0x415e20",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x435780",
+            "object": 2121728,
+            "other": 2105344
+          },
+          {
+            "entry": "0x415e20",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x435780",
+            "object": 2121728,
+            "other": 2113536
+          }
+        ]
+      }
+    },
+    {
+      "kind": "milk",
+      "targetMoving": false,
+      "marked": true,
+      "offset": -24576,
+      "result": {
+        "targetPosition": [
+          0,
+          0,
+          0
+        ],
+        "targetPending": [
+          15728,
+          0,
+          0
+        ],
+        "projectilePosition": [
+          -24576,
+          0,
+          0
+        ],
+        "projectileTarget": 1,
+        "captured": false,
+        "trace": [
+          {
+            "entry": "0x415e20",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x435780",
+            "object": 2121728,
+            "other": 2105344
+          },
+          {
+            "entry": "0x415e20",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x435780",
+            "object": 2121728,
+            "other": 2113536
+          }
+        ]
+      }
+    },
+    {
+      "kind": "milk",
+      "targetMoving": false,
+      "marked": true,
+      "offset": 0,
+      "result": {
+        "targetPosition": [
+          0,
+          0,
+          0
+        ],
+        "targetPending": [
+          15728,
+          0,
+          0
+        ],
+        "projectilePosition": [
+          0,
+          0,
+          0
+        ],
+        "projectileTarget": 1,
+        "captured": false,
+        "trace": [
+          {
+            "entry": "0x415e20",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x435780",
+            "object": 2121728,
+            "other": 2105344
+          },
+          {
+            "entry": "0x415e20",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x435780",
+            "object": 2121728,
+            "other": 2113536
+          }
+        ]
+      }
+    },
+    {
+      "kind": "milk",
+      "targetMoving": false,
+      "marked": true,
+      "offset": 24576,
+      "result": {
+        "targetPosition": [
+          0,
+          0,
+          0
+        ],
+        "targetPending": [
+          15728,
+          0,
+          0
+        ],
+        "projectilePosition": [
+          24576,
+          0,
+          0
+        ],
+        "projectileTarget": 1,
+        "captured": false,
+        "trace": [
+          {
+            "entry": "0x415e20",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x435780",
+            "object": 2121728,
+            "other": 2105344
+          },
+          {
+            "entry": "0x415e20",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x435780",
+            "object": 2121728,
+            "other": 2113536
+          }
+        ]
+      }
+    },
+    {
+      "kind": "milk",
+      "targetMoving": false,
+      "marked": true,
+      "offset": 36864,
+      "result": {
+        "targetPosition": [
+          0,
+          0,
+          0
+        ],
+        "targetPending": [
+          0,
+          0,
+          0
+        ],
+        "projectilePosition": [
+          36864,
+          0,
+          0
+        ],
+        "projectileTarget": -1,
+        "captured": false,
+        "trace": [
+          {
+            "entry": "0x415e20",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x435780",
+            "object": 2121728,
+            "other": 2105344
+          },
+          {
+            "entry": "0x415e20",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x435780",
+            "object": 2121728,
+            "other": 2113536
+          }
+        ]
+      }
+    },
+    {
+      "kind": "milk",
+      "targetMoving": false,
+      "marked": true,
+      "offset": 49152,
+      "result": {
+        "targetPosition": [
+          0,
+          0,
+          0
+        ],
+        "targetPending": [
+          0,
+          0,
+          0
+        ],
+        "projectilePosition": [
+          49152,
+          0,
+          0
+        ],
+        "projectileTarget": -1,
+        "captured": false,
+        "trace": [
+          {
+            "entry": "0x415e20",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x435780",
+            "object": 2121728,
+            "other": 2105344
+          },
+          {
+            "entry": "0x415e20",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x435780",
+            "object": 2121728,
+            "other": 2113536
+          }
+        ]
+      }
+    },
+    {
+      "kind": "milk",
+      "targetMoving": false,
+      "marked": true,
+      "offset": 65536,
+      "result": {
+        "targetPosition": [
+          0,
+          0,
+          0
+        ],
+        "targetPending": [
+          0,
+          0,
+          0
+        ],
+        "projectilePosition": [
+          65536,
+          0,
+          0
+        ],
+        "projectileTarget": -1,
+        "captured": false,
+        "trace": [
+          {
+            "entry": "0x415e20",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x435780",
+            "object": 2121728,
+            "other": 2105344
+          },
+          {
+            "entry": "0x415e20",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x435780",
+            "object": 2121728,
+            "other": 2113536
+          }
+        ]
+      }
+    },
+    {
+      "kind": "milk",
       "targetMoving": true,
+      "marked": false,
       "offset": -65536,
       "result": {
         "targetPosition": [
@@ -1648,6 +3242,7 @@
           0
         ],
         "projectileTarget": -1,
+        "captured": false,
         "trace": [
           {
             "entry": "0x415e20",
@@ -1695,6 +3290,7 @@
     {
       "kind": "milk",
       "targetMoving": true,
+      "marked": false,
       "offset": -49152,
       "result": {
         "targetPosition": [
@@ -1713,6 +3309,7 @@
           0
         ],
         "projectileTarget": -1,
+        "captured": false,
         "trace": [
           {
             "entry": "0x415e20",
@@ -1760,6 +3357,7 @@
     {
       "kind": "milk",
       "targetMoving": true,
+      "marked": false,
       "offset": -36864,
       "result": {
         "targetPosition": [
@@ -1778,6 +3376,7 @@
           0
         ],
         "projectileTarget": -1,
+        "captured": false,
         "trace": [
           {
             "entry": "0x415e20",
@@ -1825,6 +3424,7 @@
     {
       "kind": "milk",
       "targetMoving": true,
+      "marked": false,
       "offset": -24576,
       "result": {
         "targetPosition": [
@@ -1843,6 +3443,7 @@
           0
         ],
         "projectileTarget": 1,
+        "captured": false,
         "trace": [
           {
             "entry": "0x415e20",
@@ -1880,6 +3481,7 @@
     {
       "kind": "milk",
       "targetMoving": true,
+      "marked": false,
       "offset": 0,
       "result": {
         "targetPosition": [
@@ -1898,6 +3500,7 @@
           0
         ],
         "projectileTarget": 1,
+        "captured": false,
         "trace": [
           {
             "entry": "0x415e20",
@@ -1935,6 +3538,7 @@
     {
       "kind": "milk",
       "targetMoving": true,
+      "marked": false,
       "offset": 24576,
       "result": {
         "targetPosition": [
@@ -1953,6 +3557,7 @@
           0
         ],
         "projectileTarget": 1,
+        "captured": false,
         "trace": [
           {
             "entry": "0x415e20",
@@ -1990,6 +3595,7 @@
     {
       "kind": "milk",
       "targetMoving": true,
+      "marked": false,
       "offset": 36864,
       "result": {
         "targetPosition": [
@@ -2008,6 +3614,7 @@
           0
         ],
         "projectileTarget": -1,
+        "captured": false,
         "trace": [
           {
             "entry": "0x415e20",
@@ -2055,6 +3662,7 @@
     {
       "kind": "milk",
       "targetMoving": true,
+      "marked": false,
       "offset": 49152,
       "result": {
         "targetPosition": [
@@ -2073,6 +3681,7 @@
           0
         ],
         "projectileTarget": -1,
+        "captured": false,
         "trace": [
           {
             "entry": "0x415e20",
@@ -2120,6 +3729,7 @@
     {
       "kind": "milk",
       "targetMoving": true,
+      "marked": false,
       "offset": 65536,
       "result": {
         "targetPosition": [
@@ -2138,6 +3748,7 @@
           0
         ],
         "projectileTarget": -1,
+        "captured": false,
         "trace": [
           {
             "entry": "0x415e20",
@@ -2183,8 +3794,522 @@
       }
     },
     {
+      "kind": "milk",
+      "targetMoving": true,
+      "marked": true,
+      "offset": -65536,
+      "result": {
+        "targetPosition": [
+          2850,
+          0,
+          0
+        ],
+        "targetPending": [
+          0,
+          0,
+          0
+        ],
+        "projectilePosition": [
+          -65536,
+          0,
+          0
+        ],
+        "projectileTarget": -1,
+        "captured": false,
+        "trace": [
+          {
+            "entry": "0x415e20",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x435780",
+            "object": 2121728,
+            "other": 2105344
+          },
+          {
+            "entry": "0x415e20",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x435780",
+            "object": 2121728,
+            "other": 2113536
+          }
+        ]
+      }
+    },
+    {
+      "kind": "milk",
+      "targetMoving": true,
+      "marked": true,
+      "offset": -49152,
+      "result": {
+        "targetPosition": [
+          2850,
+          0,
+          0
+        ],
+        "targetPending": [
+          0,
+          0,
+          0
+        ],
+        "projectilePosition": [
+          -49152,
+          0,
+          0
+        ],
+        "projectileTarget": -1,
+        "captured": false,
+        "trace": [
+          {
+            "entry": "0x415e20",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x435780",
+            "object": 2121728,
+            "other": 2105344
+          },
+          {
+            "entry": "0x415e20",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x435780",
+            "object": 2121728,
+            "other": 2113536
+          }
+        ]
+      }
+    },
+    {
+      "kind": "milk",
+      "targetMoving": true,
+      "marked": true,
+      "offset": -36864,
+      "result": {
+        "targetPosition": [
+          2850,
+          0,
+          0
+        ],
+        "targetPending": [
+          0,
+          0,
+          0
+        ],
+        "projectilePosition": [
+          -36864,
+          0,
+          0
+        ],
+        "projectileTarget": -1,
+        "captured": false,
+        "trace": [
+          {
+            "entry": "0x415e20",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x435780",
+            "object": 2121728,
+            "other": 2105344
+          },
+          {
+            "entry": "0x415e20",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x435780",
+            "object": 2121728,
+            "other": 2113536
+          }
+        ]
+      }
+    },
+    {
+      "kind": "milk",
+      "targetMoving": true,
+      "marked": true,
+      "offset": -24576,
+      "result": {
+        "targetPosition": [
+          2850,
+          0,
+          0
+        ],
+        "targetPending": [
+          15728,
+          0,
+          0
+        ],
+        "projectilePosition": [
+          -24576,
+          0,
+          0
+        ],
+        "projectileTarget": 1,
+        "captured": false,
+        "trace": [
+          {
+            "entry": "0x415e20",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x435780",
+            "object": 2121728,
+            "other": 2105344
+          },
+          {
+            "entry": "0x415e20",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x435780",
+            "object": 2121728,
+            "other": 2113536
+          }
+        ]
+      }
+    },
+    {
+      "kind": "milk",
+      "targetMoving": true,
+      "marked": true,
+      "offset": 0,
+      "result": {
+        "targetPosition": [
+          2850,
+          0,
+          0
+        ],
+        "targetPending": [
+          15728,
+          0,
+          0
+        ],
+        "projectilePosition": [
+          0,
+          0,
+          0
+        ],
+        "projectileTarget": 1,
+        "captured": false,
+        "trace": [
+          {
+            "entry": "0x415e20",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x435780",
+            "object": 2121728,
+            "other": 2105344
+          },
+          {
+            "entry": "0x415e20",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x435780",
+            "object": 2121728,
+            "other": 2113536
+          }
+        ]
+      }
+    },
+    {
+      "kind": "milk",
+      "targetMoving": true,
+      "marked": true,
+      "offset": 24576,
+      "result": {
+        "targetPosition": [
+          2850,
+          0,
+          0
+        ],
+        "targetPending": [
+          15728,
+          0,
+          0
+        ],
+        "projectilePosition": [
+          24576,
+          0,
+          0
+        ],
+        "projectileTarget": 1,
+        "captured": false,
+        "trace": [
+          {
+            "entry": "0x415e20",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x435780",
+            "object": 2121728,
+            "other": 2105344
+          },
+          {
+            "entry": "0x415e20",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x435780",
+            "object": 2121728,
+            "other": 2113536
+          }
+        ]
+      }
+    },
+    {
+      "kind": "milk",
+      "targetMoving": true,
+      "marked": true,
+      "offset": 36864,
+      "result": {
+        "targetPosition": [
+          2850,
+          0,
+          0
+        ],
+        "targetPending": [
+          0,
+          0,
+          0
+        ],
+        "projectilePosition": [
+          36864,
+          0,
+          0
+        ],
+        "projectileTarget": -1,
+        "captured": false,
+        "trace": [
+          {
+            "entry": "0x415e20",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x435780",
+            "object": 2121728,
+            "other": 2105344
+          },
+          {
+            "entry": "0x415e20",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x435780",
+            "object": 2121728,
+            "other": 2113536
+          }
+        ]
+      }
+    },
+    {
+      "kind": "milk",
+      "targetMoving": true,
+      "marked": true,
+      "offset": 49152,
+      "result": {
+        "targetPosition": [
+          2850,
+          0,
+          0
+        ],
+        "targetPending": [
+          0,
+          0,
+          0
+        ],
+        "projectilePosition": [
+          49152,
+          0,
+          0
+        ],
+        "projectileTarget": -1,
+        "captured": false,
+        "trace": [
+          {
+            "entry": "0x415e20",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x435780",
+            "object": 2121728,
+            "other": 2105344
+          },
+          {
+            "entry": "0x415e20",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x435780",
+            "object": 2121728,
+            "other": 2113536
+          }
+        ]
+      }
+    },
+    {
+      "kind": "milk",
+      "targetMoving": true,
+      "marked": true,
+      "offset": 65536,
+      "result": {
+        "targetPosition": [
+          2850,
+          0,
+          0
+        ],
+        "targetPending": [
+          0,
+          0,
+          0
+        ],
+        "projectilePosition": [
+          65536,
+          0,
+          0
+        ],
+        "projectileTarget": -1,
+        "captured": false,
+        "trace": [
+          {
+            "entry": "0x415e20",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x435780",
+            "object": 2121728,
+            "other": 2105344
+          },
+          {
+            "entry": "0x415e20",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x435780",
+            "object": 2121728,
+            "other": 2113536
+          }
+        ]
+      }
+    },
+    {
       "kind": "bubble",
       "targetMoving": false,
+      "marked": false,
       "offset": -65536,
       "result": {
         "targetPosition": [
@@ -2203,6 +4328,7 @@
           0
         ],
         "projectileTarget": -1,
+        "captured": false,
         "trace": [
           {
             "entry": "0x415e20",
@@ -2245,11 +4371,25 @@
             "other": null
           }
         ]
+      },
+      "second": {
+        "targetPosition": [
+          0,
+          0,
+          0
+        ],
+        "targetPending": [
+          0,
+          0,
+          0
+        ],
+        "age": 2
       }
     },
     {
       "kind": "bubble",
       "targetMoving": false,
+      "marked": false,
       "offset": -49152,
       "result": {
         "targetPosition": [
@@ -2268,6 +4408,7 @@
           0
         ],
         "projectileTarget": -1,
+        "captured": false,
         "trace": [
           {
             "entry": "0x415e20",
@@ -2310,11 +4451,25 @@
             "other": null
           }
         ]
+      },
+      "second": {
+        "targetPosition": [
+          0,
+          0,
+          0
+        ],
+        "targetPending": [
+          0,
+          0,
+          0
+        ],
+        "age": 1
       }
     },
     {
       "kind": "bubble",
       "targetMoving": false,
+      "marked": false,
       "offset": -36864,
       "result": {
         "targetPosition": [
@@ -2333,6 +4488,7 @@
           0
         ],
         "projectileTarget": 1,
+        "captured": true,
         "trace": [
           {
             "entry": "0x415e20",
@@ -2370,11 +4526,25 @@
             "other": null
           }
         ]
+      },
+      "second": {
+        "targetPosition": [
+          0,
+          0,
+          0
+        ],
+        "targetPending": [
+          0,
+          0,
+          2621
+        ],
+        "age": 1
       }
     },
     {
       "kind": "bubble",
       "targetMoving": false,
+      "marked": false,
       "offset": -24576,
       "result": {
         "targetPosition": [
@@ -2393,6 +4563,7 @@
           0
         ],
         "projectileTarget": 1,
+        "captured": true,
         "trace": [
           {
             "entry": "0x415e20",
@@ -2430,11 +4601,25 @@
             "other": null
           }
         ]
+      },
+      "second": {
+        "targetPosition": [
+          0,
+          0,
+          0
+        ],
+        "targetPending": [
+          0,
+          0,
+          2621
+        ],
+        "age": 1
       }
     },
     {
       "kind": "bubble",
       "targetMoving": false,
+      "marked": false,
       "offset": 0,
       "result": {
         "targetPosition": [
@@ -2453,6 +4638,7 @@
           0
         ],
         "projectileTarget": 1,
+        "captured": true,
         "trace": [
           {
             "entry": "0x415e20",
@@ -2490,11 +4676,25 @@
             "other": null
           }
         ]
+      },
+      "second": {
+        "targetPosition": [
+          0,
+          0,
+          0
+        ],
+        "targetPending": [
+          0,
+          0,
+          2621
+        ],
+        "age": 1
       }
     },
     {
       "kind": "bubble",
       "targetMoving": false,
+      "marked": false,
       "offset": 24576,
       "result": {
         "targetPosition": [
@@ -2513,6 +4713,7 @@
           0
         ],
         "projectileTarget": 1,
+        "captured": true,
         "trace": [
           {
             "entry": "0x415e20",
@@ -2550,11 +4751,25 @@
             "other": null
           }
         ]
+      },
+      "second": {
+        "targetPosition": [
+          0,
+          0,
+          0
+        ],
+        "targetPending": [
+          0,
+          0,
+          2621
+        ],
+        "age": 1
       }
     },
     {
       "kind": "bubble",
       "targetMoving": false,
+      "marked": false,
       "offset": 36864,
       "result": {
         "targetPosition": [
@@ -2573,6 +4788,7 @@
           0
         ],
         "projectileTarget": 1,
+        "captured": true,
         "trace": [
           {
             "entry": "0x415e20",
@@ -2610,11 +4826,25 @@
             "other": null
           }
         ]
+      },
+      "second": {
+        "targetPosition": [
+          0,
+          0,
+          0
+        ],
+        "targetPending": [
+          0,
+          0,
+          2621
+        ],
+        "age": 1
       }
     },
     {
       "kind": "bubble",
       "targetMoving": false,
+      "marked": false,
       "offset": 49152,
       "result": {
         "targetPosition": [
@@ -2633,6 +4863,7 @@
           0
         ],
         "projectileTarget": -1,
+        "captured": false,
         "trace": [
           {
             "entry": "0x415e20",
@@ -2675,11 +4906,25 @@
             "other": null
           }
         ]
+      },
+      "second": {
+        "targetPosition": [
+          0,
+          0,
+          0
+        ],
+        "targetPending": [
+          0,
+          0,
+          0
+        ],
+        "age": 2
       }
     },
     {
       "kind": "bubble",
       "targetMoving": false,
+      "marked": false,
       "offset": 65536,
       "result": {
         "targetPosition": [
@@ -2698,6 +4943,7 @@
           0
         ],
         "projectileTarget": -1,
+        "captured": false,
         "trace": [
           {
             "entry": "0x415e20",
@@ -2740,11 +4986,538 @@
             "other": null
           }
         ]
+      },
+      "second": {
+        "targetPosition": [
+          0,
+          0,
+          0
+        ],
+        "targetPending": [
+          0,
+          0,
+          0
+        ],
+        "age": 2
+      }
+    },
+    {
+      "kind": "bubble",
+      "targetMoving": false,
+      "marked": true,
+      "offset": -65536,
+      "result": {
+        "targetPosition": [
+          0,
+          0,
+          0
+        ],
+        "targetPending": [
+          0,
+          0,
+          0
+        ],
+        "projectilePosition": [
+          -65536,
+          0,
+          0
+        ],
+        "projectileTarget": -1,
+        "captured": false,
+        "trace": [
+          {
+            "entry": "0x415e20",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x4333f0",
+            "object": 2121728,
+            "other": 2105344
+          },
+          {
+            "entry": "0x415e20",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x4333f0",
+            "object": 2121728,
+            "other": 2113536
+          }
+        ]
+      }
+    },
+    {
+      "kind": "bubble",
+      "targetMoving": false,
+      "marked": true,
+      "offset": -49152,
+      "result": {
+        "targetPosition": [
+          0,
+          0,
+          0
+        ],
+        "targetPending": [
+          0,
+          0,
+          0
+        ],
+        "projectilePosition": [
+          -49152,
+          0,
+          0
+        ],
+        "projectileTarget": -1,
+        "captured": false,
+        "trace": [
+          {
+            "entry": "0x415e20",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x4333f0",
+            "object": 2121728,
+            "other": 2105344
+          },
+          {
+            "entry": "0x415e20",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x4333f0",
+            "object": 2121728,
+            "other": 2113536
+          }
+        ]
+      }
+    },
+    {
+      "kind": "bubble",
+      "targetMoving": false,
+      "marked": true,
+      "offset": -36864,
+      "result": {
+        "targetPosition": [
+          0,
+          0,
+          0
+        ],
+        "targetPending": [
+          0,
+          0,
+          0
+        ],
+        "projectilePosition": [
+          -36864,
+          0,
+          0
+        ],
+        "projectileTarget": 1,
+        "captured": false,
+        "trace": [
+          {
+            "entry": "0x415e20",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x4333f0",
+            "object": 2121728,
+            "other": 2105344
+          },
+          {
+            "entry": "0x415e20",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x4333f0",
+            "object": 2121728,
+            "other": 2113536
+          }
+        ]
+      }
+    },
+    {
+      "kind": "bubble",
+      "targetMoving": false,
+      "marked": true,
+      "offset": -24576,
+      "result": {
+        "targetPosition": [
+          0,
+          0,
+          0
+        ],
+        "targetPending": [
+          0,
+          0,
+          0
+        ],
+        "projectilePosition": [
+          -24576,
+          0,
+          0
+        ],
+        "projectileTarget": 1,
+        "captured": false,
+        "trace": [
+          {
+            "entry": "0x415e20",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x4333f0",
+            "object": 2121728,
+            "other": 2105344
+          },
+          {
+            "entry": "0x415e20",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x4333f0",
+            "object": 2121728,
+            "other": 2113536
+          }
+        ]
+      }
+    },
+    {
+      "kind": "bubble",
+      "targetMoving": false,
+      "marked": true,
+      "offset": 0,
+      "result": {
+        "targetPosition": [
+          0,
+          0,
+          0
+        ],
+        "targetPending": [
+          0,
+          0,
+          0
+        ],
+        "projectilePosition": [
+          0,
+          0,
+          0
+        ],
+        "projectileTarget": 1,
+        "captured": false,
+        "trace": [
+          {
+            "entry": "0x415e20",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x4333f0",
+            "object": 2121728,
+            "other": 2105344
+          },
+          {
+            "entry": "0x415e20",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x4333f0",
+            "object": 2121728,
+            "other": 2113536
+          }
+        ]
+      }
+    },
+    {
+      "kind": "bubble",
+      "targetMoving": false,
+      "marked": true,
+      "offset": 24576,
+      "result": {
+        "targetPosition": [
+          0,
+          0,
+          0
+        ],
+        "targetPending": [
+          0,
+          0,
+          0
+        ],
+        "projectilePosition": [
+          24576,
+          0,
+          0
+        ],
+        "projectileTarget": 1,
+        "captured": false,
+        "trace": [
+          {
+            "entry": "0x415e20",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x4333f0",
+            "object": 2121728,
+            "other": 2105344
+          },
+          {
+            "entry": "0x415e20",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x4333f0",
+            "object": 2121728,
+            "other": 2113536
+          }
+        ]
+      }
+    },
+    {
+      "kind": "bubble",
+      "targetMoving": false,
+      "marked": true,
+      "offset": 36864,
+      "result": {
+        "targetPosition": [
+          0,
+          0,
+          0
+        ],
+        "targetPending": [
+          0,
+          0,
+          0
+        ],
+        "projectilePosition": [
+          36864,
+          0,
+          0
+        ],
+        "projectileTarget": 1,
+        "captured": false,
+        "trace": [
+          {
+            "entry": "0x415e20",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x4333f0",
+            "object": 2121728,
+            "other": 2105344
+          },
+          {
+            "entry": "0x415e20",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x4333f0",
+            "object": 2121728,
+            "other": 2113536
+          }
+        ]
+      }
+    },
+    {
+      "kind": "bubble",
+      "targetMoving": false,
+      "marked": true,
+      "offset": 49152,
+      "result": {
+        "targetPosition": [
+          0,
+          0,
+          0
+        ],
+        "targetPending": [
+          0,
+          0,
+          0
+        ],
+        "projectilePosition": [
+          49152,
+          0,
+          0
+        ],
+        "projectileTarget": -1,
+        "captured": false,
+        "trace": [
+          {
+            "entry": "0x415e20",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x4333f0",
+            "object": 2121728,
+            "other": 2105344
+          },
+          {
+            "entry": "0x415e20",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x4333f0",
+            "object": 2121728,
+            "other": 2113536
+          }
+        ]
+      }
+    },
+    {
+      "kind": "bubble",
+      "targetMoving": false,
+      "marked": true,
+      "offset": 65536,
+      "result": {
+        "targetPosition": [
+          0,
+          0,
+          0
+        ],
+        "targetPending": [
+          0,
+          0,
+          0
+        ],
+        "projectilePosition": [
+          65536,
+          0,
+          0
+        ],
+        "projectileTarget": -1,
+        "captured": false,
+        "trace": [
+          {
+            "entry": "0x415e20",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x4333f0",
+            "object": 2121728,
+            "other": 2105344
+          },
+          {
+            "entry": "0x415e20",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x4333f0",
+            "object": 2121728,
+            "other": 2113536
+          }
+        ]
       }
     },
     {
       "kind": "bubble",
       "targetMoving": true,
+      "marked": false,
       "offset": -65536,
       "result": {
         "targetPosition": [
@@ -2763,6 +5536,7 @@
           0
         ],
         "projectileTarget": -1,
+        "captured": false,
         "trace": [
           {
             "entry": "0x415e20",
@@ -2805,11 +5579,25 @@
             "other": null
           }
         ]
+      },
+      "second": {
+        "targetPosition": [
+          5549,
+          0,
+          0
+        ],
+        "targetPending": [
+          0,
+          0,
+          0
+        ],
+        "age": 2
       }
     },
     {
       "kind": "bubble",
       "targetMoving": true,
+      "marked": false,
       "offset": -49152,
       "result": {
         "targetPosition": [
@@ -2828,6 +5616,7 @@
           0
         ],
         "projectileTarget": -1,
+        "captured": false,
         "trace": [
           {
             "entry": "0x415e20",
@@ -2870,11 +5659,25 @@
             "other": null
           }
         ]
+      },
+      "second": {
+        "targetPosition": [
+          5549,
+          0,
+          0
+        ],
+        "targetPending": [
+          0,
+          0,
+          0
+        ],
+        "age": 1
       }
     },
     {
       "kind": "bubble",
       "targetMoving": true,
+      "marked": false,
       "offset": -36864,
       "result": {
         "targetPosition": [
@@ -2893,6 +5696,7 @@
           0
         ],
         "projectileTarget": 1,
+        "captured": true,
         "trace": [
           {
             "entry": "0x415e20",
@@ -2930,11 +5734,25 @@
             "other": null
           }
         ]
+      },
+      "second": {
+        "targetPosition": [
+          5549,
+          0,
+          0
+        ],
+        "targetPending": [
+          0,
+          0,
+          2621
+        ],
+        "age": 1
       }
     },
     {
       "kind": "bubble",
       "targetMoving": true,
+      "marked": false,
       "offset": -24576,
       "result": {
         "targetPosition": [
@@ -2953,6 +5771,7 @@
           0
         ],
         "projectileTarget": 1,
+        "captured": true,
         "trace": [
           {
             "entry": "0x415e20",
@@ -2990,11 +5809,25 @@
             "other": null
           }
         ]
+      },
+      "second": {
+        "targetPosition": [
+          5549,
+          0,
+          0
+        ],
+        "targetPending": [
+          0,
+          0,
+          2621
+        ],
+        "age": 1
       }
     },
     {
       "kind": "bubble",
       "targetMoving": true,
+      "marked": false,
       "offset": 0,
       "result": {
         "targetPosition": [
@@ -3013,6 +5846,7 @@
           0
         ],
         "projectileTarget": 1,
+        "captured": true,
         "trace": [
           {
             "entry": "0x415e20",
@@ -3050,11 +5884,25 @@
             "other": null
           }
         ]
+      },
+      "second": {
+        "targetPosition": [
+          5549,
+          0,
+          0
+        ],
+        "targetPending": [
+          0,
+          0,
+          2621
+        ],
+        "age": 1
       }
     },
     {
       "kind": "bubble",
       "targetMoving": true,
+      "marked": false,
       "offset": 24576,
       "result": {
         "targetPosition": [
@@ -3073,6 +5921,7 @@
           0
         ],
         "projectileTarget": 1,
+        "captured": true,
         "trace": [
           {
             "entry": "0x415e20",
@@ -3110,11 +5959,25 @@
             "other": null
           }
         ]
+      },
+      "second": {
+        "targetPosition": [
+          5549,
+          0,
+          0
+        ],
+        "targetPending": [
+          0,
+          0,
+          2621
+        ],
+        "age": 1
       }
     },
     {
       "kind": "bubble",
       "targetMoving": true,
+      "marked": false,
       "offset": 36864,
       "result": {
         "targetPosition": [
@@ -3133,6 +5996,7 @@
           0
         ],
         "projectileTarget": 1,
+        "captured": true,
         "trace": [
           {
             "entry": "0x415e20",
@@ -3170,11 +6034,25 @@
             "other": null
           }
         ]
+      },
+      "second": {
+        "targetPosition": [
+          5549,
+          0,
+          0
+        ],
+        "targetPending": [
+          0,
+          0,
+          2621
+        ],
+        "age": 1
       }
     },
     {
       "kind": "bubble",
       "targetMoving": true,
+      "marked": false,
       "offset": 49152,
       "result": {
         "targetPosition": [
@@ -3193,6 +6071,7 @@
           0
         ],
         "projectileTarget": -1,
+        "captured": false,
         "trace": [
           {
             "entry": "0x415e20",
@@ -3235,11 +6114,25 @@
             "other": null
           }
         ]
+      },
+      "second": {
+        "targetPosition": [
+          5549,
+          0,
+          0
+        ],
+        "targetPending": [
+          0,
+          0,
+          0
+        ],
+        "age": 2
       }
     },
     {
       "kind": "bubble",
       "targetMoving": true,
+      "marked": false,
       "offset": 65536,
       "result": {
         "targetPosition": [
@@ -3258,6 +6151,7 @@
           0
         ],
         "projectileTarget": -1,
+        "captured": false,
         "trace": [
           {
             "entry": "0x415e20",
@@ -3298,6 +6192,532 @@
             "entry": "0x421d10",
             "object": 2121728,
             "other": null
+          }
+        ]
+      },
+      "second": {
+        "targetPosition": [
+          5549,
+          0,
+          0
+        ],
+        "targetPending": [
+          0,
+          0,
+          0
+        ],
+        "age": 2
+      }
+    },
+    {
+      "kind": "bubble",
+      "targetMoving": true,
+      "marked": true,
+      "offset": -65536,
+      "result": {
+        "targetPosition": [
+          2850,
+          0,
+          0
+        ],
+        "targetPending": [
+          0,
+          0,
+          0
+        ],
+        "projectilePosition": [
+          -65536,
+          0,
+          0
+        ],
+        "projectileTarget": -1,
+        "captured": false,
+        "trace": [
+          {
+            "entry": "0x415e20",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x4333f0",
+            "object": 2121728,
+            "other": 2105344
+          },
+          {
+            "entry": "0x415e20",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x4333f0",
+            "object": 2121728,
+            "other": 2113536
+          }
+        ]
+      }
+    },
+    {
+      "kind": "bubble",
+      "targetMoving": true,
+      "marked": true,
+      "offset": -49152,
+      "result": {
+        "targetPosition": [
+          2850,
+          0,
+          0
+        ],
+        "targetPending": [
+          0,
+          0,
+          0
+        ],
+        "projectilePosition": [
+          -49152,
+          0,
+          0
+        ],
+        "projectileTarget": -1,
+        "captured": false,
+        "trace": [
+          {
+            "entry": "0x415e20",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x4333f0",
+            "object": 2121728,
+            "other": 2105344
+          },
+          {
+            "entry": "0x415e20",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x4333f0",
+            "object": 2121728,
+            "other": 2113536
+          }
+        ]
+      }
+    },
+    {
+      "kind": "bubble",
+      "targetMoving": true,
+      "marked": true,
+      "offset": -36864,
+      "result": {
+        "targetPosition": [
+          2850,
+          0,
+          0
+        ],
+        "targetPending": [
+          0,
+          0,
+          0
+        ],
+        "projectilePosition": [
+          -36864,
+          0,
+          0
+        ],
+        "projectileTarget": 1,
+        "captured": false,
+        "trace": [
+          {
+            "entry": "0x415e20",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x4333f0",
+            "object": 2121728,
+            "other": 2105344
+          },
+          {
+            "entry": "0x415e20",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x4333f0",
+            "object": 2121728,
+            "other": 2113536
+          }
+        ]
+      }
+    },
+    {
+      "kind": "bubble",
+      "targetMoving": true,
+      "marked": true,
+      "offset": -24576,
+      "result": {
+        "targetPosition": [
+          2850,
+          0,
+          0
+        ],
+        "targetPending": [
+          0,
+          0,
+          0
+        ],
+        "projectilePosition": [
+          -24576,
+          0,
+          0
+        ],
+        "projectileTarget": 1,
+        "captured": false,
+        "trace": [
+          {
+            "entry": "0x415e20",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x4333f0",
+            "object": 2121728,
+            "other": 2105344
+          },
+          {
+            "entry": "0x415e20",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x4333f0",
+            "object": 2121728,
+            "other": 2113536
+          }
+        ]
+      }
+    },
+    {
+      "kind": "bubble",
+      "targetMoving": true,
+      "marked": true,
+      "offset": 0,
+      "result": {
+        "targetPosition": [
+          2850,
+          0,
+          0
+        ],
+        "targetPending": [
+          0,
+          0,
+          0
+        ],
+        "projectilePosition": [
+          0,
+          0,
+          0
+        ],
+        "projectileTarget": 1,
+        "captured": false,
+        "trace": [
+          {
+            "entry": "0x415e20",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x4333f0",
+            "object": 2121728,
+            "other": 2105344
+          },
+          {
+            "entry": "0x415e20",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x4333f0",
+            "object": 2121728,
+            "other": 2113536
+          }
+        ]
+      }
+    },
+    {
+      "kind": "bubble",
+      "targetMoving": true,
+      "marked": true,
+      "offset": 24576,
+      "result": {
+        "targetPosition": [
+          2850,
+          0,
+          0
+        ],
+        "targetPending": [
+          0,
+          0,
+          0
+        ],
+        "projectilePosition": [
+          24576,
+          0,
+          0
+        ],
+        "projectileTarget": 1,
+        "captured": false,
+        "trace": [
+          {
+            "entry": "0x415e20",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x4333f0",
+            "object": 2121728,
+            "other": 2105344
+          },
+          {
+            "entry": "0x415e20",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x4333f0",
+            "object": 2121728,
+            "other": 2113536
+          }
+        ]
+      }
+    },
+    {
+      "kind": "bubble",
+      "targetMoving": true,
+      "marked": true,
+      "offset": 36864,
+      "result": {
+        "targetPosition": [
+          2850,
+          0,
+          0
+        ],
+        "targetPending": [
+          0,
+          0,
+          0
+        ],
+        "projectilePosition": [
+          36864,
+          0,
+          0
+        ],
+        "projectileTarget": 1,
+        "captured": false,
+        "trace": [
+          {
+            "entry": "0x415e20",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x4333f0",
+            "object": 2121728,
+            "other": 2105344
+          },
+          {
+            "entry": "0x415e20",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x4333f0",
+            "object": 2121728,
+            "other": 2113536
+          }
+        ]
+      }
+    },
+    {
+      "kind": "bubble",
+      "targetMoving": true,
+      "marked": true,
+      "offset": 49152,
+      "result": {
+        "targetPosition": [
+          2850,
+          0,
+          0
+        ],
+        "targetPending": [
+          0,
+          0,
+          0
+        ],
+        "projectilePosition": [
+          49152,
+          0,
+          0
+        ],
+        "projectileTarget": -1,
+        "captured": false,
+        "trace": [
+          {
+            "entry": "0x415e20",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x4333f0",
+            "object": 2121728,
+            "other": 2105344
+          },
+          {
+            "entry": "0x415e20",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x4333f0",
+            "object": 2121728,
+            "other": 2113536
+          }
+        ]
+      }
+    },
+    {
+      "kind": "bubble",
+      "targetMoving": true,
+      "marked": true,
+      "offset": 65536,
+      "result": {
+        "targetPosition": [
+          2850,
+          0,
+          0
+        ],
+        "targetPending": [
+          0,
+          0,
+          0
+        ],
+        "projectilePosition": [
+          65536,
+          0,
+          0
+        ],
+        "projectileTarget": -1,
+        "captured": false,
+        "trace": [
+          {
+            "entry": "0x415e20",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2105344,
+            "other": null
+          },
+          {
+            "entry": "0x4333f0",
+            "object": 2121728,
+            "other": 2105344
+          },
+          {
+            "entry": "0x415e20",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x421d10",
+            "object": 2113536,
+            "other": null
+          },
+          {
+            "entry": "0x4333f0",
+            "object": 2121728,
+            "other": 2113536
           }
         ]
       }
