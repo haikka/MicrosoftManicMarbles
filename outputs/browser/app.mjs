@@ -10,7 +10,7 @@ let introIndex=0,introStarted=null;
 function advanceIntro(time){if(!ready||document.hidden)return;if(introStarted===null)introStarted=time;if(time-introStarted<introFrames[introIndex][1])return;introIndex++;introStarted=time;if(introIndex>=introFrames.length){screen('title');return;}const [name,,alt]=introFrames[introIndex];$('#splash-image').src=images[name].src;$('#splash-image').alt=alt;$('#intro-caption').textContent=`Original startup sequence · ${introIndex+1} / 3`;}
 $('#skip-intro').onclick=()=>screen('title');
 const names={0:'Wiggly Squiggly',2:'The Schreckster',5:'Bertha Burp',8:'Pete & Bessie'};
-const descriptions={1:'Charge across the ramps, ricochet off bumpers, and break the front glass. The left and right edges are open.',5:'Five moving platforms, including one at the center. Corner edges become dangerous after the opening grace period.',8:'A solid-walled field with a hinged center trap. Keep moving across the door; watch for field tilt after eliminations.'};
+const descriptions={1:'Charge across the ramps, ricochet off bumpers, and break the front glass. The left and right edges are open.',5:'Five moving platforms, including one at the center. The corner edges are open; the middle spans of the walls are solid.',8:'A solid-walled field with a hinged center trap. Keep moving across the door; watch for field tilt after eliminations.'};
 const vocals={0:'WIGGLY_VOCAL',2:'SHRECK_VOCAL',5:'BERTHA_VOCAL',8:'BESSIE_VOCAL'};
 const menuSounds=['GUISONG','CLACK','BUMPER1','YIKES',...Object.values(vocals)];
 let audioReady=null,screenSerial=0;

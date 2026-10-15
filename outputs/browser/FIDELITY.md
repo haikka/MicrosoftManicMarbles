@@ -191,3 +191,7 @@ Native arena boundary predicates, base cell dispatch, reflection and forced-fall
 ## Milk/projectile recovery (v0.21.0)
 
 Milk tracking now uses the original raw first mesh vertex, applies quarter-gravity to its tracked opponent on odd updates, and normalizes flight as the native callback does. Spit/milk impacts overwrite pending horizontal force. Projectiles use arena-specific native boundary predicates after contact; live falling actors remain eligible.480 native callback cases verify this pass. Attachment particles, complete shield/platform/object-list scheduling, ordinary projectile integration and whole-frame/runtime timing still need investigation. See MILK_CONTACT_FIDELITY.md.
+
+## Target and platform projectile recovery (v0.22.0)
+
+Directional acquisition now uses native angle-table sector edges and includes eligible live falling opponents. Neutral keyboard auto-aim remains an explicit adaptation. Platform contacts use native directional reflection priority; milk loses its lock and stores its reflected heading, spit stops horizontally, bubbles pop.1024 additional native callback cases support these changes. See TARGET_PLATFORM_FIDELITY.md.

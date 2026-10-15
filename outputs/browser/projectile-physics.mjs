@@ -18,3 +18,17 @@ export function nativeMilkTracking(actor,angle,target,tick){
  }
  return {angle,direction,targetPending:pending};
 }
+
+import {nativePlatformSide} from './platform-glass.mjs';
+export function nativePlatformProjectile(actor,e,tick,angle,target){
+ const position=[...actor.position],direction=[...actor.direction],result={position,direction,angle,target,remove:false,lower:false};
+ if(e.height<=position[2])return result;
+ const edge=65536+Math.trunc(actor.diameter/2);
+ if(Math.abs(position[0]-e.x)>edge||Math.abs(position[1]-e.y)>edge)return result;
+ if(actor.species===0x102){direction[0]=direction[1]=0;return result;}
+ if(actor.species===0x1be||actor.species===0x1c0){result.remove=true;return result;}
+ if(actor.species!==0x1bc)return result;
+ const side=nativePlatformSide(actor,e,tick);
+ if(side.hit){result.position=side.position;result.direction=side.direction;result.lower=side.lower;result.target=-2;result.angle=nativeHeading(side.direction[0],side.direction[1]);}
+ return result;
+}

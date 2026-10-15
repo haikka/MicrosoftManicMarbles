@@ -3,7 +3,8 @@
    are native-backed translations. The whole x86 engine is not ported. */
 import tables from './tables.mjs';
 import {nativeNukeEntry,nativeNukeActor,nativeNukeFlight,nativeNukeEnd} from './nuke-physics.mjs';
-import {nativeMilkMotion,nativeMilkTracking} from './projectile-physics.mjs';
+import {nativeTargetAcquisition} from './target-acquisition.mjs';
+import {nativeMilkMotion,nativeMilkTracking,nativePlatformProjectile} from './projectile-physics.mjs';
 import {nativeBoundary,nativeExteriorCallback,nativeFallActor,nativeBoundaryMask} from './perimeter-physics.mjs';
 import {nativePlatformTop,nativePlatformSide,nativePlatformUpdate,nativeGlassImpact,nativeGlassPhase} from './platform-glass.mjs';
 import {nativeTrapSurface,nativeDoorControl,nativeTiltControl,nativeBumperContact} from './arena-surfaces.mjs';
@@ -43,7 +44,7 @@ export class World {
   if(x>=-2*Q&&x<2*Q&&y>=-2*Q&&y<2*Q)return nativeTrapHeight(x,this.door.rawAngle,tiltAngle);
   return nativeMul(x,Math.trunc(nativeSin(tiltAngle)*Q/nativeCos(tiltAngle)));
  }
- aimAt(p,input){if(input.x||input.y){const requested=Math.atan2(input.y,input.x);const target=this.players.find(t=>t!==p&&t.alive&&!t.falling&&Math.cos(Math.atan2(t.y-p.y,t.x-p.x)-requested)>Math.cos(Math.PI/8));p.aimTarget=target?.slot??-1;p.aim=target?turnToRadians(nativeHeading(target.x-p.x,target.y-p.y)):requested;}else if(!p.chargeHeld){p.aimTarget=-1;const target=this.nearest(p);if(target)p.aim=turnToRadians(nativeHeading(target.x-p.x,target.y-p.y));}}
+ aimAt(p,input){if(input.x||input.y){const mask=(input.x>0?0x800:input.x<0?0x400:0)|(input.y>0?0x200:input.y<0?0x100:0),result=nativeTargetAcquisition(p.slot,mask,this.players.map(t=>t.alive?[t.x,t.y]:null));p.aimTarget=result.found?result.flags&3:-1;p.aim=turnToRadians(result.angle);}else if(!p.chargeHeld){p.aimTarget=-1;const target=this.nearest(p);if(target)p.aim=turnToRadians(nativeHeading(target.x-p.x,target.y-p.y));}}
  nearest(p){return this.players.filter(t=>t!==p&&t.alive&&!t.falling).sort((a,b)=>hypot(a.x-p.x,a.y-p.y)-hypot(b.x-p.x,b.y-p.y))[0];}
  updateAIHazards(){
   // Native 0x40efa0 samples every live actor before dispatching any input.
@@ -291,7 +292,7 @@ export class World {
    if(shot.kind==='milk'){const m=nativeMilkMotion({position:[shot.x,shot.y,shot.z],direction:[shot.dx,shot.dy,shot.dz??0],speed:shot.speed,pending:shot.pending});[shot.x,shot.y,shot.z]=m.position;[shot.dx,shot.dy,shot.dz]=m.direction;shot.speed=m.speed;shot.pending=m.pending;}else{shot.x+=mul(shot.dx,shot.speed);shot.y+=mul(shot.dy,shot.speed);}
    if(shot.kind==='spit'){shot.z+=shot.vz;shot.vz+=GRAVITY/2;}
    const floor=this.floor(shot.x,shot.y);
-   if(this.arena===5)for(const e of this.elevators){const dx=shot.x-e.x,dy=shot.y-e.y,edge=Q+shot.radius;if(e.height<=shot.z||Math.abs(dx)>=edge||Math.abs(dy)>=edge)continue;if(shot.kind!=='milk'){shot.life=0;continue shots;}if(edge-Math.abs(dx)<=edge-Math.abs(dy)){const sign=Math.sign(dx)||1;shot.x=e.x+sign*edge;shot.dx=sign*Math.abs(shot.dx);}else{const sign=Math.sign(dy)||1;shot.y=e.y+sign*edge;shot.dy=sign*Math.abs(shot.dy);}}
+   if(this.arena===5)for(const e of this.elevators){const result=nativePlatformProjectile({species:{spit:0x102,bubble:0x1be,milk:0x1bc}[shot.kind],position:[shot.x,shot.y,shot.z],direction:[shot.dx,shot.dy,shot.dz??0],diameter:Math.round(shot.radius*2)},e,this.tick,shot.angle,shot.target);[shot.x,shot.y,shot.z]=result.position;[shot.dx,shot.dy,shot.dz]=result.direction;shot.angle=result.angle;shot.target=result.target;if(result.lower){e.mode='lowering';this.event('ELEVDOWN');}if(result.remove){shot.life=0;continue shots;}}
    for(const p of this.players){
     const shield=p.id===5&&p.defTime>0,bodyRadius=shield?0x1cccc/2:p.radius;
     const contactRadius=shot.kind==='milk'&&!shield?p.radius:bodyRadius+shot.radius;
