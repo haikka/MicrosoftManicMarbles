@@ -247,3 +247,7 @@ Replaced post-movement atan2 selection with original pre-contact normalized head
 ## Build0.35.0: forced enlargement and orphan ownership
 
 144 native fall/nuke callbacks verify continued enlargement with frozen counters. These forced paths now run the recovered size update instead of freezing diameter. Native impact fixtures also cover absent spit/bubble creators; their stale cached force/capture is suppressed. Missing-owner milk is safely ignored as an explicit adaptation. See FORCED_SIZE_ORPHAN_FIDELITY.md.
+
+## Build0.36.0: attack construction and cached-next spawn timing
+
+72 original manager spawn experiments and36 actual player/offense-constructor runs recover the last-player spawn delay. Bubble construction now includes its original initial movement/normalization.50 native passive-effect callbacks establish retained scream-wave/milk-attachment lifetimes, used for list membership.214 tests pass. Complete list mutation, capture expiration and nuke combinations remain open; see SPAWN_TRAVERSAL_FIDELITY.md.

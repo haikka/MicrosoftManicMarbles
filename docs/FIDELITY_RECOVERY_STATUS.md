@@ -2,7 +2,7 @@
 
 Goal: exhaust meaningful evidence-backed improvements recoverable from available files. A Git checkpoint is an intermediate result, not a reason to stop the investigation.
 
-Initial baseline: v0.18.0 / 42a629f. Current working checkpoint: v0.35.0 (forced enlargement/orphan ownership). Original files remain unchanged. Automated x86 helper comparisons are sampled proofs; no complete Windows runtime trace exists yet.
+Initial baseline: v0.18.0 / 42a629f. Current working checkpoint: v0.36.0 (attack spawn traversal). Original files remain unchanged. Automated x86 helper comparisons are sampled proofs; no complete Windows runtime trace exists yet.
 
 | Area | Current evidence / integration | Next defensible investigation | Status |
 |---|---|---|---|
@@ -58,3 +58,5 @@ Player/projectile phase recovery:54 full native manager updates and80 original e
 Deferred removal:108 combined native first updates plus18 bubble second updates. Pending-delete shots retain contact until their manager turn; marked bubbles cannot start lasting captures. Bubble age60 stays live, and capture steering/lift begins one update sooner, matching the attachment transition. Cached-next spawns, orphan sources, rare rules and renderer remain meaningful next work. Goal remains active.
 
 Forced size/orphan recovery:144 native forced fall/nuke callbacks verify continued sizing with frozen counters.360 native hit samples now include absent spit/bubble creators; stale cached force/capture removed. Missing-owner milk is an explicit safe browser guard. Cached-next spawns, omitted nodes, rare rules and original renderer/cadence remain open. Goal is not complete.
+
+Attack spawn recovery:72 original manager spawn cases,36 real four-player/offense-constructor runs and50 passive-effect callbacks. Restored last-player cached-next deferral, constructor-only bubble movement and recovered passive200 lifetimes.214 tests pass before packaging. Capture expiration/list membership, nuke combinations and arena interleaving remain productive next investigations. Goal remains active.

@@ -1,0 +1,1872 @@
+{
+  "executable_sha256": "e737e7ab7b004b58de60f226edd562d47c71157c7850cf88d943f3903ae89f46",
+  "scope": "Original allocation/list manager with a synthetic one-shot spawning callback.\n\nA tiny x86 callback calls the real0x4392b0 and0x439120, then restores its\nrecord-only callback. Only malloc is supplied. This isolates cached-next\ntraversal; it is not an original gameplay/scene execution.\n",
+  "cases": [
+    {
+      "spawner": 0,
+      "existing200": 0,
+      "existing1000": 0,
+      "priority": 512,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          100
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          100
+        ]
+      }
+    },
+    {
+      "spawner": 0,
+      "existing200": 0,
+      "existing1000": 0,
+      "priority": 4096,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          100
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          100
+        ]
+      }
+    },
+    {
+      "spawner": 0,
+      "existing200": 0,
+      "existing1000": 1,
+      "priority": 512,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          100,
+          20
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          100,
+          20
+        ]
+      }
+    },
+    {
+      "spawner": 0,
+      "existing200": 0,
+      "existing1000": 1,
+      "priority": 4096,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          100,
+          20
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          100,
+          20
+        ]
+      }
+    },
+    {
+      "spawner": 0,
+      "existing200": 0,
+      "existing1000": 2,
+      "priority": 512,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          100,
+          21,
+          20
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          100,
+          21,
+          20
+        ]
+      }
+    },
+    {
+      "spawner": 0,
+      "existing200": 0,
+      "existing1000": 2,
+      "priority": 4096,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          100,
+          21,
+          20
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          100,
+          21,
+          20
+        ]
+      }
+    },
+    {
+      "spawner": 0,
+      "existing200": 1,
+      "existing1000": 0,
+      "priority": 512,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          100
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          100
+        ]
+      }
+    },
+    {
+      "spawner": 0,
+      "existing200": 1,
+      "existing1000": 0,
+      "priority": 4096,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          100
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          100
+        ]
+      }
+    },
+    {
+      "spawner": 0,
+      "existing200": 1,
+      "existing1000": 1,
+      "priority": 512,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          100,
+          20
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          100,
+          20
+        ]
+      }
+    },
+    {
+      "spawner": 0,
+      "existing200": 1,
+      "existing1000": 1,
+      "priority": 4096,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          100,
+          20
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          100,
+          20
+        ]
+      }
+    },
+    {
+      "spawner": 0,
+      "existing200": 1,
+      "existing1000": 2,
+      "priority": 512,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          100,
+          21,
+          20
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          100,
+          21,
+          20
+        ]
+      }
+    },
+    {
+      "spawner": 0,
+      "existing200": 1,
+      "existing1000": 2,
+      "priority": 4096,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          100,
+          21,
+          20
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          100,
+          21,
+          20
+        ]
+      }
+    },
+    {
+      "spawner": 0,
+      "existing200": 2,
+      "existing1000": 0,
+      "priority": 512,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          11,
+          100
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          11,
+          100
+        ]
+      }
+    },
+    {
+      "spawner": 0,
+      "existing200": 2,
+      "existing1000": 0,
+      "priority": 4096,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          11,
+          100
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          11,
+          100
+        ]
+      }
+    },
+    {
+      "spawner": 0,
+      "existing200": 2,
+      "existing1000": 1,
+      "priority": 512,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          11,
+          100,
+          20
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          11,
+          100,
+          20
+        ]
+      }
+    },
+    {
+      "spawner": 0,
+      "existing200": 2,
+      "existing1000": 1,
+      "priority": 4096,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          11,
+          100,
+          20
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          11,
+          100,
+          20
+        ]
+      }
+    },
+    {
+      "spawner": 0,
+      "existing200": 2,
+      "existing1000": 2,
+      "priority": 512,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          11,
+          100,
+          21,
+          20
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          11,
+          100,
+          21,
+          20
+        ]
+      }
+    },
+    {
+      "spawner": 0,
+      "existing200": 2,
+      "existing1000": 2,
+      "priority": 4096,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          11,
+          100,
+          21,
+          20
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          11,
+          100,
+          21,
+          20
+        ]
+      }
+    },
+    {
+      "spawner": 1,
+      "existing200": 0,
+      "existing1000": 0,
+      "priority": 512,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          100
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          100
+        ]
+      }
+    },
+    {
+      "spawner": 1,
+      "existing200": 0,
+      "existing1000": 0,
+      "priority": 4096,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          100
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          100
+        ]
+      }
+    },
+    {
+      "spawner": 1,
+      "existing200": 0,
+      "existing1000": 1,
+      "priority": 512,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          100,
+          20
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          100,
+          20
+        ]
+      }
+    },
+    {
+      "spawner": 1,
+      "existing200": 0,
+      "existing1000": 1,
+      "priority": 4096,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          100,
+          20
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          100,
+          20
+        ]
+      }
+    },
+    {
+      "spawner": 1,
+      "existing200": 0,
+      "existing1000": 2,
+      "priority": 512,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          100,
+          21,
+          20
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          100,
+          21,
+          20
+        ]
+      }
+    },
+    {
+      "spawner": 1,
+      "existing200": 0,
+      "existing1000": 2,
+      "priority": 4096,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          100,
+          21,
+          20
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          100,
+          21,
+          20
+        ]
+      }
+    },
+    {
+      "spawner": 1,
+      "existing200": 1,
+      "existing1000": 0,
+      "priority": 512,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          100
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          100
+        ]
+      }
+    },
+    {
+      "spawner": 1,
+      "existing200": 1,
+      "existing1000": 0,
+      "priority": 4096,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          100
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          100
+        ]
+      }
+    },
+    {
+      "spawner": 1,
+      "existing200": 1,
+      "existing1000": 1,
+      "priority": 512,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          100,
+          20
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          100,
+          20
+        ]
+      }
+    },
+    {
+      "spawner": 1,
+      "existing200": 1,
+      "existing1000": 1,
+      "priority": 4096,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          100,
+          20
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          100,
+          20
+        ]
+      }
+    },
+    {
+      "spawner": 1,
+      "existing200": 1,
+      "existing1000": 2,
+      "priority": 512,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          100,
+          21,
+          20
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          100,
+          21,
+          20
+        ]
+      }
+    },
+    {
+      "spawner": 1,
+      "existing200": 1,
+      "existing1000": 2,
+      "priority": 4096,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          100,
+          21,
+          20
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          100,
+          21,
+          20
+        ]
+      }
+    },
+    {
+      "spawner": 1,
+      "existing200": 2,
+      "existing1000": 0,
+      "priority": 512,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          11,
+          100
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          11,
+          100
+        ]
+      }
+    },
+    {
+      "spawner": 1,
+      "existing200": 2,
+      "existing1000": 0,
+      "priority": 4096,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          11,
+          100
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          11,
+          100
+        ]
+      }
+    },
+    {
+      "spawner": 1,
+      "existing200": 2,
+      "existing1000": 1,
+      "priority": 512,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          11,
+          100,
+          20
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          11,
+          100,
+          20
+        ]
+      }
+    },
+    {
+      "spawner": 1,
+      "existing200": 2,
+      "existing1000": 1,
+      "priority": 4096,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          11,
+          100,
+          20
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          11,
+          100,
+          20
+        ]
+      }
+    },
+    {
+      "spawner": 1,
+      "existing200": 2,
+      "existing1000": 2,
+      "priority": 512,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          11,
+          100,
+          21,
+          20
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          11,
+          100,
+          21,
+          20
+        ]
+      }
+    },
+    {
+      "spawner": 1,
+      "existing200": 2,
+      "existing1000": 2,
+      "priority": 4096,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          11,
+          100,
+          21,
+          20
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          11,
+          100,
+          21,
+          20
+        ]
+      }
+    },
+    {
+      "spawner": 2,
+      "existing200": 0,
+      "existing1000": 0,
+      "priority": 512,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          100
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          100
+        ]
+      }
+    },
+    {
+      "spawner": 2,
+      "existing200": 0,
+      "existing1000": 0,
+      "priority": 4096,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          100
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          100
+        ]
+      }
+    },
+    {
+      "spawner": 2,
+      "existing200": 0,
+      "existing1000": 1,
+      "priority": 512,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          100,
+          20
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          100,
+          20
+        ]
+      }
+    },
+    {
+      "spawner": 2,
+      "existing200": 0,
+      "existing1000": 1,
+      "priority": 4096,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          100,
+          20
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          100,
+          20
+        ]
+      }
+    },
+    {
+      "spawner": 2,
+      "existing200": 0,
+      "existing1000": 2,
+      "priority": 512,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          100,
+          21,
+          20
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          100,
+          21,
+          20
+        ]
+      }
+    },
+    {
+      "spawner": 2,
+      "existing200": 0,
+      "existing1000": 2,
+      "priority": 4096,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          100,
+          21,
+          20
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          100,
+          21,
+          20
+        ]
+      }
+    },
+    {
+      "spawner": 2,
+      "existing200": 1,
+      "existing1000": 0,
+      "priority": 512,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          100
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          100
+        ]
+      }
+    },
+    {
+      "spawner": 2,
+      "existing200": 1,
+      "existing1000": 0,
+      "priority": 4096,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          100
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          100
+        ]
+      }
+    },
+    {
+      "spawner": 2,
+      "existing200": 1,
+      "existing1000": 1,
+      "priority": 512,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          100,
+          20
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          100,
+          20
+        ]
+      }
+    },
+    {
+      "spawner": 2,
+      "existing200": 1,
+      "existing1000": 1,
+      "priority": 4096,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          100,
+          20
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          100,
+          20
+        ]
+      }
+    },
+    {
+      "spawner": 2,
+      "existing200": 1,
+      "existing1000": 2,
+      "priority": 512,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          100,
+          21,
+          20
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          100,
+          21,
+          20
+        ]
+      }
+    },
+    {
+      "spawner": 2,
+      "existing200": 1,
+      "existing1000": 2,
+      "priority": 4096,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          100,
+          21,
+          20
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          100,
+          21,
+          20
+        ]
+      }
+    },
+    {
+      "spawner": 2,
+      "existing200": 2,
+      "existing1000": 0,
+      "priority": 512,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          11,
+          100
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          11,
+          100
+        ]
+      }
+    },
+    {
+      "spawner": 2,
+      "existing200": 2,
+      "existing1000": 0,
+      "priority": 4096,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          11,
+          100
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          11,
+          100
+        ]
+      }
+    },
+    {
+      "spawner": 2,
+      "existing200": 2,
+      "existing1000": 1,
+      "priority": 512,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          11,
+          100,
+          20
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          11,
+          100,
+          20
+        ]
+      }
+    },
+    {
+      "spawner": 2,
+      "existing200": 2,
+      "existing1000": 1,
+      "priority": 4096,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          11,
+          100,
+          20
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          11,
+          100,
+          20
+        ]
+      }
+    },
+    {
+      "spawner": 2,
+      "existing200": 2,
+      "existing1000": 2,
+      "priority": 512,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          11,
+          100,
+          21,
+          20
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          11,
+          100,
+          21,
+          20
+        ]
+      }
+    },
+    {
+      "spawner": 2,
+      "existing200": 2,
+      "existing1000": 2,
+      "priority": 4096,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          11,
+          100,
+          21,
+          20
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          11,
+          100,
+          21,
+          20
+        ]
+      }
+    },
+    {
+      "spawner": 3,
+      "existing200": 0,
+      "existing1000": 0,
+      "priority": 512,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          100
+        ]
+      }
+    },
+    {
+      "spawner": 3,
+      "existing200": 0,
+      "existing1000": 0,
+      "priority": 4096,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          100
+        ]
+      }
+    },
+    {
+      "spawner": 3,
+      "existing200": 0,
+      "existing1000": 1,
+      "priority": 512,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          20
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          100,
+          20
+        ]
+      }
+    },
+    {
+      "spawner": 3,
+      "existing200": 0,
+      "existing1000": 1,
+      "priority": 4096,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          20
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          100,
+          20
+        ]
+      }
+    },
+    {
+      "spawner": 3,
+      "existing200": 0,
+      "existing1000": 2,
+      "priority": 512,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          21,
+          20
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          100,
+          21,
+          20
+        ]
+      }
+    },
+    {
+      "spawner": 3,
+      "existing200": 0,
+      "existing1000": 2,
+      "priority": 4096,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          21,
+          20
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          100,
+          21,
+          20
+        ]
+      }
+    },
+    {
+      "spawner": 3,
+      "existing200": 1,
+      "existing1000": 0,
+      "priority": 512,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          100
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          100
+        ]
+      }
+    },
+    {
+      "spawner": 3,
+      "existing200": 1,
+      "existing1000": 0,
+      "priority": 4096,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          100
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          100
+        ]
+      }
+    },
+    {
+      "spawner": 3,
+      "existing200": 1,
+      "existing1000": 1,
+      "priority": 512,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          100,
+          20
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          100,
+          20
+        ]
+      }
+    },
+    {
+      "spawner": 3,
+      "existing200": 1,
+      "existing1000": 1,
+      "priority": 4096,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          100,
+          20
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          100,
+          20
+        ]
+      }
+    },
+    {
+      "spawner": 3,
+      "existing200": 1,
+      "existing1000": 2,
+      "priority": 512,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          100,
+          21,
+          20
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          100,
+          21,
+          20
+        ]
+      }
+    },
+    {
+      "spawner": 3,
+      "existing200": 1,
+      "existing1000": 2,
+      "priority": 4096,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          100,
+          21,
+          20
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          100,
+          21,
+          20
+        ]
+      }
+    },
+    {
+      "spawner": 3,
+      "existing200": 2,
+      "existing1000": 0,
+      "priority": 512,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          11,
+          100
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          11,
+          100
+        ]
+      }
+    },
+    {
+      "spawner": 3,
+      "existing200": 2,
+      "existing1000": 0,
+      "priority": 4096,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          11,
+          100
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          11,
+          100
+        ]
+      }
+    },
+    {
+      "spawner": 3,
+      "existing200": 2,
+      "existing1000": 1,
+      "priority": 512,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          11,
+          100,
+          20
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          11,
+          100,
+          20
+        ]
+      }
+    },
+    {
+      "spawner": 3,
+      "existing200": 2,
+      "existing1000": 1,
+      "priority": 4096,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          11,
+          100,
+          20
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          11,
+          100,
+          20
+        ]
+      }
+    },
+    {
+      "spawner": 3,
+      "existing200": 2,
+      "existing1000": 2,
+      "priority": 512,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          11,
+          100,
+          21,
+          20
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          11,
+          100,
+          21,
+          20
+        ]
+      }
+    },
+    {
+      "spawner": 3,
+      "existing200": 2,
+      "existing1000": 2,
+      "priority": 4096,
+      "result": {
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          11,
+          100,
+          21,
+          20
+        ],
+        "second": [
+          0,
+          1,
+          2,
+          3,
+          10,
+          11,
+          100,
+          21,
+          20
+        ]
+      }
+    }
+  ]
+}

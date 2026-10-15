@@ -61,3 +61,11 @@ export function nativeRollingAnimation(state){
 export function nativeEffectOrder(objects){
  return [...objects].sort((a,b)=>((a.kind==='spit')-(b.kind==='spit'))||((a.kind==='spit')?b.objectId-a.objectId:a.objectId-b.objectId));
 }
+
+//0x439140 caches next before invoking the player callback.
+export const nativeSpawnDeferred=(slot,lastSlot,following200)=>slot===lastSlot&&!following200;
+//0x433d00 /0x435360. These non-solid200 nodes still affect later traversal.
+export function nativePassiveEffect(kind,value,targetPresent=true){
+ if(kind==='screamWave'){value+=0xa3d;return {value,removePending:value>0x8000,particle:false};}
+ value++;return {value,removePending:value>=8||!targetPresent,particle:value<8&&targetPresent};
+}

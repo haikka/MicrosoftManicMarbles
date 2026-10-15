@@ -3,7 +3,7 @@
    are native-backed translations. The whole x86 engine is not ported. */
 import tables from './tables.mjs';
 import {nativeNukeEntry,nativeNukeActor,nativeNukeFlight,nativeNukeEnd} from './nuke-physics.mjs';
-import {nativeEnlarge,nativeFlattenAnimation,nativeScreamPulse,nativeRollingAnimation,nativeEffectOrder} from './ability-physics.mjs';
+import {nativeEnlarge,nativeFlattenAnimation,nativeScreamPulse,nativeRollingAnimation,nativeEffectOrder,nativeSpawnDeferred,nativePassiveEffect} from './ability-physics.mjs';
 import {nativeSecondChanceBindings,nativeBumperControl,nativePlatformControl} from './second-chance.mjs';
 import {nativeTargetAcquisition} from './target-acquisition.mjs';
 import {nativeProjectileMotion,nativeMilkTracking,nativePlatformProjectile} from './projectile-physics.mjs';
@@ -27,7 +27,7 @@ const stat=p=>p.spec.stats_raw;
 function norm(x,y){const d=hypot(x,y);return d?[Math.round(x*Q/d),Math.round(y*Q/d)]:[Q,0];}
 export class World {
  constructor({arena=1,character=0,seed=1996,difficulty='normal'}={}){
-  this.arena=Number(arena);this.aiHazardObjects=nativeInitialHazards(this.arena);this.seed=seed>>>0;this.difficulty=difficulty;this.tick=0;this.frameRandom=0;this.aiDuel={deadline:0,marked:false};this.nextObjectId=0;this.events=[];this.projectiles=[];this.captures=[];this.effects=[];this.winner=null;this.finished=false;this.nuke=false;this.nukeObject=null;this.tilt=0;this.tiltAngle=0;this.pendingTilt=0;this.deaths=[];this.door={angle:0,rawAngle:0,state:'opening',hold:0};this.glass=Array(8).fill(0);this.glassPanels=Array.from({length:8},(_,n)=>({x:(n-4)*Q,y:8*Q,normal:0x400000,damage:0,phase:0,step:0x4000,frameCount:4,active:true}));this.bumpers=[{x:0,y:fixed(-4)},{x:0,y:fixed(4)}];
+  this.arena=Number(arena);this.aiHazardObjects=nativeInitialHazards(this.arena);this.seed=seed>>>0;this.difficulty=difficulty;this.tick=0;this.frameRandom=0;this.aiDuel={deadline:0,marked:false};this.nextObjectId=0;this.events=[];this.projectiles=[];this.captures=[];this.passiveEffects=[];this.effects=[];this.winner=null;this.finished=false;this.nuke=false;this.nukeObject=null;this.tilt=0;this.tiltAngle=0;this.pendingTilt=0;this.deaths=[];this.door={angle:0,rawAngle:0,state:'opening',hold:0};this.glass=Array(8).fill(0);this.glassPanels=Array.from({length:8},(_,n)=>({x:(n-4)*Q,y:8*Q,normal:0x400000,damage:0,phase:0,step:0x4000,frameCount:4,active:true}));this.bumpers=[{x:0,y:fixed(-4)},{x:0,y:fixed(4)}];
   this.elevators=[[0,0],[5,5],[-5,5],[-5,-5],[5,-5]].map(([x,y])=>({x:fixed(x),y:fixed(y),height:0,target:0x24000,kind:-1,mode:'rising'}));
   const ids=[character,...CHARACTER_IDS.filter(id=>id!==character)],spawn=[[-3,-3],[3,3],[3,-3],[-3,3]];
   this.players=ids.map((id,slot)=>({slot,id,spec:CHARACTERS.find(c=>c.id===id),x:fixed(spawn[slot][0]),y:fixed(spawn[slot][1]),z:0,vx:0,vy:0,vz:0,alive:true,falling:false,radius:Math.round((0xe666-0x170a)/2),aim:slot%2?Math.PI:0,aimTarget:-1,heading:0,doorCounter:90,secondObjectId:null,chargeHeld:false,chargeActive:false,motionCapped:true,cool:[0,0,0,0],defTime:0,offTime:0,enlarging:false,prev:blank(),input:blank(),phase:0,frame:0,deadCPU:{mask:0,deadline:30},ai:{state:'seek',until:0,target:-1,skill:4},captured:null,pending:{x:0,y:0,z:0},motion:{speed:0,dir:{x:0,y:0,z:0}},motionVelocity:{x:0,y:0,z:0},second:-1}));
@@ -109,7 +109,9 @@ export class World {
   this.updateAIHazards();
   for(const p of this.players){if(p.slot===0)p.input={...blank(),...human};else if(p.alive)p.input=this.aiInput(p);else{const result=nativeDeadCPUInput(p.deadCPU,this.tick,this.frameRandom,()=>this.rand());p.deadCPU=result.context;p.input=nativeMaskInput(result.mask);}}
   this.updateArena();
-  for(const p of this.players)if(p.alive)this.updatePlayer(p);
+  const actors=this.players.filter(p=>p.alive),lastSlot=actors.at(-1)?.slot;
+  for(const p of actors){this.spawnDeferred=nativeSpawnDeferred(p.slot,lastSlot,this.hasFollowing200());this.updatePlayer(p);}
+  this.spawnDeferred=false;
   this.updateEffects();
   if(this.arena===8)this.updateDoor();
   if(this.arena===5)this.updateElevators();
@@ -261,7 +263,9 @@ export class World {
  offense(p){
   if(p.id===2){p.offTime=stat(p)[15];this.event('SCREAM');return;}
   const kind={0:'spit',5:'bubble',8:'milk'}[p.id],speed={spit:0x6147,bubble:0x4a3d,milk:0x570a}[kind];
-  this.projectiles.push({objectId:this.nextObjectId++,kind,force:stat(p)[13],owner:p.slot,creator:p.slot,target:p.aimTarget??-1,angle:radiansToTurn(p.aim),age:0,radius:{spit:0x7333/2,bubble:0x9999/2,milk:0xe666/2}[kind],vz:kind==='spit'?0x1999:0,pending:[0,0,kind==='spit'?0x1999:0],x:p.x,y:p.y,z:p.z+(kind==='milk'?0x4ccc:0),dx:nativeCos(radiansToTurn(p.aim)),dy:nativeSin(radiansToTurn(p.aim)),speed,life:kind==='bubble'?61:75});this.event({0:'SPIT',5:'BUBBLE',8:'MOO'}[p.id]);
+  const shot={objectId:this.nextObjectId++,readyTick:this.tick+(this.spawnDeferred?1:0),kind,force:stat(p)[13],owner:p.slot,creator:p.slot,target:p.aimTarget??-1,angle:radiansToTurn(p.aim),age:0,radius:{spit:0x7333/2,bubble:0x9999/2,milk:0xe666/2}[kind],vz:kind==='spit'?0x1999:0,pending:[0,0,kind==='spit'?0x1999:0],x:p.x,y:p.y,z:p.z+(kind==='milk'?0x4ccc:0),dx:nativeCos(radiansToTurn(p.aim)),dy:nativeSin(radiansToTurn(p.aim)),speed,life:kind==='bubble'?61:75};
+  if(kind==='bubble'){const initial=nativeProjectileMotion({position:[shot.x,shot.y,shot.z],direction:[shot.dx,shot.dy,0],speed:shot.speed,pending:[0,0,0]});[shot.x,shot.y,shot.z]=initial.position;[shot.dx,shot.dy,shot.dz]=initial.direction;shot.speed=initial.speed;}
+  this.projectiles.push(shot);this.event({0:'SPIT',5:'BUBBLE',8:'MOO'}[p.id]);
  }
  scream(p){
   const i=p.input,mask=(i.x>0?0x800:i.x<0?0x400:0)|(i.y>0?0x200:i.y<0?0x100:0);
@@ -271,7 +275,7 @@ export class World {
   const result=nativeScreamPulse(p.slot,effectiveMask,actors,p.screamFlags??0,this.tick);p.screamFlags=result.flags;
   for(const [slot,force] of result.pending.entries())[this.players[slot].pending.x,this.players[slot].pending.y,this.players[slot].pending.z]=force;
   if(result.target>=0){const target=this.players[result.target];p.aimTarget=result.target;p.aim=turnToRadians(nativeHeading(target.x-p.x,target.y-p.y));if(!(actors[result.target].blocksScream&&actors[result.target].activeDefense))target.lastImpact={tick:this.tick,kind:'scream',source:p.slot};}
-  if((this.tick&3)===0)this.effects.push({type:'scream',x:p.x,y:p.y,angle:p.aim,life:16});
+  if((this.tick&3)===0){this.passiveEffects.push({objectId:this.nextObjectId++,type:'screamWave',value:0x51e,readyTick:this.tick+(this.spawnDeferred?1:0)});this.effects.push({type:'scream',x:p.x,y:p.y,angle:p.aim,life:16});}
  }
 
  queueImpulse(p,x,y){p.pending.x=x;p.pending.y=y;}
@@ -311,15 +315,26 @@ export class World {
    shot.hitTarget=p.slot;if(shot.kind==='spit'){shot.hit=true;shot.life=0;}return true;
   }
   if(shot.kind==='bubble'){if(!shot.removePending)this.capturePlayer(p,shot.creator,shot.age??0,shot.objectId);shot.contactSolid=false;}
-  else{p.pending.x=nativeMul(nativeCos(shot.angle??nativeHeading(shot.dx,shot.dy)),shot.force);p.pending.y=nativeMul(nativeSin(shot.angle??nativeHeading(shot.dx,shot.dy)),shot.force);if(shot.kind==='milk'){shot.target=p.slot;shot.contactSolid=false;}}
+  else{p.pending.x=nativeMul(nativeCos(shot.angle??nativeHeading(shot.dx,shot.dy)),shot.force);p.pending.y=nativeMul(nativeSin(shot.angle??nativeHeading(shot.dx,shot.dy)),shot.force);if(shot.kind==='milk'){shot.target=p.slot;shot.contactSolid=false;if(!shot.removePending)this.passiveEffects.push({objectId:shot.objectId,type:'milkAttachment',value:0,target:p.slot,readyTick:this.tick});}}
   shot.hit=true;shot.hitTarget=p.slot;shot.life=0;p.lastImpact={tick:this.tick,kind:shot.kind,source:shot.owner};this.effects.push({type:'hit',x:p.x,y:p.y,life:12});return true;
  }
  projectileContacts(p){
   for(const shot of nativeEffectOrder(this.projectiles))this.projectileContact(shot,p);
  }
- updateEffects(){const controllers=this.players.filter(p=>!p.alive&&p.second>=0&&p.secondObjectId!==null).map(p=>({objectId:p.secondObjectId,controller:p}));for(const object of nativeEffectOrder([...this.projectiles,...this.captures,...controllers])){if(object.controller)this.secondChance(object.controller);else if(object.kind)this.updateProjectiles([object]);else this.updateCaptures([object]);}}
+ hasFollowing200(){return this.projectiles.some(s=>s.kind!=='spit')||this.captures.length>0||this.passiveEffects.length>0||this.players.some(p=>!p.alive&&p.second>=0&&p.secondObjectId!==null);}
+ updateEffects(){
+  const controllers=this.players.filter(p=>!p.alive&&p.second>=0&&p.secondObjectId!==null).map(p=>({objectId:p.secondObjectId,controller:p}));
+  for(const object of nativeEffectOrder([...this.projectiles,...this.captures,...this.passiveEffects,...controllers])){
+   if(object.readyTick>this.tick)continue;
+   if(object.controller){if(!(object.controller.secondReadyTick>this.tick))this.secondChance(object.controller);}
+   else if(object.type){if(object.removePending){this.passiveEffects=this.passiveEffects.filter(e=>e!==object);continue;}Object.assign(object,nativePassiveEffect(object.type,object.value,object.target===undefined||this.players[object.target]?.alive));}
+   else if(object.kind)this.updateProjectiles([object]);else this.updateCaptures([object]);
+  }
+ }
+
  updateProjectiles(shots=this.projectiles){
   shots:for(const shot of shots){
+   if(shot.readyTick>this.tick)continue;
    const creator=this.players[shot.creator??shot.owner];
    if(shot.removePending){shot.life=0;shot.deleted=true;continue;}
    if(shot.life<=0||!creator?.alive){shot.life=0;continue;}
@@ -336,7 +351,7 @@ export class World {
    if(shot.life>0&&shot.kind==='bubble'&&floor!==null)shot.z=floor;
   }this.projectiles=this.projectiles.filter(s=>s.life>0||s.removePending&&!s.deleted);
  }
- eliminate(p){const before=this.players.filter(t=>t.alive).length;p.alive=false;p.falling=false;p.second=before>=3?this.deaths.length:-1;if(p.second>=0)p.secondObjectId=this.nextObjectId++;this.deaths.push(p.slot);this.events.push({type:'eliminated',slot:p.slot});}
+ eliminate(p){const before=this.players.filter(t=>t.alive).length;p.alive=false;p.falling=false;p.second=before>=3?this.deaths.length:-1;if(p.second>=0){p.secondObjectId=this.nextObjectId++;p.secondReadyTick=this.tick+(this.spawnDeferred?1:0);}this.deaths.push(p.slot);this.events.push({type:'eliminated',slot:p.slot});}
  cancelHumanCharge(){const p=this.players[0];p.chargeHeld=false;p.prev.charge=false;}
  snapshot(){return {tick:this.tick,arena:this.arena,seed:this.seed,winner:this.winner,players:this.players.map(p=>({id:p.id,x:p.x,y:p.y,z:p.z,vx:p.vx,vy:p.vy,vz:p.vz,alive:p.alive,lastImpact:p.lastImpact?{...p.lastImpact}:null,cool:[...p.cool],ai:p.ai.state})),door:{...this.door},glass:[...this.glass]};}
 }
