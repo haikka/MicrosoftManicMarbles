@@ -17,8 +17,8 @@ test('360 original spit/milk/bubble impact callbacks agree with live browser con
  for(const c of hits.cases){
   const w=new World({arena:5,character:{milk:8,spit:0,bubble:5}[c.kind]}),[creator,target]=w.players;w.elevators=[];
   for(const p of w.players)p.alive=false;creator.alive=target.alive=true;Object.assign(creator,{x:3*Q,y:3*Q,z:0,aim:0,input:{offense:true}});creator.cool[2]=100;Object.assign(target,{x:0,y:0,z:0,radius:0xe666/2,pending:{x:c.pending[0],y:c.pending[1],z:c.pending[2]},falling:true,defTime:0});
-  w.offense(creator);const shot=w.projectiles[0];Object.assign(shot,{x:c.position[0],y:c.position[1],z:c.position[2],dx:Q,dy:0,dz:0,speed:0,vz:0,pending:[0,0,0],angle:c.angle,force:c.force,target:-1});w.events=[];w.tick=2;w.projectileContact(shot,target);assert.deepEqual(w.events.filter(e=>e.type==='sound'),c.result.soundIds);
-  assert.deepEqual([target.pending.x,target.pending.y,target.pending.z],c.result.pending,JSON.stringify(c));assert.equal(target.lastImpact?.kind===c.kind,c.result.hit,JSON.stringify(c));assert.equal(shot.contactSolid!==false,c.result.solid);assert.equal(!!shot.hit&&shot.kind==='spit',c.result.remove);
+  w.offense(creator);const shot=w.projectiles[0];Object.assign(shot,{x:c.position[0],y:c.position[1],z:c.position[2],dx:Q,dy:0,dz:0,speed:0,vz:0,pending:[0,0,0],angle:c.angle,force:c.force,target:-1});creator.alive=c.creatorPresent;w.events=[];w.tick=2;w.projectileContact(shot,target);assert.deepEqual(w.events.filter(e=>e.type==='sound'),c.result.soundIds);
+  assert.deepEqual([target.pending.x,target.pending.y,target.pending.z],c.result.pending,JSON.stringify(c));assert.equal(shot.hitTarget===target.slot,c.result.hit,JSON.stringify(c));assert.equal(shot.contactSolid!==false,c.result.solid);assert.equal(!!shot.hit&&shot.kind==='spit',c.result.remove);
  }
 });
 test('milk tracking applies target gravity quarter only on odd ticks, including held-release final callback',()=>{

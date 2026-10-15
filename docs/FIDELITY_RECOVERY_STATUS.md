@@ -2,7 +2,7 @@
 
 Goal: exhaust meaningful evidence-backed improvements recoverable from available files. A Git checkpoint is an intermediate result, not a reason to stop the investigation.
 
-Initial baseline: v0.18.0 / 42a629f. Current working checkpoint: v0.34.0 (deferred removal/capture transition). Original files remain unchanged. Automated x86 helper comparisons are sampled proofs; no complete Windows runtime trace exists yet.
+Initial baseline: v0.18.0 / 42a629f. Current working checkpoint: v0.35.0 (forced enlargement/orphan ownership). Original files remain unchanged. Automated x86 helper comparisons are sampled proofs; no complete Windows runtime trace exists yet.
 
 | Area | Current evidence / integration | Next defensible investigation | Status |
 |---|---|---|---|
@@ -56,3 +56,5 @@ Ordinary rolling recovery:640 native selector/phase pairs;576 full player update
 Player/projectile phase recovery:54 full native manager updates and80 original effect-list traversals. Hits now occur before victim integration with pre-flight projectile position; forces are consumed on the next player callback. Newer spit traverses first at1000; reprioritized200 effects remain FIFO.360 hit fixtures additionally verify contact/deletion flags. Cached-next spawn, deferred removal and arena/node combinations remain meaningful next work. Goal remains active.
 
 Deferred removal:108 combined native first updates plus18 bubble second updates. Pending-delete shots retain contact until their manager turn; marked bubbles cannot start lasting captures. Bubble age60 stays live, and capture steering/lift begins one update sooner, matching the attachment transition. Cached-next spawns, orphan sources, rare rules and renderer remain meaningful next work. Goal remains active.
+
+Forced size/orphan recovery:144 native forced fall/nuke callbacks verify continued sizing with frozen counters.360 native hit samples now include absent spit/bubble creators; stale cached force/capture removed. Missing-owner milk is an explicit safe browser guard. Cached-next spawns, omitted nodes, rare rules and original renderer/cadence remain open. Goal is not complete.

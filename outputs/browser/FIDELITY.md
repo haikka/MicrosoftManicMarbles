@@ -243,3 +243,7 @@ Replaced post-movement atan2 selection with original pre-contact normalized head
 ## Build0.34.0: deferred removal and capture transition
 
 108 native combined first updates plus18 bubble second updates verify deletion-marked contacts, the inactive capture of an already-marked bubble and next-update steering/lift. Projectiles now await their next manager turn after flight marks removal. Bubble age60 remains live. Removed an extra browser capture delay. See PROJECTILE_REMOVAL_FIDELITY.md.
+
+## Build0.35.0: forced enlargement and orphan ownership
+
+144 native fall/nuke callbacks verify continued enlargement with frozen counters. These forced paths now run the recovered size update instead of freezing diameter. Native impact fixtures also cover absent spit/bubble creators; their stale cached force/capture is suppressed. Missing-owner milk is safely ignored as an explicit adaptation. See FORCED_SIZE_ORPHAN_FIDELITY.md.

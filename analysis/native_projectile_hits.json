@@ -4,6 +4,7 @@
   "cases": [
     {
       "kind": "spit",
+      "creatorPresent": false,
       "angle": 3811778,
       "force": 15890,
       "position": [
@@ -35,6 +36,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 3758424,
       "force": 25528,
       "position": [
@@ -66,6 +68,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 16379836,
       "force": 34113,
       "position": [
@@ -97,6 +100,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 1294105,
       "force": 19496,
       "position": [
@@ -128,6 +132,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 14662786,
       "force": 20958,
       "position": [
@@ -159,6 +164,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 1317110,
       "force": 29444,
       "position": [
@@ -190,6 +196,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 14117165,
       "force": 29852,
       "position": [
@@ -221,6 +228,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 2055662,
       "force": 19599,
       "position": [
@@ -252,6 +260,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 7507062,
       "force": 5356,
       "position": [
@@ -283,6 +292,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 3592199,
       "force": 7254,
       "position": [
@@ -314,6 +324,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 10976024,
       "force": 34872,
       "position": [
@@ -345,6 +356,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 15583375,
       "force": 33388,
       "position": [
@@ -376,6 +388,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 12184131,
       "force": 8916,
       "position": [
@@ -407,6 +420,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 1234526,
       "force": 13174,
       "position": [
@@ -438,6 +452,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": false,
       "angle": 15061071,
       "force": 24950,
       "position": [
@@ -469,6 +484,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 1943262,
       "force": 12443,
       "position": [
@@ -500,6 +516,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 6428756,
       "force": 34623,
       "position": [
@@ -531,6 +548,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 5262991,
       "force": 3468,
       "position": [
@@ -562,6 +580,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 12131409,
       "force": 30945,
       "position": [
@@ -593,6 +612,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 9247897,
       "force": 28802,
       "position": [
@@ -624,6 +644,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 1291871,
       "force": 38306,
       "position": [
@@ -655,6 +676,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": false,
       "angle": 6266050,
       "force": 13752,
       "position": [
@@ -686,6 +708,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 13810504,
       "force": 15406,
       "position": [
@@ -717,6 +740,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 12790512,
       "force": 21777,
       "position": [
@@ -748,6 +772,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 5800855,
       "force": 7586,
       "position": [
@@ -779,6 +804,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 676555,
       "force": 13084,
       "position": [
@@ -810,6 +836,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 1411742,
       "force": 28699,
       "position": [
@@ -841,6 +868,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 7070353,
       "force": 23451,
       "position": [
@@ -872,6 +900,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 2319599,
       "force": 2084,
       "position": [
@@ -903,6 +932,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 7473632,
       "force": 3698,
       "position": [
@@ -934,6 +964,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 15662102,
       "force": 5500,
       "position": [
@@ -965,6 +996,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 16106528,
       "force": 11774,
       "position": [
@@ -996,6 +1028,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 7291865,
       "force": 27972,
       "position": [
@@ -1027,6 +1060,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 11486376,
       "force": 21210,
       "position": [
@@ -1058,6 +1092,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 8895027,
       "force": 13832,
       "position": [
@@ -1089,6 +1124,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": false,
       "angle": 13558299,
       "force": 35405,
       "position": [
@@ -1108,7 +1144,7 @@
       ],
       "result": {
         "soundIds": [],
-        "solid": false,
+        "solid": true,
         "remove": false,
         "hit": true,
         "pending": [
@@ -1120,6 +1156,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 3282769,
       "force": 37482,
       "position": [
@@ -1151,6 +1188,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 15794873,
       "force": 7333,
       "position": [
@@ -1182,6 +1220,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 10522377,
       "force": 15131,
       "position": [
@@ -1213,6 +1252,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 8785259,
       "force": 17520,
       "position": [
@@ -1244,6 +1284,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 13217204,
       "force": 37512,
       "position": [
@@ -1275,6 +1316,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 3893992,
       "force": 16276,
       "position": [
@@ -1306,6 +1348,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": false,
       "angle": 5774099,
       "force": 4912,
       "position": [
@@ -1337,6 +1380,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 15320616,
       "force": 26673,
       "position": [
@@ -1368,6 +1412,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 10543708,
       "force": 39410,
       "position": [
@@ -1399,6 +1444,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 11690618,
       "force": 14482,
       "position": [
@@ -1430,6 +1476,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 12030208,
       "force": 14863,
       "position": [
@@ -1461,6 +1508,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 6804010,
       "force": 4401,
       "position": [
@@ -1492,6 +1540,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 2174042,
       "force": 1238,
       "position": [
@@ -1523,6 +1572,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 1920813,
       "force": 35800,
       "position": [
@@ -1554,6 +1604,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 3120483,
       "force": 1516,
       "position": [
@@ -1585,6 +1636,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 5742600,
       "force": 24730,
       "position": [
@@ -1616,6 +1668,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 5371272,
       "force": 2497,
       "position": [
@@ -1647,6 +1700,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 7005474,
       "force": 2620,
       "position": [
@@ -1678,6 +1732,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 6681635,
       "force": 31886,
       "position": [
@@ -1709,6 +1764,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 2693567,
       "force": 29535,
       "position": [
@@ -1740,6 +1796,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": false,
       "angle": 13461671,
       "force": 22833,
       "position": [
@@ -1771,6 +1828,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 2925607,
       "force": 10807,
       "position": [
@@ -1802,6 +1860,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 6129677,
       "force": 16474,
       "position": [
@@ -1833,6 +1892,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 4916299,
       "force": 20873,
       "position": [
@@ -1864,6 +1924,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 2418700,
       "force": 34097,
       "position": [
@@ -1895,6 +1956,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 671464,
       "force": 26337,
       "position": [
@@ -1926,6 +1988,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 9329664,
       "force": 13711,
       "position": [
@@ -1957,6 +2020,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": false,
       "angle": 12765646,
       "force": 32787,
       "position": [
@@ -1980,14 +2044,15 @@
         "remove": true,
         "hit": true,
         "pending": [
-          2211,
-          -32712,
+          -2891,
+          4843,
           920
         ]
       }
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 10650829,
       "force": 20999,
       "position": [
@@ -2019,6 +2084,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 1983723,
       "force": 27188,
       "position": [
@@ -2050,6 +2116,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 13323077,
       "force": 10833,
       "position": [
@@ -2081,6 +2148,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 2894856,
       "force": 13755,
       "position": [
@@ -2112,6 +2180,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 10101990,
       "force": 6336,
       "position": [
@@ -2143,6 +2212,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 10479447,
       "force": 33472,
       "position": [
@@ -2174,6 +2244,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 12659951,
       "force": 11709,
       "position": [
@@ -2205,6 +2276,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 7619202,
       "force": 22993,
       "position": [
@@ -2236,6 +2308,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 1499190,
       "force": 7288,
       "position": [
@@ -2267,6 +2340,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 13862980,
       "force": 32708,
       "position": [
@@ -2298,6 +2372,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 10215087,
       "force": 24030,
       "position": [
@@ -2329,6 +2404,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 12133996,
       "force": 15929,
       "position": [
@@ -2360,6 +2436,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 538193,
       "force": 39750,
       "position": [
@@ -2391,6 +2468,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": false,
       "angle": 16511514,
       "force": 37279,
       "position": [
@@ -2410,7 +2488,7 @@
       ],
       "result": {
         "soundIds": [],
-        "solid": false,
+        "solid": true,
         "remove": false,
         "hit": true,
         "pending": [
@@ -2422,6 +2500,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 11905359,
       "force": 11277,
       "position": [
@@ -2453,6 +2532,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 4055581,
       "force": 17138,
       "position": [
@@ -2484,6 +2564,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 8330534,
       "force": 36311,
       "position": [
@@ -2515,6 +2596,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 2944872,
       "force": 10344,
       "position": [
@@ -2546,6 +2628,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 1305915,
       "force": 27410,
       "position": [
@@ -2577,6 +2660,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 5604288,
       "force": 27492,
       "position": [
@@ -2608,6 +2692,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": false,
       "angle": 1209345,
       "force": 6399,
       "position": [
@@ -2639,6 +2724,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 11389550,
       "force": 19888,
       "position": [
@@ -2670,6 +2756,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 4257928,
       "force": 5112,
       "position": [
@@ -2701,6 +2788,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 16591460,
       "force": 12169,
       "position": [
@@ -2732,6 +2820,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 14929830,
       "force": 25908,
       "position": [
@@ -2763,6 +2852,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 15510294,
       "force": 36487,
       "position": [
@@ -2794,6 +2884,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 2309054,
       "force": 19560,
       "position": [
@@ -2825,6 +2916,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 10383800,
       "force": 2120,
       "position": [
@@ -2856,6 +2948,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 10505573,
       "force": 1639,
       "position": [
@@ -2887,6 +2980,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 10262387,
       "force": 11751,
       "position": [
@@ -2918,6 +3012,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 7471525,
       "force": 16637,
       "position": [
@@ -2949,6 +3044,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 5179292,
       "force": 15525,
       "position": [
@@ -2980,6 +3076,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 14885752,
       "force": 16854,
       "position": [
@@ -3011,6 +3108,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 11335254,
       "force": 9403,
       "position": [
@@ -3042,6 +3140,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": false,
       "angle": 8910910,
       "force": 22331,
       "position": [
@@ -3073,6 +3172,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 5350107,
       "force": 17821,
       "position": [
@@ -3104,6 +3204,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 7490947,
       "force": 18025,
       "position": [
@@ -3135,6 +3236,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 10727348,
       "force": 14851,
       "position": [
@@ -3166,6 +3268,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 1522300,
       "force": 39666,
       "position": [
@@ -3197,6 +3300,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 11413577,
       "force": 14097,
       "position": [
@@ -3228,6 +3332,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 637450,
       "force": 33600,
       "position": [
@@ -3259,6 +3364,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": false,
       "angle": 6457882,
       "force": 7195,
       "position": [
@@ -3290,6 +3396,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 11511178,
       "force": 28619,
       "position": [
@@ -3321,6 +3428,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 7064194,
       "force": 24007,
       "position": [
@@ -3352,6 +3460,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 7676302,
       "force": 19334,
       "position": [
@@ -3383,6 +3492,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 14760831,
       "force": 14143,
       "position": [
@@ -3414,6 +3524,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 3723014,
       "force": 25846,
       "position": [
@@ -3445,6 +3556,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 8091358,
       "force": 7675,
       "position": [
@@ -3476,6 +3588,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 9452146,
       "force": 16894,
       "position": [
@@ -3507,6 +3620,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 15752021,
       "force": 33188,
       "position": [
@@ -3538,6 +3652,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 2287367,
       "force": 35969,
       "position": [
@@ -3569,6 +3684,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 4971248,
       "force": 25872,
       "position": [
@@ -3600,6 +3716,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 7284380,
       "force": 14856,
       "position": [
@@ -3631,6 +3748,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 16620676,
       "force": 14486,
       "position": [
@@ -3662,6 +3780,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 12925593,
       "force": 38539,
       "position": [
@@ -3693,6 +3812,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": false,
       "angle": 9428399,
       "force": 21350,
       "position": [
@@ -3712,7 +3832,7 @@
       ],
       "result": {
         "soundIds": [],
-        "solid": false,
+        "solid": true,
         "remove": false,
         "hit": true,
         "pending": [
@@ -3724,6 +3844,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 4283368,
       "force": 13120,
       "position": [
@@ -3755,6 +3876,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 3128397,
       "force": 22264,
       "position": [
@@ -3786,6 +3908,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 14254893,
       "force": 16307,
       "position": [
@@ -3817,6 +3940,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 16571184,
       "force": 38660,
       "position": [
@@ -3848,6 +3972,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 5684838,
       "force": 30462,
       "position": [
@@ -3879,6 +4004,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 9789266,
       "force": 9648,
       "position": [
@@ -3910,6 +4036,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": false,
       "angle": 7992624,
       "force": 31770,
       "position": [
@@ -3933,14 +4060,15 @@
         "remove": true,
         "hit": true,
         "pending": [
-          -31397,
-          4854,
+          -6330,
+          8704,
           6786
         ]
       }
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 8575111,
       "force": 20179,
       "position": [
@@ -3972,6 +4100,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 9538131,
       "force": 18679,
       "position": [
@@ -4003,6 +4132,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 7413393,
       "force": 33697,
       "position": [
@@ -4034,6 +4164,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 11470256,
       "force": 25109,
       "position": [
@@ -4065,6 +4196,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 15607107,
       "force": 28709,
       "position": [
@@ -4096,6 +4228,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 14757605,
       "force": 32898,
       "position": [
@@ -4127,6 +4260,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 6140765,
       "force": 15280,
       "position": [
@@ -4158,6 +4292,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 5189353,
       "force": 11954,
       "position": [
@@ -4189,6 +4324,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 2876883,
       "force": 38517,
       "position": [
@@ -4220,6 +4356,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 15153854,
       "force": 12205,
       "position": [
@@ -4251,6 +4388,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 5595767,
       "force": 19148,
       "position": [
@@ -4282,6 +4420,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 2585696,
       "force": 38490,
       "position": [
@@ -4313,6 +4452,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 11016038,
       "force": 33161,
       "position": [
@@ -4344,6 +4484,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": false,
       "angle": 4812551,
       "force": 36727,
       "position": [
@@ -4363,7 +4504,7 @@
       ],
       "result": {
         "soundIds": [],
-        "solid": false,
+        "solid": true,
         "remove": false,
         "hit": true,
         "pending": [
@@ -4375,6 +4516,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 49753,
       "force": 10050,
       "position": [
@@ -4406,6 +4548,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 6784132,
       "force": 24128,
       "position": [
@@ -4437,6 +4580,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 4159758,
       "force": 37844,
       "position": [
@@ -4468,6 +4612,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 1106588,
       "force": 4605,
       "position": [
@@ -4499,6 +4644,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 2881826,
       "force": 30326,
       "position": [
@@ -4530,6 +4676,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 9482635,
       "force": 29322,
       "position": [
@@ -4561,6 +4708,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": false,
       "angle": 6674996,
       "force": 33916,
       "position": [
@@ -4584,14 +4732,15 @@
         "remove": true,
         "hit": true,
         "pending": [
-          -27117,
-          20370,
+          -7170,
+          -6203,
           -4343
         ]
       }
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 2440748,
       "force": 3375,
       "position": [
@@ -4623,6 +4772,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 15852093,
       "force": 3386,
       "position": [
@@ -4654,6 +4804,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 14674970,
       "force": 29007,
       "position": [
@@ -4685,6 +4836,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 5800214,
       "force": 13399,
       "position": [
@@ -4716,6 +4868,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 12527625,
       "force": 17417,
       "position": [
@@ -4747,6 +4900,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 16028950,
       "force": 13973,
       "position": [
@@ -4778,6 +4932,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 12455825,
       "force": 8884,
       "position": [
@@ -4809,6 +4964,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 7350199,
       "force": 34261,
       "position": [
@@ -4840,6 +4996,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 8000261,
       "force": 33781,
       "position": [
@@ -4871,6 +5028,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 718355,
       "force": 30083,
       "position": [
@@ -4902,6 +5060,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 6619487,
       "force": 20376,
       "position": [
@@ -4933,6 +5092,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 5463162,
       "force": 2320,
       "position": [
@@ -4964,6 +5124,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 1588156,
       "force": 17288,
       "position": [
@@ -4995,6 +5156,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": false,
       "angle": 1625462,
       "force": 35537,
       "position": [
@@ -5026,6 +5188,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 6112570,
       "force": 5938,
       "position": [
@@ -5057,6 +5220,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 4275609,
       "force": 15664,
       "position": [
@@ -5088,6 +5252,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 1443700,
       "force": 17408,
       "position": [
@@ -5119,6 +5284,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 1842255,
       "force": 5374,
       "position": [
@@ -5150,6 +5316,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 3229062,
       "force": 34408,
       "position": [
@@ -5181,6 +5348,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 6266886,
       "force": 31764,
       "position": [
@@ -5212,6 +5380,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": false,
       "angle": 6972942,
       "force": 26632,
       "position": [
@@ -5243,6 +5412,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 15067692,
       "force": 1964,
       "position": [
@@ -5274,6 +5444,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 1474225,
       "force": 26160,
       "position": [
@@ -5305,6 +5476,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 822276,
       "force": 34770,
       "position": [
@@ -5336,6 +5508,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 8066133,
       "force": 32797,
       "position": [
@@ -5367,6 +5540,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 12438494,
       "force": 7195,
       "position": [
@@ -5398,6 +5572,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 2872559,
       "force": 23025,
       "position": [
@@ -5429,6 +5604,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 10006053,
       "force": 35548,
       "position": [
@@ -5460,6 +5636,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 9965454,
       "force": 36755,
       "position": [
@@ -5491,6 +5668,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 4758625,
       "force": 16494,
       "position": [
@@ -5522,6 +5700,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 795110,
       "force": 16019,
       "position": [
@@ -5553,6 +5732,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 8138026,
       "force": 27474,
       "position": [
@@ -5584,6 +5764,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 8551379,
       "force": 25309,
       "position": [
@@ -5615,6 +5796,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 9322804,
       "force": 36816,
       "position": [
@@ -5646,6 +5828,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": false,
       "angle": 12812201,
       "force": 8264,
       "position": [
@@ -5677,6 +5860,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 10196683,
       "force": 7499,
       "position": [
@@ -5708,6 +5892,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 7415567,
       "force": 6590,
       "position": [
@@ -5739,6 +5924,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 2514254,
       "force": 38937,
       "position": [
@@ -5770,6 +5956,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 2249810,
       "force": 10809,
       "position": [
@@ -5801,6 +5988,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 13988908,
       "force": 33848,
       "position": [
@@ -5832,6 +6020,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 325468,
       "force": 13518,
       "position": [
@@ -5863,6 +6052,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": false,
       "angle": 3453983,
       "force": 11486,
       "position": [
@@ -5886,14 +6076,15 @@
         "remove": true,
         "hit": true,
         "pending": [
-          3199,
-          11031,
+          3403,
+          -5226,
           -6949
         ]
       }
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 651775,
       "force": 22087,
       "position": [
@@ -5925,6 +6116,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 10808593,
       "force": 22122,
       "position": [
@@ -5956,6 +6148,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 13042524,
       "force": 24314,
       "position": [
@@ -5987,6 +6180,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 1220873,
       "force": 9581,
       "position": [
@@ -6018,6 +6212,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 2667060,
       "force": 8110,
       "position": [
@@ -6049,6 +6244,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 7762376,
       "force": 29704,
       "position": [
@@ -6080,6 +6276,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 2909444,
       "force": 3826,
       "position": [
@@ -6111,6 +6308,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 12041249,
       "force": 7512,
       "position": [
@@ -6142,6 +6340,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 3950282,
       "force": 21889,
       "position": [
@@ -6173,6 +6372,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 12908024,
       "force": 1605,
       "position": [
@@ -6204,6 +6404,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 12762113,
       "force": 35374,
       "position": [
@@ -6235,6 +6436,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 2173822,
       "force": 29093,
       "position": [
@@ -6266,6 +6468,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 5712266,
       "force": 38599,
       "position": [
@@ -6297,6 +6500,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": false,
       "angle": 12569963,
       "force": 3094,
       "position": [
@@ -6328,6 +6532,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 2697107,
       "force": 24132,
       "position": [
@@ -6359,6 +6564,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 13514902,
       "force": 4883,
       "position": [
@@ -6390,6 +6596,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 1425728,
       "force": 17173,
       "position": [
@@ -6421,6 +6628,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 5441201,
       "force": 3093,
       "position": [
@@ -6452,6 +6660,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 3014878,
       "force": 24853,
       "position": [
@@ -6483,6 +6692,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 7693890,
       "force": 19564,
       "position": [
@@ -6514,6 +6724,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": false,
       "angle": 2597696,
       "force": 24520,
       "position": [
@@ -6537,14 +6748,15 @@
         "remove": true,
         "hit": true,
         "pending": [
-          13871,
-          20218,
+          3360,
+          7244,
           -6990
         ]
       }
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 3778932,
       "force": 4597,
       "position": [
@@ -6576,6 +6788,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 14390107,
       "force": 25905,
       "position": [
@@ -6607,6 +6820,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 15133464,
       "force": 7330,
       "position": [
@@ -6638,6 +6852,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 9459739,
       "force": 39975,
       "position": [
@@ -6669,6 +6884,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 11037477,
       "force": 37376,
       "position": [
@@ -6700,6 +6916,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 8253344,
       "force": 39645,
       "position": [
@@ -6731,6 +6948,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 10456839,
       "force": 15218,
       "position": [
@@ -6762,6 +6980,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 16673881,
       "force": 22794,
       "position": [
@@ -6793,6 +7012,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 2723059,
       "force": 23661,
       "position": [
@@ -6824,6 +7044,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 14212347,
       "force": 15705,
       "position": [
@@ -6855,6 +7076,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 4693983,
       "force": 7355,
       "position": [
@@ -6886,6 +7108,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 8452708,
       "force": 35330,
       "position": [
@@ -6917,6 +7140,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 9003325,
       "force": 8435,
       "position": [
@@ -6948,6 +7172,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": false,
       "angle": 5998340,
       "force": 33118,
       "position": [
@@ -6979,6 +7204,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 9131967,
       "force": 4252,
       "position": [
@@ -7010,6 +7236,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 3857777,
       "force": 12297,
       "position": [
@@ -7041,6 +7268,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 7895910,
       "force": 18055,
       "position": [
@@ -7072,6 +7300,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 4522705,
       "force": 16524,
       "position": [
@@ -7103,6 +7332,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 10944051,
       "force": 1721,
       "position": [
@@ -7134,6 +7364,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 5250528,
       "force": 2598,
       "position": [
@@ -7165,6 +7396,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": false,
       "angle": 16237024,
       "force": 3004,
       "position": [
@@ -7196,6 +7428,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 12022051,
       "force": 17386,
       "position": [
@@ -7227,6 +7460,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 12524462,
       "force": 22000,
       "position": [
@@ -7258,6 +7492,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 11837208,
       "force": 11662,
       "position": [
@@ -7289,6 +7524,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 8335563,
       "force": 13649,
       "position": [
@@ -7320,6 +7556,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 10291058,
       "force": 20581,
       "position": [
@@ -7351,6 +7588,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 9525511,
       "force": 23517,
       "position": [
@@ -7382,6 +7620,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 1835413,
       "force": 27014,
       "position": [
@@ -7413,6 +7652,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 10623818,
       "force": 39307,
       "position": [
@@ -7444,6 +7684,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 8265533,
       "force": 17514,
       "position": [
@@ -7475,6 +7716,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 694263,
       "force": 27614,
       "position": [
@@ -7506,6 +7748,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 3904846,
       "force": 30142,
       "position": [
@@ -7537,6 +7780,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 5074803,
       "force": 5488,
       "position": [
@@ -7568,6 +7812,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 2754081,
       "force": 25648,
       "position": [
@@ -7599,6 +7844,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": false,
       "angle": 13537244,
       "force": 31078,
       "position": [
@@ -7618,7 +7864,7 @@
       ],
       "result": {
         "soundIds": [],
-        "solid": false,
+        "solid": true,
         "remove": false,
         "hit": true,
         "pending": [
@@ -7630,6 +7876,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 1370235,
       "force": 1516,
       "position": [
@@ -7661,6 +7908,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 952913,
       "force": 26045,
       "position": [
@@ -7692,6 +7940,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 3390893,
       "force": 20859,
       "position": [
@@ -7723,6 +7972,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 16321926,
       "force": 8150,
       "position": [
@@ -7754,6 +8004,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 13248311,
       "force": 31086,
       "position": [
@@ -7785,6 +8036,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 10255030,
       "force": 4278,
       "position": [
@@ -7816,6 +8068,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": false,
       "angle": 12794554,
       "force": 27970,
       "position": [
@@ -7847,6 +8100,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 11346603,
       "force": 6713,
       "position": [
@@ -7878,6 +8132,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 6896160,
       "force": 18294,
       "position": [
@@ -7909,6 +8164,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 8366044,
       "force": 38079,
       "position": [
@@ -7940,6 +8196,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 5974844,
       "force": 1917,
       "position": [
@@ -7971,6 +8228,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 16027929,
       "force": 13320,
       "position": [
@@ -8002,6 +8260,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 3649578,
       "force": 28351,
       "position": [
@@ -8033,6 +8292,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 5436032,
       "force": 32375,
       "position": [
@@ -8064,6 +8324,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 12071194,
       "force": 19424,
       "position": [
@@ -8095,6 +8356,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 6034138,
       "force": 17914,
       "position": [
@@ -8126,6 +8388,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 13971194,
       "force": 26648,
       "position": [
@@ -8157,6 +8420,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 7184073,
       "force": 11576,
       "position": [
@@ -8188,6 +8452,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 8956823,
       "force": 17545,
       "position": [
@@ -8219,6 +8484,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 13422895,
       "force": 20522,
       "position": [
@@ -8250,6 +8516,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": false,
       "angle": 4553270,
       "force": 13334,
       "position": [
@@ -8281,6 +8548,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 14652826,
       "force": 31971,
       "position": [
@@ -8312,6 +8580,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 10108124,
       "force": 2465,
       "position": [
@@ -8343,6 +8612,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 3073231,
       "force": 27378,
       "position": [
@@ -8374,6 +8644,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 3933900,
       "force": 20245,
       "position": [
@@ -8405,6 +8676,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 10977441,
       "force": 23683,
       "position": [
@@ -8436,6 +8708,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 7028478,
       "force": 27259,
       "position": [
@@ -8467,6 +8740,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": false,
       "angle": 7030259,
       "force": 20978,
       "position": [
@@ -8498,6 +8772,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 10111956,
       "force": 24245,
       "position": [
@@ -8529,6 +8804,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 129043,
       "force": 7992,
       "position": [
@@ -8560,6 +8836,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 10439655,
       "force": 29712,
       "position": [
@@ -8591,6 +8868,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 7675113,
       "force": 34845,
       "position": [
@@ -8622,6 +8900,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 10064980,
       "force": 38662,
       "position": [
@@ -8653,6 +8932,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 15598493,
       "force": 37852,
       "position": [
@@ -8684,6 +8964,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 10935927,
       "force": 5846,
       "position": [
@@ -8715,6 +8996,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 1137587,
       "force": 1659,
       "position": [
@@ -8746,6 +9028,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 10865782,
       "force": 25511,
       "position": [
@@ -8777,6 +9060,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 13026623,
       "force": 6676,
       "position": [
@@ -8808,6 +9092,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 15405364,
       "force": 23322,
       "position": [
@@ -8839,6 +9124,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 7417111,
       "force": 37282,
       "position": [
@@ -8870,6 +9156,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 5826633,
       "force": 33286,
       "position": [
@@ -8901,6 +9188,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": false,
       "angle": 15693026,
       "force": 17540,
       "position": [
@@ -8932,6 +9220,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 4505672,
       "force": 29471,
       "position": [
@@ -8963,6 +9252,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 54025,
       "force": 11823,
       "position": [
@@ -8994,6 +9284,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 3384470,
       "force": 15991,
       "position": [
@@ -9025,6 +9316,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 11608517,
       "force": 26440,
       "position": [
@@ -9056,6 +9348,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 8210153,
       "force": 18256,
       "position": [
@@ -9087,6 +9380,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 14019264,
       "force": 28484,
       "position": [
@@ -9118,6 +9412,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": false,
       "angle": 8313205,
       "force": 14360,
       "position": [
@@ -9149,6 +9444,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 7723948,
       "force": 21889,
       "position": [
@@ -9180,6 +9476,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 7756948,
       "force": 4055,
       "position": [
@@ -9211,6 +9508,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 14460568,
       "force": 25471,
       "position": [
@@ -9242,6 +9540,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 6954692,
       "force": 17292,
       "position": [
@@ -9273,6 +9572,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 5452964,
       "force": 10170,
       "position": [
@@ -9304,6 +9604,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 4475907,
       "force": 37290,
       "position": [
@@ -9335,6 +9636,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 1582246,
       "force": 29530,
       "position": [
@@ -9366,6 +9668,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 15686498,
       "force": 25059,
       "position": [
@@ -9397,6 +9700,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 2032422,
       "force": 29498,
       "position": [
@@ -9428,6 +9732,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 16396552,
       "force": 23384,
       "position": [
@@ -9459,6 +9764,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 5894136,
       "force": 35818,
       "position": [
@@ -9490,6 +9796,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 11507405,
       "force": 25626,
       "position": [
@@ -9521,6 +9828,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 12732565,
       "force": 26280,
       "position": [
@@ -9552,6 +9860,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": false,
       "angle": 14411316,
       "force": 16811,
       "position": [
@@ -9583,6 +9892,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 14492555,
       "force": 4176,
       "position": [
@@ -9614,6 +9924,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 10902722,
       "force": 6987,
       "position": [
@@ -9645,6 +9956,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 12457596,
       "force": 15923,
       "position": [
@@ -9676,6 +9988,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 3781890,
       "force": 7574,
       "position": [
@@ -9707,6 +10020,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 5374837,
       "force": 17622,
       "position": [
@@ -9738,6 +10052,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 7639972,
       "force": 9678,
       "position": [
@@ -9769,6 +10084,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": false,
       "angle": 14804387,
       "force": 25340,
       "position": [
@@ -9800,6 +10116,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 16614257,
       "force": 15727,
       "position": [
@@ -9831,6 +10148,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 14208191,
       "force": 24473,
       "position": [
@@ -9862,6 +10180,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 12148111,
       "force": 17185,
       "position": [
@@ -9893,6 +10212,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 5617481,
       "force": 22204,
       "position": [
@@ -9924,6 +10244,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 3306738,
       "force": 28445,
       "position": [
@@ -9955,6 +10276,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 10783727,
       "force": 25902,
       "position": [
@@ -9986,6 +10308,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 14900981,
       "force": 31401,
       "position": [
@@ -10017,6 +10340,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 1704579,
       "force": 1289,
       "position": [
@@ -10048,6 +10372,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 923232,
       "force": 7935,
       "position": [
@@ -10079,6 +10404,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 2286046,
       "force": 36272,
       "position": [
@@ -10110,6 +10436,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 1073375,
       "force": 18329,
       "position": [
@@ -10141,6 +10468,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 11404298,
       "force": 39950,
       "position": [
@@ -10172,6 +10500,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 16630200,
       "force": 15141,
       "position": [
@@ -10203,6 +10532,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": false,
       "angle": 5790785,
       "force": 19964,
       "position": [
@@ -10234,6 +10564,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 11665651,
       "force": 9047,
       "position": [
@@ -10265,6 +10596,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 8531865,
       "force": 26850,
       "position": [
@@ -10296,6 +10628,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 7238134,
       "force": 9124,
       "position": [
@@ -10327,6 +10660,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 6546396,
       "force": 1867,
       "position": [
@@ -10358,6 +10692,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 1202572,
       "force": 6516,
       "position": [
@@ -10389,6 +10724,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 4424712,
       "force": 1970,
       "position": [
@@ -10420,6 +10756,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": false,
       "angle": 4091118,
       "force": 30288,
       "position": [
@@ -10451,6 +10788,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 1012569,
       "force": 16721,
       "position": [
@@ -10482,6 +10820,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 10603517,
       "force": 14829,
       "position": [
@@ -10513,6 +10852,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 193445,
       "force": 20065,
       "position": [
@@ -10544,6 +10884,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 7690010,
       "force": 14352,
       "position": [
@@ -10575,6 +10916,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 1059817,
       "force": 22117,
       "position": [
@@ -10606,6 +10948,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 5228982,
       "force": 13022,
       "position": [
@@ -10637,6 +10980,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 3569872,
       "force": 9019,
       "position": [
@@ -10668,6 +11012,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 10739212,
       "force": 33639,
       "position": [
@@ -10699,6 +11044,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 14301469,
       "force": 16935,
       "position": [
@@ -10730,6 +11076,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 3097308,
       "force": 30646,
       "position": [
@@ -10761,6 +11108,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 7289992,
       "force": 7494,
       "position": [
@@ -10792,6 +11140,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 1122293,
       "force": 29858,
       "position": [
@@ -10823,6 +11172,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 16398971,
       "force": 19097,
       "position": [
@@ -10854,6 +11204,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": false,
       "angle": 15153907,
       "force": 39577,
       "position": [
@@ -10873,7 +11224,7 @@
       ],
       "result": {
         "soundIds": [],
-        "solid": false,
+        "solid": true,
         "remove": false,
         "hit": true,
         "pending": [
@@ -10885,6 +11236,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 9785221,
       "force": 12709,
       "position": [
@@ -10916,6 +11268,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 4926843,
       "force": 28173,
       "position": [
@@ -10947,6 +11300,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 7166984,
       "force": 15493,
       "position": [
@@ -10978,6 +11332,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": true,
       "angle": 730487,
       "force": 5696,
       "position": [
@@ -11009,6 +11364,7 @@
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 6922626,
       "force": 17338,
       "position": [
@@ -11040,6 +11396,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 2279250,
       "force": 36248,
       "position": [
@@ -11071,6 +11428,7 @@
     },
     {
       "kind": "spit",
+      "creatorPresent": false,
       "angle": 12899666,
       "force": 4294,
       "position": [
@@ -11094,14 +11452,15 @@
         "remove": true,
         "hit": true,
         "pending": [
-          499,
-          -4265,
+          -6169,
+          -8010,
           -6285
         ]
       }
     },
     {
       "kind": "milk",
+      "creatorPresent": true,
       "angle": 2927163,
       "force": 11226,
       "position": [
@@ -11133,6 +11492,7 @@
     },
     {
       "kind": "bubble",
+      "creatorPresent": true,
       "angle": 11328166,
       "force": 29685,
       "position": [
