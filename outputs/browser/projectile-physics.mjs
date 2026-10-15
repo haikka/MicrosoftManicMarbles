@@ -1,11 +1,12 @@
-/* Native milk0x4353b0: motion/normalization and post-contact tracking.
+/* Native projectile0x4322d0/0x4330c0/0x4353b0 motion and milk tracking.
    Collision dispatch is deliberately outside these two stages. */
 import {nativeMul,nativeNormalize,nativeHeading,nativeCos,nativeSin} from './fixed-math.mjs';
-export function nativeMilkMotion(actor){
+export function nativeProjectileMotion(actor){
  const velocity=actor.direction.map((v,n)=>(nativeMul(v,actor.speed)+(actor.pending?.[n]??0))|0);
  const motion=nativeNormalize(...velocity,{x:actor.direction[0],y:actor.direction[1],z:actor.direction[2]});
  return {position:actor.position.map((v,n)=>(v+velocity[n])|0),direction:[motion.dir.x,motion.dir.y,motion.dir.z],speed:motion.speed,velocity,pending:[0,0,0]};
 }
+export const nativeMilkMotion=nativeProjectileMotion;
 export function nativeMilkTracking(actor,angle,target,tick){
  const direction=[...actor.direction],pending=[...(target?.pending??[0,0,0])];
  if(target&&(tick&1)){

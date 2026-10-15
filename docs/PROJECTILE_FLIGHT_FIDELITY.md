@@ -1,0 +1,11 @@
+# Spit and bubble flight — v0.24.0
+
+Original0x4322d0 and0x4330c0 execute fixed-point direction×scalar speed plus pending XYZ, move, normalize the full3D velocity and clear pending force. The browser previously advanced XY at ideal scalar speed and kept spit Z as a separate unnormalized ballistic velocity. That was close for empty flight but incorrect after direction-changing contacts.
+
+The shared projectile-motion helper now matches native movement and quantization for all three projectiles. Spit queues gravity/2(−1212) for its next update **after** motion/contact. Its initial vertical force remains0x1999. Consequently an axis-aligned spit has Z6553 after one update and11892 after two, rather than the former11894. Bubble sets its randomized nominal speed before each update, then normalizes the resulting velocity: nominal14982 yields stored14980 for an axis-aligned sample. Homing still precedes movement on every eighth global update, and floor-following occurs afterward. Platform-stopped spit now keeps zero XY direction while continuing its native vertical motion.
+
+`scripts/emulate_projectile_flight.py` executes322 initial states and951 actual flight callbacks, stopping when marked for deletion. The floor grid is initialized by actual0x427e40 and queried by0x427c30. Only sprite/projection/depth presentation is bypassed; collision lists are empty. Fixtures compare every position, normalized direction/scalar, velocity, pending force, angle, age and deletion bit across consecutive updates. Include explicit axis-aligned launch samples as well as randomized pending force/direction and homing cases.
+
+192 regression tests pass, including the recorded native callbacks. The216-scenario browser matrix completes18,542,748 checks, maximum4362 updates,22 nuke cases. Portable source tests and standalone syntax are also checked. These are sampled native proofs and browser stability checks, not a running original Windows comparison.
+
+Bubble's constructor itself performs an immediate movement/contact pass; the exact number of spawn-frame updates depends on manager insertion/cached-next ordering. That remains pending a combined trace. Full actor/effect/surface scheduling, attachment particles, shield contact membership and original runtime cadence remain unresolved. No hit area or attack force was enlarged.

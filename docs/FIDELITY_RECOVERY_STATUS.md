@@ -2,7 +2,7 @@
 
 Goal: exhaust meaningful evidence-backed improvements recoverable from available files. A Git checkpoint is an intermediate result, not a reason to stop the investigation.
 
-Initial baseline: v0.18.0 / 42a629f. Current working checkpoint: v0.23.0 (live hazard initialization/Second Chance). Original files remain unchanged. Automated x86 helper comparisons are sampled proofs; no complete Windows runtime trace exists yet.
+Initial baseline: v0.18.0 / 42a629f. Current working checkpoint: v0.24.0 (native projectile flight). Original files remain unchanged. Automated x86 helper comparisons are sampled proofs; no complete Windows runtime trace exists yet.
 
 | Area | Current evidence / integration | Next defensible investigation | Status |
 |---|---|---|---|
@@ -32,3 +32,5 @@ Live hazard/Second Chance recovery: actual constructors + one-time AI scan acros
 Correction: global input0x425420 invokes CPU0x40efa0 before player updates, including live falling actors.0x415a60 reads input and never calls AI. Earlier speculation about per-player AI polling was incorrect; corrected code/tests preserve global polling while fall counters stay frozen. Original arena setter0x4123c0 is not difficulty; all native AI initialize skill4. Easy/Hard remain browser presets.
 
 Cadence investigation:0x405410 polls input, updates through0x41d980→arena adapter→0x439140, increments global tick and calls rand once per update. Rendering0x4050e0 uses DirectDraw surface operations; no explicit wall-clock limiter has been found in these inspected paths.36Hz remains an adaptation pending runtime evidence.
+
+Projectile integration recovery:322 initial states/951 native spit/bubble callbacks. Full XYZ integration/normalization and queued half-gravity now replace the simplified flight path.192 tests and216 stability scenarios pass. User additionally requested Windows double-click launch, shorter README and rear-frame/elevator occlusion fix; these are the next immediate tasks before continuing the fidelity ledger.
