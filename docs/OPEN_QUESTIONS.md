@@ -173,3 +173,9 @@ Retained native milk-enable state during forced fall/blast controllers, verified
 Three900-update Bertha scenes match after recovering charge-release dispatch, signed pre-contact friction and Second Chance tilt direction/lookup-boundary behavior. See EXTENDED_SCENE_FIDELITY.md. Further work includes later rounds/seeds and native destination-palette afterimage/glass raster experiments. Goal remains active.
 
 Native destination-remap experiments now verify all49,920 arena shade-table entries and51 afterimage rasters /3,916,800 framebuffer bytes. This is recovered analysis evidence, not a claim that the browser displays those effects yet. See EXTENDED_SCENE_FIDELITY.md for real-mask/scale/sorting/RGB integration work.
+
+## v0.52.0 afterimage integration
+
+Ordinary charge afterimages now draw through native mask sampling and arena palette remaps, retaining copied source frame/rectangle/scales and original depth keys.64 births/1,088 updates,128 depth calls and147 rasters support the implementation; RGB canvas quantization and remaining mesh/auxiliary/winner/glass limits are documented in AFTERIMAGE_RENDER_FIDELITY.md. Goal remains active.
+
+Primary transparent sprite sampling/native atlas rows are also recovered in v0.52.0:27 fixed-order bitmap loads,138 actual-sprite RGBA rasters and147 synthetic primary rasters match. See PRIMARY_SPRITE_RASTER_FIDELITY.md. Remaining concrete work: roster-dependent RGB555 cache colors, capture/special shaders, glass pixels, complete draw-list/mesh composition and winner ghosts.

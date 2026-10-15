@@ -1,9 +1,12 @@
+import {SHADE_PALETTES,AFTERIMAGE_FRAME_OFFSETS} from './shade-data.mjs';
+import {nativeRgbaMask,nativeRgbaSprite} from './indexed-effects.mjs';
+import {nativeSpritePriority} from './afterimages.mjs';
 import {Q} from './simulation.mjs';
 import {nativeProjectileFrame} from './ability-physics.mjs';
 import {nativeCos,nativeSin} from './fixed-math.mjs';
 import {nativeProject,nativePerspectiveFactor,nativePlayerQuad,nativeSpriteDisplayRect,NORMAL_CAMERA_MATRIX} from './camera.mjs';
 export class Renderer {
- constructor(canvas,images){this.canvas=canvas;this.c=canvas.getContext('2d',{alpha:false});this.images=images;this.cameraMatrix=NORMAL_CAMERA_MATRIX;this.c.imageSmoothingEnabled=false;}
+ constructor(canvas,images){this.canvas=canvas;this.c=canvas.getContext('2d',{alpha:false});this.images=images;this.cameraMatrix=NORMAL_CAMERA_MATRIX;this.masks=new Map();this.atlases=new Map();this.paletteCaches=new Map();this.c.imageSmoothingEnabled=false;}
  project(x,y,z=0){const p=nativeProject([Math.round(x*Q),Math.round(y*Q),Math.round(z*Q)],this.cameraMatrix);return {x:p[0]/Q,y:239-p[1]/Q,depth:p[2],s:nativePerspectiveFactor(p[2])/nativePerspectiveFactor(NORMAL_CAMERA_MATRIX[14])};}
  poly(points,fill,stroke){const c=this.c;c.beginPath();points.forEach((p,i)=>i?c.lineTo(p.x,p.y):c.moveTo(p.x,p.y));c.closePath();if(fill){c.fillStyle=fill;c.fill();}if(stroke){c.strokeStyle=stroke;c.lineWidth=.6;c.stroke();}}
  tri(image,p,uv){const c=this.c;const [a,b,d]=p,[u,v,w]=uv,den=u.x*(v.y-w.y)+v.x*(w.y-u.y)+w.x*(u.y-v.y);if(Math.abs(den)<.0001)return;
@@ -33,14 +36,17 @@ export class Renderer {
    if(w.arena===5){wall([-6,8],[6,8]);wall([-8,-6],[-8,6]);wall([8,-6],[8,6]);}
    if(w.arena===8){wall([-8,-8],[-8,8]);wall([8,-8],[8,8]);}}
   const items=[];
-  for(const p of w.players)if(p.alive){items.push({y:p.y/Q,draw:()=>this.player(p,w)});}
-  if(w.arena===1){for(const b of w.bumpers)items.push({y:b.y/Q,draw:()=>{
+  for(const p of w.players)if(p.alive){items.push({priority:p.drawPriority??nativeSpritePriority(p.y,p.z),draw:()=>this.player(p,w)});}
+  if(w.arena===1){for(const b of w.bumpers)items.push({priority:nativeSpritePriority(b.y,0),draw:()=>{
    const ring=[[-.5,-1],[.5,-1],[1,-.5],[1,.5],[.5,1],[-.5,1],[-1,.5],[-1,-.5]];
    const faces=ring.map((v,i)=>({a:v,b:ring[(i+1)%8]})).sort((a,b)=>(a.a[1]+a.b[1])-(b.a[1]+b.b[1]));
    for(const {a,b:other} of faces){const x=b.x/Q,y=b.y/Q;this.quad(this.images.bumperTexture,[this.project(x+a[0],y+a[1],0),this.project(x+other[0],y+other[1],0),this.project(x+other[0]*.75,y+other[1]*.75,1.2),this.project(x+a[0]*.75,y+a[1]*.75,1.2)],[{x:0,y:31},{x:31,y:31},{x:31,y:0},{x:0,y:0}]);}
   }});}
 
-  items.sort((a,b)=>a.y-b.y);for(const item of items)item.draw();
+  if(!ending)for(const image of w.afterimages??[])if(image.quad&&!image.removePending)items.push({priority:image.drawPriority,objectId:image.objectId,image});
+  items.sort((a,b)=>a.priority-b.priority||(b.objectId??-1)-(a.objectId??-1));let ghosts=[];
+  const flushGhosts=()=>{if(ghosts.length){this.afterimages(ghosts,w);ghosts=[];}};
+  for(const item of items){if(item.image)ghosts.push(item.image);else{flushGhosts();item.draw();}}flushGhosts();
   if(w.nukeObject&&!w.nuke){const n=w.nukeObject,s=this.project(n.x/Q,n.y/Q,n.z/Q);c.strokeStyle='#ffe88a';c.lineWidth=2;c.beginPath();c.arc(s.x,s.y,Math.max(2,6*s.s),0,Math.PI*2);c.stroke();}
   for(const shot of w.projectiles)this.projectile(shot,w);
   if(w.arena===1){for(let i=0;i<8;i++)if(w.glassPanels[i].active){const x=i-4,points=[[x,8,0],[x+1,8,0],[x+1,8,1],[x,8,1]].map(v=>this.project(...v));this.poly(points,'#a7e0e333','#b2e6e6');if((w.glassPanels[i].phase>>16)>0){c.strokeStyle='#e6ffff';c.beginPath();c.moveTo(points[0].x,points[0].y);c.lineTo(points[2].x,points[2].y);c.stroke();}}}
@@ -52,17 +58,32 @@ export class Renderer {
   c.fillStyle='#000a';c.fillRect(0,0,320,18);c.font='bold 9px monospace';c.textBaseline='middle';c.fillStyle='#dfd7b5';c.textAlign='left';c.fillText({1:'BUMPERS',5:'4 CORNERS',8:'TRAP DOOR'}[w.arena],7,9);c.textAlign='right';c.fillText(`${w.players.filter(p=>p.alive).length} MARBLES LEFT`,313,9);
   if(w.tick<180){c.textAlign='center';c.fillStyle='#f5e6a8';c.font='8px monospace';c.fillText('HAZARDS WAKING UP',160,227);}
  }
+ afterimages(images,w){
+  const shade=SHADE_PALETTES[w.arena];if(!shade)return;
+  let cache=this.paletteCaches.get(w.arena);if(!cache){cache=new Map();this.paletteCaches.set(w.arena,cache);}
+  const pixels=this.c.getImageData(0,0,320,240);let changed=false;
+  for(const image of images){if(image.brightness===32)continue;const species=image.species??w.players[image.owner]?.id,offset=AFTERIMAGE_FRAME_OFFSETS[species]?.[image.frame];if(offset===null||offset===undefined)continue;
+   let mask=this.masks.get(species);if(!mask){const source=this.images[`mask${species}`];if(!source)continue;const canvas=document.createElement('canvas');canvas.width=source.width;canvas.height=source.height;const context=canvas.getContext('2d');context.drawImage(source,0,0);const rgba=context.getImageData(0,0,source.width,source.height).data;mask=Uint8Array.from({length:source.width*source.height},(_,i)=>rgba[i*4+3]?1:0);this.masks.set(species,mask);}
+   nativeRgbaMask(pixels.data,mask,{quad:image.quad,...image.visual,stride:512,offset,flags:4},image.brightness,shade,cache);changed=true;
+  }
+  if(changed)this.c.putImageData(pixels,0,0);
+ }
  projectile(shot,w){const creator=w.players[shot.creator??shot.owner],image=this.images[`char${w.arena}_${creator?.id}`];if(!image)return;const frame=nativeProjectileFrame(shot.kind,shot.age??0),fx=(frame%12)*56,fy=Math.floor(frame/12)*56,x=shot.x/Q,y=shot.y/Q,z=shot.z/Q;
   if(shot.kind==='bubble'){const s=this.project(x,y,z+.3),size=Math.max(1,this.project(x+.6,y,z).x-s.x);this.c.drawImage(image,fx,fy,56,56,s.x-size/2,s.y-size/2,size,size);return;}
   // Spit and milk share the original raw0.9-square XY mesh, rotated by stored heading.
   const co=nativeCos(shot.angle)/Q,si=nativeSin(shot.angle)/Q,points=[[-.45,.45],[.45,.45],[.45,-.45],[-.45,-.45]].map(([a,b])=>this.project(x+a*co-b*si,y+a*si+b*co,z));
   this.quad(image,points,[{x:fx,y:fy+55},{x:fx+55,y:fy+55},{x:fx+55,y:fy},{x:fx,y:fy}]);
  }
+ primarySprite(p,w,frame,quad){
+  const key=`${w.arena}_${p.id}`,offset=AFTERIMAGE_FRAME_OFFSETS[p.id]?.[frame];if(offset===null||offset===undefined)return;
+  let source=this.atlases.get(key);if(!source){const image=this.images[`atlas${key}`];if(!image)return;const canvas=document.createElement('canvas');canvas.width=image.width;canvas.height=image.height;const context=canvas.getContext('2d');context.drawImage(image,0,0);source=context.getImageData(0,0,image.width,image.height).data;this.atlases.set(key,source);}
+  const pixels=this.c.getImageData(0,0,320,240);nativeRgbaSprite(pixels.data,source,{quad,...p.visual,stride:512,offset,flags:4});this.c.putImageData(pixels,0,0);
+ }
  player(p,w){const c=this.c,floor=w.floor(p.x,p.y)??-1,ground=this.project(p.x/Q,p.y/Q,floor/Q),s=this.project(p.x/Q,p.y/Q,p.z/Q),quad=p.visual?.quad??nativePlayerQuad([p.x,p.y,p.z],p.flatten?.meshDiameter??p.meshDiameter??0xe666,this.cameraMatrix),rect=nativeSpriteDisplayRect(quad,p.visual),size=rect[2],spriteHeight=rect[3];
   if(!p.falling&&!p.flatten&&!w.winnerPresentation){c.fillStyle='#0007';c.beginPath();c.ellipse(ground.x,ground.y,Math.max(2,size*.44),Math.max(1,size*.18),0,0,Math.PI*2);c.fill();}
   const h=spriteHeight;
-  const frame=p.id===5&&p.defTime>0?55:p.frame;
-  c.drawImage(this.images[`char${w.arena}_${p.id}`],(frame%12)*56,Math.floor(frame/12)*56,56,56,rect[0],rect[1],size,h);
+  const frame=w.winnerPresentation?p.frame:p.displayFrame??(p.id===5&&p.defTime>0?55:p.frame);
+  this.primarySprite(p,w,frame,quad);
   if(p.captured&&!w.winnerPresentation){c.strokeStyle='#aeebff';c.beginPath();c.ellipse(s.x,s.y-h/2,size*.68,size*.66,0,0,Math.PI*2);c.stroke();}
   if(p.chargeHeld){const end=this.project(p.x/Q+Math.cos(p.aim)*2,p.y/Q+Math.sin(p.aim)*2,p.z/Q+.4);c.strokeStyle='#fff6a5';c.beginPath();c.moveTo(s.x,s.y-h/2);c.lineTo(end.x,end.y);c.stroke();c.fillStyle='#fff6a5';c.fillRect(end.x-1,end.y-1,3,3);}
   if(p.slot===0&&!p.falling&&!w.winnerPresentation){c.fillStyle='#ffffad';this.poly([{x:s.x-3,y:s.y-h-7},{x:s.x+3,y:s.y-h-7},{x:s.x,y:s.y-h-3}],'#ffffad');}

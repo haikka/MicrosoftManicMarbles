@@ -44,3 +44,5 @@ print('Packaged original-derived sprites, three floor textures, UI art, WAVs, an
 # Complete the runtime media set from the external native winner streams.
 subprocess.run([sys.executable,str(root/'scripts/recover_victory_frames.py')],check=True)
 subprocess.run([sys.executable,str(root/'scripts/build_winner_assets.py')],check=True)
+
+subprocess.run([sys.executable,str(root/'scripts/build_afterimage_assets.py')],check=True)

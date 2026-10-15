@@ -81,3 +81,7 @@ The external112×112 RLE victory streams are now split into116 original-code-dec
 ## Runtime winner assets and corrected clear
 
 v0.44.0 adds12 native-derived winner sheets under `outputs/browser/assets/winner/`, with source/palette/PNG hashes in `analysis/winner_browser_assets.json`. The original `parallax.bmp` remains preserved/cataloged; its unsupported browser runtime copy has been removed in favor of the verified zero-index/black clear. See WINNER_ENDING_FIDELITY.md.
+
+## v0.52.0 native-layout runtime atlases
+
+Added four full-atlas zero/nonzero masks, twelve arena-conditioned RGBA color atlases, executable frame-offset data, and the three65×256 native shade tables. Provenance and native decoded-data hashes are recorded in analysis/afterimage_browser_assets.json and runtime assets/afterimage-manifest.json. Canonical slot/load order0/2/5/8 is verified; reordered-roster cache-color variants remain separate work. See PRIMARY_SPRITE_RASTER_FIDELITY.md and AFTERIMAGE_RENDER_FIDELITY.md.

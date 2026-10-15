@@ -4,7 +4,7 @@ This build is a **behavioral reconstruction of the supplied SideWinder trial**, 
 
 The distinction below applies to the implementation, not just the investigation. A recovered parameter inside a new algorithm does not make that algorithm original.
 
-## Current state — v0.51.0
+## Current state — v0.52.0
 
 Executable-backed translations now cover fixed-point math; ordinary and forced motion; ordered body/projectile contacts; the four active species’ action flags/counters and abilities; arena and Second Chance control callbacks; normal AI branches; nuke motion; ordinary camera matrix/projection/tracking; rolling/flatten frames; primary sprite bounds and squash/stretch. Native fixtures validate isolated helpers and selected full callback sequences, rather than every possible combined game state.
 
@@ -325,3 +325,9 @@ The follow-up also removes the browser's unsupported75-update milk timeout. Nati
 Another2,700 native updates (900 per arena, Bertha human) match physical state, AI, RNG, camera and shared projections. Corrected charge-release dispatch during cooldown, retained negative intermediate friction until native integration clamping, and restored the original Trap Door Second Chance tilt direction and tiny-angle branch. No force multipliers or timing retuning. Afterimage destination-palette shading is now identified as further recoverable work; pixels remain unported. See EXTENDED_SCENE_FIDELITY.md.
 
 The same checkpoint also restores Wiggly's original unfold-contact upward kick and preserves raw signed attack/charge angles across the radians display boundary.192 native unfold contacts and2,449 additional later-round Wiggly scene updates match;240 milk-flight samples now include signed angles. The original homing-angle rejection quirk is retained. See EXTENDED_SCENE_FIDELITY.md for scope.
+
+## v0.52.0 — visible native-style charge afterimages
+
+Ordinary-play charge trails now use recovered previous frames/rectangles/scales and native destination-palette remapping, with native primary/ghost depth keys.64 native births,1,088 callbacks,128 depth callbacks and147 raster cases support the integration. All11,289,600 sampled indexed framebuffer bytes match; palette-color RGB input matches too. Quantizing the RGB canvas under each mask is an explicit adaptation. Winner ghosts, glass pixels and complete mesh/sprite sorting remain incomplete. See AFTERIMAGE_RENDER_FIDELITY.md.
+
+Primary marble pixels now use the original transparent sprite sampler and native-layout full atlases, correcting row orientation and UV sampling.27 native loader outputs match the fixed canonical color set;138 real-sprite RGBA frames and147 synthetic primary rasters match. Actual displayed frames (including Bertha shield substitutions) are retained for trails. Other player-slot load orders may alter palette-cache color collisions and remain unquantified. See PRIMARY_SPRITE_RASTER_FIDELITY.md.

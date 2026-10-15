@@ -1,0 +1,5126 @@
+{
+  "primaryRasters": [
+    {
+      "arena": 1,
+      "species": 0,
+      "frame": 0,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 0,
+        "stride": 512
+      },
+      "outputRgbaSha256": "a525e6e975410ac0ea59578e68bb2d1963755bfc16ba30815238edce4d36330f"
+    },
+    {
+      "arena": 1,
+      "species": 0,
+      "frame": 12,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 28840,
+        "stride": 512
+      },
+      "outputRgbaSha256": "a525e6e975410ac0ea59578e68bb2d1963755bfc16ba30815238edce4d36330f"
+    },
+    {
+      "arena": 1,
+      "species": 0,
+      "frame": 24,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 57680,
+        "stride": 512
+      },
+      "outputRgbaSha256": "a525e6e975410ac0ea59578e68bb2d1963755bfc16ba30815238edce4d36330f"
+    },
+    {
+      "arena": 1,
+      "species": 0,
+      "frame": 36,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 114688,
+        "stride": 512
+      },
+      "outputRgbaSha256": "a525e6e975410ac0ea59578e68bb2d1963755bfc16ba30815238edce4d36330f"
+    },
+    {
+      "arena": 1,
+      "species": 0,
+      "frame": 48,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143528,
+        "stride": 512
+      },
+      "outputRgbaSha256": "ce62cc9e5cca075c276e03e8946c4d66eaf6ab7dd33fb9f5b77a2772c12dd3f9"
+    },
+    {
+      "arena": 1,
+      "species": 0,
+      "frame": 49,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            96
+          ],
+          [
+            136,
+            96
+          ],
+          [
+            136,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          310,
+          202
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143584,
+        "stride": 512
+      },
+      "outputRgbaSha256": "343b930c7d1fb6c6206023e05dc059adb261adb5ec0f8b942c37b4bda09e813c"
+    },
+    {
+      "arena": 1,
+      "species": 0,
+      "frame": 50,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            78
+          ],
+          [
+            118,
+            78
+          ],
+          [
+            118,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          224,
+          288
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143640,
+        "stride": 512
+      },
+      "outputRgbaSha256": "8d8985096d2d5cb380ac4f7606f97c9e21a478abca8b694a0695854901a40895"
+    },
+    {
+      "arena": 1,
+      "species": 0,
+      "frame": 51,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143696,
+        "stride": 512
+      },
+      "outputRgbaSha256": "8816b8e72a746060af16b5a838f4a903289b07bc01f9aa3f0717b145c331a686"
+    },
+    {
+      "arena": 1,
+      "species": 0,
+      "frame": 52,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            96
+          ],
+          [
+            136,
+            96
+          ],
+          [
+            136,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          310,
+          202
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143752,
+        "stride": 512
+      },
+      "outputRgbaSha256": "11deb1bb6810df6563b7de9b2750454dcf9a51ef25b37a4b530358a37d255230"
+    },
+    {
+      "arena": 1,
+      "species": 0,
+      "frame": 53,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            78
+          ],
+          [
+            118,
+            78
+          ],
+          [
+            118,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          224,
+          288
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143808,
+        "stride": 512
+      },
+      "outputRgbaSha256": "91b0f12cd87b250b208a699d8c44de45386d5046454169a48521bf8dbd710d32"
+    },
+    {
+      "arena": 1,
+      "species": 0,
+      "frame": 54,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 172032,
+        "stride": 512
+      },
+      "outputRgbaSha256": "c2c7ac899c7f2edcd406a41c78f104f2a951336e62e5fc86a85a94a9b9dab32b"
+    },
+    {
+      "arena": 1,
+      "species": 0,
+      "frame": 55,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            96
+          ],
+          [
+            136,
+            96
+          ],
+          [
+            136,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          310,
+          202
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 172088,
+        "stride": 512
+      },
+      "outputRgbaSha256": "ea5a5d1e7e829cecae93db37036826dac1168d3553136d703cb21f41ca174081"
+    },
+    {
+      "arena": 1,
+      "species": 0,
+      "frame": 56,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            78
+          ],
+          [
+            118,
+            78
+          ],
+          [
+            118,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          224,
+          288
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 172144,
+        "stride": 512
+      },
+      "outputRgbaSha256": "0d4059532269f0887b1429dbd2df8ed48a938230ef63dc94122817eabb5385ba"
+    },
+    {
+      "arena": 1,
+      "species": 2,
+      "frame": 0,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 0,
+        "stride": 512
+      },
+      "outputRgbaSha256": "1c763794879821b70e8556d59922a21b308a53b0a0c3e5a27e5167eec11e7654"
+    },
+    {
+      "arena": 1,
+      "species": 2,
+      "frame": 12,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 28840,
+        "stride": 512
+      },
+      "outputRgbaSha256": "1c763794879821b70e8556d59922a21b308a53b0a0c3e5a27e5167eec11e7654"
+    },
+    {
+      "arena": 1,
+      "species": 2,
+      "frame": 24,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 57680,
+        "stride": 512
+      },
+      "outputRgbaSha256": "1c763794879821b70e8556d59922a21b308a53b0a0c3e5a27e5167eec11e7654"
+    },
+    {
+      "arena": 1,
+      "species": 2,
+      "frame": 36,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 114688,
+        "stride": 512
+      },
+      "outputRgbaSha256": "1c763794879821b70e8556d59922a21b308a53b0a0c3e5a27e5167eec11e7654"
+    },
+    {
+      "arena": 1,
+      "species": 2,
+      "frame": 48,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143528,
+        "stride": 512
+      },
+      "outputRgbaSha256": "a51e957098844b4f10238af500a507fc72e62856cabe0f8aa21188bc7697b0d3"
+    },
+    {
+      "arena": 1,
+      "species": 2,
+      "frame": 49,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            96
+          ],
+          [
+            136,
+            96
+          ],
+          [
+            136,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          310,
+          202
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143584,
+        "stride": 512
+      },
+      "outputRgbaSha256": "4d856b7a9008759aff68a0d1cde95b895fb952761719549f339d00d6eda9f543"
+    },
+    {
+      "arena": 1,
+      "species": 2,
+      "frame": 50,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            78
+          ],
+          [
+            118,
+            78
+          ],
+          [
+            118,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          224,
+          288
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143640,
+        "stride": 512
+      },
+      "outputRgbaSha256": "4d856b7a9008759aff68a0d1cde95b895fb952761719549f339d00d6eda9f543"
+    },
+    {
+      "arena": 1,
+      "species": 2,
+      "frame": 51,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143696,
+        "stride": 512
+      },
+      "outputRgbaSha256": "4d856b7a9008759aff68a0d1cde95b895fb952761719549f339d00d6eda9f543"
+    },
+    {
+      "arena": 1,
+      "species": 2,
+      "frame": 52,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            96
+          ],
+          [
+            136,
+            96
+          ],
+          [
+            136,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          310,
+          202
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143752,
+        "stride": 512
+      },
+      "outputRgbaSha256": "4d856b7a9008759aff68a0d1cde95b895fb952761719549f339d00d6eda9f543"
+    },
+    {
+      "arena": 1,
+      "species": 2,
+      "frame": 53,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            78
+          ],
+          [
+            118,
+            78
+          ],
+          [
+            118,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          224,
+          288
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143808,
+        "stride": 512
+      },
+      "outputRgbaSha256": "4d856b7a9008759aff68a0d1cde95b895fb952761719549f339d00d6eda9f543"
+    },
+    {
+      "arena": 1,
+      "species": 5,
+      "frame": 0,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 0,
+        "stride": 512
+      },
+      "outputRgbaSha256": "859f46328975d8febd38c352611f619e1919441c41c5ba87de0a1f20348af7b5"
+    },
+    {
+      "arena": 1,
+      "species": 5,
+      "frame": 12,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 28840,
+        "stride": 512
+      },
+      "outputRgbaSha256": "fb1c8531d3b3d6c7f1aa403dbb3eae6a33a12127d73a7c8f8fa3f6eee2def9f2"
+    },
+    {
+      "arena": 1,
+      "species": 5,
+      "frame": 24,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 57680,
+        "stride": 512
+      },
+      "outputRgbaSha256": "fb1c8531d3b3d6c7f1aa403dbb3eae6a33a12127d73a7c8f8fa3f6eee2def9f2"
+    },
+    {
+      "arena": 1,
+      "species": 5,
+      "frame": 36,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 114688,
+        "stride": 512
+      },
+      "outputRgbaSha256": "fb1c8531d3b3d6c7f1aa403dbb3eae6a33a12127d73a7c8f8fa3f6eee2def9f2"
+    },
+    {
+      "arena": 1,
+      "species": 5,
+      "frame": 48,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143528,
+        "stride": 512
+      },
+      "outputRgbaSha256": "06d6f8ddbf7dc02fb4675aa487b1e2320a6dfb29c685bafac46bf5551d9d8ec5"
+    },
+    {
+      "arena": 1,
+      "species": 5,
+      "frame": 49,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            96
+          ],
+          [
+            136,
+            96
+          ],
+          [
+            136,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          310,
+          202
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143584,
+        "stride": 512
+      },
+      "outputRgbaSha256": "f6c79f28e36f2565d17b63cac03150b849d5cd9ad42957ff647b476e681cb621"
+    },
+    {
+      "arena": 1,
+      "species": 5,
+      "frame": 50,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            78
+          ],
+          [
+            118,
+            78
+          ],
+          [
+            118,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          224,
+          288
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143640,
+        "stride": 512
+      },
+      "outputRgbaSha256": "4461d7c69a6955e1e2c7e8b9e41e472b989fd22c77b4d61522ece37fb6452ec2"
+    },
+    {
+      "arena": 1,
+      "species": 5,
+      "frame": 51,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143696,
+        "stride": 512
+      },
+      "outputRgbaSha256": "5482a9324262f34df81426ac7844d1f0866ac43f51f3e0b8220d90ea8b1de0f3"
+    },
+    {
+      "arena": 1,
+      "species": 5,
+      "frame": 52,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            96
+          ],
+          [
+            136,
+            96
+          ],
+          [
+            136,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          310,
+          202
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143752,
+        "stride": 512
+      },
+      "outputRgbaSha256": "869e15f0388c6f08dc0d18dbf2facfa196d79d4b4d19a036714dd5ca6524a839"
+    },
+    {
+      "arena": 1,
+      "species": 5,
+      "frame": 53,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            78
+          ],
+          [
+            118,
+            78
+          ],
+          [
+            118,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          224,
+          288
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143808,
+        "stride": 512
+      },
+      "outputRgbaSha256": "3eda5ceb7d5885c3b2dae2aca2a00e4d11b1ac763f50996d94a5c1b6d9a7928e"
+    },
+    {
+      "arena": 1,
+      "species": 5,
+      "frame": 54,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 172032,
+        "stride": 512
+      },
+      "outputRgbaSha256": "2f72b234adb713d51102ad78e8dbe0e8a4bd9ac38860028800bdad756420d259"
+    },
+    {
+      "arena": 1,
+      "species": 5,
+      "frame": 55,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            96
+          ],
+          [
+            136,
+            96
+          ],
+          [
+            136,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          310,
+          202
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 172088,
+        "stride": 512
+      },
+      "outputRgbaSha256": "b53929dd71058ebafb50523e06d6cbda5553f5090b20a4c95a842824dbca673a"
+    },
+    {
+      "arena": 1,
+      "species": 5,
+      "frame": 56,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            78
+          ],
+          [
+            118,
+            78
+          ],
+          [
+            118,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          224,
+          288
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 172144,
+        "stride": 512
+      },
+      "outputRgbaSha256": "93f47ddb16d82d23008604c358bb598e52a884143321a429dee177750647667c"
+    },
+    {
+      "arena": 1,
+      "species": 8,
+      "frame": 0,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 0,
+        "stride": 512
+      },
+      "outputRgbaSha256": "17a974a0ea320eb392677d638a841e4eca28bf3a2652b3310adbc69d8015c352"
+    },
+    {
+      "arena": 1,
+      "species": 8,
+      "frame": 12,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 28840,
+        "stride": 512
+      },
+      "outputRgbaSha256": "17a974a0ea320eb392677d638a841e4eca28bf3a2652b3310adbc69d8015c352"
+    },
+    {
+      "arena": 1,
+      "species": 8,
+      "frame": 24,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 57680,
+        "stride": 512
+      },
+      "outputRgbaSha256": "17a974a0ea320eb392677d638a841e4eca28bf3a2652b3310adbc69d8015c352"
+    },
+    {
+      "arena": 1,
+      "species": 8,
+      "frame": 36,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 114688,
+        "stride": 512
+      },
+      "outputRgbaSha256": "17a974a0ea320eb392677d638a841e4eca28bf3a2652b3310adbc69d8015c352"
+    },
+    {
+      "arena": 1,
+      "species": 8,
+      "frame": 48,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143528,
+        "stride": 512
+      },
+      "outputRgbaSha256": "65919aa56c997e91d0f5a3d828856e8653c57ff8f7b1c81868020e975ac0f9f4"
+    },
+    {
+      "arena": 1,
+      "species": 8,
+      "frame": 49,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            96
+          ],
+          [
+            136,
+            96
+          ],
+          [
+            136,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          310,
+          202
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143584,
+        "stride": 512
+      },
+      "outputRgbaSha256": "f6811642aadcf665b402b8de4f8656860a0e4b2239931d1e30c06638271e2c97"
+    },
+    {
+      "arena": 1,
+      "species": 8,
+      "frame": 50,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            78
+          ],
+          [
+            118,
+            78
+          ],
+          [
+            118,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          224,
+          288
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143640,
+        "stride": 512
+      },
+      "outputRgbaSha256": "a829160a8037ae0316010ae4127a5268a04ef7990fb8eb4ab9c05e7fceae873b"
+    },
+    {
+      "arena": 1,
+      "species": 8,
+      "frame": 51,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143696,
+        "stride": 512
+      },
+      "outputRgbaSha256": "4bc62ec9583497e03a04dd55cd1ccec12440e159db7f9bf89c06de07a9d1e088"
+    },
+    {
+      "arena": 1,
+      "species": 8,
+      "frame": 52,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            96
+          ],
+          [
+            136,
+            96
+          ],
+          [
+            136,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          310,
+          202
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143752,
+        "stride": 512
+      },
+      "outputRgbaSha256": "4d856b7a9008759aff68a0d1cde95b895fb952761719549f339d00d6eda9f543"
+    },
+    {
+      "arena": 1,
+      "species": 8,
+      "frame": 53,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            78
+          ],
+          [
+            118,
+            78
+          ],
+          [
+            118,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          224,
+          288
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143808,
+        "stride": 512
+      },
+      "outputRgbaSha256": "4d856b7a9008759aff68a0d1cde95b895fb952761719549f339d00d6eda9f543"
+    },
+    {
+      "arena": 5,
+      "species": 0,
+      "frame": 0,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 0,
+        "stride": 512
+      },
+      "outputRgbaSha256": "987b52a2d2a4884165a824b2101cac11a1b43269b1460da6bde337385f77fb63"
+    },
+    {
+      "arena": 5,
+      "species": 0,
+      "frame": 12,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 28840,
+        "stride": 512
+      },
+      "outputRgbaSha256": "987b52a2d2a4884165a824b2101cac11a1b43269b1460da6bde337385f77fb63"
+    },
+    {
+      "arena": 5,
+      "species": 0,
+      "frame": 24,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 57680,
+        "stride": 512
+      },
+      "outputRgbaSha256": "987b52a2d2a4884165a824b2101cac11a1b43269b1460da6bde337385f77fb63"
+    },
+    {
+      "arena": 5,
+      "species": 0,
+      "frame": 36,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 114688,
+        "stride": 512
+      },
+      "outputRgbaSha256": "987b52a2d2a4884165a824b2101cac11a1b43269b1460da6bde337385f77fb63"
+    },
+    {
+      "arena": 5,
+      "species": 0,
+      "frame": 48,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143528,
+        "stride": 512
+      },
+      "outputRgbaSha256": "8b242bff5ec08198dfb9f6104cb7997e4da340ad89a85fc995b1e863d66ec2e2"
+    },
+    {
+      "arena": 5,
+      "species": 0,
+      "frame": 49,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            96
+          ],
+          [
+            136,
+            96
+          ],
+          [
+            136,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          310,
+          202
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143584,
+        "stride": 512
+      },
+      "outputRgbaSha256": "5c38ca49ab8ba51d7067012cdabd8271c72160f04fadc9b8ed6d7cc17820f53a"
+    },
+    {
+      "arena": 5,
+      "species": 0,
+      "frame": 50,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            78
+          ],
+          [
+            118,
+            78
+          ],
+          [
+            118,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          224,
+          288
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143640,
+        "stride": 512
+      },
+      "outputRgbaSha256": "69de3df5f913f33333664b6ced792746332146c1a3881728a4cca816530e50e8"
+    },
+    {
+      "arena": 5,
+      "species": 0,
+      "frame": 51,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143696,
+        "stride": 512
+      },
+      "outputRgbaSha256": "a6827edb764b9832145a0996b5539f93e075481c985d7a23480fce9c4281868f"
+    },
+    {
+      "arena": 5,
+      "species": 0,
+      "frame": 52,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            96
+          ],
+          [
+            136,
+            96
+          ],
+          [
+            136,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          310,
+          202
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143752,
+        "stride": 512
+      },
+      "outputRgbaSha256": "80fe647486da63ea5f39be8193ac3dd9a89957350de0abcca2b7e5deb3d1f26e"
+    },
+    {
+      "arena": 5,
+      "species": 0,
+      "frame": 53,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            78
+          ],
+          [
+            118,
+            78
+          ],
+          [
+            118,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          224,
+          288
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143808,
+        "stride": 512
+      },
+      "outputRgbaSha256": "c4aeb36fba17e9ad434f0deddb60bfa2cb92703900b89a68a562396fecfbf6db"
+    },
+    {
+      "arena": 5,
+      "species": 0,
+      "frame": 54,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 172032,
+        "stride": 512
+      },
+      "outputRgbaSha256": "7e7171791543c98abe304fcc682da0ece20be46975cd310a010ee19622d6ffc5"
+    },
+    {
+      "arena": 5,
+      "species": 0,
+      "frame": 55,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            96
+          ],
+          [
+            136,
+            96
+          ],
+          [
+            136,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          310,
+          202
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 172088,
+        "stride": 512
+      },
+      "outputRgbaSha256": "5a5de8515a486fc6d29b026c8b0316cf869f2385b514bdf18e872d8b201a2508"
+    },
+    {
+      "arena": 5,
+      "species": 0,
+      "frame": 56,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            78
+          ],
+          [
+            118,
+            78
+          ],
+          [
+            118,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          224,
+          288
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 172144,
+        "stride": 512
+      },
+      "outputRgbaSha256": "af250c940851baea96ac1fd5f6f5b573824cb48d95a1828792ac646ea97e0d78"
+    },
+    {
+      "arena": 5,
+      "species": 2,
+      "frame": 0,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 0,
+        "stride": 512
+      },
+      "outputRgbaSha256": "fa1885a685694fec0dd7befd09b13c35bae09b2c354837d108167f9d18f89177"
+    },
+    {
+      "arena": 5,
+      "species": 2,
+      "frame": 12,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 28840,
+        "stride": 512
+      },
+      "outputRgbaSha256": "fa1885a685694fec0dd7befd09b13c35bae09b2c354837d108167f9d18f89177"
+    },
+    {
+      "arena": 5,
+      "species": 2,
+      "frame": 24,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 57680,
+        "stride": 512
+      },
+      "outputRgbaSha256": "fa1885a685694fec0dd7befd09b13c35bae09b2c354837d108167f9d18f89177"
+    },
+    {
+      "arena": 5,
+      "species": 2,
+      "frame": 36,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 114688,
+        "stride": 512
+      },
+      "outputRgbaSha256": "fa1885a685694fec0dd7befd09b13c35bae09b2c354837d108167f9d18f89177"
+    },
+    {
+      "arena": 5,
+      "species": 2,
+      "frame": 48,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143528,
+        "stride": 512
+      },
+      "outputRgbaSha256": "7e5704ccd368983ec07fba6de949dde539294e7cb0b1e131a16d72fbb4700dd0"
+    },
+    {
+      "arena": 5,
+      "species": 2,
+      "frame": 49,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            96
+          ],
+          [
+            136,
+            96
+          ],
+          [
+            136,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          310,
+          202
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143584,
+        "stride": 512
+      },
+      "outputRgbaSha256": "4d856b7a9008759aff68a0d1cde95b895fb952761719549f339d00d6eda9f543"
+    },
+    {
+      "arena": 5,
+      "species": 2,
+      "frame": 50,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            78
+          ],
+          [
+            118,
+            78
+          ],
+          [
+            118,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          224,
+          288
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143640,
+        "stride": 512
+      },
+      "outputRgbaSha256": "4d856b7a9008759aff68a0d1cde95b895fb952761719549f339d00d6eda9f543"
+    },
+    {
+      "arena": 5,
+      "species": 2,
+      "frame": 51,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143696,
+        "stride": 512
+      },
+      "outputRgbaSha256": "4d856b7a9008759aff68a0d1cde95b895fb952761719549f339d00d6eda9f543"
+    },
+    {
+      "arena": 5,
+      "species": 2,
+      "frame": 52,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            96
+          ],
+          [
+            136,
+            96
+          ],
+          [
+            136,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          310,
+          202
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143752,
+        "stride": 512
+      },
+      "outputRgbaSha256": "4d856b7a9008759aff68a0d1cde95b895fb952761719549f339d00d6eda9f543"
+    },
+    {
+      "arena": 5,
+      "species": 2,
+      "frame": 53,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            78
+          ],
+          [
+            118,
+            78
+          ],
+          [
+            118,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          224,
+          288
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143808,
+        "stride": 512
+      },
+      "outputRgbaSha256": "4d856b7a9008759aff68a0d1cde95b895fb952761719549f339d00d6eda9f543"
+    },
+    {
+      "arena": 5,
+      "species": 5,
+      "frame": 0,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 0,
+        "stride": 512
+      },
+      "outputRgbaSha256": "f93460c2923c00444a035def0f47cbc88f5342582200e129e58e00f49f4f535b"
+    },
+    {
+      "arena": 5,
+      "species": 5,
+      "frame": 12,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 28840,
+        "stride": 512
+      },
+      "outputRgbaSha256": "4f78d80c07683cec7545e22802d0f099b2751d6641d2ad5b0eb92fa74a700e20"
+    },
+    {
+      "arena": 5,
+      "species": 5,
+      "frame": 24,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 57680,
+        "stride": 512
+      },
+      "outputRgbaSha256": "4f78d80c07683cec7545e22802d0f099b2751d6641d2ad5b0eb92fa74a700e20"
+    },
+    {
+      "arena": 5,
+      "species": 5,
+      "frame": 36,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 114688,
+        "stride": 512
+      },
+      "outputRgbaSha256": "4f78d80c07683cec7545e22802d0f099b2751d6641d2ad5b0eb92fa74a700e20"
+    },
+    {
+      "arena": 5,
+      "species": 5,
+      "frame": 48,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143528,
+        "stride": 512
+      },
+      "outputRgbaSha256": "a59af000bdfd463f35294d11f5ceaaadc4d2698d71ad733263a2dd5710ce92d2"
+    },
+    {
+      "arena": 5,
+      "species": 5,
+      "frame": 49,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            96
+          ],
+          [
+            136,
+            96
+          ],
+          [
+            136,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          310,
+          202
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143584,
+        "stride": 512
+      },
+      "outputRgbaSha256": "bb5c6826514ffc9a9fb7776685e69a79a86d1a53f4619bb67cae2774664e6244"
+    },
+    {
+      "arena": 5,
+      "species": 5,
+      "frame": 50,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            78
+          ],
+          [
+            118,
+            78
+          ],
+          [
+            118,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          224,
+          288
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143640,
+        "stride": 512
+      },
+      "outputRgbaSha256": "9221ee79c56f326a3c6c0333af9ada6c4f8a3d463643747151795288a702ce6f"
+    },
+    {
+      "arena": 5,
+      "species": 5,
+      "frame": 51,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143696,
+        "stride": 512
+      },
+      "outputRgbaSha256": "6b2d7b43e57413d36b8334da44bcdbcbc14b4e3ba2af74c388b6a74a6899d264"
+    },
+    {
+      "arena": 5,
+      "species": 5,
+      "frame": 52,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            96
+          ],
+          [
+            136,
+            96
+          ],
+          [
+            136,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          310,
+          202
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143752,
+        "stride": 512
+      },
+      "outputRgbaSha256": "35abb6e6e6405ed64a0de83da2a6f2c446a9c00d43b473d67e0a6bad09465b0f"
+    },
+    {
+      "arena": 5,
+      "species": 5,
+      "frame": 53,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            78
+          ],
+          [
+            118,
+            78
+          ],
+          [
+            118,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          224,
+          288
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143808,
+        "stride": 512
+      },
+      "outputRgbaSha256": "93128e99900b8a33789fdf9e00a5dc4815573e4badee55bb4303d0ed1fb2a98a"
+    },
+    {
+      "arena": 5,
+      "species": 5,
+      "frame": 54,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 172032,
+        "stride": 512
+      },
+      "outputRgbaSha256": "dd37847dce58257ccac07352d726f2d9ca1e831b16784785d3caef01d0b1605f"
+    },
+    {
+      "arena": 5,
+      "species": 5,
+      "frame": 55,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            96
+          ],
+          [
+            136,
+            96
+          ],
+          [
+            136,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          310,
+          202
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 172088,
+        "stride": 512
+      },
+      "outputRgbaSha256": "8f0238478ba11c4eb7d8fa52146b36d6bca23e2ac79cf81947c1c1e24abaea9f"
+    },
+    {
+      "arena": 5,
+      "species": 5,
+      "frame": 56,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            78
+          ],
+          [
+            118,
+            78
+          ],
+          [
+            118,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          224,
+          288
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 172144,
+        "stride": 512
+      },
+      "outputRgbaSha256": "23a7108bc38fc1d8db2fb4961ed2274416e1cef96e23983688544720a57fddab"
+    },
+    {
+      "arena": 5,
+      "species": 8,
+      "frame": 0,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 0,
+        "stride": 512
+      },
+      "outputRgbaSha256": "fb9883965fd68005da7989ec539394b172df0be82517730371a9c71e0c93634d"
+    },
+    {
+      "arena": 5,
+      "species": 8,
+      "frame": 12,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 28840,
+        "stride": 512
+      },
+      "outputRgbaSha256": "fb9883965fd68005da7989ec539394b172df0be82517730371a9c71e0c93634d"
+    },
+    {
+      "arena": 5,
+      "species": 8,
+      "frame": 24,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 57680,
+        "stride": 512
+      },
+      "outputRgbaSha256": "fb9883965fd68005da7989ec539394b172df0be82517730371a9c71e0c93634d"
+    },
+    {
+      "arena": 5,
+      "species": 8,
+      "frame": 36,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 114688,
+        "stride": 512
+      },
+      "outputRgbaSha256": "fb9883965fd68005da7989ec539394b172df0be82517730371a9c71e0c93634d"
+    },
+    {
+      "arena": 5,
+      "species": 8,
+      "frame": 48,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143528,
+        "stride": 512
+      },
+      "outputRgbaSha256": "f58e0f91bf5302f2c7acaadc2ccb8a65ecda62a071cd416c752767f68de6778b"
+    },
+    {
+      "arena": 5,
+      "species": 8,
+      "frame": 49,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            96
+          ],
+          [
+            136,
+            96
+          ],
+          [
+            136,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          310,
+          202
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143584,
+        "stride": 512
+      },
+      "outputRgbaSha256": "05773498b95003c83d86ca9fd6ae10941cb9459ea9d24e5120d468412ff3ed9c"
+    },
+    {
+      "arena": 5,
+      "species": 8,
+      "frame": 50,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            78
+          ],
+          [
+            118,
+            78
+          ],
+          [
+            118,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          224,
+          288
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143640,
+        "stride": 512
+      },
+      "outputRgbaSha256": "b8f6d32d62636f21966651cec5f9f40343a47ef0b8faf5b1b4d754b77fd32d43"
+    },
+    {
+      "arena": 5,
+      "species": 8,
+      "frame": 51,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143696,
+        "stride": 512
+      },
+      "outputRgbaSha256": "8a204f176432b32395b5a7982f44d7df7459b8266a8cca5e72b8c115db89aee6"
+    },
+    {
+      "arena": 5,
+      "species": 8,
+      "frame": 52,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            96
+          ],
+          [
+            136,
+            96
+          ],
+          [
+            136,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          310,
+          202
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143752,
+        "stride": 512
+      },
+      "outputRgbaSha256": "4d856b7a9008759aff68a0d1cde95b895fb952761719549f339d00d6eda9f543"
+    },
+    {
+      "arena": 5,
+      "species": 8,
+      "frame": 53,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            78
+          ],
+          [
+            118,
+            78
+          ],
+          [
+            118,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          224,
+          288
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143808,
+        "stride": 512
+      },
+      "outputRgbaSha256": "4d856b7a9008759aff68a0d1cde95b895fb952761719549f339d00d6eda9f543"
+    },
+    {
+      "arena": 8,
+      "species": 0,
+      "frame": 0,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 0,
+        "stride": 512
+      },
+      "outputRgbaSha256": "c76ac144300028f8107c695752f8d1f420e05114a44c342a49701c55a62b2a9b"
+    },
+    {
+      "arena": 8,
+      "species": 0,
+      "frame": 12,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 28840,
+        "stride": 512
+      },
+      "outputRgbaSha256": "c76ac144300028f8107c695752f8d1f420e05114a44c342a49701c55a62b2a9b"
+    },
+    {
+      "arena": 8,
+      "species": 0,
+      "frame": 24,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 57680,
+        "stride": 512
+      },
+      "outputRgbaSha256": "c76ac144300028f8107c695752f8d1f420e05114a44c342a49701c55a62b2a9b"
+    },
+    {
+      "arena": 8,
+      "species": 0,
+      "frame": 36,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 114688,
+        "stride": 512
+      },
+      "outputRgbaSha256": "c76ac144300028f8107c695752f8d1f420e05114a44c342a49701c55a62b2a9b"
+    },
+    {
+      "arena": 8,
+      "species": 0,
+      "frame": 48,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143528,
+        "stride": 512
+      },
+      "outputRgbaSha256": "a696d3affbc78bd1683888eb551f272e1b10252fa95104be0ede687689274812"
+    },
+    {
+      "arena": 8,
+      "species": 0,
+      "frame": 49,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            96
+          ],
+          [
+            136,
+            96
+          ],
+          [
+            136,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          310,
+          202
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143584,
+        "stride": 512
+      },
+      "outputRgbaSha256": "8fa5e0a46153b7ee166e5f5bf541fdb79471018e933dca090e0333f57dd8c431"
+    },
+    {
+      "arena": 8,
+      "species": 0,
+      "frame": 50,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            78
+          ],
+          [
+            118,
+            78
+          ],
+          [
+            118,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          224,
+          288
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143640,
+        "stride": 512
+      },
+      "outputRgbaSha256": "6c7eccb65fd3bcde15cf345f3d3ecd1b153a35270e9e978500d71dda22a404d4"
+    },
+    {
+      "arena": 8,
+      "species": 0,
+      "frame": 51,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143696,
+        "stride": 512
+      },
+      "outputRgbaSha256": "2980644247819b1fd3a81036134904c1ed5f561be569d0b6f5b07719323390ce"
+    },
+    {
+      "arena": 8,
+      "species": 0,
+      "frame": 52,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            96
+          ],
+          [
+            136,
+            96
+          ],
+          [
+            136,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          310,
+          202
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143752,
+        "stride": 512
+      },
+      "outputRgbaSha256": "49ff510053c5af236557c0a5c9dcce0d4be58b7509c5b47932dbac55d903c222"
+    },
+    {
+      "arena": 8,
+      "species": 0,
+      "frame": 53,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            78
+          ],
+          [
+            118,
+            78
+          ],
+          [
+            118,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          224,
+          288
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143808,
+        "stride": 512
+      },
+      "outputRgbaSha256": "ff420df98250a1029bc1f1a9526d71adb800e8fdfdd17a572c44aaccb0a97e38"
+    },
+    {
+      "arena": 8,
+      "species": 0,
+      "frame": 54,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 172032,
+        "stride": 512
+      },
+      "outputRgbaSha256": "e618e79ab9ac50cecd964a3bc14c049d76b139cad3199372ec039de1ad67e0ea"
+    },
+    {
+      "arena": 8,
+      "species": 0,
+      "frame": 55,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            96
+          ],
+          [
+            136,
+            96
+          ],
+          [
+            136,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          310,
+          202
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 172088,
+        "stride": 512
+      },
+      "outputRgbaSha256": "2abe7b993870565a64f49b778a8493c75a44c164f904277022e8f928ba66fe59"
+    },
+    {
+      "arena": 8,
+      "species": 0,
+      "frame": 56,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            78
+          ],
+          [
+            118,
+            78
+          ],
+          [
+            118,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          224,
+          288
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 172144,
+        "stride": 512
+      },
+      "outputRgbaSha256": "8e07ca16e7f95d3917c06acf72da72a9a0e3a001214e96b321bfb36bf4f25d11"
+    },
+    {
+      "arena": 8,
+      "species": 2,
+      "frame": 0,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 0,
+        "stride": 512
+      },
+      "outputRgbaSha256": "a15c05b2385b577a867fd384a958abed7add7d05e4464094a1548ee1baa493e1"
+    },
+    {
+      "arena": 8,
+      "species": 2,
+      "frame": 12,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 28840,
+        "stride": 512
+      },
+      "outputRgbaSha256": "a15c05b2385b577a867fd384a958abed7add7d05e4464094a1548ee1baa493e1"
+    },
+    {
+      "arena": 8,
+      "species": 2,
+      "frame": 24,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 57680,
+        "stride": 512
+      },
+      "outputRgbaSha256": "a15c05b2385b577a867fd384a958abed7add7d05e4464094a1548ee1baa493e1"
+    },
+    {
+      "arena": 8,
+      "species": 2,
+      "frame": 36,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 114688,
+        "stride": 512
+      },
+      "outputRgbaSha256": "a15c05b2385b577a867fd384a958abed7add7d05e4464094a1548ee1baa493e1"
+    },
+    {
+      "arena": 8,
+      "species": 2,
+      "frame": 48,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143528,
+        "stride": 512
+      },
+      "outputRgbaSha256": "837ff1ce8c2d6548626e185aa3eefb197160c3b11771cddd1fa3f32aebd6fc1d"
+    },
+    {
+      "arena": 8,
+      "species": 2,
+      "frame": 49,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            96
+          ],
+          [
+            136,
+            96
+          ],
+          [
+            136,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          310,
+          202
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143584,
+        "stride": 512
+      },
+      "outputRgbaSha256": "4d856b7a9008759aff68a0d1cde95b895fb952761719549f339d00d6eda9f543"
+    },
+    {
+      "arena": 8,
+      "species": 2,
+      "frame": 50,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            78
+          ],
+          [
+            118,
+            78
+          ],
+          [
+            118,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          224,
+          288
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143640,
+        "stride": 512
+      },
+      "outputRgbaSha256": "4d856b7a9008759aff68a0d1cde95b895fb952761719549f339d00d6eda9f543"
+    },
+    {
+      "arena": 8,
+      "species": 2,
+      "frame": 51,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143696,
+        "stride": 512
+      },
+      "outputRgbaSha256": "4d856b7a9008759aff68a0d1cde95b895fb952761719549f339d00d6eda9f543"
+    },
+    {
+      "arena": 8,
+      "species": 2,
+      "frame": 52,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            96
+          ],
+          [
+            136,
+            96
+          ],
+          [
+            136,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          310,
+          202
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143752,
+        "stride": 512
+      },
+      "outputRgbaSha256": "4d856b7a9008759aff68a0d1cde95b895fb952761719549f339d00d6eda9f543"
+    },
+    {
+      "arena": 8,
+      "species": 2,
+      "frame": 53,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            78
+          ],
+          [
+            118,
+            78
+          ],
+          [
+            118,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          224,
+          288
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143808,
+        "stride": 512
+      },
+      "outputRgbaSha256": "4d856b7a9008759aff68a0d1cde95b895fb952761719549f339d00d6eda9f543"
+    },
+    {
+      "arena": 8,
+      "species": 5,
+      "frame": 0,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 0,
+        "stride": 512
+      },
+      "outputRgbaSha256": "fc8a9c855c41fe8e499cac8770a68ba8fdd1fc8a941432334d9fb95fd2fc4c55"
+    },
+    {
+      "arena": 8,
+      "species": 5,
+      "frame": 12,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 28840,
+        "stride": 512
+      },
+      "outputRgbaSha256": "0e5a3a5f4de87b5c8b066fa71163c70aff4f90d2d97300b5f98dd1067f9a995d"
+    },
+    {
+      "arena": 8,
+      "species": 5,
+      "frame": 24,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 57680,
+        "stride": 512
+      },
+      "outputRgbaSha256": "0e5a3a5f4de87b5c8b066fa71163c70aff4f90d2d97300b5f98dd1067f9a995d"
+    },
+    {
+      "arena": 8,
+      "species": 5,
+      "frame": 36,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 114688,
+        "stride": 512
+      },
+      "outputRgbaSha256": "0e5a3a5f4de87b5c8b066fa71163c70aff4f90d2d97300b5f98dd1067f9a995d"
+    },
+    {
+      "arena": 8,
+      "species": 5,
+      "frame": 48,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143528,
+        "stride": 512
+      },
+      "outputRgbaSha256": "7110172cb34f213a89873c1e1ddd81da69feb28bced579fe7bff483ba18addc9"
+    },
+    {
+      "arena": 8,
+      "species": 5,
+      "frame": 49,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            96
+          ],
+          [
+            136,
+            96
+          ],
+          [
+            136,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          310,
+          202
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143584,
+        "stride": 512
+      },
+      "outputRgbaSha256": "893b9bc562d206cdfdfbf3cb6c8cb684b49b75030bc5d696308d3e08396d9aa6"
+    },
+    {
+      "arena": 8,
+      "species": 5,
+      "frame": 50,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            78
+          ],
+          [
+            118,
+            78
+          ],
+          [
+            118,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          224,
+          288
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143640,
+        "stride": 512
+      },
+      "outputRgbaSha256": "f8be6ea6c0cc6678ec85dfaf82126604fb9bb6fbd065fec67c5ec097861a4bcd"
+    },
+    {
+      "arena": 8,
+      "species": 5,
+      "frame": 51,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143696,
+        "stride": 512
+      },
+      "outputRgbaSha256": "f0c848e76070a724bcba16651a73245145359941c76d27fec921a7c47761c7ca"
+    },
+    {
+      "arena": 8,
+      "species": 5,
+      "frame": 52,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            96
+          ],
+          [
+            136,
+            96
+          ],
+          [
+            136,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          310,
+          202
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143752,
+        "stride": 512
+      },
+      "outputRgbaSha256": "663a60ccf86944d9b90bdf7504622f79020cb7c487ae8fff7b32802b6b08e975"
+    },
+    {
+      "arena": 8,
+      "species": 5,
+      "frame": 53,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            78
+          ],
+          [
+            118,
+            78
+          ],
+          [
+            118,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          224,
+          288
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143808,
+        "stride": 512
+      },
+      "outputRgbaSha256": "22aef04678731258380cdf52558d8ba9ddc11c7ed0c842e7de302f5cccf7b3b2"
+    },
+    {
+      "arena": 8,
+      "species": 5,
+      "frame": 54,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 172032,
+        "stride": 512
+      },
+      "outputRgbaSha256": "d3afb1476a0b6148eca3fea7671bb19dc8f33a8b8da9cd89f232c96c4264f893"
+    },
+    {
+      "arena": 8,
+      "species": 5,
+      "frame": 55,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            96
+          ],
+          [
+            136,
+            96
+          ],
+          [
+            136,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          310,
+          202
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 172088,
+        "stride": 512
+      },
+      "outputRgbaSha256": "8bd72ec52a33a7fd250b84ae43fde544292495f04eab69f1336ffcfe02567734"
+    },
+    {
+      "arena": 8,
+      "species": 5,
+      "frame": 56,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            78
+          ],
+          [
+            118,
+            78
+          ],
+          [
+            118,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          224,
+          288
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 172144,
+        "stride": 512
+      },
+      "outputRgbaSha256": "a24b788a2a8933bae748290ccd34bbf0790d1bb0775dcbb793bb7c8f72c2801b"
+    },
+    {
+      "arena": 8,
+      "species": 8,
+      "frame": 0,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 0,
+        "stride": 512
+      },
+      "outputRgbaSha256": "18f6b25307feeeff5f0854ed1bf664634bd7a19c0f8f6553735387fc9c52261a"
+    },
+    {
+      "arena": 8,
+      "species": 8,
+      "frame": 12,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 28840,
+        "stride": 512
+      },
+      "outputRgbaSha256": "18f6b25307feeeff5f0854ed1bf664634bd7a19c0f8f6553735387fc9c52261a"
+    },
+    {
+      "arena": 8,
+      "species": 8,
+      "frame": 24,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 57680,
+        "stride": 512
+      },
+      "outputRgbaSha256": "18f6b25307feeeff5f0854ed1bf664634bd7a19c0f8f6553735387fc9c52261a"
+    },
+    {
+      "arena": 8,
+      "species": 8,
+      "frame": 36,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 114688,
+        "stride": 512
+      },
+      "outputRgbaSha256": "18f6b25307feeeff5f0854ed1bf664634bd7a19c0f8f6553735387fc9c52261a"
+    },
+    {
+      "arena": 8,
+      "species": 8,
+      "frame": 48,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143528,
+        "stride": 512
+      },
+      "outputRgbaSha256": "368786c7ab3ba93b24688863c0b2183821572af7471bd388f89d2bc1791af32b"
+    },
+    {
+      "arena": 8,
+      "species": 8,
+      "frame": 49,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            96
+          ],
+          [
+            136,
+            96
+          ],
+          [
+            136,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          310,
+          202
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143584,
+        "stride": 512
+      },
+      "outputRgbaSha256": "60c96cb7b59a348ce6acbd322b437987488811fb29cd292a22339f8d22df70d0"
+    },
+    {
+      "arena": 8,
+      "species": 8,
+      "frame": 50,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            78
+          ],
+          [
+            118,
+            78
+          ],
+          [
+            118,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          224,
+          288
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143640,
+        "stride": 512
+      },
+      "outputRgbaSha256": "d6437032999be3a5cb0fdb00ffc82e68ac5709c1da10ce4f4987d756149f5ddb"
+    },
+    {
+      "arena": 8,
+      "species": 8,
+      "frame": 51,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            68
+          ],
+          [
+            108,
+            68
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          256,
+          256
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143696,
+        "stride": 512
+      },
+      "outputRgbaSha256": "f6bdda424d2e40a5e75a32b2dba5da6efd70565066fcff05fe93ab4ceaa29b3a"
+    },
+    {
+      "arena": 8,
+      "species": 8,
+      "frame": 52,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            96
+          ],
+          [
+            136,
+            96
+          ],
+          [
+            136,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          310,
+          202
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143752,
+        "stride": 512
+      },
+      "outputRgbaSha256": "4d856b7a9008759aff68a0d1cde95b895fb952761719549f339d00d6eda9f543"
+    },
+    {
+      "arena": 8,
+      "species": 8,
+      "frame": 53,
+      "geometry": {
+        "quad": [
+          [
+            80,
+            78
+          ],
+          [
+            118,
+            78
+          ],
+          [
+            118,
+            40
+          ],
+          [
+            80,
+            40
+          ]
+        ],
+        "scale": [
+          224,
+          288
+        ],
+        "scaled": true,
+        "flags": 4,
+        "uvMax": 3604480,
+        "offset": 143808,
+        "stride": 512
+      },
+      "outputRgbaSha256": "4d856b7a9008759aff68a0d1cde95b895fb952761719549f339d00d6eda9f543"
+    }
+  ],
+  "scope": "Real0x41e990 bitmap loader/remapper and0x41a790 primary sprite raster.\n\nOnly FILE open/read/close, allocation and diagnostic formatting/logging are\nsupplied. Raw BMP bytes, RGB555 shared cache, nearest palette matching and every\npixel remap execute original instructions. No Windows startup.\n",
+  "executable_sha256": "e737e7ab7b004b58de60f226edd562d47c71157c7850cf88d943f3903ae89f46",
+  "cases": [
+    {
+      "arena": 1,
+      "source": "original/Mmarbles/App/levels/level01/playfield01.bmp",
+      "species": null,
+      "indexSha256": "79dd4b81c63772257aed46b18a939c4c56b674a4b360e7483fea3dc0a88041b0",
+      "maskSha256": "f989554e98d60f59a81eeb68683eb260df2c91db4819702e7cfe6cbecc965a15",
+      "previewRgbMatches": true
+    },
+    {
+      "arena": 1,
+      "source": "original/Mmarbles/App/marbles/wiggly.BMP",
+      "species": 0,
+      "indexSha256": "9df93e7b65d7a7615eca16294ae00d7ee5bcf09b1d031c4e80ea65f22eff057d",
+      "maskSha256": "9f389ce94845e0e8b0c0ffde035c477321408d24a013906b4e78b794b439bb42",
+      "previewRgbMatches": true,
+      "frame0Differences": {
+        "currentRuntime": 1874,
+        "flippedRuntime": 1077
+      },
+      "frame0RgbSha256": "b7c7a99c544313cd41ac70c14afed327012a329609af248a3421cac19a6eff7f",
+      "atlasRgbaSha256": "b992e0d2db711fc33b4bb0ff4a1c41c0015786492ee1dbca04d606c53e8ce65e"
+    },
+    {
+      "arena": 1,
+      "source": "original/Mmarbles/App/marbles/wigglyIcon.bmp",
+      "species": null,
+      "indexSha256": "62e96ed22b31c271261132a66c57898fcc0d023173aace840b64854380a25196",
+      "maskSha256": "18ab8a46ba185d3b043be26891effea6a9e2a11a97d3bb02bbd5aba0c5606482",
+      "previewRgbMatches": true
+    },
+    {
+      "arena": 1,
+      "source": "original/Mmarbles/App/marbles/shreck.bmp",
+      "species": 2,
+      "indexSha256": "e3127779b092bf0747c64b72f671e46cbf0e056a7945b8ae9116918b1d28f3f1",
+      "maskSha256": "e2380beb77ac7366f20e6d4925710a189acc72e19803c67a72fc6ecf65e58b6c",
+      "previewRgbMatches": true,
+      "frame0Differences": {
+        "currentRuntime": 1800,
+        "flippedRuntime": 932
+      },
+      "frame0RgbSha256": "47fdbcab96b84e7a787e90c83d62a1128c929ae9c79ba97f93be673ca53b6c9f",
+      "atlasRgbaSha256": "21fdf4f649505e4c4a0e4387a378343434c243f377e37a2037e857fbd9927c19"
+    },
+    {
+      "arena": 1,
+      "source": "original/Mmarbles/App/marbles/shreckIcon.bmp",
+      "species": null,
+      "indexSha256": "9682e908da004d6d241cc55a1ff4810d1ea8026f600474b702fbbaeb21d37c14",
+      "maskSha256": "799f3e80a303acac1a6e3ef57ee1aa3584a3e8745999f0fe64b818c39f54b7f7",
+      "previewRgbMatches": true
+    },
+    {
+      "arena": 1,
+      "source": "original/Mmarbles/App/marbles/burp.bmp",
+      "species": 5,
+      "indexSha256": "ea497284a725fe558ec82efb7efceeadc280a9fa714f467db26170906032c226",
+      "maskSha256": "ad57dd3e84729a7fee8d5f5612eb01264c6a58197e5e611674c867ce77a99257",
+      "previewRgbMatches": true,
+      "frame0Differences": {
+        "currentRuntime": 1723,
+        "flippedRuntime": 948
+      },
+      "frame0RgbSha256": "32508f3e146431ad782ea0c34e096f2beefcd9e0d2613ba715a339c0c083ac97",
+      "atlasRgbaSha256": "3a41e54aee8ab367e24a89c747f66ba8376c701e9d00d3b7ac6ccc0f2b75b4c9"
+    },
+    {
+      "arena": 1,
+      "source": "original/Mmarbles/App/marbles/burpIcon.bmp",
+      "species": null,
+      "indexSha256": "b8074318716b75fec4a487373cca9957fef4248d75508ea6f365cd8fb2af4a97",
+      "maskSha256": "fb92b71772c964575518ac4d76c33eb8540a2ac211d9252d0edc01a2d303cebe",
+      "previewRgbMatches": true
+    },
+    {
+      "arena": 1,
+      "source": "original/Mmarbles/App/marbles/bessie.bmp",
+      "species": 8,
+      "indexSha256": "e4981ec650d2f02659c6f75eb541671674e57a19f110f9d6ea8c5322e3f852e1",
+      "maskSha256": "70ced9ccd2751f18bdd32130e60f5c13e92f716d6c87634c44d3330dce11c105",
+      "previewRgbMatches": true,
+      "frame0Differences": {
+        "currentRuntime": 1745,
+        "flippedRuntime": 990
+      },
+      "frame0RgbSha256": "121e8f7c85f1ee18c71ab39d1523a0e3b9c3872a23b473676405b4268245215d",
+      "atlasRgbaSha256": "e49cdebc39096e91245a4a096783fd3fec39754de191446d607b5cbdc247c445"
+    },
+    {
+      "arena": 1,
+      "source": "original/Mmarbles/App/marbles/bessieIcon.bmp",
+      "species": null,
+      "indexSha256": "71f5ca677915930e70e92d8d105fa4315575bb3bc6b7c7ee70fe3b99e9ce9b7d",
+      "maskSha256": "5b65256912b09acc2fbb5d5fb2cd312bd66d46e22f55087c847673ae68e807ee",
+      "previewRgbMatches": true
+    },
+    {
+      "arena": 5,
+      "source": "original/Mmarbles/App/levels/level05/playfield05.bmp",
+      "species": null,
+      "indexSha256": "413bdf9cae6a67fde47b2f1dac021b3dd94e7787037cf671a7cc736c2c37c42d",
+      "maskSha256": "aed29f1fb9e49dcac24aefcc66bf40e183789ecc14d6d958ea383ca589f9a70d",
+      "previewRgbMatches": true
+    },
+    {
+      "arena": 5,
+      "source": "original/Mmarbles/App/marbles/wiggly.BMP",
+      "species": 0,
+      "indexSha256": "85909a6bbbd2e517c96b98a06cc42440200018fad07849bd02e891d604addff3",
+      "maskSha256": "9f389ce94845e0e8b0c0ffde035c477321408d24a013906b4e78b794b439bb42",
+      "previewRgbMatches": true,
+      "frame0Differences": {
+        "currentRuntime": 1889,
+        "flippedRuntime": 1120
+      },
+      "frame0RgbSha256": "e5de383450cb732aae0756b4bfeea360b3e208101c0f26a75336dc6bc25dc6f8",
+      "atlasRgbaSha256": "7b5b7ec230b1455645bb62770c780d81ec84bb3b0f2a6cf6ba11493c33629e45"
+    },
+    {
+      "arena": 5,
+      "source": "original/Mmarbles/App/marbles/wigglyIcon.bmp",
+      "species": null,
+      "indexSha256": "6d97e1fc8c2ce1b823ce306882371b4e55b2c9acde5ba4e923a113288d4da3d8",
+      "maskSha256": "18ab8a46ba185d3b043be26891effea6a9e2a11a97d3bb02bbd5aba0c5606482",
+      "previewRgbMatches": true
+    },
+    {
+      "arena": 5,
+      "source": "original/Mmarbles/App/marbles/shreck.bmp",
+      "species": 2,
+      "indexSha256": "7a0ad8cd84ce9e3935250c7cdbbf342b576dc722f712bc3c80b8fad871cf90c5",
+      "maskSha256": "e2380beb77ac7366f20e6d4925710a189acc72e19803c67a72fc6ecf65e58b6c",
+      "previewRgbMatches": true,
+      "frame0Differences": {
+        "currentRuntime": 1800,
+        "flippedRuntime": 928
+      },
+      "frame0RgbSha256": "4b230294f215c9dda8909dcb325e451f1de9376ad3387f0ee7e5fac75b2225e8",
+      "atlasRgbaSha256": "0e49cc4aacaa30b10a704a6031a941044ff2ceee3f1177bc6c39be3d8dfa2972"
+    },
+    {
+      "arena": 5,
+      "source": "original/Mmarbles/App/marbles/shreckIcon.bmp",
+      "species": null,
+      "indexSha256": "2467f118c5c07143aff0f8fa6bd6fe9dc85d6f8ac713bd2d4dc13284e72a1765",
+      "maskSha256": "799f3e80a303acac1a6e3ef57ee1aa3584a3e8745999f0fe64b818c39f54b7f7",
+      "previewRgbMatches": true
+    },
+    {
+      "arena": 5,
+      "source": "original/Mmarbles/App/marbles/burp.bmp",
+      "species": 5,
+      "indexSha256": "d343481a5dfb9a47c542ff111609f1a8a57a82bb5fc0ce9c90da8337d06e7681",
+      "maskSha256": "ad57dd3e84729a7fee8d5f5612eb01264c6a58197e5e611674c867ce77a99257",
+      "previewRgbMatches": true,
+      "frame0Differences": {
+        "currentRuntime": 1739,
+        "flippedRuntime": 1037
+      },
+      "frame0RgbSha256": "de8a7519e9f13f1abef0d2d44a898f1d9f2ecf7868cd85f0c191d5c6a5e54f21",
+      "atlasRgbaSha256": "6520d676f2efbd5f8a930a3efa7c5381fe4a45217a020990b7d57fe3f7800626"
+    },
+    {
+      "arena": 5,
+      "source": "original/Mmarbles/App/marbles/burpIcon.bmp",
+      "species": null,
+      "indexSha256": "5ac3c196c9b28d02c17c856741e2d2c377d04557cedc1a7e3cedcfc653692f79",
+      "maskSha256": "fb92b71772c964575518ac4d76c33eb8540a2ac211d9252d0edc01a2d303cebe",
+      "previewRgbMatches": true
+    },
+    {
+      "arena": 5,
+      "source": "original/Mmarbles/App/marbles/bessie.bmp",
+      "species": 8,
+      "indexSha256": "ff1ed19555950e92dfb89bd4c5e08751e1187c400699c9147b7e8ef440676d80",
+      "maskSha256": "70ced9ccd2751f18bdd32130e60f5c13e92f716d6c87634c44d3330dce11c105",
+      "previewRgbMatches": true,
+      "frame0Differences": {
+        "currentRuntime": 1745,
+        "flippedRuntime": 981
+      },
+      "frame0RgbSha256": "71455f5e994e976852a1107545df29538f85e6f0a5a71134fa8e543b96910740",
+      "atlasRgbaSha256": "03152b92a1fe464847d38f6abe0ae62dc3ff1c163bb70e5708d76f96d1513269"
+    },
+    {
+      "arena": 5,
+      "source": "original/Mmarbles/App/marbles/bessieIcon.bmp",
+      "species": null,
+      "indexSha256": "503cfbff6e9069bf12a9d02a94bc3778695ca97161eb9284288677bf7521589b",
+      "maskSha256": "5b65256912b09acc2fbb5d5fb2cd312bd66d46e22f55087c847673ae68e807ee",
+      "previewRgbMatches": true
+    },
+    {
+      "arena": 8,
+      "source": "original/Mmarbles/App/levels/level08/playfield08.bmp",
+      "species": null,
+      "indexSha256": "2d79c692a327103abeb36a3322750cf8908d2282ad2df8baab1595d40bbe9e55",
+      "maskSha256": "9b8aec7aceb441e6efd0c3139f8b1818883476bbc06bcf15596001379a2756b5",
+      "previewRgbMatches": true
+    },
+    {
+      "arena": 8,
+      "source": "original/Mmarbles/App/marbles/wiggly.BMP",
+      "species": 0,
+      "indexSha256": "b408feb0c041d947cafbcc6b42e88d73a0a5cad17c351b8755ddb7f672f275da",
+      "maskSha256": "9f389ce94845e0e8b0c0ffde035c477321408d24a013906b4e78b794b439bb42",
+      "previewRgbMatches": true,
+      "frame0Differences": {
+        "currentRuntime": 1905,
+        "flippedRuntime": 1140
+      },
+      "frame0RgbSha256": "8a728f9f7b4c6c186c82cadd4d4bbeb41236a7befafc7114803326446a945ee5",
+      "atlasRgbaSha256": "924d95f26e5b84e22c18d258e6b3274025bb498f1ec5e8349dcbbc7b2cbbe9cd"
+    },
+    {
+      "arena": 8,
+      "source": "original/Mmarbles/App/marbles/wigglyIcon.bmp",
+      "species": null,
+      "indexSha256": "69561b041572439dba3504382115c718409136f8f31dc4b3a74a867767247d5c",
+      "maskSha256": "18ab8a46ba185d3b043be26891effea6a9e2a11a97d3bb02bbd5aba0c5606482",
+      "previewRgbMatches": true
+    },
+    {
+      "arena": 8,
+      "source": "original/Mmarbles/App/marbles/shreck.bmp",
+      "species": 2,
+      "indexSha256": "3e5d64358a1f14757e9562baa9589a0045245ac0a621f31c60d1918d77627d34",
+      "maskSha256": "e2380beb77ac7366f20e6d4925710a189acc72e19803c67a72fc6ecf65e58b6c",
+      "previewRgbMatches": true,
+      "frame0Differences": {
+        "currentRuntime": 1781,
+        "flippedRuntime": 879
+      },
+      "frame0RgbSha256": "013d726d001eb6b88782ad3a0d0a0d533e225f772f7fb1ed3f92ba2389797457",
+      "atlasRgbaSha256": "2b58efe0b0d6176bc9bc1241049da6aef28b8a124c1c574167e23b01a28e4026"
+    },
+    {
+      "arena": 8,
+      "source": "original/Mmarbles/App/marbles/shreckIcon.bmp",
+      "species": null,
+      "indexSha256": "3e04a3e44e0416d353adf2cb8ba02c50f40f84efaeb21eac482c836155e5ac76",
+      "maskSha256": "799f3e80a303acac1a6e3ef57ee1aa3584a3e8745999f0fe64b818c39f54b7f7",
+      "previewRgbMatches": true
+    },
+    {
+      "arena": 8,
+      "source": "original/Mmarbles/App/marbles/burp.bmp",
+      "species": 5,
+      "indexSha256": "c658f0b59d156aed03647dcf50ba0174152d5822b7fb143948bfe884958abd1f",
+      "maskSha256": "ad57dd3e84729a7fee8d5f5612eb01264c6a58197e5e611674c867ce77a99257",
+      "previewRgbMatches": true,
+      "frame0Differences": {
+        "currentRuntime": 1703,
+        "flippedRuntime": 910
+      },
+      "frame0RgbSha256": "f7167cb2f2ec3f1e22de5dd6f676865025238113c4e8f90cffa9518edd9e32a4",
+      "atlasRgbaSha256": "90bd130cbf34c0702dc0b5df018b5d1a15a61cada7baf86848743b0f7bc3c885"
+    },
+    {
+      "arena": 8,
+      "source": "original/Mmarbles/App/marbles/burpIcon.bmp",
+      "species": null,
+      "indexSha256": "7b87625216c8bb0d9da503489455bebccde552699a6e20889f1f5adac2d614e4",
+      "maskSha256": "fb92b71772c964575518ac4d76c33eb8540a2ac211d9252d0edc01a2d303cebe",
+      "previewRgbMatches": true
+    },
+    {
+      "arena": 8,
+      "source": "original/Mmarbles/App/marbles/bessie.bmp",
+      "species": 8,
+      "indexSha256": "16f2fd84c607f02adfb5624f397e906103582c55af64228d8e9ada4b4b989097",
+      "maskSha256": "70ced9ccd2751f18bdd32130e60f5c13e92f716d6c87634c44d3330dce11c105",
+      "previewRgbMatches": true,
+      "frame0Differences": {
+        "currentRuntime": 1745,
+        "flippedRuntime": 975
+      },
+      "frame0RgbSha256": "598443aae97cfb782a12b2b0795e030db4f4fe04aa8fdf92b42fac6779088aa4",
+      "atlasRgbaSha256": "a99f3f36692c80fdb62ceb80c4619412bbedfc2b911a9ade5f0e4757924e0fc8"
+    },
+    {
+      "arena": 8,
+      "source": "original/Mmarbles/App/marbles/bessieIcon.bmp",
+      "species": null,
+      "indexSha256": "fb9a49af514c2269b4b7ce7aa1a590f8d9a1dccce4ee60e31185a4d83721231d",
+      "maskSha256": "5b65256912b09acc2fbb5d5fb2cd312bd66d46e22f55087c847673ae68e807ee",
+      "previewRgbMatches": true
+    }
+  ]
+}
