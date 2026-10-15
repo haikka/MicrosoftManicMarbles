@@ -2,6 +2,7 @@
    Spatial state uses signed 16.16 integers; selected math/contact/AI helpers
    are native-backed translations. The whole x86 engine is not ported. */
 import tables from './tables.mjs';
+import {nativeNukeCamera} from './nuke-camera.mjs';
 import {nativeIntroStart,nativeIntroCamera} from './intro-camera.mjs';
 import {NORMAL_CAMERA,NORMAL_CAMERA_MATRIX,nativeProject,nativeTrackCamera,nativePlayerQuad,nativePlayerDeformation} from './camera.mjs';
 import {nativeNukeEntry,nativeNukeActor,nativeNukeFlight,nativeNukeEnd} from './nuke-physics.mjs';
@@ -31,7 +32,7 @@ const stat=p=>p.spec.stats_raw;
 function norm(x,y){const d=hypot(x,y);return d?[Math.round(x*Q/d),Math.round(y*Q/d)]:[Q,0];}
 export class World {
  constructor({arena=1,character=0,seed=1996,difficulty='normal',intro=false,roundCount=0}={}){
-  this.arena=Number(arena);this.aiHazardObjects=nativeInitialHazards(this.arena);this.seed=seed>>>0;this.difficulty=difficulty;this.tick=0;this.frameRandom=0;this.aiDuel={deadline:0,marked:false};this.nextObjectId=0;this.events=[];this.projectiles=[];this.captures=[];this.passiveEffects=[];this.effects=[];this.winner=null;this.finished=false;this.nuke=false;this.nukeObject=null;this.tilt=0;this.tiltAngle=0;this.pendingTilt=0;this.deaths=[];this.door={angle:0,rawAngle:0,state:'opening',hold:0};this.glass=Array(8).fill(0);this.glassPanels=Array.from({length:8},(_,n)=>({x:(n-4)*Q,y:8*Q,normal:0x400000,damage:0,phase:0,step:0x4000,frameCount:4,active:true}));this.bumpers=[{x:0,y:fixed(-4)},{x:0,y:fixed(4)}];
+  this.arena=Number(arena);this.aiHazardObjects=nativeInitialHazards(this.arena);this.seed=seed>>>0;this.difficulty=difficulty;this.tick=0;this.frameRandom=0;this.aiDuel={deadline:0,marked:false};this.nextObjectId=0;this.events=[];this.projectiles=[];this.captures=[];this.passiveEffects=[];this.effects=[];this.winner=null;this.finished=false;this.nuke=false;this.cameraShake={remaining:0,amplitude:0};this.nukeObject=null;this.tilt=0;this.tiltAngle=0;this.pendingTilt=0;this.deaths=[];this.door={angle:0,rawAngle:0,state:'opening',hold:0};this.glass=Array(8).fill(0);this.glassPanels=Array.from({length:8},(_,n)=>({x:(n-4)*Q,y:8*Q,normal:0x400000,damage:0,phase:0,step:0x4000,frameCount:4,active:true}));this.bumpers=[{x:0,y:fixed(-4)},{x:0,y:fixed(4)}];
   this.elevators=[[0,0],[5,5],[-5,5],[-5,-5],[5,-5]].map(([x,y])=>({x:fixed(x),y:fixed(y),height:0,target:0x24000,kind:-1,mode:'rising'}));
   const ids=[character,...CHARACTER_IDS.filter(id=>id!==character)],spawn=ARENA_SPAWNS[this.arena];
   this.players=ids.map((id,slot)=>({slot,id,spec:CHARACTERS.find(c=>c.id===id),x:fixed(spawn[slot][0]),y:fixed(spawn[slot][1]),z:0,meshDiameter:0xe666,vx:0,vy:0,vz:0,alive:true,falling:false,radius:Math.round((0xe666-0x170a)/2),aim:slot%2?Math.PI:0,aimTarget:-1,heading:0,doorCounter:90,secondObjectId:null,chargeHeld:false,chargeActive:false,chargeAngle:0,motionCapped:true,cool:[0,0,0,0],defTime:0,offTime:0,enlarging:false,flattenActive:false,brakesActive:false,prev:blank(),input:blank(),phase:0,frame:0,deadCPU:{mask:0,deadline:30},ai:{state:'seek',until:0,target:-1,skill:4},captured:null,pending:{x:0,y:0,z:0},motion:{speed:0,dir:{x:0,y:0,z:0}},motionVelocity:{x:0,y:0,z:0},second:-1}));
@@ -113,7 +114,8 @@ export class World {
   this.effects=this.effects.filter(e=>--e.life>0);
   this.updateAIHazards();
   for(const p of this.players){if(p.slot===0)p.input={...blank(),...human};else if(p.alive)p.input=this.aiInput(p);else{const result=nativeDeadCPUInput(p.deadCPU,this.tick,this.frameRandom,()=>this.rand());p.deadCPU=result.context;p.input=nativeMaskInput(result.mask);}}
-  if(this.intro&&this.intro.stage!=='play'){this.intro=nativeIntroCamera(this.intro,this.players);this.camera=this.intro.camera;this.controlsEnabled=this.intro.stage!=='tour';for(const v of this.intro.voices)this.events.push({type:'introVoice',name:v.action==='start'?{0:'WIGGLY_VOCAL',2:'SHRECK_VOCAL',5:'BERTHA_VOCAL',8:'BESSIE_VOCAL'}[v.species]:null});}
+  if(this.nuke){const result=nativeNukeCamera(this.camera,this.cameraShake,this.tick,this.frameRandom,this.rand());this.camera=result.camera;this.cameraShake=result.shake;}
+  else if(this.intro&&this.intro.stage!=='play'){this.intro=nativeIntroCamera(this.intro,this.players);this.camera=this.intro.camera;this.controlsEnabled=this.intro.stage!=='tour';for(const v of this.intro.voices)this.events.push({type:'introVoice',name:v.action==='start'?{0:'WIGGLY_VOCAL',2:'SHRECK_VOCAL',5:'BERTHA_VOCAL',8:'BESSIE_VOCAL'}[v.species]:null});}
   else if(!this.nuke&&this.players.filter(p=>p.alive).length>=2)this.camera=nativeTrackCamera(this.camera,this.players.filter(p=>p.alive).map(p=>({position:p.cameraPosition,projected:p.cameraVertex})),this.tick);
   this.updateArena();
   const actors=this.players.filter(p=>p.alive),lastSlot=actors.at(-1)?.slot;
@@ -135,7 +137,7 @@ export class World {
   if(n.z-2*Q>(this.floor(0,0)??0)){Object.assign(n,nativeNukeFlight(n,this.tick).state);return;}
   this.events.push({type:'soundLoop',name:'TICK',on:false});
   if(this.players.filter(p=>p.alive).length<2){this.nukeObject=null;return;}
-  this.nuke=true;this.nukeEnding={phase:0,delay:0,closing:false,finished:false};this.event('BOOM');this.effects.push({type:'nuke',x:0,y:0,life:80});
+  this.nuke=true;this.cameraShake={remaining:30,amplitude:0x3ae1};this.nukeEnding={phase:0,delay:0,closing:false,finished:false};this.event('BOOM');this.effects.push({type:'nuke',x:0,y:0,life:80});
   // Original nuke entry keeps existing capture controllers in the list.
   for(const p of this.players)if(p.alive)p.nukeEntryPending=true;
  }

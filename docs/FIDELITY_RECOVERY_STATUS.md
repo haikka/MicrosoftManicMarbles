@@ -2,7 +2,7 @@
 
 Goal: exhaust meaningful evidence-backed improvements recoverable from available files. A Git checkpoint is an intermediate result, not a reason to stop the investigation.
 
-Initial baseline: v0.18.0 / 42a629f. Current working checkpoint: v0.46.0 (first-round introduction/control gate). Original files remain unchanged. Automated x86 helper comparisons are sampled proofs; no complete Windows runtime trace exists yet.
+Initial baseline: v0.18.0 / 42a629f. Current working checkpoint: v0.47.0 (blast camera/RNG ordering). Original files remain unchanged. Automated x86 helper comparisons are sampled proofs; no complete Windows runtime trace exists yet.
 
 | Area | Current evidence / integration | Next defensible investigation | Status |
 |---|---|---|---|
@@ -94,3 +94,5 @@ The recovered single-winner rise/camera/placement/transformation/final-hold now 
 Startup/AI audit: original player constructor verifies all twelve per-arena spawn positions; browser universal ±3 arrangement replaced.1,040 complete input polls match CPU decisions, state and1,434 actual CRT random draws across all species/arenas. No AI retuning. Intro callback/input gate and first-round lifecycle remain recoverable work. See AI_INPUT_STARTUP_FIDELITY.md. Goal remains active.
 
 Intro recovery:21 constructor/device/round cases and1,797 real camera callbacks match. First-round human-only tour/voice and56-update control gate integrated; live AI polling and arena physics continue. Later rounds use recovered initial target/matrix. Cold pre-update transient, interrupted tours, nuke/shake cameras and complete RNG scheduling remain open. See INTRO_CAMERA_FIDELITY.md. Goal remains active.
+
+Blast camera/RNG recovery: actual0x42ed40 matches1,920 updates;32 real object-manager runs confirm its draw precedes live player blast entry and produces identical directions/seeds.30-update shake integrated.0x42ddc0 is a team-win camera, not the blast callback. Nuke mesh/lighting/palette, other rule/camera paths and whole-scene RNG remain open. See NUKE_CAMERA_FIDELITY.md. Goal remains active.

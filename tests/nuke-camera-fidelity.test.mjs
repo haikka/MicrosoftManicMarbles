@@ -1,0 +1,11 @@
+import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';
+import {nativeNukeCamera} from '../outputs/browser/nuke-camera.mjs';
+import {World} from '../outputs/browser/simulation.mjs';
+const fixture=JSON.parse(fs.readFileSync(new URL('./fixtures/native-nuke-camera.json',import.meta.url)));
+test('1920 original blast camera updates match shake, oscillation, random drift and matrix',()=>{assert.equal(fixture.cases.length,48);for(const c of fixture.cases){let camera=c.initial,shake=c.shake,seed=c.seed;for(const r of c.rows){seed=(Math.imul(seed,214013)+2531011)>>>0;const result=nativeNukeCamera(camera,shake,r.tick,r.frameRandom,(seed>>>16)&32767);assert.deepEqual(result.camera.eye,r.camera.eye);assert.deepEqual(result.camera.target,r.camera.target);assert.deepEqual(result.camera.matrix,r.camera.matrix);assert.equal(result.shake.remaining,r.remaining);assert.equal(seed,r.afterSeed);assert.equal(r.dirty,1);camera=result.camera;shake=result.shake;}}});
+test('32 real manager updates preserve camera-before-player RNG ordering and all blast-entry directions',()=>{
+ assert.equal(fixture.managerCases.length,32);for(const c of fixture.managerCases){const w=new World({arena:8});w.seed=c.seed;w.tick=c.tick-1;w.camera=structuredClone(c.initialCamera);w.cameraShake={remaining:30,amplitude:0x3ae1};w.nuke=true;w.nukeEnding={phase:0,delay:0,closing:false,finished:false};w.nukeObject={x:0,y:0,z:0};w.aiInput=()=>({});for(const [slot,a] of c.actors.entries()){const p=w.players[slot];[p.x,p.y,p.z]=a.position;p.alive=a.alive;p.nukeEntryPending=a.alive;p.deadCPU={mask:0,deadline:c.tick+1000};}
+  w.step();assert.equal(w.frameRandom,c.frameRandom);assert.equal(w.seed,c.afterSeed,`tick${c.tick}`);assert.deepEqual(w.camera.eye,c.camera.eye);assert.deepEqual(w.camera.target,c.camera.target);assert.deepEqual(w.camera.matrix,c.camera.matrix);assert.equal(w.cameraShake.remaining,c.remaining);
+  for(const [slot,r] of c.result.entries())if(r.alive){const p=w.players[slot];assert.deepEqual([p.x,p.y,p.z],r.position);assert.deepEqual([p.motion.dir.x,p.motion.dir.y,p.motion.dir.z],r.direction);assert.equal(p.motion.speed,r.speed);assert.equal(p.forcedFloor,r.floor);}
+ }
+});

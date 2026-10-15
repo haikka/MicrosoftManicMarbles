@@ -32,7 +32,7 @@ for arena in spawns:
  for humans,round_count in [(1,0),(2,0),(5,0),(15,0),(0,0),(1,1),(1,3)]:
   heap=0x300000;voices.clear();tick=0;h.call(0x414760);camera=h.r(0x4e0b3c);h.w(0x4bdc38,0);h.w(0x4bdc3c,0);h.w(0x44b190,round_count)
   for slot in range(4):h.w(0x4f70d0+slot*52,1 if humans&(1<<slot) else 7);h.w(0x4f70cc+slot*52,[0,2,5,8][slot])
-  
+
   if round_count>0:
    for j,v in enumerate([0,-47514,45138]):h.w(camera+24+j*4,v)
   h.call(0x42eec0,[0,0x4010e1]);controller=h.r(0x4bdbbc)

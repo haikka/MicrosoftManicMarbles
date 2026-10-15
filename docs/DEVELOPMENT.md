@@ -152,3 +152,7 @@ Run `work/venv/bin/python scripts/emulate_arena_spawns.py` and `work/venv/bin/py
 ## First-round camera (v0.46.0)
 
 `work/venv/bin/python scripts/emulate_intro_camera.py` regenerates21 actual constructor/camera cases. `tests/intro-camera-fidelity.test.mjs` checks every callback plus live World input gating/CPU polling. The app passes `intro:true,roundCount:round-1`; ordinary isolated physics fixtures omit startup deliberately. See INTRO_CAMERA_FIDELITY.md.
+
+## Blast camera and entry ordering (v0.47.0)
+
+`work/venv/bin/python scripts/emulate_nuke_camera.py` regenerates1,920 camera updates and32 real manager/entry cases without behavior stubs. See NUKE_CAMERA_FIDELITY.md and `tests/nuke-camera-fidelity.test.mjs`.
