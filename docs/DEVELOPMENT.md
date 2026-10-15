@@ -156,3 +156,7 @@ Run `work/venv/bin/python scripts/emulate_arena_spawns.py` and `work/venv/bin/py
 ## Blast camera and entry ordering (v0.47.0)
 
 `work/venv/bin/python scripts/emulate_nuke_camera.py` regenerates1,920 camera updates and32 real manager/entry cases without behavior stubs. See NUKE_CAMERA_FIDELITY.md and `tests/nuke-camera-fidelity.test.mjs`.
+
+## Complete opening scenes (v0.48.0)
+
+`scripts/emulate_scene_startup.py` executes actual arena constructors and global input/object-list updates across12 rosters/arenas. `scripts/emulate_glass_shards.py` separately verifies chip birth, flight and rotated native mesh projection. Run their corresponding scene-startup/glass-shards regression tests or the complete suite. See SCENE_STARTUP_FIDELITY.md for boundaries and pending pixel shaders.

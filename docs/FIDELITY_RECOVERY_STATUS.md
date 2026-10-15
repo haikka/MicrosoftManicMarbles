@@ -2,7 +2,7 @@
 
 Goal: exhaust meaningful evidence-backed improvements recoverable from available files. A Git checkpoint is an intermediate result, not a reason to stop the investigation.
 
-Initial baseline: v0.18.0 / 42a629f. Current working checkpoint: v0.47.0 (blast camera/RNG ordering). Original files remain unchanged. Automated x86 helper comparisons are sampled proofs; no complete Windows runtime trace exists yet.
+Initial baseline: v0.18.0 / 42a629f. Current working checkpoint: v0.48.0 (complete opening-scene comparisons). Original files remain unchanged. Automated x86 helper comparisons are sampled proofs; no complete Windows runtime trace exists yet.
 
 | Area | Current evidence / integration | Next defensible investigation | Status |
 |---|---|---|---|
@@ -96,3 +96,5 @@ Startup/AI audit: original player constructor verifies all twelve per-arena spaw
 Intro recovery:21 constructor/device/round cases and1,797 real camera callbacks match. First-round human-only tour/voice and56-update control gate integrated; live AI polling and arena physics continue. Later rounds use recovered initial target/matrix. Cold pre-update transient, interrupted tours, nuke/shake cameras and complete RNG scheduling remain open. See INTRO_CAMERA_FIDELITY.md. Goal remains active.
 
 Blast camera/RNG recovery: actual0x42ed40 matches1,920 updates;32 real object-manager runs confirm its draw precedes live player blast entry and produces identical directions/seeds.30-update shake integrated.0x42ddc0 is a team-win camera, not the blast callback. Nuke mesh/lighting/palette, other rule/camera paths and whole-scene RNG remain open. See NUKE_CAMERA_FIDELITY.md. Goal remains active.
+
+Full startup/scene recovery: twelve actual constructors plus240 input/list updates each now match2,880 browser updates for motion, queued forces, counters, AI navigation, CRT seed, camera/matrix and shared projections. Fixed glass-chip RNG, accidental CPU neutral auto-aim, final scream pulse and afterimage camera-buffer persistence. Chips/ghosts are retained but their original palette shaders are not yet drawn. Next: longer native scenes/human input and visible secondary effects. See SCENE_STARTUP_FIDELITY.md. Goal remains active.

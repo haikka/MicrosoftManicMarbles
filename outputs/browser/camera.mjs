@@ -1,4 +1,4 @@
-import {nativeMul} from './fixed-math.mjs';
+import {nativeCos,nativeSin,nativeMul} from './fixed-math.mjs';
 // Camera-only normalization0x41c150/0x41c9d0 uses a different scale from
 // velocity normalization. Preserve each fixed multiply and signed truncation.
 const cameraDot=(a,b)=>(nativeMul(a[0],b[0])+nativeMul(a[1],b[1])+nativeMul(a[2],b[2]))|0;
@@ -69,3 +69,15 @@ export function nativeSpriteDisplayRect(quad,visual={scale:[0,0],scaled:false}){
  let width=Math.abs(quad[1][0]-quad[0][0]),height=Math.abs(quad[2][1]-quad[1][1]);if(visual.scaled){width=Math.imul(visual.scale[0],width)>>8;height=Math.imul(visual.scale[1],height)>>8;}
  return [Math.min(quad[0][0],quad[1][0]),240-Math.min(quad[1][1],quad[2][1])-height,width,height];
 }
+
+// Object rotation0x41d030 and matrix product0x40b230, row-major Rx*Ry*Rz.
+const meshIdentity=()=>[65536,0,0,0,0,65536,0,0,0,0,65536,0,0,0,0,65536];
+const meshMultiply=(a,b)=>a.map((_,i)=>{const row=i&~3,col=i&3;return (nativeMul(a[row],b[col])+nativeMul(a[row+1],b[col+4])+nativeMul(a[row+2],b[col+8])+nativeMul(a[row+3],b[col+12]))|0;});
+export function nativeObjectMatrix(position,rotation){
+ const [x,y,z]=rotation,rx=meshIdentity(),ry=meshIdentity(),rz=meshIdentity();
+ if(x){rx[5]=rx[10]=nativeCos(x);rx[6]=nativeSin(x);rx[9]=-nativeSin(x);}
+ if(y){ry[0]=ry[10]=nativeCos(y);ry[2]=-nativeSin(y);ry[8]=nativeSin(y);}
+ if(z){rz[0]=rz[5]=nativeCos(z);rz[1]=nativeSin(z);rz[4]=-nativeSin(z);}
+ const matrix=meshMultiply(meshMultiply(rx,ry),rz);matrix.splice(12,3,...position);return matrix;
+}
+export function nativeMeshProjection(vertices,position,rotation,cameraMatrix){const matrix=meshMultiply(nativeObjectMatrix(position,rotation),cameraMatrix);return vertices.map(v=>nativeProject(v,matrix));}
