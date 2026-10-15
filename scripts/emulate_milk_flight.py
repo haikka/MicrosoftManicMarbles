@@ -3,6 +3,7 @@
 
 Projection/sprite/depth sorting only are bypassed. Original lookup, integration,
 normalization, target lookup, bounds and target pending-force writes execute.
+Initial ages include0/74/75/76/1000; stored angles include signed wrap cases.
 """
 from pathlib import Path
 import hashlib,json,random
@@ -20,6 +21,7 @@ for address,value in [(0x4deb20,-8*Q),(0x4deb24,-8*Q),(0x4deb28,8*Q),(0x4deb2c,8
 cases=[]
 for n in range(240):
  arena=[1,5,8][n%3];tick=n%8;age=[0,74,75,76,1000][n%5];angle=rng.randrange(0x1000000)
+ if n%11==1:angle=[-65536,-670221,-983040][(n//11)%3]
  position=[rng.randrange(-8*Q,8*Q),rng.randrange(-8*Q,8*Q),rng.randrange(-Q,4*Q)]
  direction=[h.call(0x40b020,[angle]),h.call(0x40b000,[angle]),0]
  target=[rng.randrange(-8*Q,8*Q),rng.randrange(-8*Q,8*Q),position[2]+[-Q,0,Q][n%3]]

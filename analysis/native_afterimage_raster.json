@@ -1,0 +1,1232 @@
+{
+  "scope": "Execute unhooked0x41a790 flag100 destination-remap raster at all ghost brightnesses.\n\nSynthetic64x64 patterned nonzero/zero mask and patterned indexed framebuffer;\nactual arena293 remaps from the complete native builder. No Windows or clipping.\n",
+  "executable_sha256": "e737e7ab7b004b58de60f226edd562d47c71157c7850cf88d943f3903ae89f46",
+  "maskSha256": "20b0f7dd844728d65375d63a983510440fec530ede7a27f5714d7afe081017a0",
+  "backgroundSha256": "6d4eb58338b94f3e27f3aa821e8f9b4a43359bcc6e743a34aad2eef7a557ab66",
+  "cases": [
+    {
+      "arena": 1,
+      "brightness": 64,
+      "quad": [
+        [
+          80,
+          103
+        ],
+        [
+          143,
+          103
+        ],
+        [
+          143,
+          40
+        ],
+        [
+          80,
+          40
+        ]
+      ],
+      "changedPixels": 3388,
+      "outputSha256": "3b980104865c360433c228bc947f4f617506dc100f625a1750ab8c909762a493"
+    },
+    {
+      "arena": 1,
+      "brightness": 62,
+      "quad": [
+        [
+          80,
+          103
+        ],
+        [
+          143,
+          103
+        ],
+        [
+          143,
+          40
+        ],
+        [
+          80,
+          40
+        ]
+      ],
+      "changedPixels": 3388,
+      "outputSha256": "0674034462a54198afac7f0fadef744654ecdf63ebb1e3983c8899a22fc13889"
+    },
+    {
+      "arena": 1,
+      "brightness": 60,
+      "quad": [
+        [
+          80,
+          103
+        ],
+        [
+          143,
+          103
+        ],
+        [
+          143,
+          40
+        ],
+        [
+          80,
+          40
+        ]
+      ],
+      "changedPixels": 3388,
+      "outputSha256": "4b4b2cebe5120fcbc65d13fb2732107081cf6d4d13d9a695029d1cd003f3d244"
+    },
+    {
+      "arena": 1,
+      "brightness": 58,
+      "quad": [
+        [
+          80,
+          103
+        ],
+        [
+          143,
+          103
+        ],
+        [
+          143,
+          40
+        ],
+        [
+          80,
+          40
+        ]
+      ],
+      "changedPixels": 3388,
+      "outputSha256": "1b7a8883a570c47750c4fb8d1eea033f1f99374d61b2e1c550422a44b3b373f2"
+    },
+    {
+      "arena": 1,
+      "brightness": 56,
+      "quad": [
+        [
+          80,
+          103
+        ],
+        [
+          143,
+          103
+        ],
+        [
+          143,
+          40
+        ],
+        [
+          80,
+          40
+        ]
+      ],
+      "changedPixels": 3388,
+      "outputSha256": "bd6821bafaede7c3883b7938831a22ba5538bb3e34b3b57929115affee1b701c"
+    },
+    {
+      "arena": 1,
+      "brightness": 54,
+      "quad": [
+        [
+          80,
+          103
+        ],
+        [
+          143,
+          103
+        ],
+        [
+          143,
+          40
+        ],
+        [
+          80,
+          40
+        ]
+      ],
+      "changedPixels": 3388,
+      "outputSha256": "117fff7fdf82d36952e46b35c5074435dd7d0d76a71b08d35540855b33234290"
+    },
+    {
+      "arena": 1,
+      "brightness": 52,
+      "quad": [
+        [
+          80,
+          103
+        ],
+        [
+          143,
+          103
+        ],
+        [
+          143,
+          40
+        ],
+        [
+          80,
+          40
+        ]
+      ],
+      "changedPixels": 3388,
+      "outputSha256": "4d28a8dd4b8ca5031d053e884fec4b7cba255543e482632f35422131ba3ab1da"
+    },
+    {
+      "arena": 1,
+      "brightness": 50,
+      "quad": [
+        [
+          80,
+          103
+        ],
+        [
+          143,
+          103
+        ],
+        [
+          143,
+          40
+        ],
+        [
+          80,
+          40
+        ]
+      ],
+      "changedPixels": 3375,
+      "outputSha256": "7f5628855f9d23a416799250212f568592eb77fd7df5adf0d1604dacc94a5cad"
+    },
+    {
+      "arena": 1,
+      "brightness": 48,
+      "quad": [
+        [
+          80,
+          103
+        ],
+        [
+          143,
+          103
+        ],
+        [
+          143,
+          40
+        ],
+        [
+          80,
+          40
+        ]
+      ],
+      "changedPixels": 3348,
+      "outputSha256": "b4dcd944e3141d8d5ae6def02107536505f8954389d0c2a15886287f544f6b59"
+    },
+    {
+      "arena": 1,
+      "brightness": 46,
+      "quad": [
+        [
+          80,
+          103
+        ],
+        [
+          143,
+          103
+        ],
+        [
+          143,
+          40
+        ],
+        [
+          80,
+          40
+        ]
+      ],
+      "changedPixels": 3321,
+      "outputSha256": "1a9244cd50fb5877959246a00b64f7d9ece82af1ef73a80ce0ed007adc2bca76"
+    },
+    {
+      "arena": 1,
+      "brightness": 44,
+      "quad": [
+        [
+          80,
+          103
+        ],
+        [
+          143,
+          103
+        ],
+        [
+          143,
+          40
+        ],
+        [
+          80,
+          40
+        ]
+      ],
+      "changedPixels": 3294,
+      "outputSha256": "7c69f5021f13b2814898fd458cba319f1b5964a2620939cea8f38bab5c8f710e"
+    },
+    {
+      "arena": 1,
+      "brightness": 42,
+      "quad": [
+        [
+          80,
+          103
+        ],
+        [
+          143,
+          103
+        ],
+        [
+          143,
+          40
+        ],
+        [
+          80,
+          40
+        ]
+      ],
+      "changedPixels": 3185,
+      "outputSha256": "9de1284428dd6257d91d4112f9da9c0f362fcc24f4bc18b85e97aebe7b7b704b"
+    },
+    {
+      "arena": 1,
+      "brightness": 40,
+      "quad": [
+        [
+          80,
+          103
+        ],
+        [
+          143,
+          103
+        ],
+        [
+          143,
+          40
+        ],
+        [
+          80,
+          40
+        ]
+      ],
+      "changedPixels": 2885,
+      "outputSha256": "807dbc370a717cd3b89392f91c3fef0a2a166b506e941985d76defd1399fa6d4"
+    },
+    {
+      "arena": 1,
+      "brightness": 38,
+      "quad": [
+        [
+          80,
+          103
+        ],
+        [
+          143,
+          103
+        ],
+        [
+          143,
+          40
+        ],
+        [
+          80,
+          40
+        ]
+      ],
+      "changedPixels": 2294,
+      "outputSha256": "35bb75b1dacfd1c93799963071ca82b3f8a4f47b4494c3b5fb4ed32aaa4f35a0"
+    },
+    {
+      "arena": 1,
+      "brightness": 36,
+      "quad": [
+        [
+          80,
+          103
+        ],
+        [
+          143,
+          103
+        ],
+        [
+          143,
+          40
+        ],
+        [
+          80,
+          40
+        ]
+      ],
+      "changedPixels": 1336,
+      "outputSha256": "5eec387e1eff5aa891aa69e348d4905b3e14e2cf66f118dc967a8ec196662932"
+    },
+    {
+      "arena": 1,
+      "brightness": 34,
+      "quad": [
+        [
+          80,
+          103
+        ],
+        [
+          143,
+          103
+        ],
+        [
+          143,
+          40
+        ],
+        [
+          80,
+          40
+        ]
+      ],
+      "changedPixels": 14,
+      "outputSha256": "740210a4ac371f6ade8ba322857e0d8cac29e7ab0aeb49cff60c3fd82c899283"
+    },
+    {
+      "arena": 1,
+      "brightness": 32,
+      "quad": [
+        [
+          80,
+          103
+        ],
+        [
+          143,
+          103
+        ],
+        [
+          143,
+          40
+        ],
+        [
+          80,
+          40
+        ]
+      ],
+      "changedPixels": 14,
+      "outputSha256": "740210a4ac371f6ade8ba322857e0d8cac29e7ab0aeb49cff60c3fd82c899283"
+    },
+    {
+      "arena": 5,
+      "brightness": 64,
+      "quad": [
+        [
+          80,
+          103
+        ],
+        [
+          143,
+          103
+        ],
+        [
+          143,
+          40
+        ],
+        [
+          80,
+          40
+        ]
+      ],
+      "changedPixels": 3388,
+      "outputSha256": "e74ce3ee9da0ccf83612d0fbdd04eb586bac27942bc24bb5f72a3c5790a9816d"
+    },
+    {
+      "arena": 5,
+      "brightness": 62,
+      "quad": [
+        [
+          80,
+          103
+        ],
+        [
+          143,
+          103
+        ],
+        [
+          143,
+          40
+        ],
+        [
+          80,
+          40
+        ]
+      ],
+      "changedPixels": 3388,
+      "outputSha256": "ef6c605a85fb6c4993a6981c839434f6339758e95604325d9799a524d79f7359"
+    },
+    {
+      "arena": 5,
+      "brightness": 60,
+      "quad": [
+        [
+          80,
+          103
+        ],
+        [
+          143,
+          103
+        ],
+        [
+          143,
+          40
+        ],
+        [
+          80,
+          40
+        ]
+      ],
+      "changedPixels": 3388,
+      "outputSha256": "4c5245187292a93346407ffdc9173ae1bbfa0539c66990cd79049104470a44c3"
+    },
+    {
+      "arena": 5,
+      "brightness": 58,
+      "quad": [
+        [
+          80,
+          103
+        ],
+        [
+          143,
+          103
+        ],
+        [
+          143,
+          40
+        ],
+        [
+          80,
+          40
+        ]
+      ],
+      "changedPixels": 3388,
+      "outputSha256": "4b70fb21a875d3d791ee4c06339b97b0d97ba7b4fb65bb2fca62a430e1087141"
+    },
+    {
+      "arena": 5,
+      "brightness": 56,
+      "quad": [
+        [
+          80,
+          103
+        ],
+        [
+          143,
+          103
+        ],
+        [
+          143,
+          40
+        ],
+        [
+          80,
+          40
+        ]
+      ],
+      "changedPixels": 3388,
+      "outputSha256": "d05ded52093603e7d06243fd97a1e0c61c21c19cc90901e385ac34e18758b4bf"
+    },
+    {
+      "arena": 5,
+      "brightness": 54,
+      "quad": [
+        [
+          80,
+          103
+        ],
+        [
+          143,
+          103
+        ],
+        [
+          143,
+          40
+        ],
+        [
+          80,
+          40
+        ]
+      ],
+      "changedPixels": 3375,
+      "outputSha256": "754e94dab7819e89a4a1ab17168020a886aa30a455a767161f615064085dbcfd"
+    },
+    {
+      "arena": 5,
+      "brightness": 52,
+      "quad": [
+        [
+          80,
+          103
+        ],
+        [
+          143,
+          103
+        ],
+        [
+          143,
+          40
+        ],
+        [
+          80,
+          40
+        ]
+      ],
+      "changedPixels": 3375,
+      "outputSha256": "0320168ea239bd28a2e34977743502343537ad98832dec22a2de29a2bf526965"
+    },
+    {
+      "arena": 5,
+      "brightness": 50,
+      "quad": [
+        [
+          80,
+          103
+        ],
+        [
+          143,
+          103
+        ],
+        [
+          143,
+          40
+        ],
+        [
+          80,
+          40
+        ]
+      ],
+      "changedPixels": 3362,
+      "outputSha256": "89fd713b00d9fd2f53fccf172bf3f86ef340a30b903e3c48e2d0403279894a7c"
+    },
+    {
+      "arena": 5,
+      "brightness": 48,
+      "quad": [
+        [
+          80,
+          103
+        ],
+        [
+          143,
+          103
+        ],
+        [
+          143,
+          40
+        ],
+        [
+          80,
+          40
+        ]
+      ],
+      "changedPixels": 3348,
+      "outputSha256": "275a4242ac1eeca0b128e029312001df3a80ab815ce472581c5c6e8f76927a26"
+    },
+    {
+      "arena": 5,
+      "brightness": 46,
+      "quad": [
+        [
+          80,
+          103
+        ],
+        [
+          143,
+          103
+        ],
+        [
+          143,
+          40
+        ],
+        [
+          80,
+          40
+        ]
+      ],
+      "changedPixels": 3335,
+      "outputSha256": "9b139db397ea9a827978f0c8686d8422c834ee9afe2f18e0eecb1afc4812ca84"
+    },
+    {
+      "arena": 5,
+      "brightness": 44,
+      "quad": [
+        [
+          80,
+          103
+        ],
+        [
+          143,
+          103
+        ],
+        [
+          143,
+          40
+        ],
+        [
+          80,
+          40
+        ]
+      ],
+      "changedPixels": 3309,
+      "outputSha256": "e2c146191f5499698405093eb2af15ab88c8bb5e463487e2ad6223921eea14d5"
+    },
+    {
+      "arena": 5,
+      "brightness": 42,
+      "quad": [
+        [
+          80,
+          103
+        ],
+        [
+          143,
+          103
+        ],
+        [
+          143,
+          40
+        ],
+        [
+          80,
+          40
+        ]
+      ],
+      "changedPixels": 3135,
+      "outputSha256": "f6e16befc258f2306f649631d5b1e2699013b8a709e41ed19520a92762ab151e"
+    },
+    {
+      "arena": 5,
+      "brightness": 40,
+      "quad": [
+        [
+          80,
+          103
+        ],
+        [
+          143,
+          103
+        ],
+        [
+          143,
+          40
+        ],
+        [
+          80,
+          40
+        ]
+      ],
+      "changedPixels": 2883,
+      "outputSha256": "c96b181cc7b14bbbb42bb5d434023a85649e94b27660304280b38c788a2eb2f0"
+    },
+    {
+      "arena": 5,
+      "brightness": 38,
+      "quad": [
+        [
+          80,
+          103
+        ],
+        [
+          143,
+          103
+        ],
+        [
+          143,
+          40
+        ],
+        [
+          80,
+          40
+        ]
+      ],
+      "changedPixels": 2356,
+      "outputSha256": "9734641b26aaadd75477a6e8bfcf197a916b8a58ab898b9726d11dda80cbdc35"
+    },
+    {
+      "arena": 5,
+      "brightness": 36,
+      "quad": [
+        [
+          80,
+          103
+        ],
+        [
+          143,
+          103
+        ],
+        [
+          143,
+          40
+        ],
+        [
+          80,
+          40
+        ]
+      ],
+      "changedPixels": 1464,
+      "outputSha256": "ac32aaebc0e00d8618e09fab54001b7f89b5394d1329e6b060da45c636d5516d"
+    },
+    {
+      "arena": 5,
+      "brightness": 34,
+      "quad": [
+        [
+          80,
+          103
+        ],
+        [
+          143,
+          103
+        ],
+        [
+          143,
+          40
+        ],
+        [
+          80,
+          40
+        ]
+      ],
+      "changedPixels": 14,
+      "outputSha256": "5f5da021425fe5f9e8ee318ee8516e01c9080fb0280750b51e23d3d7b9d770b0"
+    },
+    {
+      "arena": 5,
+      "brightness": 32,
+      "quad": [
+        [
+          80,
+          103
+        ],
+        [
+          143,
+          103
+        ],
+        [
+          143,
+          40
+        ],
+        [
+          80,
+          40
+        ]
+      ],
+      "changedPixels": 0,
+      "outputSha256": "6d4eb58338b94f3e27f3aa821e8f9b4a43359bcc6e743a34aad2eef7a557ab66"
+    },
+    {
+      "arena": 8,
+      "brightness": 64,
+      "quad": [
+        [
+          80,
+          103
+        ],
+        [
+          143,
+          103
+        ],
+        [
+          143,
+          40
+        ],
+        [
+          80,
+          40
+        ]
+      ],
+      "changedPixels": 3388,
+      "outputSha256": "cf71477dcf59473905474587a9ce82524a24dcf28ecbf8b49f0df5d97a6e379f"
+    },
+    {
+      "arena": 8,
+      "brightness": 62,
+      "quad": [
+        [
+          80,
+          103
+        ],
+        [
+          143,
+          103
+        ],
+        [
+          143,
+          40
+        ],
+        [
+          80,
+          40
+        ]
+      ],
+      "changedPixels": 3388,
+      "outputSha256": "5ea11fc710a4e4e4f383b4f5ccaa69b8cc9ee05c29a09b6459e4b35578ee6b4d"
+    },
+    {
+      "arena": 8,
+      "brightness": 60,
+      "quad": [
+        [
+          80,
+          103
+        ],
+        [
+          143,
+          103
+        ],
+        [
+          143,
+          40
+        ],
+        [
+          80,
+          40
+        ]
+      ],
+      "changedPixels": 3388,
+      "outputSha256": "0cbd2dfb7a8b511b323346139720a5b9c02f143ca4b1cb347916c3617934dca3"
+    },
+    {
+      "arena": 8,
+      "brightness": 58,
+      "quad": [
+        [
+          80,
+          103
+        ],
+        [
+          143,
+          103
+        ],
+        [
+          143,
+          40
+        ],
+        [
+          80,
+          40
+        ]
+      ],
+      "changedPixels": 3388,
+      "outputSha256": "85ba6481b3bacf4c69269c742a67a66861fb368607bc7f96a490e74a7b1bbfd8"
+    },
+    {
+      "arena": 8,
+      "brightness": 56,
+      "quad": [
+        [
+          80,
+          103
+        ],
+        [
+          143,
+          103
+        ],
+        [
+          143,
+          40
+        ],
+        [
+          80,
+          40
+        ]
+      ],
+      "changedPixels": 3388,
+      "outputSha256": "b2bb2c45a1e000518fbb9efd7774020067ef3ce6e9abe2c41cdb060b33bb66cb"
+    },
+    {
+      "arena": 8,
+      "brightness": 54,
+      "quad": [
+        [
+          80,
+          103
+        ],
+        [
+          143,
+          103
+        ],
+        [
+          143,
+          40
+        ],
+        [
+          80,
+          40
+        ]
+      ],
+      "changedPixels": 3388,
+      "outputSha256": "9a765448a0bb81f28ae1365ff2d7c4c8547c2d18b0b18e94c116b6c4563385da"
+    },
+    {
+      "arena": 8,
+      "brightness": 52,
+      "quad": [
+        [
+          80,
+          103
+        ],
+        [
+          143,
+          103
+        ],
+        [
+          143,
+          40
+        ],
+        [
+          80,
+          40
+        ]
+      ],
+      "changedPixels": 3388,
+      "outputSha256": "1a45f4b9500d490fceb152e923242255e3579ba0ab253a98d01c80acd9c59a1a"
+    },
+    {
+      "arena": 8,
+      "brightness": 50,
+      "quad": [
+        [
+          80,
+          103
+        ],
+        [
+          143,
+          103
+        ],
+        [
+          143,
+          40
+        ],
+        [
+          80,
+          40
+        ]
+      ],
+      "changedPixels": 3388,
+      "outputSha256": "f821a45c4f1c5af7d6c8dda0d0825fbc9b7c780f9d06918709f0343d3b0cfb03"
+    },
+    {
+      "arena": 8,
+      "brightness": 48,
+      "quad": [
+        [
+          80,
+          103
+        ],
+        [
+          143,
+          103
+        ],
+        [
+          143,
+          40
+        ],
+        [
+          80,
+          40
+        ]
+      ],
+      "changedPixels": 3374,
+      "outputSha256": "2448c7fd465b0084f450fc370690a4fc3a82f70d53c3df1f913b92c4a92da1ae"
+    },
+    {
+      "arena": 8,
+      "brightness": 46,
+      "quad": [
+        [
+          80,
+          103
+        ],
+        [
+          143,
+          103
+        ],
+        [
+          143,
+          40
+        ],
+        [
+          80,
+          40
+        ]
+      ],
+      "changedPixels": 3334,
+      "outputSha256": "66470ade3f8a01ac97e5106f3966e3392fc3d3b57765214f45edbd12c341ba63"
+    },
+    {
+      "arena": 8,
+      "brightness": 44,
+      "quad": [
+        [
+          80,
+          103
+        ],
+        [
+          143,
+          103
+        ],
+        [
+          143,
+          40
+        ],
+        [
+          80,
+          40
+        ]
+      ],
+      "changedPixels": 3265,
+      "outputSha256": "05ee5d5f14f6ec55b94ee26f6b790d6de218f6e92ec02f3d705286017079d898"
+    },
+    {
+      "arena": 8,
+      "brightness": 42,
+      "quad": [
+        [
+          80,
+          103
+        ],
+        [
+          143,
+          103
+        ],
+        [
+          143,
+          40
+        ],
+        [
+          80,
+          40
+        ]
+      ],
+      "changedPixels": 3157,
+      "outputSha256": "9069f37c9d5306eeaa3a8b57bca42c63042741839d6838f91c0b3e58957456fa"
+    },
+    {
+      "arena": 8,
+      "brightness": 40,
+      "quad": [
+        [
+          80,
+          103
+        ],
+        [
+          143,
+          103
+        ],
+        [
+          143,
+          40
+        ],
+        [
+          80,
+          40
+        ]
+      ],
+      "changedPixels": 2956,
+      "outputSha256": "7f42606692466b4add0041086c9149f9591c62377cc75b34e81fc48b2d63f5ce"
+    },
+    {
+      "arena": 8,
+      "brightness": 38,
+      "quad": [
+        [
+          80,
+          103
+        ],
+        [
+          143,
+          103
+        ],
+        [
+          143,
+          40
+        ],
+        [
+          80,
+          40
+        ]
+      ],
+      "changedPixels": 2505,
+      "outputSha256": "aaf0eabb4234e20381a360123c37cca99fc5d1383b594a801cf0b61eef1d8047"
+    },
+    {
+      "arena": 8,
+      "brightness": 36,
+      "quad": [
+        [
+          80,
+          103
+        ],
+        [
+          143,
+          103
+        ],
+        [
+          143,
+          40
+        ],
+        [
+          80,
+          40
+        ]
+      ],
+      "changedPixels": 1581,
+      "outputSha256": "c6a9663d2bff62bb3a190a7c5bfce447c325996fc7872fde7406cd58ee336322"
+    },
+    {
+      "arena": 8,
+      "brightness": 34,
+      "quad": [
+        [
+          80,
+          103
+        ],
+        [
+          143,
+          103
+        ],
+        [
+          143,
+          40
+        ],
+        [
+          80,
+          40
+        ]
+      ],
+      "changedPixels": 0,
+      "outputSha256": "6d4eb58338b94f3e27f3aa821e8f9b4a43359bcc6e743a34aad2eef7a557ab66"
+    },
+    {
+      "arena": 8,
+      "brightness": 32,
+      "quad": [
+        [
+          80,
+          103
+        ],
+        [
+          143,
+          103
+        ],
+        [
+          143,
+          40
+        ],
+        [
+          80,
+          40
+        ]
+      ],
+      "changedPixels": 0,
+      "outputSha256": "6d4eb58338b94f3e27f3aa821e8f9b4a43359bcc6e743a34aad2eef7a557ab66"
+    }
+  ]
+}

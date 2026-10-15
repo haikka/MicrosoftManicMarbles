@@ -4,7 +4,7 @@ This build is a **behavioral reconstruction of the supplied SideWinder trial**, 
 
 The distinction below applies to the implementation, not just the investigation. A recovered parameter inside a new algorithm does not make that algorithm original.
 
-## Current state — v0.50.0
+## Current state — v0.51.0
 
 Executable-backed translations now cover fixed-point math; ordinary and forced motion; ordered body/projectile contacts; the four active species’ action flags/counters and abilities; arena and Second Chance control callbacks; normal AI branches; nuke motion; ordinary camera matrix/projection/tracking; rolling/flatten frames; primary sprite bounds and squash/stretch. Native fixtures validate isolated helpers and selected full callback sequences, rather than every possible combined game state.
 
@@ -319,3 +319,9 @@ Corrected milk's one-update held-flight expiry; its original72-update reset and 
 Milk now retains its original enable flag when a fall or blast replaces normal controls; releasing K during those forced callbacks no longer cancels an otherwise enabled projectile. Expanded native flag fixtures cover54 forced callbacks, and the1,080 milk input samples also verify the enable bit. Another1,080 scripted Pete/Bessie scene updates with seed42 match all sampled physical/AI/camera/RNG fields plus stored floors. Normal milk reset and hit force are unchanged. See MILK_WINNER_AND_SCRIPTED_FIDELITY.md.
 
 The follow-up also removes the browser's unsupported75-update milk timeout. Native0x4353b0 increments animation age but has no age-expiry branch; owner enable/presence, contacts and arena bounds govern removal. The240 flight samples now include initial ages74,75,76 and1000 with unchanged native removal rules. Browser milk uses a finite enabled sentinel rather than decrementing a lifetime, and forced-controller regression covers an already100-update-old shot. This does not change ordinary72-update firing reset.
+
+## v0.51.0 — extended ability/contact/Second Chance scenes
+
+Another2,700 native updates (900 per arena, Bertha human) match physical state, AI, RNG, camera and shared projections. Corrected charge-release dispatch during cooldown, retained negative intermediate friction until native integration clamping, and restored the original Trap Door Second Chance tilt direction and tiny-angle branch. No force multipliers or timing retuning. Afterimage destination-palette shading is now identified as further recoverable work; pixels remain unported. See EXTENDED_SCENE_FIDELITY.md.
+
+The same checkpoint also restores Wiggly's original unfold-contact upward kick and preserves raw signed attack/charge angles across the radians display boundary.192 native unfold contacts and2,449 additional later-round Wiggly scene updates match;240 milk-flight samples now include signed angles. The original homing-angle rejection quirk is retained. See EXTENDED_SCENE_FIDELITY.md for scope.

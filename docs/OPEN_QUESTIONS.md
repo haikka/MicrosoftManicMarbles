@@ -167,3 +167,9 @@ Recovered milk control boundaries and retained its native force/reset; verified 
 ## v0.50.0 follow-up
 
 Retained native milk-enable state during forced fall/blast controllers, verified against54 native flag callbacks and1,080 milk input samples. Another1,080 seed42 Pete/Bessie scene updates match, now also checking stored floor. See MILK_WINNER_AND_SCRIPTED_FIDELITY.md. Goal remains active; investigate further input/seed/controller combinations and presentation gaps.
+
+## v0.51.0 extended scenes
+
+Three900-update Bertha scenes match after recovering charge-release dispatch, signed pre-contact friction and Second Chance tilt direction/lookup-boundary behavior. See EXTENDED_SCENE_FIDELITY.md. Further work includes later rounds/seeds and native destination-palette afterimage/glass raster experiments. Goal remains active.
+
+Native destination-remap experiments now verify all49,920 arena shade-table entries and51 afterimage rasters /3,916,800 framebuffer bytes. This is recovered analysis evidence, not a claim that the browser displays those effects yet. See EXTENDED_SCENE_FIDELITY.md for real-mask/scale/sorting/RGB integration work.

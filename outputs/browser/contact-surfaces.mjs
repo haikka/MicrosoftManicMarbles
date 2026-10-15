@@ -58,3 +58,11 @@ export function nativeTrapPressure(actor,temporary,doorAngle,tiltAngle,tick){
  const slope=tiltAngle+(x<0?-angle:angle),sine=nativeSin(slope),cosine=nativeCos(slope),tangent=Math.abs(cosine)>0x100?Math.trunc(sine*65536/cosine):0x3e70000;
  return {angle,...nativeSlope(actor,temporary,{sine,cosine,tangent})};
 }
+
+//0x421e40 early branches: a solid, unfolding Wiggly kicks the other actor.
+// These pending XYZ writes replace the descending/ordinary response entirely.
+export function nativeUnfoldContact(a,b,angle){
+ if((a.active&0x20)&&(a.flags&8))return {actor:'b',pending:[Math.trunc(nativeCos(angle+0x800000)/32),Math.trunc(nativeSin(angle+0x800000)/32),0x11eb]};
+ if((b.active&0x20)&&(b.flags&8))return {actor:'a',pending:[Math.trunc(nativeCos(angle)/32),Math.trunc(nativeSin(angle)/32),0x11eb]};
+ return null;
+}
