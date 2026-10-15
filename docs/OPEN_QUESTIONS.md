@@ -159,3 +159,7 @@ The rise/placement/camera/RLE/final-hold chain is now executed in1,396 coupled n
 ## v0.44.0 winner ending integration
 
 The recovered single-winner rise/camera/placement/transformation/final-hold now replaces the win hold/fade.4,125 native update pairs verify12 sequences and retained phase/mesh/camera variants;116 frames are packaged with arena-dependent high palette entries. Black framebuffer clear and textured-quad near-depth eligibility are also native-backed. Draw/nuke endings, secondary effects, non-winner scheduling and full raster composition remain incomplete. Goal remains active. See WINNER_ENDING_FIDELITY.md.
+
+## v0.49.0: milk, winner duration and scripted scene interactions
+
+Recovered milk control boundaries and retained its native force/reset; verified no added presenter spin delay.4,320 scripted native updates across12 arena/roster combinations match after stored-floor, shared-target-handle, below-floor velocity and bumper/projectile corrections.512 native bumper callbacks and1,080 milk control updates provide additional scoped evidence. See MILK_WINNER_AND_SCRIPTED_FIDELITY.md for reproduction and limits. Goal remains active; next checks include additional seeds, forced milk-enable flags and shared ability target lifetimes.

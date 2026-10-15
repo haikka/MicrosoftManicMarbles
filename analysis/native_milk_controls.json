@@ -1,0 +1,7619 @@
+{
+  "scope": "Execute original0x415a60 and Pete's real start/hold/release callbacks.\n\nMilk allocation is observed at0x4359c0 and bypassed (flight/contact tested by\nseparate native fixtures). HUD allocation is supplied and sound is suppressed.\nNo control/counter/ability flag behavior is substituted.\n",
+  "executable_sha256": "e737e7ab7b004b58de60f226edd562d47c71157c7850cf88d943f3903ae89f46",
+  "cases": [
+    {
+      "mode": "tap",
+      "launches": [
+        1
+      ],
+      "rows": [
+        {
+          "tick": 1,
+          "held": true,
+          "counter": 72,
+          "active": true,
+          "started": true
+        },
+        {
+          "tick": 2,
+          "held": false,
+          "counter": 71,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 3,
+          "held": false,
+          "counter": 70,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 4,
+          "held": false,
+          "counter": 69,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 5,
+          "held": false,
+          "counter": 68,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 6,
+          "held": false,
+          "counter": 67,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 7,
+          "held": false,
+          "counter": 66,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 8,
+          "held": false,
+          "counter": 65,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 9,
+          "held": false,
+          "counter": 64,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 10,
+          "held": false,
+          "counter": 63,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 11,
+          "held": false,
+          "counter": 62,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 12,
+          "held": false,
+          "counter": 61,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 13,
+          "held": false,
+          "counter": 60,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 14,
+          "held": false,
+          "counter": 59,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 15,
+          "held": false,
+          "counter": 58,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 16,
+          "held": false,
+          "counter": 57,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 17,
+          "held": false,
+          "counter": 56,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 18,
+          "held": false,
+          "counter": 55,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 19,
+          "held": false,
+          "counter": 54,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 20,
+          "held": false,
+          "counter": 53,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 21,
+          "held": false,
+          "counter": 52,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 22,
+          "held": false,
+          "counter": 51,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 23,
+          "held": false,
+          "counter": 50,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 24,
+          "held": false,
+          "counter": 49,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 25,
+          "held": false,
+          "counter": 48,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 26,
+          "held": false,
+          "counter": 47,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 27,
+          "held": false,
+          "counter": 46,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 28,
+          "held": false,
+          "counter": 45,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 29,
+          "held": false,
+          "counter": 44,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 30,
+          "held": false,
+          "counter": 43,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 31,
+          "held": false,
+          "counter": 42,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 32,
+          "held": false,
+          "counter": 41,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 33,
+          "held": false,
+          "counter": 40,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 34,
+          "held": false,
+          "counter": 39,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 35,
+          "held": false,
+          "counter": 38,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 36,
+          "held": false,
+          "counter": 37,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 37,
+          "held": false,
+          "counter": 36,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 38,
+          "held": false,
+          "counter": 35,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 39,
+          "held": false,
+          "counter": 34,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 40,
+          "held": false,
+          "counter": 33,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 41,
+          "held": false,
+          "counter": 32,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 42,
+          "held": false,
+          "counter": 31,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 43,
+          "held": false,
+          "counter": 30,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 44,
+          "held": false,
+          "counter": 29,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 45,
+          "held": false,
+          "counter": 28,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 46,
+          "held": false,
+          "counter": 27,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 47,
+          "held": false,
+          "counter": 26,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 48,
+          "held": false,
+          "counter": 25,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 49,
+          "held": false,
+          "counter": 24,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 50,
+          "held": false,
+          "counter": 23,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 51,
+          "held": false,
+          "counter": 22,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 52,
+          "held": false,
+          "counter": 21,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 53,
+          "held": false,
+          "counter": 20,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 54,
+          "held": false,
+          "counter": 19,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 55,
+          "held": false,
+          "counter": 18,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 56,
+          "held": false,
+          "counter": 17,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 57,
+          "held": false,
+          "counter": 16,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 58,
+          "held": false,
+          "counter": 15,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 59,
+          "held": false,
+          "counter": 14,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 60,
+          "held": false,
+          "counter": 13,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 61,
+          "held": false,
+          "counter": 12,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 62,
+          "held": false,
+          "counter": 11,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 63,
+          "held": false,
+          "counter": 10,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 64,
+          "held": false,
+          "counter": 9,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 65,
+          "held": false,
+          "counter": 8,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 66,
+          "held": false,
+          "counter": 7,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 67,
+          "held": false,
+          "counter": 6,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 68,
+          "held": false,
+          "counter": 5,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 69,
+          "held": false,
+          "counter": 4,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 70,
+          "held": false,
+          "counter": 3,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 71,
+          "held": false,
+          "counter": 2,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 72,
+          "held": false,
+          "counter": 1,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 73,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 74,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 75,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 76,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 77,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 78,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 79,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 80,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 81,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 82,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 83,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 84,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 85,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 86,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 87,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 88,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 89,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 90,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 91,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 92,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 93,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 94,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 95,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 96,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 97,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 98,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 99,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 100,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 101,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 102,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 103,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 104,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 105,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 106,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 107,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 108,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 109,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 110,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 111,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 112,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 113,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 114,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 115,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 116,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 117,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 118,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 119,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 120,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 121,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 122,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 123,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 124,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 125,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 126,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 127,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 128,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 129,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 130,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 131,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 132,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 133,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 134,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 135,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 136,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 137,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 138,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 139,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 140,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 141,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 142,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 143,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 144,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 145,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 146,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 147,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 148,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 149,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 150,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 151,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 152,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 153,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 154,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 155,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 156,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 157,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 158,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 159,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 160,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 161,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 162,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 163,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 164,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 165,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 166,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 167,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 168,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 169,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 170,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 171,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 172,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 173,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 174,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 175,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 176,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 177,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 178,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 179,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 180,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        }
+      ]
+    },
+    {
+      "mode": "held",
+      "launches": [
+        1
+      ],
+      "rows": [
+        {
+          "tick": 1,
+          "held": true,
+          "counter": 72,
+          "active": true,
+          "started": true
+        },
+        {
+          "tick": 2,
+          "held": true,
+          "counter": 71,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 3,
+          "held": true,
+          "counter": 70,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 4,
+          "held": true,
+          "counter": 69,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 5,
+          "held": true,
+          "counter": 68,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 6,
+          "held": true,
+          "counter": 67,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 7,
+          "held": true,
+          "counter": 66,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 8,
+          "held": true,
+          "counter": 65,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 9,
+          "held": true,
+          "counter": 64,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 10,
+          "held": true,
+          "counter": 63,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 11,
+          "held": true,
+          "counter": 62,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 12,
+          "held": true,
+          "counter": 61,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 13,
+          "held": true,
+          "counter": 60,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 14,
+          "held": true,
+          "counter": 59,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 15,
+          "held": true,
+          "counter": 58,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 16,
+          "held": true,
+          "counter": 57,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 17,
+          "held": true,
+          "counter": 56,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 18,
+          "held": true,
+          "counter": 55,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 19,
+          "held": true,
+          "counter": 54,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 20,
+          "held": true,
+          "counter": 53,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 21,
+          "held": true,
+          "counter": 52,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 22,
+          "held": true,
+          "counter": 51,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 23,
+          "held": true,
+          "counter": 50,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 24,
+          "held": true,
+          "counter": 49,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 25,
+          "held": true,
+          "counter": 48,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 26,
+          "held": true,
+          "counter": 47,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 27,
+          "held": true,
+          "counter": 46,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 28,
+          "held": true,
+          "counter": 45,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 29,
+          "held": true,
+          "counter": 44,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 30,
+          "held": true,
+          "counter": 43,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 31,
+          "held": true,
+          "counter": 42,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 32,
+          "held": true,
+          "counter": 41,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 33,
+          "held": true,
+          "counter": 40,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 34,
+          "held": true,
+          "counter": 39,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 35,
+          "held": true,
+          "counter": 38,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 36,
+          "held": true,
+          "counter": 37,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 37,
+          "held": true,
+          "counter": 36,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 38,
+          "held": true,
+          "counter": 35,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 39,
+          "held": true,
+          "counter": 34,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 40,
+          "held": true,
+          "counter": 33,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 41,
+          "held": true,
+          "counter": 32,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 42,
+          "held": true,
+          "counter": 31,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 43,
+          "held": true,
+          "counter": 30,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 44,
+          "held": true,
+          "counter": 29,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 45,
+          "held": true,
+          "counter": 28,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 46,
+          "held": true,
+          "counter": 27,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 47,
+          "held": true,
+          "counter": 26,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 48,
+          "held": true,
+          "counter": 25,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 49,
+          "held": true,
+          "counter": 24,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 50,
+          "held": true,
+          "counter": 23,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 51,
+          "held": true,
+          "counter": 22,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 52,
+          "held": true,
+          "counter": 21,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 53,
+          "held": true,
+          "counter": 20,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 54,
+          "held": true,
+          "counter": 19,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 55,
+          "held": true,
+          "counter": 18,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 56,
+          "held": true,
+          "counter": 17,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 57,
+          "held": true,
+          "counter": 16,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 58,
+          "held": true,
+          "counter": 15,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 59,
+          "held": true,
+          "counter": 14,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 60,
+          "held": true,
+          "counter": 13,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 61,
+          "held": true,
+          "counter": 12,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 62,
+          "held": true,
+          "counter": 11,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 63,
+          "held": true,
+          "counter": 10,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 64,
+          "held": true,
+          "counter": 9,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 65,
+          "held": true,
+          "counter": 8,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 66,
+          "held": true,
+          "counter": 7,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 67,
+          "held": true,
+          "counter": 6,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 68,
+          "held": true,
+          "counter": 5,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 69,
+          "held": true,
+          "counter": 4,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 70,
+          "held": true,
+          "counter": 3,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 71,
+          "held": true,
+          "counter": 2,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 72,
+          "held": true,
+          "counter": 1,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 73,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 74,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 75,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 76,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 77,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 78,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 79,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 80,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 81,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 82,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 83,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 84,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 85,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 86,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 87,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 88,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 89,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 90,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 91,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 92,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 93,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 94,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 95,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 96,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 97,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 98,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 99,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 100,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 101,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 102,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 103,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 104,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 105,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 106,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 107,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 108,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 109,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 110,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 111,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 112,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 113,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 114,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 115,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 116,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 117,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 118,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 119,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 120,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 121,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 122,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 123,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 124,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 125,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 126,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 127,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 128,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 129,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 130,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 131,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 132,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 133,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 134,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 135,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 136,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 137,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 138,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 139,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 140,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 141,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 142,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 143,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 144,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 145,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 146,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 147,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 148,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 149,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 150,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 151,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 152,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 153,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 154,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 155,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 156,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 157,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 158,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 159,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 160,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 161,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 162,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 163,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 164,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 165,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 166,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 167,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 168,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 169,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 170,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 171,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 172,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 173,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 174,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 175,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 176,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 177,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 178,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 179,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 180,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        }
+      ]
+    },
+    {
+      "mode": "rapid-taps",
+      "launches": [
+        1,
+        73,
+        145
+      ],
+      "rows": [
+        {
+          "tick": 1,
+          "held": true,
+          "counter": 72,
+          "active": true,
+          "started": true
+        },
+        {
+          "tick": 2,
+          "held": false,
+          "counter": 71,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 3,
+          "held": true,
+          "counter": 70,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 4,
+          "held": false,
+          "counter": 69,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 5,
+          "held": true,
+          "counter": 68,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 6,
+          "held": false,
+          "counter": 67,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 7,
+          "held": true,
+          "counter": 66,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 8,
+          "held": false,
+          "counter": 65,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 9,
+          "held": true,
+          "counter": 64,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 10,
+          "held": false,
+          "counter": 63,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 11,
+          "held": true,
+          "counter": 62,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 12,
+          "held": false,
+          "counter": 61,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 13,
+          "held": true,
+          "counter": 60,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 14,
+          "held": false,
+          "counter": 59,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 15,
+          "held": true,
+          "counter": 58,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 16,
+          "held": false,
+          "counter": 57,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 17,
+          "held": true,
+          "counter": 56,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 18,
+          "held": false,
+          "counter": 55,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 19,
+          "held": true,
+          "counter": 54,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 20,
+          "held": false,
+          "counter": 53,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 21,
+          "held": true,
+          "counter": 52,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 22,
+          "held": false,
+          "counter": 51,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 23,
+          "held": true,
+          "counter": 50,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 24,
+          "held": false,
+          "counter": 49,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 25,
+          "held": true,
+          "counter": 48,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 26,
+          "held": false,
+          "counter": 47,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 27,
+          "held": true,
+          "counter": 46,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 28,
+          "held": false,
+          "counter": 45,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 29,
+          "held": true,
+          "counter": 44,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 30,
+          "held": false,
+          "counter": 43,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 31,
+          "held": true,
+          "counter": 42,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 32,
+          "held": false,
+          "counter": 41,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 33,
+          "held": true,
+          "counter": 40,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 34,
+          "held": false,
+          "counter": 39,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 35,
+          "held": true,
+          "counter": 38,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 36,
+          "held": false,
+          "counter": 37,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 37,
+          "held": true,
+          "counter": 36,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 38,
+          "held": false,
+          "counter": 35,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 39,
+          "held": true,
+          "counter": 34,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 40,
+          "held": false,
+          "counter": 33,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 41,
+          "held": true,
+          "counter": 32,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 42,
+          "held": false,
+          "counter": 31,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 43,
+          "held": true,
+          "counter": 30,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 44,
+          "held": false,
+          "counter": 29,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 45,
+          "held": true,
+          "counter": 28,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 46,
+          "held": false,
+          "counter": 27,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 47,
+          "held": true,
+          "counter": 26,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 48,
+          "held": false,
+          "counter": 25,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 49,
+          "held": true,
+          "counter": 24,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 50,
+          "held": false,
+          "counter": 23,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 51,
+          "held": true,
+          "counter": 22,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 52,
+          "held": false,
+          "counter": 21,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 53,
+          "held": true,
+          "counter": 20,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 54,
+          "held": false,
+          "counter": 19,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 55,
+          "held": true,
+          "counter": 18,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 56,
+          "held": false,
+          "counter": 17,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 57,
+          "held": true,
+          "counter": 16,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 58,
+          "held": false,
+          "counter": 15,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 59,
+          "held": true,
+          "counter": 14,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 60,
+          "held": false,
+          "counter": 13,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 61,
+          "held": true,
+          "counter": 12,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 62,
+          "held": false,
+          "counter": 11,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 63,
+          "held": true,
+          "counter": 10,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 64,
+          "held": false,
+          "counter": 9,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 65,
+          "held": true,
+          "counter": 8,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 66,
+          "held": false,
+          "counter": 7,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 67,
+          "held": true,
+          "counter": 6,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 68,
+          "held": false,
+          "counter": 5,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 69,
+          "held": true,
+          "counter": 4,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 70,
+          "held": false,
+          "counter": 3,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 71,
+          "held": true,
+          "counter": 2,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 72,
+          "held": false,
+          "counter": 1,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 73,
+          "held": true,
+          "counter": 72,
+          "active": true,
+          "started": true
+        },
+        {
+          "tick": 74,
+          "held": false,
+          "counter": 71,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 75,
+          "held": true,
+          "counter": 70,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 76,
+          "held": false,
+          "counter": 69,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 77,
+          "held": true,
+          "counter": 68,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 78,
+          "held": false,
+          "counter": 67,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 79,
+          "held": true,
+          "counter": 66,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 80,
+          "held": false,
+          "counter": 65,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 81,
+          "held": true,
+          "counter": 64,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 82,
+          "held": false,
+          "counter": 63,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 83,
+          "held": true,
+          "counter": 62,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 84,
+          "held": false,
+          "counter": 61,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 85,
+          "held": true,
+          "counter": 60,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 86,
+          "held": false,
+          "counter": 59,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 87,
+          "held": true,
+          "counter": 58,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 88,
+          "held": false,
+          "counter": 57,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 89,
+          "held": true,
+          "counter": 56,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 90,
+          "held": false,
+          "counter": 55,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 91,
+          "held": true,
+          "counter": 54,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 92,
+          "held": false,
+          "counter": 53,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 93,
+          "held": true,
+          "counter": 52,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 94,
+          "held": false,
+          "counter": 51,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 95,
+          "held": true,
+          "counter": 50,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 96,
+          "held": false,
+          "counter": 49,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 97,
+          "held": true,
+          "counter": 48,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 98,
+          "held": false,
+          "counter": 47,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 99,
+          "held": true,
+          "counter": 46,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 100,
+          "held": false,
+          "counter": 45,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 101,
+          "held": true,
+          "counter": 44,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 102,
+          "held": false,
+          "counter": 43,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 103,
+          "held": true,
+          "counter": 42,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 104,
+          "held": false,
+          "counter": 41,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 105,
+          "held": true,
+          "counter": 40,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 106,
+          "held": false,
+          "counter": 39,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 107,
+          "held": true,
+          "counter": 38,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 108,
+          "held": false,
+          "counter": 37,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 109,
+          "held": true,
+          "counter": 36,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 110,
+          "held": false,
+          "counter": 35,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 111,
+          "held": true,
+          "counter": 34,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 112,
+          "held": false,
+          "counter": 33,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 113,
+          "held": true,
+          "counter": 32,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 114,
+          "held": false,
+          "counter": 31,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 115,
+          "held": true,
+          "counter": 30,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 116,
+          "held": false,
+          "counter": 29,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 117,
+          "held": true,
+          "counter": 28,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 118,
+          "held": false,
+          "counter": 27,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 119,
+          "held": true,
+          "counter": 26,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 120,
+          "held": false,
+          "counter": 25,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 121,
+          "held": true,
+          "counter": 24,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 122,
+          "held": false,
+          "counter": 23,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 123,
+          "held": true,
+          "counter": 22,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 124,
+          "held": false,
+          "counter": 21,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 125,
+          "held": true,
+          "counter": 20,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 126,
+          "held": false,
+          "counter": 19,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 127,
+          "held": true,
+          "counter": 18,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 128,
+          "held": false,
+          "counter": 17,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 129,
+          "held": true,
+          "counter": 16,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 130,
+          "held": false,
+          "counter": 15,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 131,
+          "held": true,
+          "counter": 14,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 132,
+          "held": false,
+          "counter": 13,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 133,
+          "held": true,
+          "counter": 12,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 134,
+          "held": false,
+          "counter": 11,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 135,
+          "held": true,
+          "counter": 10,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 136,
+          "held": false,
+          "counter": 9,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 137,
+          "held": true,
+          "counter": 8,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 138,
+          "held": false,
+          "counter": 7,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 139,
+          "held": true,
+          "counter": 6,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 140,
+          "held": false,
+          "counter": 5,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 141,
+          "held": true,
+          "counter": 4,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 142,
+          "held": false,
+          "counter": 3,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 143,
+          "held": true,
+          "counter": 2,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 144,
+          "held": false,
+          "counter": 1,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 145,
+          "held": true,
+          "counter": 72,
+          "active": true,
+          "started": true
+        },
+        {
+          "tick": 146,
+          "held": false,
+          "counter": 71,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 147,
+          "held": true,
+          "counter": 70,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 148,
+          "held": false,
+          "counter": 69,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 149,
+          "held": true,
+          "counter": 68,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 150,
+          "held": false,
+          "counter": 67,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 151,
+          "held": true,
+          "counter": 66,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 152,
+          "held": false,
+          "counter": 65,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 153,
+          "held": true,
+          "counter": 64,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 154,
+          "held": false,
+          "counter": 63,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 155,
+          "held": true,
+          "counter": 62,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 156,
+          "held": false,
+          "counter": 61,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 157,
+          "held": true,
+          "counter": 60,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 158,
+          "held": false,
+          "counter": 59,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 159,
+          "held": true,
+          "counter": 58,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 160,
+          "held": false,
+          "counter": 57,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 161,
+          "held": true,
+          "counter": 56,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 162,
+          "held": false,
+          "counter": 55,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 163,
+          "held": true,
+          "counter": 54,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 164,
+          "held": false,
+          "counter": 53,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 165,
+          "held": true,
+          "counter": 52,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 166,
+          "held": false,
+          "counter": 51,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 167,
+          "held": true,
+          "counter": 50,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 168,
+          "held": false,
+          "counter": 49,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 169,
+          "held": true,
+          "counter": 48,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 170,
+          "held": false,
+          "counter": 47,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 171,
+          "held": true,
+          "counter": 46,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 172,
+          "held": false,
+          "counter": 45,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 173,
+          "held": true,
+          "counter": 44,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 174,
+          "held": false,
+          "counter": 43,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 175,
+          "held": true,
+          "counter": 42,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 176,
+          "held": false,
+          "counter": 41,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 177,
+          "held": true,
+          "counter": 40,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 178,
+          "held": false,
+          "counter": 39,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 179,
+          "held": true,
+          "counter": 38,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 180,
+          "held": false,
+          "counter": 37,
+          "active": false,
+          "started": false
+        }
+      ]
+    },
+    {
+      "mode": "early-repress-held",
+      "launches": [
+        1
+      ],
+      "rows": [
+        {
+          "tick": 1,
+          "held": true,
+          "counter": 72,
+          "active": true,
+          "started": true
+        },
+        {
+          "tick": 2,
+          "held": false,
+          "counter": 71,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 3,
+          "held": true,
+          "counter": 70,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 4,
+          "held": true,
+          "counter": 69,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 5,
+          "held": true,
+          "counter": 68,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 6,
+          "held": true,
+          "counter": 67,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 7,
+          "held": true,
+          "counter": 66,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 8,
+          "held": true,
+          "counter": 65,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 9,
+          "held": true,
+          "counter": 64,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 10,
+          "held": true,
+          "counter": 63,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 11,
+          "held": true,
+          "counter": 62,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 12,
+          "held": true,
+          "counter": 61,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 13,
+          "held": true,
+          "counter": 60,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 14,
+          "held": true,
+          "counter": 59,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 15,
+          "held": true,
+          "counter": 58,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 16,
+          "held": true,
+          "counter": 57,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 17,
+          "held": true,
+          "counter": 56,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 18,
+          "held": true,
+          "counter": 55,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 19,
+          "held": true,
+          "counter": 54,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 20,
+          "held": true,
+          "counter": 53,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 21,
+          "held": true,
+          "counter": 52,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 22,
+          "held": true,
+          "counter": 51,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 23,
+          "held": true,
+          "counter": 50,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 24,
+          "held": true,
+          "counter": 49,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 25,
+          "held": true,
+          "counter": 48,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 26,
+          "held": true,
+          "counter": 47,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 27,
+          "held": true,
+          "counter": 46,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 28,
+          "held": true,
+          "counter": 45,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 29,
+          "held": true,
+          "counter": 44,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 30,
+          "held": true,
+          "counter": 43,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 31,
+          "held": true,
+          "counter": 42,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 32,
+          "held": true,
+          "counter": 41,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 33,
+          "held": true,
+          "counter": 40,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 34,
+          "held": true,
+          "counter": 39,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 35,
+          "held": true,
+          "counter": 38,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 36,
+          "held": true,
+          "counter": 37,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 37,
+          "held": true,
+          "counter": 36,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 38,
+          "held": true,
+          "counter": 35,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 39,
+          "held": true,
+          "counter": 34,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 40,
+          "held": true,
+          "counter": 33,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 41,
+          "held": true,
+          "counter": 32,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 42,
+          "held": true,
+          "counter": 31,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 43,
+          "held": true,
+          "counter": 30,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 44,
+          "held": true,
+          "counter": 29,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 45,
+          "held": true,
+          "counter": 28,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 46,
+          "held": true,
+          "counter": 27,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 47,
+          "held": true,
+          "counter": 26,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 48,
+          "held": true,
+          "counter": 25,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 49,
+          "held": true,
+          "counter": 24,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 50,
+          "held": true,
+          "counter": 23,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 51,
+          "held": true,
+          "counter": 22,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 52,
+          "held": true,
+          "counter": 21,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 53,
+          "held": true,
+          "counter": 20,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 54,
+          "held": true,
+          "counter": 19,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 55,
+          "held": true,
+          "counter": 18,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 56,
+          "held": true,
+          "counter": 17,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 57,
+          "held": true,
+          "counter": 16,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 58,
+          "held": true,
+          "counter": 15,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 59,
+          "held": true,
+          "counter": 14,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 60,
+          "held": true,
+          "counter": 13,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 61,
+          "held": true,
+          "counter": 12,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 62,
+          "held": true,
+          "counter": 11,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 63,
+          "held": true,
+          "counter": 10,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 64,
+          "held": true,
+          "counter": 9,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 65,
+          "held": true,
+          "counter": 8,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 66,
+          "held": true,
+          "counter": 7,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 67,
+          "held": true,
+          "counter": 6,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 68,
+          "held": true,
+          "counter": 5,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 69,
+          "held": true,
+          "counter": 4,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 70,
+          "held": true,
+          "counter": 3,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 71,
+          "held": true,
+          "counter": 2,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 72,
+          "held": true,
+          "counter": 1,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 73,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 74,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 75,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 76,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 77,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 78,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 79,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 80,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 81,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 82,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 83,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 84,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 85,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 86,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 87,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 88,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 89,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 90,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 91,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 92,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 93,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 94,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 95,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 96,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 97,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 98,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 99,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 100,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 101,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 102,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 103,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 104,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 105,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 106,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 107,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 108,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 109,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 110,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 111,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 112,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 113,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 114,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 115,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 116,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 117,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 118,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 119,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 120,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 121,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 122,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 123,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 124,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 125,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 126,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 127,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 128,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 129,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 130,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 131,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 132,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 133,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 134,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 135,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 136,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 137,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 138,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 139,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 140,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 141,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 142,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 143,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 144,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 145,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 146,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 147,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 148,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 149,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 150,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 151,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 152,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 153,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 154,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 155,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 156,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 157,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 158,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 159,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 160,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 161,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 162,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 163,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 164,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 165,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 166,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 167,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 168,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 169,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 170,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 171,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 172,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 173,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 174,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 175,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 176,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 177,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 178,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 179,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 180,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        }
+      ]
+    },
+    {
+      "mode": "release-at-ready",
+      "launches": [
+        1,
+        73,
+        146
+      ],
+      "rows": [
+        {
+          "tick": 1,
+          "held": true,
+          "counter": 72,
+          "active": true,
+          "started": true
+        },
+        {
+          "tick": 2,
+          "held": true,
+          "counter": 71,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 3,
+          "held": true,
+          "counter": 70,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 4,
+          "held": true,
+          "counter": 69,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 5,
+          "held": true,
+          "counter": 68,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 6,
+          "held": true,
+          "counter": 67,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 7,
+          "held": true,
+          "counter": 66,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 8,
+          "held": true,
+          "counter": 65,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 9,
+          "held": true,
+          "counter": 64,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 10,
+          "held": true,
+          "counter": 63,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 11,
+          "held": true,
+          "counter": 62,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 12,
+          "held": true,
+          "counter": 61,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 13,
+          "held": true,
+          "counter": 60,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 14,
+          "held": true,
+          "counter": 59,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 15,
+          "held": true,
+          "counter": 58,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 16,
+          "held": true,
+          "counter": 57,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 17,
+          "held": true,
+          "counter": 56,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 18,
+          "held": true,
+          "counter": 55,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 19,
+          "held": true,
+          "counter": 54,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 20,
+          "held": true,
+          "counter": 53,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 21,
+          "held": true,
+          "counter": 52,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 22,
+          "held": true,
+          "counter": 51,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 23,
+          "held": true,
+          "counter": 50,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 24,
+          "held": true,
+          "counter": 49,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 25,
+          "held": true,
+          "counter": 48,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 26,
+          "held": true,
+          "counter": 47,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 27,
+          "held": true,
+          "counter": 46,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 28,
+          "held": true,
+          "counter": 45,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 29,
+          "held": true,
+          "counter": 44,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 30,
+          "held": true,
+          "counter": 43,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 31,
+          "held": true,
+          "counter": 42,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 32,
+          "held": true,
+          "counter": 41,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 33,
+          "held": true,
+          "counter": 40,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 34,
+          "held": true,
+          "counter": 39,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 35,
+          "held": true,
+          "counter": 38,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 36,
+          "held": true,
+          "counter": 37,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 37,
+          "held": true,
+          "counter": 36,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 38,
+          "held": true,
+          "counter": 35,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 39,
+          "held": true,
+          "counter": 34,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 40,
+          "held": true,
+          "counter": 33,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 41,
+          "held": true,
+          "counter": 32,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 42,
+          "held": true,
+          "counter": 31,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 43,
+          "held": true,
+          "counter": 30,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 44,
+          "held": true,
+          "counter": 29,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 45,
+          "held": true,
+          "counter": 28,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 46,
+          "held": true,
+          "counter": 27,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 47,
+          "held": true,
+          "counter": 26,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 48,
+          "held": true,
+          "counter": 25,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 49,
+          "held": true,
+          "counter": 24,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 50,
+          "held": true,
+          "counter": 23,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 51,
+          "held": true,
+          "counter": 22,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 52,
+          "held": true,
+          "counter": 21,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 53,
+          "held": true,
+          "counter": 20,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 54,
+          "held": true,
+          "counter": 19,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 55,
+          "held": true,
+          "counter": 18,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 56,
+          "held": true,
+          "counter": 17,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 57,
+          "held": true,
+          "counter": 16,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 58,
+          "held": true,
+          "counter": 15,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 59,
+          "held": true,
+          "counter": 14,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 60,
+          "held": true,
+          "counter": 13,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 61,
+          "held": true,
+          "counter": 12,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 62,
+          "held": true,
+          "counter": 11,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 63,
+          "held": true,
+          "counter": 10,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 64,
+          "held": true,
+          "counter": 9,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 65,
+          "held": true,
+          "counter": 8,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 66,
+          "held": true,
+          "counter": 7,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 67,
+          "held": true,
+          "counter": 6,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 68,
+          "held": true,
+          "counter": 5,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 69,
+          "held": true,
+          "counter": 4,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 70,
+          "held": true,
+          "counter": 3,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 71,
+          "held": true,
+          "counter": 2,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 72,
+          "held": false,
+          "counter": 1,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 73,
+          "held": true,
+          "counter": 72,
+          "active": true,
+          "started": true
+        },
+        {
+          "tick": 74,
+          "held": true,
+          "counter": 71,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 75,
+          "held": true,
+          "counter": 70,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 76,
+          "held": true,
+          "counter": 69,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 77,
+          "held": true,
+          "counter": 68,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 78,
+          "held": true,
+          "counter": 67,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 79,
+          "held": true,
+          "counter": 66,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 80,
+          "held": true,
+          "counter": 65,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 81,
+          "held": true,
+          "counter": 64,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 82,
+          "held": true,
+          "counter": 63,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 83,
+          "held": true,
+          "counter": 62,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 84,
+          "held": true,
+          "counter": 61,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 85,
+          "held": true,
+          "counter": 60,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 86,
+          "held": true,
+          "counter": 59,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 87,
+          "held": true,
+          "counter": 58,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 88,
+          "held": true,
+          "counter": 57,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 89,
+          "held": true,
+          "counter": 56,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 90,
+          "held": true,
+          "counter": 55,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 91,
+          "held": true,
+          "counter": 54,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 92,
+          "held": true,
+          "counter": 53,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 93,
+          "held": true,
+          "counter": 52,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 94,
+          "held": true,
+          "counter": 51,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 95,
+          "held": true,
+          "counter": 50,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 96,
+          "held": true,
+          "counter": 49,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 97,
+          "held": true,
+          "counter": 48,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 98,
+          "held": true,
+          "counter": 47,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 99,
+          "held": true,
+          "counter": 46,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 100,
+          "held": true,
+          "counter": 45,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 101,
+          "held": true,
+          "counter": 44,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 102,
+          "held": true,
+          "counter": 43,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 103,
+          "held": true,
+          "counter": 42,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 104,
+          "held": true,
+          "counter": 41,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 105,
+          "held": true,
+          "counter": 40,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 106,
+          "held": true,
+          "counter": 39,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 107,
+          "held": true,
+          "counter": 38,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 108,
+          "held": true,
+          "counter": 37,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 109,
+          "held": true,
+          "counter": 36,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 110,
+          "held": true,
+          "counter": 35,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 111,
+          "held": true,
+          "counter": 34,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 112,
+          "held": true,
+          "counter": 33,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 113,
+          "held": true,
+          "counter": 32,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 114,
+          "held": true,
+          "counter": 31,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 115,
+          "held": true,
+          "counter": 30,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 116,
+          "held": true,
+          "counter": 29,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 117,
+          "held": true,
+          "counter": 28,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 118,
+          "held": true,
+          "counter": 27,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 119,
+          "held": true,
+          "counter": 26,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 120,
+          "held": true,
+          "counter": 25,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 121,
+          "held": true,
+          "counter": 24,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 122,
+          "held": true,
+          "counter": 23,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 123,
+          "held": true,
+          "counter": 22,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 124,
+          "held": true,
+          "counter": 21,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 125,
+          "held": true,
+          "counter": 20,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 126,
+          "held": true,
+          "counter": 19,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 127,
+          "held": true,
+          "counter": 18,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 128,
+          "held": true,
+          "counter": 17,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 129,
+          "held": true,
+          "counter": 16,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 130,
+          "held": true,
+          "counter": 15,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 131,
+          "held": true,
+          "counter": 14,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 132,
+          "held": true,
+          "counter": 13,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 133,
+          "held": true,
+          "counter": 12,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 134,
+          "held": true,
+          "counter": 11,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 135,
+          "held": true,
+          "counter": 10,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 136,
+          "held": true,
+          "counter": 9,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 137,
+          "held": true,
+          "counter": 8,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 138,
+          "held": true,
+          "counter": 7,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 139,
+          "held": true,
+          "counter": 6,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 140,
+          "held": true,
+          "counter": 5,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 141,
+          "held": true,
+          "counter": 4,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 142,
+          "held": true,
+          "counter": 3,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 143,
+          "held": true,
+          "counter": 2,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 144,
+          "held": true,
+          "counter": 1,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 145,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 146,
+          "held": true,
+          "counter": 72,
+          "active": true,
+          "started": true
+        },
+        {
+          "tick": 147,
+          "held": true,
+          "counter": 71,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 148,
+          "held": true,
+          "counter": 70,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 149,
+          "held": true,
+          "counter": 69,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 150,
+          "held": true,
+          "counter": 68,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 151,
+          "held": true,
+          "counter": 67,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 152,
+          "held": true,
+          "counter": 66,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 153,
+          "held": true,
+          "counter": 65,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 154,
+          "held": true,
+          "counter": 64,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 155,
+          "held": true,
+          "counter": 63,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 156,
+          "held": true,
+          "counter": 62,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 157,
+          "held": true,
+          "counter": 61,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 158,
+          "held": true,
+          "counter": 60,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 159,
+          "held": true,
+          "counter": 59,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 160,
+          "held": true,
+          "counter": 58,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 161,
+          "held": true,
+          "counter": 57,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 162,
+          "held": true,
+          "counter": 56,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 163,
+          "held": true,
+          "counter": 55,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 164,
+          "held": true,
+          "counter": 54,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 165,
+          "held": true,
+          "counter": 53,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 166,
+          "held": true,
+          "counter": 52,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 167,
+          "held": true,
+          "counter": 51,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 168,
+          "held": true,
+          "counter": 50,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 169,
+          "held": true,
+          "counter": 49,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 170,
+          "held": true,
+          "counter": 48,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 171,
+          "held": true,
+          "counter": 47,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 172,
+          "held": true,
+          "counter": 46,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 173,
+          "held": true,
+          "counter": 45,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 174,
+          "held": true,
+          "counter": 44,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 175,
+          "held": true,
+          "counter": 43,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 176,
+          "held": true,
+          "counter": 42,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 177,
+          "held": true,
+          "counter": 41,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 178,
+          "held": true,
+          "counter": 40,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 179,
+          "held": true,
+          "counter": 39,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 180,
+          "held": true,
+          "counter": 38,
+          "active": true,
+          "started": false
+        }
+      ]
+    },
+    {
+      "mode": "held-expired-repress",
+      "launches": [
+        1,
+        91
+      ],
+      "rows": [
+        {
+          "tick": 1,
+          "held": true,
+          "counter": 72,
+          "active": true,
+          "started": true
+        },
+        {
+          "tick": 2,
+          "held": true,
+          "counter": 71,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 3,
+          "held": true,
+          "counter": 70,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 4,
+          "held": true,
+          "counter": 69,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 5,
+          "held": true,
+          "counter": 68,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 6,
+          "held": true,
+          "counter": 67,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 7,
+          "held": true,
+          "counter": 66,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 8,
+          "held": true,
+          "counter": 65,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 9,
+          "held": true,
+          "counter": 64,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 10,
+          "held": true,
+          "counter": 63,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 11,
+          "held": true,
+          "counter": 62,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 12,
+          "held": true,
+          "counter": 61,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 13,
+          "held": true,
+          "counter": 60,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 14,
+          "held": true,
+          "counter": 59,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 15,
+          "held": true,
+          "counter": 58,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 16,
+          "held": true,
+          "counter": 57,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 17,
+          "held": true,
+          "counter": 56,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 18,
+          "held": true,
+          "counter": 55,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 19,
+          "held": true,
+          "counter": 54,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 20,
+          "held": true,
+          "counter": 53,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 21,
+          "held": true,
+          "counter": 52,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 22,
+          "held": true,
+          "counter": 51,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 23,
+          "held": true,
+          "counter": 50,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 24,
+          "held": true,
+          "counter": 49,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 25,
+          "held": true,
+          "counter": 48,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 26,
+          "held": true,
+          "counter": 47,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 27,
+          "held": true,
+          "counter": 46,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 28,
+          "held": true,
+          "counter": 45,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 29,
+          "held": true,
+          "counter": 44,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 30,
+          "held": true,
+          "counter": 43,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 31,
+          "held": true,
+          "counter": 42,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 32,
+          "held": true,
+          "counter": 41,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 33,
+          "held": true,
+          "counter": 40,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 34,
+          "held": true,
+          "counter": 39,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 35,
+          "held": true,
+          "counter": 38,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 36,
+          "held": true,
+          "counter": 37,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 37,
+          "held": true,
+          "counter": 36,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 38,
+          "held": true,
+          "counter": 35,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 39,
+          "held": true,
+          "counter": 34,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 40,
+          "held": true,
+          "counter": 33,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 41,
+          "held": true,
+          "counter": 32,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 42,
+          "held": true,
+          "counter": 31,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 43,
+          "held": true,
+          "counter": 30,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 44,
+          "held": true,
+          "counter": 29,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 45,
+          "held": true,
+          "counter": 28,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 46,
+          "held": true,
+          "counter": 27,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 47,
+          "held": true,
+          "counter": 26,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 48,
+          "held": true,
+          "counter": 25,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 49,
+          "held": true,
+          "counter": 24,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 50,
+          "held": true,
+          "counter": 23,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 51,
+          "held": true,
+          "counter": 22,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 52,
+          "held": true,
+          "counter": 21,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 53,
+          "held": true,
+          "counter": 20,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 54,
+          "held": true,
+          "counter": 19,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 55,
+          "held": true,
+          "counter": 18,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 56,
+          "held": true,
+          "counter": 17,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 57,
+          "held": true,
+          "counter": 16,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 58,
+          "held": true,
+          "counter": 15,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 59,
+          "held": true,
+          "counter": 14,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 60,
+          "held": true,
+          "counter": 13,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 61,
+          "held": true,
+          "counter": 12,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 62,
+          "held": true,
+          "counter": 11,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 63,
+          "held": true,
+          "counter": 10,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 64,
+          "held": true,
+          "counter": 9,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 65,
+          "held": true,
+          "counter": 8,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 66,
+          "held": true,
+          "counter": 7,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 67,
+          "held": true,
+          "counter": 6,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 68,
+          "held": true,
+          "counter": 5,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 69,
+          "held": true,
+          "counter": 4,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 70,
+          "held": true,
+          "counter": 3,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 71,
+          "held": true,
+          "counter": 2,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 72,
+          "held": true,
+          "counter": 1,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 73,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 74,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 75,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 76,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 77,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 78,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 79,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 80,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 81,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 82,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 83,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 84,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 85,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 86,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 87,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 88,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 89,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 90,
+          "held": false,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 91,
+          "held": true,
+          "counter": 72,
+          "active": true,
+          "started": true
+        },
+        {
+          "tick": 92,
+          "held": true,
+          "counter": 71,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 93,
+          "held": true,
+          "counter": 70,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 94,
+          "held": true,
+          "counter": 69,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 95,
+          "held": true,
+          "counter": 68,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 96,
+          "held": true,
+          "counter": 67,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 97,
+          "held": true,
+          "counter": 66,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 98,
+          "held": true,
+          "counter": 65,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 99,
+          "held": true,
+          "counter": 64,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 100,
+          "held": true,
+          "counter": 63,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 101,
+          "held": true,
+          "counter": 62,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 102,
+          "held": true,
+          "counter": 61,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 103,
+          "held": true,
+          "counter": 60,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 104,
+          "held": true,
+          "counter": 59,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 105,
+          "held": true,
+          "counter": 58,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 106,
+          "held": true,
+          "counter": 57,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 107,
+          "held": true,
+          "counter": 56,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 108,
+          "held": true,
+          "counter": 55,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 109,
+          "held": true,
+          "counter": 54,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 110,
+          "held": true,
+          "counter": 53,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 111,
+          "held": true,
+          "counter": 52,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 112,
+          "held": true,
+          "counter": 51,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 113,
+          "held": true,
+          "counter": 50,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 114,
+          "held": true,
+          "counter": 49,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 115,
+          "held": true,
+          "counter": 48,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 116,
+          "held": true,
+          "counter": 47,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 117,
+          "held": true,
+          "counter": 46,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 118,
+          "held": true,
+          "counter": 45,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 119,
+          "held": true,
+          "counter": 44,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 120,
+          "held": true,
+          "counter": 43,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 121,
+          "held": true,
+          "counter": 42,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 122,
+          "held": true,
+          "counter": 41,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 123,
+          "held": true,
+          "counter": 40,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 124,
+          "held": true,
+          "counter": 39,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 125,
+          "held": true,
+          "counter": 38,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 126,
+          "held": true,
+          "counter": 37,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 127,
+          "held": true,
+          "counter": 36,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 128,
+          "held": true,
+          "counter": 35,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 129,
+          "held": true,
+          "counter": 34,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 130,
+          "held": true,
+          "counter": 33,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 131,
+          "held": true,
+          "counter": 32,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 132,
+          "held": true,
+          "counter": 31,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 133,
+          "held": true,
+          "counter": 30,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 134,
+          "held": true,
+          "counter": 29,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 135,
+          "held": true,
+          "counter": 28,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 136,
+          "held": true,
+          "counter": 27,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 137,
+          "held": true,
+          "counter": 26,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 138,
+          "held": true,
+          "counter": 25,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 139,
+          "held": true,
+          "counter": 24,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 140,
+          "held": true,
+          "counter": 23,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 141,
+          "held": true,
+          "counter": 22,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 142,
+          "held": true,
+          "counter": 21,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 143,
+          "held": true,
+          "counter": 20,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 144,
+          "held": true,
+          "counter": 19,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 145,
+          "held": true,
+          "counter": 18,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 146,
+          "held": true,
+          "counter": 17,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 147,
+          "held": true,
+          "counter": 16,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 148,
+          "held": true,
+          "counter": 15,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 149,
+          "held": true,
+          "counter": 14,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 150,
+          "held": true,
+          "counter": 13,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 151,
+          "held": true,
+          "counter": 12,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 152,
+          "held": true,
+          "counter": 11,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 153,
+          "held": true,
+          "counter": 10,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 154,
+          "held": true,
+          "counter": 9,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 155,
+          "held": true,
+          "counter": 8,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 156,
+          "held": true,
+          "counter": 7,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 157,
+          "held": true,
+          "counter": 6,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 158,
+          "held": true,
+          "counter": 5,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 159,
+          "held": true,
+          "counter": 4,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 160,
+          "held": true,
+          "counter": 3,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 161,
+          "held": true,
+          "counter": 2,
+          "active": true,
+          "started": false
+        },
+        {
+          "tick": 162,
+          "held": true,
+          "counter": 1,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 163,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 164,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 165,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 166,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 167,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 168,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 169,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 170,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 171,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 172,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 173,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 174,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 175,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 176,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 177,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 178,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 179,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        },
+        {
+          "tick": 180,
+          "held": true,
+          "counter": 0,
+          "active": false,
+          "started": false
+        }
+      ]
+    }
+  ]
+}

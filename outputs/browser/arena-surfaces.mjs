@@ -37,3 +37,15 @@ export function nativeBumperContact(actor,bumper){
  position[0]=bumper.x-nativeMul(nativeCos(inward),separation);position[1]=bumper.y-nativeMul(nativeSin(inward),separation);
  const reflected=nativeReflection(actor,inward+0x800000,bumper.force);direction.splice(0,3,...reflected.direction);pending.splice(0,3,...reflected.pending);result.bumperFlags=1;return result;
 }
+
+//0x439d30: bumpers consume spit/milk; bubbles are repositioned without
+// changing normalized direction or scalar speed. Velocity writes are transient.
+export function nativeBumperProjectile(actor,bumper){
+ const position=[...actor.position],velocity=[...(actor.velocity??[0,0,0])],radius=Math.trunc(actor.diameter/2)+Math.trunc(bumper.diameter/2),dx=position[0]-bumper.x,dy=position[1]-bumper.y;
+ const result={hit:false,position,velocity,remove:false};
+ if(Math.abs(dx)>radius||Math.abs(dy)>radius||position[2]>0x13333||nativeDistance(dx,dy).distance>radius)return result;
+ result.hit=true;
+ if([0x102,0x1bc,0x1c0].includes(actor.species)){result.remove=true;return result;}
+ const angle=nativeHeading(-dx,-dy);position[0]=bumper.x-nativeMul(nativeCos(angle),radius+0x28f);position[1]=bumper.y-nativeMul(nativeSin(angle),radius+0x28f);
+ velocity[0]=nativeMul(nativeCos(angle+0x800000),0x4000);velocity[1]=nativeMul(nativeSin(angle+0x800000),0x4000);return result;
+}

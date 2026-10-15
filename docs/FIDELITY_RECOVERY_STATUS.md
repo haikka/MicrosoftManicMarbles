@@ -2,7 +2,7 @@
 
 Goal: exhaust meaningful evidence-backed improvements recoverable from available files. A Git checkpoint is an intermediate result, not a reason to stop the investigation.
 
-Initial baseline: v0.18.0 / 42a629f. Current working checkpoint: v0.48.0 (complete opening-scene comparisons). Original files remain unchanged. Automated x86 helper comparisons are sampled proofs; no complete Windows runtime trace exists yet.
+Initial baseline: v0.18.0 / 42a629f. Current working checkpoint: v0.49.0 (milk audit and scripted native scenes). Original files remain unchanged. Automated x86 helper comparisons are sampled proofs; no complete Windows runtime trace exists yet.
 
 | Area | Current evidence / integration | Next defensible investigation | Status |
 |---|---|---|---|
@@ -98,3 +98,7 @@ Intro recovery:21 constructor/device/round cases and1,797 real camera callbacks 
 Blast camera/RNG recovery: actual0x42ed40 matches1,920 updates;32 real object-manager runs confirm its draw precedes live player blast entry and produces identical directions/seeds.30-update shake integrated.0x42ddc0 is a team-win camera, not the blast callback. Nuke mesh/lighting/palette, other rule/camera paths and whole-scene RNG remain open. See NUKE_CAMERA_FIDELITY.md. Goal remains active.
 
 Full startup/scene recovery: twelve actual constructors plus240 input/list updates each now match2,880 browser updates for motion, queued forces, counters, AI navigation, CRT seed, camera/matrix and shared projections. Fixed glass-chip RNG, accidental CPU neutral auto-aim, final scream pulse and afterimage camera-buffer persistence. Chips/ghosts are retained but their original palette shaders are not yet drawn. Next: longer native scenes/human input and visible secondary effects. See SCENE_STARTUP_FIDELITY.md. Goal remains active.
+
+## v0.49.0: milk, winner duration and scripted scene interactions
+
+Recovered milk control boundaries and retained its native force/reset; verified no added presenter spin delay.4,320 scripted native updates across12 arena/roster combinations match after stored-floor, shared-target-handle, below-floor velocity and bumper/projectile corrections.512 native bumper callbacks and1,080 milk control updates provide additional scoped evidence. See MILK_WINNER_AND_SCRIPTED_FIDELITY.md for reproduction and limits. Goal remains active; next checks include additional seeds, forced milk-enable flags and shared ability target lifetimes.

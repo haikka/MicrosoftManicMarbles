@@ -160,3 +160,7 @@ Run `work/venv/bin/python scripts/emulate_arena_spawns.py` and `work/venv/bin/py
 ## Complete opening scenes (v0.48.0)
 
 `scripts/emulate_scene_startup.py` executes actual arena constructors and global input/object-list updates across12 rosters/arenas. `scripts/emulate_glass_shards.py` separately verifies chip birth, flight and rotated native mesh projection. Run their corresponding scene-startup/glass-shards regression tests or the complete suite. See SCENE_STARTUP_FIDELITY.md for boundaries and pending pixel shaders.
+
+## v0.49.0: milk, winner duration and scripted scene interactions
+
+Recovered milk control boundaries and retained its native force/reset; verified no added presenter spin delay.4,320 scripted native updates across12 arena/roster combinations match after stored-floor, shared-target-handle, below-floor velocity and bumper/projectile corrections.512 native bumper callbacks and1,080 milk control updates provide additional scoped evidence. See MILK_WINNER_AND_SCRIPTED_FIDELITY.md for reproduction and limits. Goal remains active; next checks include additional seeds, forced milk-enable flags and shared ability target lifetimes.

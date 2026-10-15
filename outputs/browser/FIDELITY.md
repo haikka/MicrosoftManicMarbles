@@ -4,7 +4,7 @@ This build is a **behavioral reconstruction of the supplied SideWinder trial**, 
 
 The distinction below applies to the implementation, not just the investigation. A recovered parameter inside a new algorithm does not make that algorithm original.
 
-## Current state — v0.48.0
+## Current state — v0.49.0
 
 Executable-backed translations now cover fixed-point math; ordinary and forced motion; ordered body/projectile contacts; the four active species’ action flags/counters and abilities; arena and Second Chance control callbacks; normal AI branches; nuke motion; ordinary camera matrix/projection/tracking; rolling/flatten frames; primary sprite bounds and squash/stretch. Native fixtures validate isolated helpers and selected full callback sequences, rather than every possible combined game state.
 
@@ -309,3 +309,7 @@ Restored the original blast camera callback,30-update shake, cosine motion and r
 ## v0.48.0 — complete opening-scene comparisons
 
 Twelve real arena/roster openings now match2,880 native updates for actor motion/forces/counters, AI navigation, RNG, camera and cached projections. Restored glass-chip random draws/lifetime, removed accidental keyboard auto-aim from CPU abilities, included Schreck's final native pulse and preserved charge afterimages' shared-projection side effect. Human neutral keyboard assistance remains an adaptation. Glass-chip/afterimage pixels, full later-round scheduling and complete original runtime remain unfinished. See SCENE_STARTUP_FIDELITY.md.
+
+## v0.49.0 — milk audit and input-driven scenes
+
+Corrected milk's one-update held-flight expiry; its original72-update reset and hit force remain. The native winner spin/timing is verified without shortening. All4,320 scripted native scene updates now match after preserving cached surface height/target handles, restoring flat-floor Z snapping and adding bumper/projectile responses. Bumpers absorb spit/milk and deflect bubble positions.512 additional native bumper callbacks and1,080 milk control updates support these changes.36Hz, neutral keyboard assistance and full-runtime/raster limits remain. See MILK_WINNER_AND_SCRIPTED_FIDELITY.md.
