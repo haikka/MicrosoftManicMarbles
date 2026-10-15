@@ -3,8 +3,8 @@ import {nativeProjectileFrame} from './ability-physics.mjs';
 import {nativeCos,nativeSin} from './fixed-math.mjs';
 import {nativeProject,nativePerspectiveFactor,nativePlayerQuad,NORMAL_CAMERA_MATRIX} from './camera.mjs';
 export class Renderer {
- constructor(canvas,images){this.canvas=canvas;this.c=canvas.getContext('2d',{alpha:false});this.images=images;this.c.imageSmoothingEnabled=false;}
- project(x,y,z=0){const p=nativeProject([Math.round(x*Q),Math.round(y*Q),Math.round(z*Q)],NORMAL_CAMERA_MATRIX);return {x:p[0]/Q,y:239-p[1]/Q,s:nativePerspectiveFactor(p[2])/nativePerspectiveFactor(NORMAL_CAMERA_MATRIX[14])};}
+ constructor(canvas,images){this.canvas=canvas;this.c=canvas.getContext('2d',{alpha:false});this.images=images;this.cameraMatrix=NORMAL_CAMERA_MATRIX;this.c.imageSmoothingEnabled=false;}
+ project(x,y,z=0){const p=nativeProject([Math.round(x*Q),Math.round(y*Q),Math.round(z*Q)],this.cameraMatrix);return {x:p[0]/Q,y:239-p[1]/Q,s:nativePerspectiveFactor(p[2])/nativePerspectiveFactor(NORMAL_CAMERA_MATRIX[14])};}
  poly(points,fill,stroke){const c=this.c;c.beginPath();points.forEach((p,i)=>i?c.lineTo(p.x,p.y):c.moveTo(p.x,p.y));c.closePath();if(fill){c.fillStyle=fill;c.fill();}if(stroke){c.strokeStyle=stroke;c.lineWidth=.6;c.stroke();}}
  tri(image,p,uv){const c=this.c;const [a,b,d]=p,[u,v,w]=uv,den=u.x*(v.y-w.y)+v.x*(w.y-u.y)+w.x*(u.y-v.y);if(Math.abs(den)<.0001)return;
   const solve=k=>[(a[k]*(v.y-w.y)+b[k]*(w.y-u.y)+d[k]*(u.y-v.y))/den,(a[k]*(w.x-v.x)+b[k]*(u.x-w.x)+d[k]*(v.x-u.x))/den,(a[k]*(v.x*w.y-w.x*v.y)+b[k]*(w.x*u.y-u.x*w.y)+d[k]*(u.x*v.y-v.x*u.y))/den];const x=solve('x'),y=solve('y');
@@ -12,7 +12,7 @@ export class Renderer {
  }
  quad(image,vertices,uv){this.tri(image,[vertices[0],vertices[1],vertices[2]],[uv[0],uv[1],uv[2]]);this.tri(image,[vertices[0],vertices[2],vertices[3]],[uv[0],uv[2],uv[3]]);}
  height(world,x,y){if(world.arena===1)return Math.max(0,Math.abs(x)-4);if(world.arena===8)return x*world.tilt;return 0;}
- render(w){const c=this.c;c.setTransform(1,0,0,1,0,0);c.imageSmoothingEnabled=false;c.fillStyle='#16191b';c.fillRect(0,0,320,240);
+ render(w){this.cameraMatrix=w.camera?.matrix??NORMAL_CAMERA_MATRIX;const c=this.c;c.setTransform(1,0,0,1,0,0);c.imageSmoothingEnabled=false;c.fillStyle='#16191b';c.fillRect(0,0,320,240);
   // Original parallax bitmap is mostly dark gray; retain it under the arena.
   if(this.images.parallax)c.drawImage(this.images.parallax,0,0,320,240);
   const tex=this.images[`floor${w.arena}`];
@@ -58,7 +58,7 @@ export class Renderer {
   const co=nativeCos(shot.angle)/Q,si=nativeSin(shot.angle)/Q,points=[[-.45,.45],[.45,.45],[.45,-.45],[-.45,-.45]].map(([a,b])=>this.project(x+a*co-b*si,y+a*si+b*co,z));
   this.quad(image,points,[{x:fx,y:fy+55},{x:fx+55,y:fy+55},{x:fx+55,y:fy},{x:fx,y:fy}]);
  }
- player(p,w){const c=this.c,floor=w.floor(p.x,p.y)??-1,ground=this.project(p.x/Q,p.y/Q,floor/Q),s=this.project(p.x/Q,p.y/Q,p.z/Q),quad=nativePlayerQuad([p.x,p.y,p.z],p.flatten?.meshDiameter??p.meshDiameter??0xe666),size=quad[1][0]-quad[0][0],spriteHeight=quad[0][1]-quad[3][1];
+ player(p,w){const c=this.c,floor=w.floor(p.x,p.y)??-1,ground=this.project(p.x/Q,p.y/Q,floor/Q),s=this.project(p.x/Q,p.y/Q,p.z/Q),quad=nativePlayerQuad([p.x,p.y,p.z],p.flatten?.meshDiameter??p.meshDiameter??0xe666,this.cameraMatrix),size=quad[1][0]-quad[0][0],spriteHeight=quad[0][1]-quad[3][1];
   if(!p.falling&&!p.flatten){c.fillStyle='#0007';c.beginPath();c.ellipse(ground.x,ground.y,Math.max(2,size*.44),Math.max(1,size*.18),0,0,Math.PI*2);c.fill();}
   const h=spriteHeight;
   const frame=p.id===5&&p.defTime>0?55:p.frame;

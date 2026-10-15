@@ -74,3 +74,7 @@ Native look-at matrices and quantized projection match24 poses /2,736 vertices p
 ## v0.41.0 player sprite rectangles
 
 512 full native0x419220 callbacks match the translated integer rectangle. Visual width is independent of collision size; flatten and enlarge use their recovered mesh widths. No physics retuning. Remaining camera tracking/deformation/layer work is still meaningful and the goal remains active. See SPRITE_BOUNDS_FIDELITY.md.
+
+## v0.42.0 ordinary camera tracking
+
+1,164 unhooked native camera callbacks match eye/target/up/matrix and dirty flag, including the tick200 gate and stale-matrix X-reset quirk. Pre-player cached-vertex scheduling is integrated. Source/portable checks and the216-scenario physics matrix verify no physical retuning. Intro/winner/nuke camera paths, shake, deformation and secondary layers remain meaningful recovery work. Goal remains active. See CAMERA_TRACKING_FIDELITY.md.

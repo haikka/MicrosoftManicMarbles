@@ -2,6 +2,7 @@
    Spatial state uses signed 16.16 integers; selected math/contact/AI helpers
    are native-backed translations. The whole x86 engine is not ported. */
 import tables from './tables.mjs';
+import {NORMAL_CAMERA,NORMAL_CAMERA_MATRIX,nativeProject,nativeTrackCamera} from './camera.mjs';
 import {nativeNukeEntry,nativeNukeActor,nativeNukeFlight,nativeNukeEnd} from './nuke-physics.mjs';
 import {nativeEnlarge,nativeFlattenAnimation,nativeScreamPulse,nativeRollingAnimation,nativeEffectOrder,nativeSpawnDeferred,nativePassiveEffect} from './ability-physics.mjs';
 import {nativeSecondChanceBindings,nativeBumperControl,nativePlatformControl} from './second-chance.mjs';
@@ -32,6 +33,7 @@ export class World {
   const ids=[character,...CHARACTER_IDS.filter(id=>id!==character)],spawn=[[-3,-3],[3,3],[3,-3],[-3,3]];
   this.players=ids.map((id,slot)=>({slot,id,spec:CHARACTERS.find(c=>c.id===id),x:fixed(spawn[slot][0]),y:fixed(spawn[slot][1]),z:0,meshDiameter:0xe666,vx:0,vy:0,vz:0,alive:true,falling:false,radius:Math.round((0xe666-0x170a)/2),aim:slot%2?Math.PI:0,aimTarget:-1,heading:0,doorCounter:90,secondObjectId:null,chargeHeld:false,chargeActive:false,chargeAngle:0,motionCapped:true,cool:[0,0,0,0],defTime:0,offTime:0,enlarging:false,flattenActive:false,brakesActive:false,prev:blank(),input:blank(),phase:0,frame:0,deadCPU:{mask:0,deadline:30},ai:{state:'seek',until:0,target:-1,skill:4},captured:null,pending:{x:0,y:0,z:0},motion:{speed:0,dir:{x:0,y:0,z:0}},motionVelocity:{x:0,y:0,z:0},second:-1}));
   for(const p of this.players)p.z=this.floor(p.x,p.y)??0;
+  this.camera={eye:[...NORMAL_CAMERA.eye],target:[...NORMAL_CAMERA.target],up:[...NORMAL_CAMERA.up],matrix:[...NORMAL_CAMERA_MATRIX],dirty:false};this.cacheCameraVertices();
   if(this.difficulty==='normal'){const initialRandom=this.rand();
    for(const p of this.players){const index=initialRandom&3;p.ai.navigation={state:1,index,target:0,goal:[...NATIVE_WAYPOINTS[this.arena][index]],deadline:45+(this.rand()&31)};}
   }
@@ -105,6 +107,7 @@ export class World {
  }
  step(human=blank()){
   if(this.finished)return;this.tick++;this.frameRandom=this.rand();this.events=[];
+  if(!this.nuke&&this.players.filter(p=>p.alive).length>=2)this.camera=nativeTrackCamera(this.camera,this.players.filter(p=>p.alive).map(p=>({position:p.cameraPosition,projected:p.cameraVertex})),this.tick);
   this.effects=this.effects.filter(e=>--e.life>0);
   this.updateAIHazards();
   for(const p of this.players){if(p.slot===0)p.input={...blank(),...human};else if(p.alive)p.input=this.aiInput(p);else{const result=nativeDeadCPUInput(p.deadCPU,this.tick,this.frameRandom,()=>this.rand());p.deadCPU=result.context;p.input=nativeMaskInput(result.mask);}}
@@ -118,8 +121,10 @@ export class World {
   if(this.arena===1)this.updateGlass();
   if(this.tick===3900){this.nukeObject={x:0,y:this.arena===8?4*Q:0,z:10*Q,amplitude:0x11a9};this.events.push({type:'soundLoop',name:'TICK',on:true});}
   this.updateNuke();
+  this.cacheCameraVertices();
   const alive=this.players.filter(p=>p.alive);if(!this.nuke&&(alive.length===0||(alive.length===1&&!alive[0].falling))){this.finished=true;this.winner=alive.length?alive[0].slot:-1;this.events.push({type:'roundEnd',winner:this.winner});}
  }
+ cacheCameraVertices(){for(const p of this.players)if(p.alive){p.cameraPosition=[p.x,p.y,p.z];p.cameraVertex=nativeProject(p.cameraPosition,this.camera.matrix);}}
  updateNuke(){const n=this.nukeObject;if(!n)return;
   if(this.nuke){this.nukeEnding=nativeNukeEnd(this.nukeEnding);if(this.nukeEnding.finished&&!this.finished){this.finished=true;this.winner=-1;this.events.push({type:'roundEnd',winner:-1});}return;}
   // Native impact tests the current position before its flight movement.

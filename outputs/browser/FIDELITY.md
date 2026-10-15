@@ -271,3 +271,7 @@ Arena geometry now uses the original fixed-point look-at and quantized perspecti
 ## Build0.41.0: original player sprite bounds
 
 Player sprite rectangles now come from the original two projected mesh vertices and integer corner rounding, matching512 complete native callback executions. Normal visual width stays separate from collision diameter; flatten/enlarge widths follow their recovered state. Physics and ability strength are unchanged. Final sprite deformation, shadows/secondary effects, clipping/sorting and dynamic camera motion remain partial. See SPRITE_BOUNDS_FIDELITY.md.
+
+## Build0.42.0: ordinary scene camera
+
+The original pan/zoom controller is integrated using previous player callbacks’ projected origins. Four survivors keep the opening pose; after tick199, three survivors pan and two pan/zoom.1,164 successive unhooked native callbacks match97 sequences, including integer rounding and the matrix-dirty quirk. Intro/winner/nuke cameras and shake remain partial. Physics, controls, AI and ability strength are unchanged. See CAMERA_TRACKING_FIDELITY.md.
