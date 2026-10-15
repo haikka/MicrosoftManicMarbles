@@ -66,3 +66,7 @@ Capture/forced-state recovery:108 sequences/432 actual manager updates compare n
 Charge flags/heading recovery:947 complete control callbacks,192 complete tracked-charge updates and42 forced-state callbacks. Fixed false unguided charge threats, cooldown-buffered input, native release-boundary dispatch and steering from the stored pre-contact heading. Forced nuke flags remain intact. Raw acquisition/target handle lifetimes and overlapping controls are next; goal remains active.
 
 Mixed input/held-defense recovery:64 sequences/2,041 complete original player callbacks. Charge release retains its dedicated windup angle despite offense aim changes. Long-held Wiggly/Pete defense continuation and raw activity now match after pose/window end. Additional unready/overlapping inputs, raw acquisition handles, full scene/RNG/renderer remain open. Goal remains active.
+
+## v0.40.0 camera projection
+
+Native look-at matrices and quantized projection match24 poses /2,736 vertices plus20 depth-boundary cases. Final framebuffer row reversal is executed directly. Browser geometry uses the recovered normal opening camera pose; physics is unchanged. Dynamic camera control and sprite sizing remain partial. See CAMERA_PROJECTION_FIDELITY.md. Goal remains active.

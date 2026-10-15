@@ -1,9 +1,10 @@
 import {Q} from './simulation.mjs';
 import {nativeProjectileFrame} from './ability-physics.mjs';
 import {nativeCos,nativeSin} from './fixed-math.mjs';
+import {nativeProject,nativePerspectiveFactor,NORMAL_CAMERA_MATRIX} from './camera.mjs';
 export class Renderer {
  constructor(canvas,images){this.canvas=canvas;this.c=canvas.getContext('2d',{alpha:false});this.images=images;this.c.imageSmoothingEnabled=false;}
- project(x,y,z=0){const d=1-y*.023;return {x:160+x*12.4/d,y:126+y*7.1/d-z*12.4/d,s:1/d};}
+ project(x,y,z=0){const p=nativeProject([Math.round(x*Q),Math.round(y*Q),Math.round(z*Q)],NORMAL_CAMERA_MATRIX);return {x:p[0]/Q,y:239-p[1]/Q,s:nativePerspectiveFactor(p[2])/nativePerspectiveFactor(NORMAL_CAMERA_MATRIX[14])};}
  poly(points,fill,stroke){const c=this.c;c.beginPath();points.forEach((p,i)=>i?c.lineTo(p.x,p.y):c.moveTo(p.x,p.y));c.closePath();if(fill){c.fillStyle=fill;c.fill();}if(stroke){c.strokeStyle=stroke;c.lineWidth=.6;c.stroke();}}
  tri(image,p,uv){const c=this.c;const [a,b,d]=p,[u,v,w]=uv,den=u.x*(v.y-w.y)+v.x*(w.y-u.y)+w.x*(u.y-v.y);if(Math.abs(den)<.0001)return;
   const solve=k=>[(a[k]*(v.y-w.y)+b[k]*(w.y-u.y)+d[k]*(u.y-v.y))/den,(a[k]*(w.x-v.x)+b[k]*(u.x-w.x)+d[k]*(v.x-u.x))/den,(a[k]*(v.x*w.y-w.x*v.y)+b[k]*(w.x*u.y-u.x*w.y)+d[k]*(u.x*v.y-v.x*u.y))/den];const x=solve('x'),y=solve('y');

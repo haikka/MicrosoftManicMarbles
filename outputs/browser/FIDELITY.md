@@ -263,3 +263,7 @@ Replaced post-movement atan2 selection with original pre-contact normalized head
 ## Build0.39.0: mixed aim and long-held defense
 
 2,041 complete native actor callbacks verify separate stored charge aim and original long-held defense continuation. Wiggly retains the source momentum-limiting behavior after unfolding; Pete queues braking during the held cooldown beyond the presentation timer. Raw activity is separate from pose/timer. See MIXED_INPUT_HELD_DEFENSE_FIDELITY.md.
+
+## Build0.40.0: original camera projection
+
+Arena geometry now uses the original fixed-point look-at and quantized perspective calculation at the normal opening pose.24 matrices and2,736 projected vertices plus20 depth boundary cases match isolated x86 execution; the final row-copy reversal was also verified. The field appears larger and height affects both position and perspective scale. Camera tracking, introductions, screen shake, sprite sizing and the Canvas rasterizer remain partial. Physics is unchanged. See CAMERA_PROJECTION_FIDELITY.md in the project reports.
