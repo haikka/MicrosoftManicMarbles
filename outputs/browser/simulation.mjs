@@ -127,10 +127,11 @@ export class World {
   this.events.push({type:'soundLoop',name:'TICK',on:false});
   if(this.players.filter(p=>p.alive).length<2){this.nukeObject=null;return;}
   this.nuke=true;this.nukeEnding={phase:0,delay:0,closing:false,finished:false};this.event('BOOM');this.effects.push({type:'nuke',x:0,y:0,life:80});
-  // Capture cleanup remains a browser adaptation pending original combined effect traces.
-  this.captures=[];
-  for(const p of this.players)if(p.alive){const entry=nativeNukeEntry([p.x,p.y,p.z],this.rand());p.nukeSolid=p.flatten?.solid!==false;p.nukeMotion={position:[p.x,p.y,p.z],speed:entry.speed,direction:entry.direction,temporary:[p.lastTemporary?.x??0,p.lastTemporary?.y??0,p.lastTemporary?.z??0],pending:[p.pending.x,p.pending.y,p.pending.z]};p.forcedFloor=entry.floor;p.nukeFrameBase=p.rollFrameBase??(p.frame-Math.floor(p.phase/Q));p.flatten=null;p.motion={speed:entry.speed,dir:{x:entry.direction[0],y:entry.direction[1],z:entry.direction[2]}};p.motionCapped=false;p.captured=null;p.chargeHeld=false;p.chargeActive=false;p.falling=true;p.fallKind='nuke';p.lastImpact={tick:this.tick,kind:'nuke'};}
+  // Original nuke entry keeps existing capture controllers in the list.
+  for(const p of this.players)if(p.alive)p.nukeEntryPending=true;
  }
+ enterNukePlayer(p){const entry=nativeNukeEntry([p.x,p.y,p.z],this.rand());p.nukeSolid=p.flatten?.solid!==false;p.nukeMotion={position:[p.x,p.y,p.z],speed:entry.speed,direction:entry.direction,temporary:p.fallMotion?[...p.fallMotion.temporary]:[p.lastTemporary?.x??0,p.lastTemporary?.y??0,p.lastTemporary?.z??0],pending:[p.pending.x,p.pending.y,p.pending.z]};p.forcedFloor=entry.floor;p.nukeFrameBase=p.rollFrameBase??(p.frame-Math.floor(p.phase/Q));p.flatten=null;p.motion={speed:entry.speed,dir:{x:entry.direction[0],y:entry.direction[1],z:entry.direction[2]}};p.motionCapped=false;p.chargeHeld=false;p.chargeActive=false;p.falling=true;p.fallKind='nuke';p.lastImpact={tick:this.tick,kind:'nuke'};}
+
  updateArena(){
   if(this.arena===8&&this.pendingTilt){this.tiltAngle=nativeTiltControl(this.tiltAngle,this.pendingTilt);this.tilt=nativeSin(this.tiltAngle)/nativeCos(this.tiltAngle);this.pendingTilt=0;}
  }
@@ -158,6 +159,7 @@ export class World {
  beginFall(p){p.fallMotion={position:[p.x,p.y,p.z],speed:p.motion.speed,direction:[p.motion.dir.x,p.motion.dir.y,p.motion.dir.z],temporary:[p.lastTemporary?.x??0,p.lastTemporary?.y??0,p.lastTemporary?.z??0],pending:[p.pending.x,p.pending.y,p.pending.z],remove:false};}
  updatePlayer(p){
   if(p.pendingRemoval){this.eliminate(p);return;}
+  if(p.nukeEntryPending){p.nukeEntryPending=false;this.enterNukePlayer(p);return;}
   if(p.falling&&p.fallKind!=='nuke'){if(!p.fallMotion){this.syncMotion(p);this.beginFall(p);}p.forcedFloor=-99*Q;p.fallMotion.position=[p.x,p.y,p.z];p.fallMotion.speed=p.motion.speed;p.fallMotion.direction=[p.motion.dir.x,p.motion.dir.y,p.motion.dir.z];p.fallMotion.pending=[p.pending.x,p.pending.y,p.pending.z];p.fallMotion=nativeFallActor({...p.fallMotion,solid:this.contactSolid(p)});[p.x,p.y,p.z]=p.fallMotion.position;[p.vx,p.vy,p.vz]=p.fallMotion.velocity;p.pendingRemoval=p.fallMotion.remove;p.motionVelocity={x:p.vx,y:p.vy,z:p.vz};this.resizePlayer(p);return;}
   if(p.fallKind==='nuke'&&p.nukeMotion){p.nukeMotion.pending=[p.pending.x,p.pending.y,p.pending.z];p.nukeMotion=nativeNukeActor({...p.nukeMotion,solid:this.contactSolid(p)});[p.x,p.y,p.z]=p.nukeMotion.position;[p.vx,p.vy,p.vz]=p.nukeMotion.velocity;[p.pending.x,p.pending.y,p.pending.z]=p.nukeMotion.pending;this.resizePlayer(p);p.phase=(p.phase+0x16666)%(12*Q);p.frame=p.nukeFrameBase+Math.floor(p.phase/Q);return;}
   p.animationJump=false;this.syncMotion(p);p.heading=nativeDistance(p.motion.dir.x,p.motion.dir.y).angle;const i=p.input,s=stat(p),previousDefTime=p.defTime,impulse=p.pending;p.pending={x:0,y:0,z:0};for(let j=0;j<4;j++)p.cool[j]=Math.max(0,p.cool[j]-1);p.defTime=Math.max(0,p.defTime-1);p.offTime=Math.max(0,p.offTime-1);
@@ -282,17 +284,26 @@ export class World {
  capturePlayer(p,owner,age=0,objectId=this.nextObjectId++){const capture={objectId,owner,target:p.slot,time:90-age,readyTick:this.tick};this.captures.push(capture);p.captured=capture;return capture;}
  updateCaptures(attachments=this.captures){
   const expired=new Set();
-  for(const c of attachments){const owner=this.players[c.owner],p=this.players[c.target];
-   if(!owner?.alive||!p?.alive){expired.add(c);continue;}
+  for(const c of attachments){
+   if(c.removePending){expired.add(c);continue;}
    if(this.tick<=c.readyTick)continue;
-   if(--c.time<0){expired.add(c);continue;}
+   const owner=this.players[c.owner],p=this.players[c.target];
+   --c.time;
+   if(!owner?.alive||!p?.alive||c.time<0){c.removePending=true;continue;}
    p.pending.x+=(owner.input.x||0)*0x28f;p.pending.y+=(owner.input.y||0)*0x28f;
    const floor=this.floor(p.x,p.y,p.radius);
-   if(p.z-(p.falling?-99*Q:(floor??-3*Q))<2*Q)p.pending.z+=0xa3d;else{this.syncMotion(p);p.motion.dir.z-=Math.trunc(p.motion.dir.z*3/4);p.vz=nativeMul(p.motion.dir.z,p.motion.speed);p.motionVelocity.z=p.vz;}
+   if(p.z-(p.falling?-99*Q:(floor??-3*Q))<2*Q)p.pending.z+=0xa3d;
+   else{
+    //0x432eb0 changes normalized Z only; the last integrated velocity is kept.
+    const forced=p.fallKind==='nuke'?p.nukeMotion:p.falling?p.fallMotion:null;
+    if(forced){forced.direction[2]-=Math.trunc(forced.direction[2]*3/4);p.motion={speed:forced.speed,dir:{x:forced.direction[0],y:forced.direction[1],z:forced.direction[2]}};}
+    else{this.syncMotion(p);p.motion.dir.z-=Math.trunc(p.motion.dir.z*3/4);}
+   }
   }
   this.captures=this.captures.filter(c=>!expired.has(c));
-  for(const p of this.players)p.captured=this.captures.filter(c=>c.target===p.slot).at(-1)??null;
+  for(const p of this.players)p.captured=this.captures.filter(c=>c.target===p.slot&&!c.removePending).at(-1)??null;
  }
+
  trackProjectile(shot,targetSlot){
   const target=this.players[targetSlot];if(!target?.alive)return;
   const old=shot.angle??nativeHeading(shot.dx,shot.dy),next=nativeHeading(target.x-shot.x,target.y-shot.y);

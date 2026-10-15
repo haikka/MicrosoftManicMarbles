@@ -251,3 +251,7 @@ Replaced post-movement atan2 selection with original pre-contact normalized head
 ## Build0.36.0: attack construction and cached-next spawn timing
 
 72 original manager spawn experiments and36 actual player/offense-constructor runs recover the last-player spawn delay. Bubble construction now includes its original initial movement/normalization.50 native passive-effect callbacks establish retained scream-wave/milk-attachment lifetimes, used for list membership.214 tests pass. Complete list mutation, capture expiration and nuke combinations remain open; see SPAWN_TRAVERSAL_FIDELITY.md.
+
+## Build0.37.0: combined capture/fall/nuke state
+
+432 actual manager updates verify direction-only capture damping, retained capture controllers during nuke, the separate delayed nuke-entry update, preserved forced-fall temporary forces and deferred capture deletion. Removed the browser-only capture cleanup/velocity rewrite. Original rendering, full object-list/AI/RNG and runtime cadence remain incomplete; see CAPTURE_FORCED_STATE_FIDELITY.md.

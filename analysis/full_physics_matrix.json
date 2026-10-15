@@ -1,6 +1,6 @@
 {
   "scenarioCount": 216,
-  "totalChecks": 18951659,
+  "totalChecks": 19150289,
   "maxTicks": 4368,
   "draws": 35,
   "nukeScenarios": 21,
@@ -13,7 +13,7 @@
       "mode": "CPU",
       "ticks": 1312,
       "winner": 1,
-      "checks": 71345,
+      "checks": 72546,
       "contacts": 100,
       "capturedPlayerTicks": 313,
       "nuke": false
@@ -26,7 +26,7 @@
       "mode": "scripted",
       "ticks": 2745,
       "winner": 2,
-      "checks": 152395,
+      "checks": 153172,
       "contacts": 403,
       "capturedPlayerTicks": 682,
       "nuke": false
@@ -39,7 +39,7 @@
       "mode": "CPU",
       "ticks": 1557,
       "winner": 1,
-      "checks": 85809,
+      "checks": 87616,
       "contacts": 222,
       "capturedPlayerTicks": 327,
       "nuke": false
@@ -52,7 +52,7 @@
       "mode": "scripted",
       "ticks": 298,
       "winner": 3,
-      "checks": 19105,
+      "checks": 19426,
       "contacts": 18,
       "capturedPlayerTicks": 72,
       "nuke": false
@@ -65,7 +65,7 @@
       "mode": "CPU",
       "ticks": 307,
       "winner": 1,
-      "checks": 16875,
+      "checks": 17266,
       "contacts": 15,
       "capturedPlayerTicks": 83,
       "nuke": false
@@ -78,7 +78,7 @@
       "mode": "scripted",
       "ticks": 926,
       "winner": 1,
-      "checks": 59273,
+      "checks": 60299,
       "contacts": 47,
       "capturedPlayerTicks": 285,
       "nuke": false
@@ -91,7 +91,7 @@
       "mode": "CPU",
       "ticks": 4215,
       "winner": -1,
-      "checks": 219746,
+      "checks": 219838,
       "contacts": 132,
       "capturedPlayerTicks": 62,
       "nuke": true
@@ -104,7 +104,7 @@
       "mode": "scripted",
       "ticks": 2291,
       "winner": 2,
-      "checks": 120260,
+      "checks": 120261,
       "contacts": 66,
       "capturedPlayerTicks": 75,
       "nuke": false
@@ -117,7 +117,7 @@
       "mode": "CPU",
       "ticks": 2043,
       "winner": 0,
-      "checks": 109275,
+      "checks": 109648,
       "contacts": 78,
       "capturedPlayerTicks": 87,
       "nuke": false
@@ -143,7 +143,7 @@
       "mode": "CPU",
       "ticks": 2393,
       "winner": 1,
-      "checks": 125753,
+      "checks": 125937,
       "contacts": 73,
       "capturedPlayerTicks": 129,
       "nuke": false
@@ -156,7 +156,7 @@
       "mode": "scripted",
       "ticks": 2439,
       "winner": 3,
-      "checks": 129258,
+      "checks": 129349,
       "contacts": 79,
       "capturedPlayerTicks": 0,
       "nuke": false
@@ -169,7 +169,7 @@
       "mode": "CPU",
       "ticks": 4215,
       "winner": -1,
-      "checks": 229706,
+      "checks": 230078,
       "contacts": 690,
       "capturedPlayerTicks": 1778,
       "nuke": true
@@ -182,7 +182,7 @@
       "mode": "scripted",
       "ticks": 4215,
       "winner": -1,
-      "checks": 230927,
+      "checks": 231549,
       "contacts": 565,
       "capturedPlayerTicks": 1613,
       "nuke": true
@@ -195,7 +195,7 @@
       "mode": "CPU",
       "ticks": 739,
       "winner": 1,
-      "checks": 40211,
+      "checks": 41053,
       "contacts": 61,
       "capturedPlayerTicks": 298,
       "nuke": false
@@ -208,7 +208,7 @@
       "mode": "scripted",
       "ticks": 978,
       "winner": 1,
-      "checks": 56516,
+      "checks": 57568,
       "contacts": 63,
       "capturedPlayerTicks": 89,
       "nuke": false
@@ -221,7 +221,7 @@
       "mode": "CPU",
       "ticks": 652,
       "winner": 1,
-      "checks": 36329,
+      "checks": 37251,
       "contacts": 27,
       "capturedPlayerTicks": 67,
       "nuke": false
@@ -234,7 +234,7 @@
       "mode": "scripted",
       "ticks": 427,
       "winner": 1,
-      "checks": 24553,
+      "checks": 24959,
       "contacts": 19,
       "capturedPlayerTicks": 0,
       "nuke": false
@@ -247,7 +247,7 @@
       "mode": "CPU",
       "ticks": 1055,
       "winner": 0,
-      "checks": 56726,
+      "checks": 57735,
       "contacts": 93,
       "capturedPlayerTicks": 435,
       "nuke": false
@@ -260,9 +260,9 @@
       "mode": "scripted",
       "ticks": 4215,
       "winner": -1,
-      "checks": 228276,
+      "checks": 228962,
       "contacts": 591,
-      "capturedPlayerTicks": 1437,
+      "capturedPlayerTicks": 1438,
       "nuke": true
     },
     {
@@ -273,7 +273,7 @@
       "mode": "CPU",
       "ticks": 1713,
       "winner": 0,
-      "checks": 94733,
+      "checks": 96545,
       "contacts": 253,
       "capturedPlayerTicks": 302,
       "nuke": false
@@ -286,7 +286,7 @@
       "mode": "scripted",
       "ticks": 4215,
       "winner": -1,
-      "checks": 231665,
+      "checks": 231806,
       "contacts": 427,
       "capturedPlayerTicks": 1406,
       "nuke": true
@@ -299,7 +299,7 @@
       "mode": "CPU",
       "ticks": 891,
       "winner": 0,
-      "checks": 48376,
+      "checks": 49280,
       "contacts": 88,
       "capturedPlayerTicks": 82,
       "nuke": false
@@ -312,7 +312,7 @@
       "mode": "scripted",
       "ticks": 1116,
       "winner": 1,
-      "checks": 62475,
+      "checks": 63177,
       "contacts": 111,
       "capturedPlayerTicks": 339,
       "nuke": false
@@ -325,7 +325,7 @@
       "mode": "CPU",
       "ticks": 2329,
       "winner": 2,
-      "checks": 122939,
+      "checks": 123139,
       "contacts": 67,
       "capturedPlayerTicks": 400,
       "nuke": false
@@ -338,7 +338,7 @@
       "mode": "scripted",
       "ticks": 3135,
       "winner": -1,
-      "checks": 163519,
+      "checks": 164300,
       "contacts": 84,
       "capturedPlayerTicks": 85,
       "nuke": false
@@ -351,7 +351,7 @@
       "mode": "CPU",
       "ticks": 3613,
       "winner": 0,
-      "checks": 191766,
+      "checks": 193039,
       "contacts": 84,
       "capturedPlayerTicks": 47,
       "nuke": false
@@ -364,7 +364,7 @@
       "mode": "scripted",
       "ticks": 2088,
       "winner": 1,
-      "checks": 110895,
+      "checks": 111164,
       "contacts": 61,
       "capturedPlayerTicks": 78,
       "nuke": false
@@ -377,7 +377,7 @@
       "mode": "CPU",
       "ticks": 1648,
       "winner": 0,
-      "checks": 87487,
+      "checks": 87933,
       "contacts": 50,
       "capturedPlayerTicks": 225,
       "nuke": false
@@ -390,7 +390,7 @@
       "mode": "scripted",
       "ticks": 926,
       "winner": 2,
-      "checks": 48925,
+      "checks": 49316,
       "contacts": 54,
       "capturedPlayerTicks": 89,
       "nuke": false
@@ -403,7 +403,7 @@
       "mode": "CPU",
       "ticks": 731,
       "winner": 0,
-      "checks": 39680,
+      "checks": 40594,
       "contacts": 18,
       "capturedPlayerTicks": 57,
       "nuke": false
@@ -416,7 +416,7 @@
       "mode": "scripted",
       "ticks": 1102,
       "winner": 2,
-      "checks": 60953,
+      "checks": 62003,
       "contacts": 67,
       "capturedPlayerTicks": 175,
       "nuke": false
@@ -429,7 +429,7 @@
       "mode": "CPU",
       "ticks": 1019,
       "winner": 2,
-      "checks": 57393,
+      "checks": 57591,
       "contacts": 139,
       "capturedPlayerTicks": 409,
       "nuke": false
@@ -442,7 +442,7 @@
       "mode": "scripted",
       "ticks": 4215,
       "winner": -1,
-      "checks": 230791,
+      "checks": 231352,
       "contacts": 535,
       "capturedPlayerTicks": 1702,
       "nuke": true
@@ -455,9 +455,9 @@
       "mode": "CPU",
       "ticks": 4215,
       "winner": -1,
-      "checks": 230840,
+      "checks": 231089,
       "contacts": 944,
-      "capturedPlayerTicks": 1976,
+      "capturedPlayerTicks": 2010,
       "nuke": true
     },
     {
@@ -468,7 +468,7 @@
       "mode": "scripted",
       "ticks": 4215,
       "winner": -1,
-      "checks": 233721,
+      "checks": 234525,
       "contacts": 536,
       "capturedPlayerTicks": 1410,
       "nuke": true
@@ -481,7 +481,7 @@
       "mode": "CPU",
       "ticks": 4215,
       "winner": -1,
-      "checks": 235022,
+      "checks": 235403,
       "contacts": 497,
       "capturedPlayerTicks": 1298,
       "nuke": true
@@ -494,7 +494,7 @@
       "mode": "scripted",
       "ticks": 1348,
       "winner": 2,
-      "checks": 72274,
+      "checks": 73658,
       "contacts": 98,
       "capturedPlayerTicks": 0,
       "nuke": false
@@ -507,7 +507,7 @@
       "mode": "CPU",
       "ticks": 1433,
       "winner": 0,
-      "checks": 79693,
+      "checks": 80406,
       "contacts": 219,
       "capturedPlayerTicks": 443,
       "nuke": false
@@ -520,7 +520,7 @@
       "mode": "scripted",
       "ticks": 888,
       "winner": 2,
-      "checks": 47796,
+      "checks": 48719,
       "contacts": 29,
       "capturedPlayerTicks": 99,
       "nuke": false
@@ -533,7 +533,7 @@
       "mode": "CPU",
       "ticks": 2301,
       "winner": 2,
-      "checks": 125096,
+      "checks": 127269,
       "contacts": 291,
       "capturedPlayerTicks": 539,
       "nuke": false
@@ -546,7 +546,7 @@
       "mode": "scripted",
       "ticks": 777,
       "winner": 2,
-      "checks": 42411,
+      "checks": 43306,
       "contacts": 38,
       "capturedPlayerTicks": 0,
       "nuke": false
@@ -559,7 +559,7 @@
       "mode": "CPU",
       "ticks": 656,
       "winner": 3,
-      "checks": 34881,
+      "checks": 35177,
       "contacts": 22,
       "capturedPlayerTicks": 148,
       "nuke": false
@@ -572,7 +572,7 @@
       "mode": "scripted",
       "ticks": 2063,
       "winner": 1,
-      "checks": 109255,
+      "checks": 109452,
       "contacts": 61,
       "capturedPlayerTicks": 89,
       "nuke": false
@@ -585,7 +585,7 @@
       "mode": "CPU",
       "ticks": 1953,
       "winner": 2,
-      "checks": 103257,
+      "checks": 103551,
       "contacts": 59,
       "capturedPlayerTicks": 0,
       "nuke": false
@@ -598,7 +598,7 @@
       "mode": "scripted",
       "ticks": 2437,
       "winner": 3,
-      "checks": 128920,
+      "checks": 129609,
       "contacts": 89,
       "capturedPlayerTicks": 0,
       "nuke": false
@@ -611,7 +611,7 @@
       "mode": "CPU",
       "ticks": 316,
       "winner": 2,
-      "checks": 16638,
+      "checks": 16730,
       "contacts": 19,
       "capturedPlayerTicks": 80,
       "nuke": false
@@ -624,7 +624,7 @@
       "mode": "scripted",
       "ticks": 176,
       "winner": 3,
-      "checks": 9772,
+      "checks": 9774,
       "contacts": 6,
       "capturedPlayerTicks": 125,
       "nuke": false
@@ -637,7 +637,7 @@
       "mode": "CPU",
       "ticks": 2076,
       "winner": 0,
-      "checks": 114501,
+      "checks": 114585,
       "contacts": 154,
       "capturedPlayerTicks": 906,
       "nuke": false
@@ -650,7 +650,7 @@
       "mode": "scripted",
       "ticks": 1630,
       "winner": 1,
-      "checks": 89935,
+      "checks": 91829,
       "contacts": 64,
       "capturedPlayerTicks": 0,
       "nuke": false
@@ -663,7 +663,7 @@
       "mode": "CPU",
       "ticks": 1370,
       "winner": 2,
-      "checks": 75168,
+      "checks": 76998,
       "contacts": 43,
       "capturedPlayerTicks": 166,
       "nuke": false
@@ -676,7 +676,7 @@
       "mode": "scripted",
       "ticks": 3654,
       "winner": 1,
-      "checks": 200522,
+      "checks": 200823,
       "contacts": 313,
       "capturedPlayerTicks": 47,
       "nuke": false
@@ -689,7 +689,7 @@
       "mode": "CPU",
       "ticks": 605,
       "winner": 2,
-      "checks": 33777,
+      "checks": 34552,
       "contacts": 20,
       "capturedPlayerTicks": 238,
       "nuke": false
@@ -702,7 +702,7 @@
       "mode": "scripted",
       "ticks": 2278,
       "winner": 2,
-      "checks": 121720,
+      "checks": 124277,
       "contacts": 84,
       "capturedPlayerTicks": 60,
       "nuke": false
@@ -715,7 +715,7 @@
       "mode": "CPU",
       "ticks": 1268,
       "winner": 2,
-      "checks": 68396,
+      "checks": 69653,
       "contacts": 75,
       "capturedPlayerTicks": 57,
       "nuke": false
@@ -728,7 +728,7 @@
       "mode": "scripted",
       "ticks": 1446,
       "winner": 2,
-      "checks": 77478,
+      "checks": 78622,
       "contacts": 84,
       "capturedPlayerTicks": 0,
       "nuke": false
@@ -741,7 +741,7 @@
       "mode": "CPU",
       "ticks": 4215,
       "winner": -1,
-      "checks": 233234,
+      "checks": 233967,
       "contacts": 448,
       "capturedPlayerTicks": 1382,
       "nuke": true
@@ -754,7 +754,7 @@
       "mode": "scripted",
       "ticks": 889,
       "winner": 2,
-      "checks": 48307,
+      "checks": 49308,
       "contacts": 40,
       "capturedPlayerTicks": 0,
       "nuke": false
@@ -767,7 +767,7 @@
       "mode": "CPU",
       "ticks": 1468,
       "winner": 3,
-      "checks": 79547,
+      "checks": 80864,
       "contacts": 206,
       "capturedPlayerTicks": 295,
       "nuke": false
@@ -780,7 +780,7 @@
       "mode": "scripted",
       "ticks": 744,
       "winner": 2,
-      "checks": 40186,
+      "checks": 40964,
       "contacts": 29,
       "capturedPlayerTicks": 175,
       "nuke": false
@@ -793,7 +793,7 @@
       "mode": "CPU",
       "ticks": 606,
       "winner": 1,
-      "checks": 32366,
+      "checks": 32368,
       "contacts": 33,
       "capturedPlayerTicks": 170,
       "nuke": false
@@ -806,7 +806,7 @@
       "mode": "scripted",
       "ticks": 863,
       "winner": 2,
-      "checks": 45800,
+      "checks": 45905,
       "contacts": 43,
       "capturedPlayerTicks": 69,
       "nuke": false
@@ -819,7 +819,7 @@
       "mode": "CPU",
       "ticks": 2308,
       "winner": 3,
-      "checks": 121861,
+      "checks": 122212,
       "contacts": 115,
       "capturedPlayerTicks": 0,
       "nuke": false
@@ -832,7 +832,7 @@
       "mode": "scripted",
       "ticks": 307,
       "winner": 3,
-      "checks": 16240,
+      "checks": 16249,
       "contacts": 15,
       "capturedPlayerTicks": 51,
       "nuke": false
@@ -845,7 +845,7 @@
       "mode": "CPU",
       "ticks": 4215,
       "winner": -1,
-      "checks": 219592,
+      "checks": 219697,
       "contacts": 150,
       "capturedPlayerTicks": 34,
       "nuke": true
@@ -858,7 +858,7 @@
       "mode": "scripted",
       "ticks": 1392,
       "winner": 1,
-      "checks": 73245,
+      "checks": 73558,
       "contacts": 59,
       "capturedPlayerTicks": 87,
       "nuke": false
@@ -871,7 +871,7 @@
       "mode": "CPU",
       "ticks": 803,
       "winner": 3,
-      "checks": 44141,
+      "checks": 45087,
       "contacts": 60,
       "capturedPlayerTicks": 180,
       "nuke": false
@@ -884,7 +884,7 @@
       "mode": "scripted",
       "ticks": 358,
       "winner": 3,
-      "checks": 19984,
+      "checks": 20181,
       "contacts": 14,
       "capturedPlayerTicks": 90,
       "nuke": false
@@ -897,7 +897,7 @@
       "mode": "CPU",
       "ticks": 1669,
       "winner": 2,
-      "checks": 89345,
+      "checks": 91307,
       "contacts": 52,
       "capturedPlayerTicks": 307,
       "nuke": false
@@ -910,7 +910,7 @@
       "mode": "scripted",
       "ticks": 624,
       "winner": 2,
-      "checks": 34050,
+      "checks": 34843,
       "contacts": 32,
       "capturedPlayerTicks": 0,
       "nuke": false
@@ -923,7 +923,7 @@
       "mode": "CPU",
       "ticks": 1033,
       "winner": 2,
-      "checks": 57147,
+      "checks": 58534,
       "contacts": 51,
       "capturedPlayerTicks": 218,
       "nuke": false
@@ -936,7 +936,7 @@
       "mode": "scripted",
       "ticks": 582,
       "winner": 2,
-      "checks": 31437,
+      "checks": 32129,
       "contacts": 10,
       "capturedPlayerTicks": 255,
       "nuke": false
@@ -949,7 +949,7 @@
       "mode": "CPU",
       "ticks": 1156,
       "winner": 1,
-      "checks": 63269,
+      "checks": 64512,
       "contacts": 109,
       "capturedPlayerTicks": 430,
       "nuke": false
@@ -962,7 +962,7 @@
       "mode": "scripted",
       "ticks": 696,
       "winner": 1,
-      "checks": 41902,
+      "checks": 42512,
       "contacts": 32,
       "capturedPlayerTicks": 85,
       "nuke": false
@@ -975,7 +975,7 @@
       "mode": "CPU",
       "ticks": 797,
       "winner": 1,
-      "checks": 42188,
+      "checks": 43208,
       "contacts": 54,
       "capturedPlayerTicks": 258,
       "nuke": false
@@ -988,7 +988,7 @@
       "mode": "scripted",
       "ticks": 262,
       "winner": 1,
-      "checks": 16000,
+      "checks": 16320,
       "contacts": 5,
       "capturedPlayerTicks": 0,
       "nuke": false
@@ -1001,7 +1001,7 @@
       "mode": "CPU",
       "ticks": 1022,
       "winner": 1,
-      "checks": 56722,
+      "checks": 57684,
       "contacts": 139,
       "capturedPlayerTicks": 500,
       "nuke": false
@@ -1014,7 +1014,7 @@
       "mode": "scripted",
       "ticks": 911,
       "winner": 1,
-      "checks": 54302,
+      "checks": 55115,
       "contacts": 72,
       "capturedPlayerTicks": 180,
       "nuke": false
@@ -1027,7 +1027,7 @@
       "mode": "CPU",
       "ticks": 940,
       "winner": 2,
-      "checks": 49465,
+      "checks": 49725,
       "contacts": 32,
       "capturedPlayerTicks": 0,
       "nuke": false
@@ -1040,7 +1040,7 @@
       "mode": "scripted",
       "ticks": 921,
       "winner": 1,
-      "checks": 52434,
+      "checks": 52744,
       "contacts": 35,
       "capturedPlayerTicks": 213,
       "nuke": false
@@ -1053,7 +1053,7 @@
       "mode": "CPU",
       "ticks": 620,
       "winner": 1,
-      "checks": 32789,
+      "checks": 32882,
       "contacts": 25,
       "capturedPlayerTicks": 171,
       "nuke": false
@@ -1066,7 +1066,7 @@
       "mode": "scripted",
       "ticks": 515,
       "winner": 1,
-      "checks": 30245,
+      "checks": 30254,
       "contacts": 21,
       "capturedPlayerTicks": 81,
       "nuke": false
@@ -1079,7 +1079,7 @@
       "mode": "CPU",
       "ticks": 1183,
       "winner": 3,
-      "checks": 62661,
+      "checks": 62866,
       "contacts": 40,
       "capturedPlayerTicks": 173,
       "nuke": false
@@ -1092,7 +1092,7 @@
       "mode": "scripted",
       "ticks": 634,
       "winner": 3,
-      "checks": 36944,
+      "checks": 37050,
       "contacts": 6,
       "capturedPlayerTicks": 169,
       "nuke": false
@@ -1105,7 +1105,7 @@
       "mode": "CPU",
       "ticks": 559,
       "winner": 1,
-      "checks": 30000,
+      "checks": 30707,
       "contacts": 10,
       "capturedPlayerTicks": 176,
       "nuke": false
@@ -1118,7 +1118,7 @@
       "mode": "scripted",
       "ticks": 787,
       "winner": 1,
-      "checks": 48739,
+      "checks": 49632,
       "contacts": 16,
       "capturedPlayerTicks": 75,
       "nuke": false
@@ -1131,7 +1131,7 @@
       "mode": "CPU",
       "ticks": 500,
       "winner": 1,
-      "checks": 27544,
+      "checks": 28269,
       "contacts": 23,
       "capturedPlayerTicks": 149,
       "nuke": false
@@ -1144,7 +1144,7 @@
       "mode": "scripted",
       "ticks": 804,
       "winner": 1,
-      "checks": 45822,
+      "checks": 46754,
       "contacts": 18,
       "capturedPlayerTicks": 0,
       "nuke": false
@@ -1157,7 +1157,7 @@
       "mode": "CPU",
       "ticks": 434,
       "winner": 1,
-      "checks": 24022,
+      "checks": 24611,
       "contacts": 17,
       "capturedPlayerTicks": 77,
       "nuke": false
@@ -1170,7 +1170,7 @@
       "mode": "scripted",
       "ticks": 579,
       "winner": 1,
-      "checks": 33474,
+      "checks": 34051,
       "contacts": 25,
       "capturedPlayerTicks": 162,
       "nuke": false
@@ -1183,7 +1183,7 @@
       "mode": "CPU",
       "ticks": 1320,
       "winner": 0,
-      "checks": 71072,
+      "checks": 72118,
       "contacts": 95,
       "capturedPlayerTicks": 119,
       "nuke": false
@@ -1196,7 +1196,7 @@
       "mode": "scripted",
       "ticks": 4215,
       "winner": -1,
-      "checks": 226101,
+      "checks": 226448,
       "contacts": 469,
       "capturedPlayerTicks": 45,
       "nuke": true
@@ -1209,7 +1209,7 @@
       "mode": "CPU",
       "ticks": 297,
       "winner": 0,
-      "checks": 16128,
+      "checks": 16402,
       "contacts": 18,
       "capturedPlayerTicks": 90,
       "nuke": false
@@ -1222,7 +1222,7 @@
       "mode": "scripted",
       "ticks": 3096,
       "winner": 1,
-      "checks": 168688,
+      "checks": 168909,
       "contacts": 318,
       "capturedPlayerTicks": 1135,
       "nuke": false
@@ -1235,7 +1235,7 @@
       "mode": "CPU",
       "ticks": 1350,
       "winner": 0,
-      "checks": 73539,
+      "checks": 75146,
       "contacts": 82,
       "capturedPlayerTicks": 171,
       "nuke": false
@@ -1248,9 +1248,9 @@
       "mode": "scripted",
       "ticks": 4215,
       "winner": -1,
-      "checks": 227889,
+      "checks": 228229,
       "contacts": 715,
-      "capturedPlayerTicks": 1347,
+      "capturedPlayerTicks": 1405,
       "nuke": true
     },
     {
@@ -1261,7 +1261,7 @@
       "mode": "CPU",
       "ticks": 547,
       "winner": 3,
-      "checks": 28692,
+      "checks": 28797,
       "contacts": 14,
       "capturedPlayerTicks": 68,
       "nuke": false
@@ -1274,7 +1274,7 @@
       "mode": "scripted",
       "ticks": 188,
       "winner": 1,
-      "checks": 10143,
+      "checks": 10248,
       "contacts": 3,
       "capturedPlayerTicks": 88,
       "nuke": false
@@ -1287,7 +1287,7 @@
       "mode": "CPU",
       "ticks": 283,
       "winner": 3,
-      "checks": 15130,
+      "checks": 15234,
       "contacts": 10,
       "capturedPlayerTicks": 0,
       "nuke": false
@@ -1300,7 +1300,7 @@
       "mode": "scripted",
       "ticks": 918,
       "winner": 2,
-      "checks": 48186,
+      "checks": 48316,
       "contacts": 22,
       "capturedPlayerTicks": 0,
       "nuke": false
@@ -1313,7 +1313,7 @@
       "mode": "CPU",
       "ticks": 499,
       "winner": 1,
-      "checks": 26325,
+      "checks": 26542,
       "contacts": 21,
       "capturedPlayerTicks": 89,
       "nuke": false
@@ -1326,7 +1326,7 @@
       "mode": "scripted",
       "ticks": 502,
       "winner": -1,
-      "checks": 26456,
+      "checks": 26717,
       "contacts": 18,
       "capturedPlayerTicks": 46,
       "nuke": false
@@ -1339,7 +1339,7 @@
       "mode": "CPU",
       "ticks": 998,
       "winner": 0,
-      "checks": 55105,
+      "checks": 56190,
       "contacts": 88,
       "capturedPlayerTicks": 329,
       "nuke": false
@@ -1352,7 +1352,7 @@
       "mode": "scripted",
       "ticks": 2394,
       "winner": -1,
-      "checks": 130176,
+      "checks": 130419,
       "contacts": 184,
       "capturedPlayerTicks": 90,
       "nuke": false
@@ -1365,7 +1365,7 @@
       "mode": "CPU",
       "ticks": 377,
       "winner": -1,
-      "checks": 20327,
+      "checks": 20661,
       "contacts": 17,
       "capturedPlayerTicks": 75,
       "nuke": false
@@ -1378,7 +1378,7 @@
       "mode": "scripted",
       "ticks": 1960,
       "winner": 1,
-      "checks": 108319,
+      "checks": 108586,
       "contacts": 165,
       "capturedPlayerTicks": 0,
       "nuke": false
@@ -1391,7 +1391,7 @@
       "mode": "CPU",
       "ticks": 1164,
       "winner": 0,
-      "checks": 63799,
+      "checks": 65405,
       "contacts": 38,
       "capturedPlayerTicks": 76,
       "nuke": false
@@ -1404,7 +1404,7 @@
       "mode": "scripted",
       "ticks": 438,
       "winner": 3,
-      "checks": 23940,
+      "checks": 24116,
       "contacts": 27,
       "capturedPlayerTicks": 75,
       "nuke": false
@@ -1417,7 +1417,7 @@
       "mode": "CPU",
       "ticks": 403,
       "winner": 2,
-      "checks": 22510,
+      "checks": 23012,
       "contacts": 43,
       "capturedPlayerTicks": 78,
       "nuke": false
@@ -1430,7 +1430,7 @@
       "mode": "scripted",
       "ticks": 430,
       "winner": -1,
-      "checks": 23008,
+      "checks": 23523,
       "contacts": 15,
       "capturedPlayerTicks": 0,
       "nuke": false
@@ -1443,7 +1443,7 @@
       "mode": "CPU",
       "ticks": 244,
       "winner": 2,
-      "checks": 13386,
+      "checks": 13686,
       "contacts": 11,
       "capturedPlayerTicks": 86,
       "nuke": false
@@ -1456,7 +1456,7 @@
       "mode": "scripted",
       "ticks": 1209,
       "winner": 2,
-      "checks": 65433,
+      "checks": 66651,
       "contacts": 47,
       "capturedPlayerTicks": 0,
       "nuke": false
@@ -1469,7 +1469,7 @@
       "mode": "CPU",
       "ticks": 377,
       "winner": 2,
-      "checks": 20041,
+      "checks": 20518,
       "contacts": 36,
       "capturedPlayerTicks": 59,
       "nuke": false
@@ -1482,7 +1482,7 @@
       "mode": "scripted",
       "ticks": 191,
       "winner": 2,
-      "checks": 11097,
+      "checks": 11306,
       "contacts": 2,
       "capturedPlayerTicks": 58,
       "nuke": false
@@ -1495,7 +1495,7 @@
       "mode": "CPU",
       "ticks": 847,
       "winner": 3,
-      "checks": 44745,
+      "checks": 45196,
       "contacts": 29,
       "capturedPlayerTicks": 71,
       "nuke": false
@@ -1508,7 +1508,7 @@
       "mode": "scripted",
       "ticks": 289,
       "winner": 3,
-      "checks": 15788,
+      "checks": 15893,
       "contacts": 5,
       "capturedPlayerTicks": 85,
       "nuke": false
@@ -1521,7 +1521,7 @@
       "mode": "CPU",
       "ticks": 1445,
       "winner": 3,
-      "checks": 76625,
+      "checks": 76815,
       "contacts": 40,
       "capturedPlayerTicks": 0,
       "nuke": false
@@ -1534,7 +1534,7 @@
       "mode": "scripted",
       "ticks": 383,
       "winner": -1,
-      "checks": 20555,
+      "checks": 20646,
       "contacts": 6,
       "capturedPlayerTicks": 0,
       "nuke": false
@@ -1547,7 +1547,7 @@
       "mode": "CPU",
       "ticks": 528,
       "winner": 2,
-      "checks": 28005,
+      "checks": 28109,
       "contacts": 14,
       "capturedPlayerTicks": 0,
       "nuke": false
@@ -1560,7 +1560,7 @@
       "mode": "scripted",
       "ticks": 440,
       "winner": 3,
-      "checks": 23915,
+      "checks": 24019,
       "contacts": 8,
       "capturedPlayerTicks": 0,
       "nuke": false
@@ -1573,7 +1573,7 @@
       "mode": "CPU",
       "ticks": 1155,
       "winner": -1,
-      "checks": 63359,
+      "checks": 64896,
       "contacts": 77,
       "capturedPlayerTicks": 284,
       "nuke": false
@@ -1586,7 +1586,7 @@
       "mode": "scripted",
       "ticks": 1696,
       "winner": 3,
-      "checks": 93052,
+      "checks": 94879,
       "contacts": 110,
       "capturedPlayerTicks": 0,
       "nuke": false
@@ -1599,7 +1599,7 @@
       "mode": "CPU",
       "ticks": 265,
       "winner": 2,
-      "checks": 14719,
+      "checks": 15144,
       "contacts": 9,
       "capturedPlayerTicks": 75,
       "nuke": false
@@ -1612,7 +1612,7 @@
       "mode": "scripted",
       "ticks": 592,
       "winner": 2,
-      "checks": 33027,
+      "checks": 33712,
       "contacts": 39,
       "capturedPlayerTicks": 20,
       "nuke": false
@@ -1625,7 +1625,7 @@
       "mode": "CPU",
       "ticks": 434,
       "winner": 2,
-      "checks": 24083,
+      "checks": 24659,
       "contacts": 12,
       "capturedPlayerTicks": 75,
       "nuke": false
@@ -1638,7 +1638,7 @@
       "mode": "scripted",
       "ticks": 294,
       "winner": 2,
-      "checks": 16593,
+      "checks": 16874,
       "contacts": 29,
       "capturedPlayerTicks": 0,
       "nuke": false
@@ -1651,7 +1651,7 @@
       "mode": "CPU",
       "ticks": 304,
       "winner": 2,
-      "checks": 16751,
+      "checks": 17137,
       "contacts": 4,
       "capturedPlayerTicks": 61,
       "nuke": false
@@ -1664,7 +1664,7 @@
       "mode": "scripted",
       "ticks": 1418,
       "winner": 2,
-      "checks": 75371,
+      "checks": 76751,
       "contacts": 77,
       "capturedPlayerTicks": 168,
       "nuke": false
@@ -1677,7 +1677,7 @@
       "mode": "CPU",
       "ticks": 762,
       "winner": 2,
-      "checks": 41200,
+      "checks": 41868,
       "contacts": 40,
       "capturedPlayerTicks": 172,
       "nuke": false
@@ -1690,7 +1690,7 @@
       "mode": "scripted",
       "ticks": 1295,
       "winner": 2,
-      "checks": 70191,
+      "checks": 71545,
       "contacts": 65,
       "capturedPlayerTicks": 178,
       "nuke": false
@@ -1703,7 +1703,7 @@
       "mode": "CPU",
       "ticks": 807,
       "winner": 2,
-      "checks": 43058,
+      "checks": 43916,
       "contacts": 93,
       "capturedPlayerTicks": 266,
       "nuke": false
@@ -1716,7 +1716,7 @@
       "mode": "scripted",
       "ticks": 696,
       "winner": 2,
-      "checks": 37834,
+      "checks": 38628,
       "contacts": 11,
       "capturedPlayerTicks": 40,
       "nuke": false
@@ -1729,7 +1729,7 @@
       "mode": "CPU",
       "ticks": 556,
       "winner": 1,
-      "checks": 29722,
+      "checks": 29917,
       "contacts": 16,
       "capturedPlayerTicks": 0,
       "nuke": false
@@ -1742,7 +1742,7 @@
       "mode": "scripted",
       "ticks": 953,
       "winner": -1,
-      "checks": 49934,
+      "checks": 50138,
       "contacts": 18,
       "capturedPlayerTicks": 90,
       "nuke": false
@@ -1755,7 +1755,7 @@
       "mode": "CPU",
       "ticks": 729,
       "winner": 2,
-      "checks": 38556,
+      "checks": 38850,
       "contacts": 29,
       "capturedPlayerTicks": 0,
       "nuke": false
@@ -1768,7 +1768,7 @@
       "mode": "scripted",
       "ticks": 993,
       "winner": 2,
-      "checks": 52414,
+      "checks": 52527,
       "contacts": 24,
       "capturedPlayerTicks": 85,
       "nuke": false
@@ -1781,7 +1781,7 @@
       "mode": "CPU",
       "ticks": 1143,
       "winner": 2,
-      "checks": 61011,
+      "checks": 61396,
       "contacts": 50,
       "capturedPlayerTicks": 0,
       "nuke": false
@@ -1794,7 +1794,7 @@
       "mode": "scripted",
       "ticks": 527,
       "winner": -1,
-      "checks": 27728,
+      "checks": 27793,
       "contacts": 21,
       "capturedPlayerTicks": 0,
       "nuke": false
@@ -1807,7 +1807,7 @@
       "mode": "CPU",
       "ticks": 495,
       "winner": 2,
-      "checks": 27487,
+      "checks": 28095,
       "contacts": 27,
       "capturedPlayerTicks": 91,
       "nuke": false
@@ -1820,7 +1820,7 @@
       "mode": "scripted",
       "ticks": 634,
       "winner": 2,
-      "checks": 34249,
+      "checks": 35042,
       "contacts": 38,
       "capturedPlayerTicks": 174,
       "nuke": false
@@ -1833,7 +1833,7 @@
       "mode": "CPU",
       "ticks": 383,
       "winner": 2,
-      "checks": 21112,
+      "checks": 21602,
       "contacts": 17,
       "capturedPlayerTicks": 62,
       "nuke": false
@@ -1846,7 +1846,7 @@
       "mode": "scripted",
       "ticks": 233,
       "winner": 2,
-      "checks": 13150,
+      "checks": 13346,
       "contacts": 6,
       "capturedPlayerTicks": 44,
       "nuke": false
@@ -1859,7 +1859,7 @@
       "mode": "CPU",
       "ticks": 1295,
       "winner": 2,
-      "checks": 71737,
+      "checks": 73262,
       "contacts": 103,
       "capturedPlayerTicks": 410,
       "nuke": false
@@ -1872,7 +1872,7 @@
       "mode": "scripted",
       "ticks": 320,
       "winner": 2,
-      "checks": 17395,
+      "checks": 17786,
       "contacts": 2,
       "capturedPlayerTicks": 71,
       "nuke": false
@@ -1885,7 +1885,7 @@
       "mode": "CPU",
       "ticks": 1048,
       "winner": 3,
-      "checks": 57747,
+      "checks": 58605,
       "contacts": 119,
       "capturedPlayerTicks": 425,
       "nuke": false
@@ -1898,7 +1898,7 @@
       "mode": "scripted",
       "ticks": 3582,
       "winner": 3,
-      "checks": 209539,
+      "checks": 212692,
       "contacts": 186,
       "capturedPlayerTicks": 433,
       "nuke": false
@@ -1911,7 +1911,7 @@
       "mode": "CPU",
       "ticks": 4278,
       "winner": -1,
-      "checks": 232391,
+      "checks": 234570,
       "contacts": 356,
       "capturedPlayerTicks": 1484,
       "nuke": true
@@ -1924,7 +1924,7 @@
       "mode": "scripted",
       "ticks": 1185,
       "winner": 3,
-      "checks": 67701,
+      "checks": 68833,
       "contacts": 53,
       "capturedPlayerTicks": 249,
       "nuke": false
@@ -1937,7 +1937,7 @@
       "mode": "CPU",
       "ticks": 2601,
       "winner": 0,
-      "checks": 141331,
+      "checks": 143824,
       "contacts": 205,
       "capturedPlayerTicks": 580,
       "nuke": false
@@ -1950,7 +1950,7 @@
       "mode": "scripted",
       "ticks": 2589,
       "winner": 0,
-      "checks": 162787,
+      "checks": 165449,
       "contacts": 131,
       "capturedPlayerTicks": 745,
       "nuke": false
@@ -1963,7 +1963,7 @@
       "mode": "CPU",
       "ticks": 1035,
       "winner": 0,
-      "checks": 55301,
+      "checks": 55310,
       "contacts": 40,
       "capturedPlayerTicks": 59,
       "nuke": false
@@ -1976,7 +1976,7 @@
       "mode": "scripted",
       "ticks": 1530,
       "winner": 2,
-      "checks": 86938,
+      "checks": 87151,
       "contacts": 58,
       "capturedPlayerTicks": 160,
       "nuke": false
@@ -1989,7 +1989,7 @@
       "mode": "CPU",
       "ticks": 1341,
       "winner": 2,
-      "checks": 71644,
+      "checks": 71758,
       "contacts": 57,
       "capturedPlayerTicks": 166,
       "nuke": false
@@ -2002,7 +2002,7 @@
       "mode": "scripted",
       "ticks": 1462,
       "winner": 3,
-      "checks": 82925,
+      "checks": 83233,
       "contacts": 70,
       "capturedPlayerTicks": 52,
       "nuke": false
@@ -2015,7 +2015,7 @@
       "mode": "CPU",
       "ticks": 1070,
       "winner": 0,
-      "checks": 57791,
+      "checks": 57807,
       "contacts": 43,
       "capturedPlayerTicks": 0,
       "nuke": false
@@ -2028,7 +2028,7 @@
       "mode": "scripted",
       "ticks": 1911,
       "winner": 2,
-      "checks": 119501,
+      "checks": 119893,
       "contacts": 42,
       "capturedPlayerTicks": 158,
       "nuke": false
@@ -2041,7 +2041,7 @@
       "mode": "CPU",
       "ticks": 4222,
       "winner": -1,
-      "checks": 235597,
+      "checks": 240137,
       "contacts": 516,
       "capturedPlayerTicks": 1401,
       "nuke": true
@@ -2054,7 +2054,7 @@
       "mode": "scripted",
       "ticks": 676,
       "winner": 3,
-      "checks": 43457,
+      "checks": 44207,
       "contacts": 27,
       "capturedPlayerTicks": 88,
       "nuke": false
@@ -2067,7 +2067,7 @@
       "mode": "CPU",
       "ticks": 2157,
       "winner": 1,
-      "checks": 116684,
+      "checks": 119050,
       "contacts": 125,
       "capturedPlayerTicks": 596,
       "nuke": false
@@ -2080,7 +2080,7 @@
       "mode": "scripted",
       "ticks": 4144,
       "winner": 3,
-      "checks": 264179,
+      "checks": 264684,
       "contacts": 187,
       "capturedPlayerTicks": 442,
       "nuke": false
@@ -2093,7 +2093,7 @@
       "mode": "CPU",
       "ticks": 847,
       "winner": 3,
-      "checks": 48293,
+      "checks": 49263,
       "contacts": 64,
       "capturedPlayerTicks": 433,
       "nuke": false
@@ -2106,7 +2106,7 @@
       "mode": "scripted",
       "ticks": 3062,
       "winner": -1,
-      "checks": 182322,
+      "checks": 185987,
       "contacts": 174,
       "capturedPlayerTicks": 607,
       "nuke": false
@@ -2119,7 +2119,7 @@
       "mode": "CPU",
       "ticks": 2068,
       "winner": 3,
-      "checks": 112696,
+      "checks": 114140,
       "contacts": 177,
       "capturedPlayerTicks": 156,
       "nuke": false
@@ -2132,7 +2132,7 @@
       "mode": "scripted",
       "ticks": 2138,
       "winner": 3,
-      "checks": 115505,
+      "checks": 117585,
       "contacts": 145,
       "capturedPlayerTicks": 90,
       "nuke": false
@@ -2145,7 +2145,7 @@
       "mode": "CPU",
       "ticks": 1191,
       "winner": 0,
-      "checks": 65874,
+      "checks": 67024,
       "contacts": 132,
       "capturedPlayerTicks": 243,
       "nuke": false
@@ -2158,7 +2158,7 @@
       "mode": "scripted",
       "ticks": 4265,
       "winner": -1,
-      "checks": 232627,
+      "checks": 234499,
       "contacts": 507,
       "capturedPlayerTicks": 497,
       "nuke": true
@@ -2171,7 +2171,7 @@
       "mode": "CPU",
       "ticks": 1695,
       "winner": 3,
-      "checks": 92224,
+      "checks": 94013,
       "contacts": 99,
       "capturedPlayerTicks": 160,
       "nuke": false
@@ -2184,7 +2184,7 @@
       "mode": "scripted",
       "ticks": 3024,
       "winner": 3,
-      "checks": 163422,
+      "checks": 165225,
       "contacts": 255,
       "capturedPlayerTicks": 0,
       "nuke": false
@@ -2197,7 +2197,7 @@
       "mode": "CPU",
       "ticks": 1125,
       "winner": 0,
-      "checks": 59479,
+      "checks": 59789,
       "contacts": 34,
       "capturedPlayerTicks": 232,
       "nuke": false
@@ -2210,7 +2210,7 @@
       "mode": "scripted",
       "ticks": 2770,
       "winner": 0,
-      "checks": 145227,
+      "checks": 147828,
       "contacts": 44,
       "capturedPlayerTicks": 35,
       "nuke": false
@@ -2223,7 +2223,7 @@
       "mode": "CPU",
       "ticks": 1287,
       "winner": 2,
-      "checks": 68223,
+      "checks": 68419,
       "contacts": 43,
       "capturedPlayerTicks": 84,
       "nuke": false
@@ -2236,7 +2236,7 @@
       "mode": "scripted",
       "ticks": 1568,
       "winner": 0,
-      "checks": 83715,
+      "checks": 85207,
       "contacts": 56,
       "capturedPlayerTicks": 73,
       "nuke": false
@@ -2249,7 +2249,7 @@
       "mode": "CPU",
       "ticks": 1182,
       "winner": 2,
-      "checks": 62389,
+      "checks": 62469,
       "contacts": 51,
       "capturedPlayerTicks": 160,
       "nuke": false
@@ -2262,7 +2262,7 @@
       "mode": "scripted",
       "ticks": 3589,
       "winner": 0,
-      "checks": 191360,
+      "checks": 194728,
       "contacts": 113,
       "capturedPlayerTicks": 88,
       "nuke": false
@@ -2275,7 +2275,7 @@
       "mode": "CPU",
       "ticks": 1171,
       "winner": -1,
-      "checks": 64460,
+      "checks": 65930,
       "contacts": 99,
       "capturedPlayerTicks": 175,
       "nuke": false
@@ -2288,7 +2288,7 @@
       "mode": "scripted",
       "ticks": 1110,
       "winner": 0,
-      "checks": 60627,
+      "checks": 61675,
       "contacts": 26,
       "capturedPlayerTicks": 0,
       "nuke": false
@@ -2301,7 +2301,7 @@
       "mode": "CPU",
       "ticks": 1566,
       "winner": 3,
-      "checks": 86625,
+      "checks": 87587,
       "contacts": 127,
       "capturedPlayerTicks": 306,
       "nuke": false
@@ -2314,7 +2314,7 @@
       "mode": "scripted",
       "ticks": 1623,
       "winner": 3,
-      "checks": 91484,
+      "checks": 92168,
       "contacts": 163,
       "capturedPlayerTicks": 608,
       "nuke": false
@@ -2327,7 +2327,7 @@
       "mode": "CPU",
       "ticks": 4368,
       "winner": -1,
-      "checks": 234997,
+      "checks": 240053,
       "contacts": 168,
       "capturedPlayerTicks": 1399,
       "nuke": true
@@ -2340,7 +2340,7 @@
       "mode": "scripted",
       "ticks": 1945,
       "winner": 0,
-      "checks": 107930,
+      "checks": 109807,
       "contacts": 176,
       "capturedPlayerTicks": 85,
       "nuke": false
@@ -2353,7 +2353,7 @@
       "mode": "CPU",
       "ticks": 2622,
       "winner": 2,
-      "checks": 141605,
+      "checks": 144191,
       "contacts": 198,
       "capturedPlayerTicks": 257,
       "nuke": false
@@ -2366,7 +2366,7 @@
       "mode": "scripted",
       "ticks": 4358,
       "winner": -1,
-      "checks": 248369,
+      "checks": 249584,
       "contacts": 183,
       "capturedPlayerTicks": 522,
       "nuke": true
@@ -2379,7 +2379,7 @@
       "mode": "CPU",
       "ticks": 1841,
       "winner": 3,
-      "checks": 102049,
+      "checks": 102499,
       "contacts": 187,
       "capturedPlayerTicks": 593,
       "nuke": false
@@ -2392,7 +2392,7 @@
       "mode": "scripted",
       "ticks": 1157,
       "winner": 0,
-      "checks": 66982,
+      "checks": 67395,
       "contacts": 115,
       "capturedPlayerTicks": 41,
       "nuke": false
@@ -2405,7 +2405,7 @@
       "mode": "CPU",
       "ticks": 4246,
       "winner": -1,
-      "checks": 226229,
+      "checks": 230467,
       "contacts": 572,
       "capturedPlayerTicks": 361,
       "nuke": true
@@ -2418,7 +2418,7 @@
       "mode": "scripted",
       "ticks": 3401,
       "winner": 0,
-      "checks": 193022,
+      "checks": 196634,
       "contacts": 159,
       "capturedPlayerTicks": 447,
       "nuke": false
@@ -2431,7 +2431,7 @@
       "mode": "CPU",
       "ticks": 2658,
       "winner": 3,
-      "checks": 141306,
+      "checks": 142045,
       "contacts": 143,
       "capturedPlayerTicks": 255,
       "nuke": false
@@ -2444,7 +2444,7 @@
       "mode": "scripted",
       "ticks": 591,
       "winner": 0,
-      "checks": 34027,
+      "checks": 34223,
       "contacts": 14,
       "capturedPlayerTicks": 73,
       "nuke": false
@@ -2457,7 +2457,7 @@
       "mode": "CPU",
       "ticks": 1289,
       "winner": 0,
-      "checks": 69306,
+      "checks": 69406,
       "contacts": 45,
       "capturedPlayerTicks": 82,
       "nuke": false
@@ -2470,7 +2470,7 @@
       "mode": "scripted",
       "ticks": 1668,
       "winner": 3,
-      "checks": 94370,
+      "checks": 94485,
       "contacts": 24,
       "capturedPlayerTicks": 254,
       "nuke": false
@@ -2483,7 +2483,7 @@
       "mode": "CPU",
       "ticks": 1359,
       "winner": 2,
-      "checks": 72031,
+      "checks": 72335,
       "contacts": 61,
       "capturedPlayerTicks": 139,
       "nuke": false
@@ -2496,7 +2496,7 @@
       "mode": "scripted",
       "ticks": 2270,
       "winner": 0,
-      "checks": 125366,
+      "checks": 125473,
       "contacts": 31,
       "capturedPlayerTicks": 0,
       "nuke": false
@@ -2509,7 +2509,7 @@
       "mode": "CPU",
       "ticks": 2285,
       "winner": 0,
-      "checks": 125204,
+      "checks": 125642,
       "contacts": 168,
       "capturedPlayerTicks": 948,
       "nuke": false
@@ -2522,7 +2522,7 @@
       "mode": "scripted",
       "ticks": 2915,
       "winner": 2,
-      "checks": 158194,
+      "checks": 161359,
       "contacts": 106,
       "capturedPlayerTicks": 251,
       "nuke": false
@@ -2535,7 +2535,7 @@
       "mode": "CPU",
       "ticks": 1165,
       "winner": -1,
-      "checks": 64905,
+      "checks": 66173,
       "contacts": 65,
       "capturedPlayerTicks": 329,
       "nuke": false
@@ -2548,7 +2548,7 @@
       "mode": "scripted",
       "ticks": 2310,
       "winner": 1,
-      "checks": 129434,
+      "checks": 131049,
       "contacts": 165,
       "capturedPlayerTicks": 85,
       "nuke": false
@@ -2561,7 +2561,7 @@
       "mode": "CPU",
       "ticks": 1974,
       "winner": 2,
-      "checks": 105461,
+      "checks": 107656,
       "contacts": 83,
       "capturedPlayerTicks": 509,
       "nuke": false
@@ -2574,7 +2574,7 @@
       "mode": "scripted",
       "ticks": 1649,
       "winner": 3,
-      "checks": 94361,
+      "checks": 96117,
       "contacts": 109,
       "capturedPlayerTicks": 0,
       "nuke": false
@@ -2587,7 +2587,7 @@
       "mode": "CPU",
       "ticks": 2399,
       "winner": 1,
-      "checks": 130405,
+      "checks": 132388,
       "contacts": 164,
       "capturedPlayerTicks": 725,
       "nuke": false
@@ -2600,7 +2600,7 @@
       "mode": "scripted",
       "ticks": 4353,
       "winner": -1,
-      "checks": 235666,
+      "checks": 238435,
       "contacts": 215,
       "capturedPlayerTicks": 436,
       "nuke": true
@@ -2613,7 +2613,7 @@
       "mode": "CPU",
       "ticks": 331,
       "winner": 0,
-      "checks": 18395,
+      "checks": 18803,
       "contacts": 23,
       "capturedPlayerTicks": 130,
       "nuke": false
@@ -2626,7 +2626,7 @@
       "mode": "scripted",
       "ticks": 4215,
       "winner": -1,
-      "checks": 229545,
+      "checks": 233418,
       "contacts": 168,
       "capturedPlayerTicks": 762,
       "nuke": true
@@ -2639,7 +2639,7 @@
       "mode": "CPU",
       "ticks": 3909,
       "winner": 3,
-      "checks": 207801,
+      "checks": 211676,
       "contacts": 146,
       "capturedPlayerTicks": 1221,
       "nuke": false
@@ -2652,7 +2652,7 @@
       "mode": "scripted",
       "ticks": 2829,
       "winner": 2,
-      "checks": 153574,
+      "checks": 156378,
       "contacts": 136,
       "capturedPlayerTicks": 760,
       "nuke": false
@@ -2665,7 +2665,7 @@
       "mode": "CPU",
       "ticks": 1541,
       "winner": -1,
-      "checks": 82168,
+      "checks": 82485,
       "contacts": 80,
       "capturedPlayerTicks": 137,
       "nuke": false
@@ -2678,7 +2678,7 @@
       "mode": "scripted",
       "ticks": 1131,
       "winner": 1,
-      "checks": 59577,
+      "checks": 59668,
       "contacts": 51,
       "capturedPlayerTicks": 0,
       "nuke": false
@@ -2691,7 +2691,7 @@
       "mode": "CPU",
       "ticks": 1960,
       "winner": 3,
-      "checks": 104333,
+      "checks": 104847,
       "contacts": 112,
       "capturedPlayerTicks": 325,
       "nuke": false
@@ -2717,7 +2717,7 @@
       "mode": "CPU",
       "ticks": 548,
       "winner": 0,
-      "checks": 29369,
+      "checks": 29473,
       "contacts": 15,
       "capturedPlayerTicks": 0,
       "nuke": false
@@ -2730,7 +2730,7 @@
       "mode": "scripted",
       "ticks": 864,
       "winner": 0,
-      "checks": 46368,
+      "checks": 46480,
       "contacts": 27,
       "capturedPlayerTicks": 0,
       "nuke": false
@@ -2743,7 +2743,7 @@
       "mode": "CPU",
       "ticks": 1296,
       "winner": 1,
-      "checks": 72324,
+      "checks": 73180,
       "contacts": 106,
       "capturedPlayerTicks": 378,
       "nuke": false
@@ -2756,7 +2756,7 @@
       "mode": "scripted",
       "ticks": 2413,
       "winner": 0,
-      "checks": 130031,
+      "checks": 132192,
       "contacts": 80,
       "capturedPlayerTicks": 190,
       "nuke": false
@@ -2769,7 +2769,7 @@
       "mode": "CPU",
       "ticks": 3630,
       "winner": 2,
-      "checks": 196305,
+      "checks": 200397,
       "contacts": 159,
       "capturedPlayerTicks": 1200,
       "nuke": false
@@ -2782,7 +2782,7 @@
       "mode": "scripted",
       "ticks": 1407,
       "winner": 0,
-      "checks": 78572,
+      "checks": 78876,
       "contacts": 69,
       "capturedPlayerTicks": 440,
       "nuke": false
@@ -2795,7 +2795,7 @@
       "mode": "CPU",
       "ticks": 1407,
       "winner": 3,
-      "checks": 78871,
+      "checks": 80678,
       "contacts": 187,
       "capturedPlayerTicks": 361,
       "nuke": false
@@ -2808,7 +2808,7 @@
       "mode": "scripted",
       "ticks": 1608,
       "winner": 2,
-      "checks": 86853,
+      "checks": 88714,
       "contacts": 55,
       "capturedPlayerTicks": 159,
       "nuke": false

@@ -1,14 +1,14 @@
 # Open questions and targeted experiments
 
-## Current unresolved work — v0.35.0
+## Current unresolved work — v0.37.0
 
 The earlier investigation table below is a historical record. Many of its mechanics have since been recovered; use this table and FIDELITY_RECOVERY_STATUS.md for the current work queue. No full-program equivalence or completion claim is made.
 
 | Area | Remaining gap | Defensible next experiment |
 |---|---|---|
-| Object scheduling | Manager caches the next node before callbacks. Same-frame spawns, omitted visual/control nodes and arbitrary mutations are not fully modeled. | Execute original insertion/manager routines with spawning callbacks, then trace actual offense constructors and every relevant node before integrating a general scheduler. Existing effects' priority and pre-existing-shot contact timing are already verified. |
-| Combined physics/abilities | Isolated and selected combined callbacks agree; full arena/actor/attachment combinations and source destruction remain partial. | Expand complete manager fixtures with actual hazard constructors, multi-player contacts, marked objects and source deletion. Missing-owner spit/bubble and forced enlargement are now covered; milk's null-owner guard is a browser adaptation. |
-| AI | Normal uses recovered roots/hazards/duel states; full-game RNG consumption and all unusual transitions are not traced. Easy/Hard remain adaptations. | Log original rand calls and state transitions through a complete bounded arena/list update. Avoid changing skill weights without evidence. |
+| Object scheduling | Cached-next attack birth is verified in72 synthetic/36 live-constructor cases. Complete arena/default1000 interleaving, arbitrary mutations and every decorative node remain unverified. | Expand bounded native scene/list fixtures with actual arena and decorative constructors. Preserve the established contact phase, birth delay, retained passive nodes and deferred capture deletion. |
+| Combined physics/abilities | Ordinary/fall/nuke capture combinations now match432 manager updates. Full arena/actor combinations, stacked visual-bit transitions and all source-destruction cases remain partial. | Expand complete manager fixtures with actual hazard constructors, multi-player contacts, marked objects and source deletion. Missing-owner spit/bubble and forced enlargement are now covered; milk's null-owner guard is a browser adaptation. |
+| AI | Normal uses recovered roots/hazards/duel states; raw charge/input flags through forced states, full-game RNG consumption and unusual transitions remain incomplete. Easy/Hard remain adaptations. | Log original rand calls and state transitions through a complete bounded arena/list update. Avoid changing skill weights without evidence. |
 | Rendering | Original camera/projection/rasterizer, polygon depth ordering, lighting and secondary effects remain partly approximated. | Execute original camera matrix/projection on known vertices and compare to extracted meshes; recover per-layer sprite callbacks. Ordinary rolling/flatten and projectile frame selection are already native-backed. |
 | Rules/UI | Rare simultaneous deaths/draws, team/tournament/high-score trial gates and all native setup paths are not established. | Trace reachable scene/winner/menu callbacks with controlled survivors and native trial flags; do not infer unlocked retail content from leftover art. |
 | Audio | Music and sampled menu/activation/impact requests are mapped; original mixing, voice allocation and some rare cues are not verified. | Inspect DirectSound buffer setup and remaining scene/arena sound requests; obtain a runtime recording when available. Browser gains/debounce remain adaptations. |
