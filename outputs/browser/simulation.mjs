@@ -3,13 +3,14 @@
    are native-backed translations. The whole x86 engine is not ported. */
 import tables from './tables.mjs';
 import {nativeNukeEntry,nativeNukeActor,nativeNukeFlight,nativeNukeEnd} from './nuke-physics.mjs';
+import {nativeSecondChanceBindings,nativeBumperControl,nativePlatformControl} from './second-chance.mjs';
 import {nativeTargetAcquisition} from './target-acquisition.mjs';
 import {nativeMilkMotion,nativeMilkTracking,nativePlatformProjectile} from './projectile-physics.mjs';
 import {nativeBoundary,nativeExteriorCallback,nativeFallActor,nativeBoundaryMask} from './perimeter-physics.mjs';
 import {nativePlatformTop,nativePlatformSide,nativePlatformUpdate,nativeGlassImpact,nativeGlassPhase} from './platform-glass.mjs';
 import {nativeTrapSurface,nativeDoorControl,nativeTiltControl,nativeBumperContact} from './arena-surfaces.mjs';
 import {nativeBodyResponse,nativeTrapHeight,nativeSlope,nativeDistance} from './contact-surfaces.mjs';
-import {nativeDefenseChoice,nativeChargeTracking,nativeSteering,nativeAIDistance,nativeTargetChoice,nativeActionReady,nativeChargeDecision,nativeOffenseDecision,nativeMaskInput,nativeChargeStart,nativeOffenseStart,nativeHazardContext,NATIVE_ARENA_HAZARD_FLAGS,nativeNavigation,NATIVE_WAYPOINTS,nativeDuelControl} from './native-ai.mjs';
+import {nativeDefenseChoice,nativeChargeTracking,nativeSteering,nativeAIDistance,nativeTargetChoice,nativeActionReady,nativeChargeDecision,nativeOffenseDecision,nativeMaskInput,nativeChargeStart,nativeOffenseStart,nativeHazardContext,nativeInitialHazards,nativeDeadCPUInput,NATIVE_ARENA_HAZARD_FLAGS,nativeNavigation,NATIVE_WAYPOINTS,nativeDuelControl} from './native-ai.mjs';
 import {nativeHeading,nativeCos,nativeSin,radiansToTurn,turnToRadians,nativeNormalize,nativeMul} from './fixed-math.mjs';
 export const Q=65536, GRAVITY=-2424, MAX_SPEED=0x7333;
 export const CHARACTER_IDS=[0,2,5,8];
@@ -25,10 +26,10 @@ const stat=p=>p.spec.stats_raw;
 function norm(x,y){const d=hypot(x,y);return d?[Math.round(x*Q/d),Math.round(y*Q/d)]:[Q,0];}
 export class World {
  constructor({arena=1,character=0,seed=1996,difficulty='normal'}={}){
-  this.arena=Number(arena);this.seed=seed>>>0;this.difficulty=difficulty;this.tick=0;this.frameRandom=0;this.aiDuel={deadline:0,marked:false};this.nextObjectId=0;this.events=[];this.projectiles=[];this.captures=[];this.effects=[];this.winner=null;this.finished=false;this.nuke=false;this.nukeObject=null;this.tilt=0;this.tiltAngle=0;this.pendingTilt=0;this.deaths=[];this.door={angle:0,rawAngle:0,state:'opening',hold:0};this.glass=Array(8).fill(0);this.glassPanels=Array.from({length:8},(_,n)=>({x:(n-4)*Q,y:8*Q,normal:0x400000,damage:0,phase:0,step:0x4000,frameCount:4,active:true}));this.bumpers=[{x:0,y:fixed(-4)},{x:0,y:fixed(4)}];
+  this.arena=Number(arena);this.aiHazardObjects=nativeInitialHazards(this.arena);this.seed=seed>>>0;this.difficulty=difficulty;this.tick=0;this.frameRandom=0;this.aiDuel={deadline:0,marked:false};this.nextObjectId=0;this.events=[];this.projectiles=[];this.captures=[];this.effects=[];this.winner=null;this.finished=false;this.nuke=false;this.nukeObject=null;this.tilt=0;this.tiltAngle=0;this.pendingTilt=0;this.deaths=[];this.door={angle:0,rawAngle:0,state:'opening',hold:0};this.glass=Array(8).fill(0);this.glassPanels=Array.from({length:8},(_,n)=>({x:(n-4)*Q,y:8*Q,normal:0x400000,damage:0,phase:0,step:0x4000,frameCount:4,active:true}));this.bumpers=[{x:0,y:fixed(-4)},{x:0,y:fixed(4)}];
   this.elevators=[[0,0],[5,5],[-5,5],[-5,-5],[5,-5]].map(([x,y])=>({x:fixed(x),y:fixed(y),height:0,target:0x24000,kind:-1,mode:'rising'}));
   const ids=[character,...CHARACTER_IDS.filter(id=>id!==character)],spawn=[[-3,-3],[3,3],[3,-3],[-3,3]];
-  this.players=ids.map((id,slot)=>({slot,id,spec:CHARACTERS.find(c=>c.id===id),x:fixed(spawn[slot][0]),y:fixed(spawn[slot][1]),z:0,vx:0,vy:0,vz:0,alive:true,falling:false,radius:Math.round((0xe666-0x170a)/2),aim:slot%2?Math.PI:0,aimTarget:-1,heading:0,doorCounter:90,secondObjectId:null,chargeHeld:false,chargeActive:false,motionCapped:true,cool:[0,0,0,0],defTime:0,offTime:0,enlarging:false,prev:blank(),input:blank(),phase:0,frame:0,ai:{state:'seek',until:0,target:-1,skill:4},captured:null,pending:{x:0,y:0,z:0},motion:{speed:0,dir:{x:0,y:0,z:0}},motionVelocity:{x:0,y:0,z:0},second:-1}));
+  this.players=ids.map((id,slot)=>({slot,id,spec:CHARACTERS.find(c=>c.id===id),x:fixed(spawn[slot][0]),y:fixed(spawn[slot][1]),z:0,vx:0,vy:0,vz:0,alive:true,falling:false,radius:Math.round((0xe666-0x170a)/2),aim:slot%2?Math.PI:0,aimTarget:-1,heading:0,doorCounter:90,secondObjectId:null,chargeHeld:false,chargeActive:false,motionCapped:true,cool:[0,0,0,0],defTime:0,offTime:0,enlarging:false,prev:blank(),input:blank(),phase:0,frame:0,deadCPU:{mask:0,deadline:30},ai:{state:'seek',until:0,target:-1,skill:4},captured:null,pending:{x:0,y:0,z:0},motion:{speed:0,dir:{x:0,y:0,z:0}},motionVelocity:{x:0,y:0,z:0},second:-1}));
   for(const p of this.players)p.z=this.floor(p.x,p.y)??0;
   if(this.difficulty==='normal'){const initialRandom=this.rand();
    for(const p of this.players){const index=initialRandom&3;p.ai.navigation={state:1,index,target:0,goal:[...NATIVE_WAYPOINTS[this.arena][index]],deadline:45+(this.rand()&31)};}
@@ -47,9 +48,9 @@ export class World {
  aimAt(p,input){if(input.x||input.y){const mask=(input.x>0?0x800:input.x<0?0x400:0)|(input.y>0?0x200:input.y<0?0x100:0),result=nativeTargetAcquisition(p.slot,mask,this.players.map(t=>t.alive?[t.x,t.y]:null));p.aimTarget=result.found?result.flags&3:-1;p.aim=turnToRadians(result.angle);}else if(!p.chargeHeld){p.aimTarget=-1;const target=this.nearest(p);if(target)p.aim=turnToRadians(nativeHeading(target.x-p.x,target.y-p.y));}}
  nearest(p){return this.players.filter(t=>t!==p&&t.alive&&!t.falling).sort((a,b)=>hypot(a.x-p.x,a.y-p.y)-hypot(b.x-p.x,b.y-p.y))[0];}
  updateAIHazards(){
-  // Native 0x40efa0 samples every live actor before dispatching any input.
-  // Object rectangles remain unbound until their live native extents are recovered.
-  for(const p of this.players)if(p.alive)p.ai.hazard=nativeHazardContext([p.x,p.y],NATIVE_ARENA_HAZARD_FLAGS[this.arena],[],p.ai.hazard??{hazard:0,hazardPosition:[0,0]});
+  // Native0x40efa0 samples all live actors when the first CPU is polled.
+  // This pre-input batch still precedes the separately scheduled actor pass.
+  for(const p of this.players)if(p.alive)p.ai.hazard=nativeHazardContext([p.x,p.y],NATIVE_ARENA_HAZARD_FLAGS[this.arena],this.aiHazardObjects,p.ai.hazard??{hazard:0,hazardPosition:[0,0]});
   if(this.difficulty==='normal'){const live=this.players.filter(p=>p.alive),cpuCount=live.filter(p=>p.slot!==0).length;
    if(cpuCount){const result=nativeDuelControl(this.aiDuel,live.length,cpuCount,this.tick);this.aiDuel=result.context;if(result.lowerSkill)for(const p of live)p.ai.skill=1;}
   }
@@ -59,16 +60,10 @@ export class World {
  aiInput(p){return this.difficulty==='normal'?this.nativeAIInput(p):this.legacyAIInput(p);}
  nativeAIInput(p){
   const i=blank(),a=p.ai;if(!this.players.some(t=>t!==p&&t.alive))return i;
-  const actor=this.aiActor(p),edge=Math.max(Math.abs(p.x),Math.abs(p.y)),defensive=[2,4,0x800,0x1000,0x2000,0x10000,0x40000,0x200000].includes(a.navigation.state),threat=this.players.some(t=>t!==p&&t.alive&&t.chargeActive&&t.aimTarget===p.slot),hazardReaction=actor.hazard<0x8000&&actor.previousHazard>actor.hazard;let avoid=null;
-  // Retained browser escape fallback until native hazard-object context and escape entry are ported.
-  if(!defensive&&!threat&&!hazardReaction&&(edge>fixed(6.4)||p.falling))avoid=[-p.vx*16,-p.vy*16];
-  else if(!defensive&&!threat&&!hazardReaction&&this.arena===8&&this.door.angle>.25&&Math.abs(p.x)<fixed(2.8)&&Math.abs(p.y)<fixed(2.8))avoid=[p.x+(p.x>=0?1:-1)*4*Q,p.y*2];
-  if(avoid){Object.assign(i,nativeMaskInput(nativeSteering(actor,avoid,0x12,this.tick)));a.state='avoid';}
-  else{
+  const actor=this.aiActor(p);
    const actors=this.players.map(t=>({position:[t.x,t.y,t.z],floor:t.forcedFloor??this.floor(t.x,t.y)??-3*Q,hazardPosition:t.ai.hazard?.hazardPosition??[0,0],alive:t.alive,charging:t.chargeActive,chargeTarget:t.aimTarget}));
    a.navigation=nativeNavigation(a.navigation,actor,actors,p.slot,this.arena,p.cool,this.tick,this.frameRandom,()=>this.rand(),stat(p)[14],stat(p)[15]);
    Object.assign(i,nativeMaskInput(a.navigation.mask));a.state=({1:'roam',2:'jump',4:'defensive-approach',16:'pursuit',512:'approach',64:'charge',2048:'escape',4096:'timed-goal',8192:'flatten',32768:'offense',65536:'brakes',262144:'enlarge',2097152:'shield'})[a.navigation.state];a.target=a.navigation.target;a.until=a.navigation.deadline;
-  }
   return i;
  }
  legacyAIInput(p){
@@ -111,7 +106,7 @@ export class World {
   if(this.finished)return;this.tick++;this.frameRandom=this.rand();this.events=[];
   this.effects=this.effects.filter(e=>--e.life>0);
   this.updateAIHazards();
-  for(const p of this.players){p.input=p.slot===0?{...blank(),...human}:p.alive&&!p.falling?this.aiInput(p):blank();}
+  for(const p of this.players){if(p.slot===0)p.input={...blank(),...human};else if(p.alive)p.input=this.aiInput(p);else{const result=nativeDeadCPUInput(p.deadCPU,this.tick,this.frameRandom,()=>this.rand());p.deadCPU=result.context;p.input=nativeMaskInput(result.mask);}}
   this.updateArena();
   for(const p of this.players)if(p.alive)this.updatePlayer(p);
   this.updateEffects();
@@ -147,8 +142,11 @@ export class World {
  }
  secondChance(p){
   if(p.second<0)return;const i=p.input;
-  if(this.arena===1){const b=this.bumpers[p.second];if(b){b.x=clamp(b.x+i.x*fixed(.035),-3*Q,3*Q);b.y=clamp(b.y+i.y*fixed(.035),p.second?Q:-7*Q,p.second?7*Q:-Q);}}
-  if(this.arena===5){for(let n=1;n<5;n++){if(((n<3&&i.charge&&!p.prev.charge)||(n>=3&&i.offense&&!p.prev.offense))){const e=this.elevators[n];e.mode=['rising','raise_finish','raised'].includes(e.mode)?'lowering':'rising';this.event(e.mode==='rising'?'ELEVUP':'ELEVDOWN');}}}
+  const bindings=nativeSecondChanceBindings(this.arena,p.second);
+  if(!p.secondInitialized){p.secondInitialized=true;if(this.arena===1){const b=this.bumpers[bindings[0]];p.bumperControl={origin:[b.x,b.y],offset:[0,0]};return;}if(this.arena===5){p.platformControl={counter:16,phase:0};return;}if(this.arena===8&&p.second===1){p.doorCounter=90;return;}}
+  if(this.arena===1){const b=this.bumpers[bindings[0]],mask=(i.x<0?0x400:i.x>0?0x800:0)|(i.y<0?0x100:i.y>0?0x200:0),result=nativeBumperControl(p.bumperControl.origin,p.bumperControl.offset,mask);p.bumperControl.offset=result.offset;[b.x,b.y]=result.position;}
+  if(this.arena===5){const result=nativePlatformControl(p.platformControl,bindings.map(n=>this.elevators[n].kind),i.charge);p.platformControl={counter:result.counter,phase:result.phase};result.commands.forEach((mode,n)=>{if(mode){this.elevators[bindings[n]].mode=mode;if(n===0)this.event(mode==='rising'?'ELEVUP':'ELEVDOWN');}});}
+
   if(this.arena===8){if(p.second===0){if(i.x)this.pendingTilt=i.x;}else{const control=nativeDoorControl(p.doorCounter,i.charge);p.doorCounter=control.counter;this.door.rawAngle+=control.increment;if(i.charge&&!p.prev.charge)this.event('DOOR');}}
   p.prev={...i};
  }

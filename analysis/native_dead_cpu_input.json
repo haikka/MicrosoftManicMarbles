@@ -1,0 +1,9446 @@
+{
+  "executable_sha256": "e737e7ab7b004b58de60f226edd562d47c71157c7850cf88d943f3903ae89f46",
+  "scope": "Actual four-device0x425420 poll and missing-actor0x40efa0 branch.\n\nOnly CRT rand returns supplied. No Windows input paths selected: all four\nconfigured devices are CPUs, with player-table entries absent.\n",
+  "cases": [
+    {
+      "tick": 0,
+      "frameRandom": 19809,
+      "random": [
+        27453,
+        24652,
+        8383,
+        1032
+      ],
+      "contexts": [
+        {
+          "mask": 7,
+          "deadline": -1
+        },
+        {
+          "mask": 2567,
+          "deadline": 0
+        },
+        {
+          "mask": 1799,
+          "deadline": 1
+        },
+        {
+          "mask": 3079,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 7,
+            "deadline": -1
+          },
+          "mask": 7
+        },
+        {
+          "context": {
+            "mask": 2566,
+            "deadline": 33
+          },
+          "mask": 2567
+        },
+        {
+          "context": {
+            "mask": 1799,
+            "deadline": 1
+          },
+          "mask": 1799
+        },
+        {
+          "context": {
+            "mask": 3079,
+            "deadline": 30
+          },
+          "mask": 3079
+        }
+      ],
+      "randomCalls": 1
+    },
+    {
+      "tick": 29,
+      "frameRandom": 22207,
+      "random": [
+        24819,
+        31325,
+        2362,
+        17161
+      ],
+      "contexts": [
+        {
+          "mask": 2311,
+          "deadline": 28
+        },
+        {
+          "mask": 263,
+          "deadline": 29
+        },
+        {
+          "mask": 3335,
+          "deadline": 30
+        },
+        {
+          "mask": 2823,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 2310,
+            "deadline": 92
+          },
+          "mask": 2311
+        },
+        {
+          "context": {
+            "mask": 2566,
+            "deadline": 92
+          },
+          "mask": 263
+        },
+        {
+          "context": {
+            "mask": 3335,
+            "deadline": 30
+          },
+          "mask": 3335
+        },
+        {
+          "context": {
+            "mask": 2823,
+            "deadline": 30
+          },
+          "mask": 2823
+        }
+      ],
+      "randomCalls": 2
+    },
+    {
+      "tick": 30,
+      "frameRandom": 3230,
+      "random": [
+        4164,
+        29774,
+        24681,
+        10928
+      ],
+      "contexts": [
+        {
+          "mask": 3847,
+          "deadline": 29
+        },
+        {
+          "mask": 2311,
+          "deadline": 30
+        },
+        {
+          "mask": 519,
+          "deadline": 31
+        },
+        {
+          "mask": 2311,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 2054,
+            "deadline": 60
+          },
+          "mask": 3847
+        },
+        {
+          "context": {
+            "mask": 518,
+            "deadline": 60
+          },
+          "mask": 2311
+        },
+        {
+          "context": {
+            "mask": 519,
+            "deadline": 31
+          },
+          "mask": 519
+        },
+        {
+          "context": {
+            "mask": 1030,
+            "deadline": 60
+          },
+          "mask": 2311
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 31,
+      "frameRandom": 27596,
+      "random": [
+        12116,
+        30096,
+        22213,
+        21784
+      ],
+      "contexts": [
+        {
+          "mask": 3335,
+          "deadline": 30
+        },
+        {
+          "mask": 3335,
+          "deadline": 31
+        },
+        {
+          "mask": 775,
+          "deadline": 32
+        },
+        {
+          "mask": 263,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 2054,
+            "deadline": 43
+          },
+          "mask": 3335
+        },
+        {
+          "context": {
+            "mask": 1286,
+            "deadline": 43
+          },
+          "mask": 3335
+        },
+        {
+          "context": {
+            "mask": 775,
+            "deadline": 32
+          },
+          "mask": 775
+        },
+        {
+          "context": {
+            "mask": 2566,
+            "deadline": 43
+          },
+          "mask": 263
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 100,
+      "frameRandom": 7895,
+      "random": [
+        31552,
+        24083,
+        29054,
+        32429
+      ],
+      "contexts": [
+        {
+          "mask": 1287,
+          "deadline": 99
+        },
+        {
+          "mask": 1799,
+          "deadline": 100
+        },
+        {
+          "mask": 1799,
+          "deadline": 101
+        },
+        {
+          "mask": 775,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1286,
+            "deadline": 123
+          },
+          "mask": 1287
+        },
+        {
+          "context": {
+            "mask": 2310,
+            "deadline": 123
+          },
+          "mask": 1799
+        },
+        {
+          "context": {
+            "mask": 1799,
+            "deadline": 101
+          },
+          "mask": 1799
+        },
+        {
+          "context": {
+            "mask": 518,
+            "deadline": 123
+          },
+          "mask": 775
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 200,
+      "frameRandom": 4257,
+      "random": [
+        21317,
+        23993,
+        6739,
+        31138
+      ],
+      "contexts": [
+        {
+          "mask": 3079,
+          "deadline": 199
+        },
+        {
+          "mask": 2823,
+          "deadline": 200
+        },
+        {
+          "mask": 1543,
+          "deadline": 201
+        },
+        {
+          "mask": 2055,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 2567,
+            "deadline": 233
+          },
+          "mask": 3079
+        },
+        {
+          "context": {
+            "mask": 1031,
+            "deadline": 233
+          },
+          "mask": 2823
+        },
+        {
+          "context": {
+            "mask": 1543,
+            "deadline": 201
+          },
+          "mask": 1543
+        },
+        {
+          "context": {
+            "mask": 2311,
+            "deadline": 233
+          },
+          "mask": 2055
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 0,
+      "frameRandom": 6217,
+      "random": [
+        12282,
+        13413,
+        23377,
+        18832
+      ],
+      "contexts": [
+        {
+          "mask": 3847,
+          "deadline": -1
+        },
+        {
+          "mask": 3335,
+          "deadline": 0
+        },
+        {
+          "mask": 2055,
+          "deadline": 1
+        },
+        {
+          "mask": 3079,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 3847,
+            "deadline": -1
+          },
+          "mask": 3847
+        },
+        {
+          "context": {
+            "mask": 263,
+            "deadline": 9
+          },
+          "mask": 3335
+        },
+        {
+          "context": {
+            "mask": 2055,
+            "deadline": 1
+          },
+          "mask": 2055
+        },
+        {
+          "context": {
+            "mask": 3079,
+            "deadline": 30
+          },
+          "mask": 3079
+        }
+      ],
+      "randomCalls": 1
+    },
+    {
+      "tick": 29,
+      "frameRandom": 11397,
+      "random": [
+        13803,
+        19979,
+        30779,
+        13592
+      ],
+      "contexts": [
+        {
+          "mask": 1031,
+          "deadline": 28
+        },
+        {
+          "mask": 3847,
+          "deadline": 29
+        },
+        {
+          "mask": 3847,
+          "deadline": 30
+        },
+        {
+          "mask": 1287,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 2310,
+            "deadline": 34
+          },
+          "mask": 1031
+        },
+        {
+          "context": {
+            "mask": 2310,
+            "deadline": 34
+          },
+          "mask": 3847
+        },
+        {
+          "context": {
+            "mask": 3847,
+            "deadline": 30
+          },
+          "mask": 3847
+        },
+        {
+          "context": {
+            "mask": 1287,
+            "deadline": 30
+          },
+          "mask": 1287
+        }
+      ],
+      "randomCalls": 2
+    },
+    {
+      "tick": 30,
+      "frameRandom": 24288,
+      "random": [
+        28986,
+        19294,
+        7243,
+        27189
+      ],
+      "contexts": [
+        {
+          "mask": 519,
+          "deadline": 29
+        },
+        {
+          "mask": 2311,
+          "deadline": 30
+        },
+        {
+          "mask": 7,
+          "deadline": 31
+        },
+        {
+          "mask": 3079,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 262,
+            "deadline": 62
+          },
+          "mask": 519
+        },
+        {
+          "context": {
+            "mask": 518,
+            "deadline": 62
+          },
+          "mask": 2311
+        },
+        {
+          "context": {
+            "mask": 7,
+            "deadline": 31
+          },
+          "mask": 7
+        },
+        {
+          "context": {
+            "mask": 2310,
+            "deadline": 62
+          },
+          "mask": 3079
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 31,
+      "frameRandom": 8797,
+      "random": [
+        31297,
+        31132,
+        863,
+        19445
+      ],
+      "contexts": [
+        {
+          "mask": 2055,
+          "deadline": 30
+        },
+        {
+          "mask": 775,
+          "deadline": 31
+        },
+        {
+          "mask": 3591,
+          "deadline": 32
+        },
+        {
+          "mask": 2567,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1030,
+            "deadline": 60
+          },
+          "mask": 2055
+        },
+        {
+          "context": {
+            "mask": 2054,
+            "deadline": 60
+          },
+          "mask": 775
+        },
+        {
+          "context": {
+            "mask": 3591,
+            "deadline": 32
+          },
+          "mask": 3591
+        },
+        {
+          "context": {
+            "mask": 1542,
+            "deadline": 60
+          },
+          "mask": 2567
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 100,
+      "frameRandom": 27097,
+      "random": [
+        32755,
+        7271,
+        30377,
+        30960
+      ],
+      "contexts": [
+        {
+          "mask": 2823,
+          "deadline": 99
+        },
+        {
+          "mask": 3079,
+          "deadline": 100
+        },
+        {
+          "mask": 3335,
+          "deadline": 101
+        },
+        {
+          "mask": 2055,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 2310,
+            "deadline": 125
+          },
+          "mask": 2823
+        },
+        {
+          "context": {
+            "mask": 1542,
+            "deadline": 125
+          },
+          "mask": 3079
+        },
+        {
+          "context": {
+            "mask": 3335,
+            "deadline": 101
+          },
+          "mask": 3335
+        },
+        {
+          "context": {
+            "mask": 1030,
+            "deadline": 125
+          },
+          "mask": 2055
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 200,
+      "frameRandom": 12040,
+      "random": [
+        3177,
+        18113,
+        28915,
+        32717
+      ],
+      "contexts": [
+        {
+          "mask": 2823,
+          "deadline": 199
+        },
+        {
+          "mask": 1031,
+          "deadline": 200
+        },
+        {
+          "mask": 7,
+          "deadline": 201
+        },
+        {
+          "mask": 263,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1030,
+            "deadline": 208
+          },
+          "mask": 2823
+        },
+        {
+          "context": {
+            "mask": 1030,
+            "deadline": 208
+          },
+          "mask": 1031
+        },
+        {
+          "context": {
+            "mask": 7,
+            "deadline": 201
+          },
+          "mask": 7
+        },
+        {
+          "context": {
+            "mask": 2310,
+            "deadline": 208
+          },
+          "mask": 263
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 0,
+      "frameRandom": 21019,
+      "random": [
+        19984,
+        1754,
+        8030,
+        18054
+      ],
+      "contexts": [
+        {
+          "mask": 2311,
+          "deadline": -1
+        },
+        {
+          "mask": 3591,
+          "deadline": 0
+        },
+        {
+          "mask": 775,
+          "deadline": 1
+        },
+        {
+          "mask": 3079,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 2311,
+            "deadline": -1
+          },
+          "mask": 2311
+        },
+        {
+          "context": {
+            "mask": 1286,
+            "deadline": 27
+          },
+          "mask": 3591
+        },
+        {
+          "context": {
+            "mask": 775,
+            "deadline": 1
+          },
+          "mask": 775
+        },
+        {
+          "context": {
+            "mask": 3079,
+            "deadline": 30
+          },
+          "mask": 3079
+        }
+      ],
+      "randomCalls": 1
+    },
+    {
+      "tick": 29,
+      "frameRandom": 32032,
+      "random": [
+        26823,
+        11603,
+        13041,
+        29525
+      ],
+      "contexts": [
+        {
+          "mask": 7,
+          "deadline": 28
+        },
+        {
+          "mask": 3591,
+          "deadline": 29
+        },
+        {
+          "mask": 3847,
+          "deadline": 30
+        },
+        {
+          "mask": 2311,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1542,
+            "deadline": 61
+          },
+          "mask": 7
+        },
+        {
+          "context": {
+            "mask": 2310,
+            "deadline": 61
+          },
+          "mask": 3591
+        },
+        {
+          "context": {
+            "mask": 3847,
+            "deadline": 30
+          },
+          "mask": 3847
+        },
+        {
+          "context": {
+            "mask": 2311,
+            "deadline": 30
+          },
+          "mask": 2311
+        }
+      ],
+      "randomCalls": 2
+    },
+    {
+      "tick": 30,
+      "frameRandom": 15253,
+      "random": [
+        2265,
+        27306,
+        12520,
+        25983
+      ],
+      "contexts": [
+        {
+          "mask": 1799,
+          "deadline": 29
+        },
+        {
+          "mask": 1799,
+          "deadline": 30
+        },
+        {
+          "mask": 3591,
+          "deadline": 31
+        },
+        {
+          "mask": 1543,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1030,
+            "deadline": 51
+          },
+          "mask": 1799
+        },
+        {
+          "context": {
+            "mask": 262,
+            "deadline": 51
+          },
+          "mask": 1799
+        },
+        {
+          "context": {
+            "mask": 3591,
+            "deadline": 31
+          },
+          "mask": 3591
+        },
+        {
+          "context": {
+            "mask": 1286,
+            "deadline": 51
+          },
+          "mask": 1543
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 31,
+      "frameRandom": 25421,
+      "random": [
+        17571,
+        13943,
+        23199,
+        7941
+      ],
+      "contexts": [
+        {
+          "mask": 775,
+          "deadline": 30
+        },
+        {
+          "mask": 775,
+          "deadline": 31
+        },
+        {
+          "mask": 2311,
+          "deadline": 32
+        },
+        {
+          "mask": 1031,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 2310,
+            "deadline": 44
+          },
+          "mask": 775
+        },
+        {
+          "context": {
+            "mask": 1542,
+            "deadline": 44
+          },
+          "mask": 775
+        },
+        {
+          "context": {
+            "mask": 2311,
+            "deadline": 32
+          },
+          "mask": 2311
+        },
+        {
+          "context": {
+            "mask": 1542,
+            "deadline": 44
+          },
+          "mask": 1031
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 100,
+      "frameRandom": 8102,
+      "random": [
+        15097,
+        14573,
+        3494,
+        21386
+      ],
+      "contexts": [
+        {
+          "mask": 2567,
+          "deadline": 99
+        },
+        {
+          "mask": 263,
+          "deadline": 100
+        },
+        {
+          "mask": 775,
+          "deadline": 101
+        },
+        {
+          "mask": 2823,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1030,
+            "deadline": 138
+          },
+          "mask": 2567
+        },
+        {
+          "context": {
+            "mask": 2566,
+            "deadline": 138
+          },
+          "mask": 263
+        },
+        {
+          "context": {
+            "mask": 775,
+            "deadline": 101
+          },
+          "mask": 775
+        },
+        {
+          "context": {
+            "mask": 518,
+            "deadline": 138
+          },
+          "mask": 2823
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 200,
+      "frameRandom": 12317,
+      "random": [
+        8637,
+        20771,
+        21220,
+        6930
+      ],
+      "contexts": [
+        {
+          "mask": 1287,
+          "deadline": 199
+        },
+        {
+          "mask": 1287,
+          "deadline": 200
+        },
+        {
+          "mask": 3079,
+          "deadline": 201
+        },
+        {
+          "mask": 3591,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 2567,
+            "deadline": 229
+          },
+          "mask": 1287
+        },
+        {
+          "context": {
+            "mask": 2311,
+            "deadline": 229
+          },
+          "mask": 1287
+        },
+        {
+          "context": {
+            "mask": 3079,
+            "deadline": 201
+          },
+          "mask": 3079
+        },
+        {
+          "context": {
+            "mask": 2055,
+            "deadline": 229
+          },
+          "mask": 3591
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 0,
+      "frameRandom": 10745,
+      "random": [
+        19118,
+        15620,
+        5917,
+        7032
+      ],
+      "contexts": [
+        {
+          "mask": 7,
+          "deadline": -1
+        },
+        {
+          "mask": 775,
+          "deadline": 0
+        },
+        {
+          "mask": 3335,
+          "deadline": 1
+        },
+        {
+          "mask": 2823,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 7,
+            "deadline": -1
+          },
+          "mask": 7
+        },
+        {
+          "context": {
+            "mask": 518,
+            "deadline": 57
+          },
+          "mask": 775
+        },
+        {
+          "context": {
+            "mask": 3335,
+            "deadline": 1
+          },
+          "mask": 3335
+        },
+        {
+          "context": {
+            "mask": 2823,
+            "deadline": 30
+          },
+          "mask": 2823
+        }
+      ],
+      "randomCalls": 1
+    },
+    {
+      "tick": 29,
+      "frameRandom": 4317,
+      "random": [
+        21536,
+        15101,
+        8616,
+        24055
+      ],
+      "contexts": [
+        {
+          "mask": 263,
+          "deadline": 28
+        },
+        {
+          "mask": 2567,
+          "deadline": 29
+        },
+        {
+          "mask": 1543,
+          "deadline": 30
+        },
+        {
+          "mask": 3591,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1287,
+            "deadline": 58
+          },
+          "mask": 263
+        },
+        {
+          "context": {
+            "mask": 2567,
+            "deadline": 58
+          },
+          "mask": 2567
+        },
+        {
+          "context": {
+            "mask": 1543,
+            "deadline": 30
+          },
+          "mask": 1543
+        },
+        {
+          "context": {
+            "mask": 3591,
+            "deadline": 30
+          },
+          "mask": 3591
+        }
+      ],
+      "randomCalls": 2
+    },
+    {
+      "tick": 30,
+      "frameRandom": 24894,
+      "random": [
+        29803,
+        26759,
+        9400,
+        13643
+      ],
+      "contexts": [
+        {
+          "mask": 2567,
+          "deadline": 29
+        },
+        {
+          "mask": 1031,
+          "deadline": 30
+        },
+        {
+          "mask": 3335,
+          "deadline": 31
+        },
+        {
+          "mask": 3591,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 2310,
+            "deadline": 92
+          },
+          "mask": 2567
+        },
+        {
+          "context": {
+            "mask": 1542,
+            "deadline": 92
+          },
+          "mask": 1031
+        },
+        {
+          "context": {
+            "mask": 3335,
+            "deadline": 31
+          },
+          "mask": 3335
+        },
+        {
+          "context": {
+            "mask": 1286,
+            "deadline": 92
+          },
+          "mask": 3591
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 31,
+      "frameRandom": 3486,
+      "random": [
+        25140,
+        25134,
+        134,
+        26288
+      ],
+      "contexts": [
+        {
+          "mask": 519,
+          "deadline": 30
+        },
+        {
+          "mask": 1287,
+          "deadline": 31
+        },
+        {
+          "mask": 1543,
+          "deadline": 32
+        },
+        {
+          "mask": 1543,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 2054,
+            "deadline": 61
+          },
+          "mask": 519
+        },
+        {
+          "context": {
+            "mask": 518,
+            "deadline": 61
+          },
+          "mask": 1287
+        },
+        {
+          "context": {
+            "mask": 1543,
+            "deadline": 32
+          },
+          "mask": 1543
+        },
+        {
+          "context": {
+            "mask": 518,
+            "deadline": 61
+          },
+          "mask": 1543
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 100,
+      "frameRandom": 10581,
+      "random": [
+        23233,
+        2783,
+        17024,
+        12891
+      ],
+      "contexts": [
+        {
+          "mask": 3335,
+          "deadline": 99
+        },
+        {
+          "mask": 775,
+          "deadline": 100
+        },
+        {
+          "mask": 2567,
+          "deadline": 101
+        },
+        {
+          "mask": 1287,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1030,
+            "deadline": 121
+          },
+          "mask": 3335
+        },
+        {
+          "context": {
+            "mask": 1542,
+            "deadline": 121
+          },
+          "mask": 775
+        },
+        {
+          "context": {
+            "mask": 2567,
+            "deadline": 101
+          },
+          "mask": 2567
+        },
+        {
+          "context": {
+            "mask": 1286,
+            "deadline": 121
+          },
+          "mask": 1287
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 200,
+      "frameRandom": 24049,
+      "random": [
+        25319,
+        22445,
+        7158,
+        19100
+      ],
+      "contexts": [
+        {
+          "mask": 2311,
+          "deadline": 199
+        },
+        {
+          "mask": 1799,
+          "deadline": 200
+        },
+        {
+          "mask": 3591,
+          "deadline": 201
+        },
+        {
+          "mask": 2055,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1542,
+            "deadline": 249
+          },
+          "mask": 2311
+        },
+        {
+          "context": {
+            "mask": 2566,
+            "deadline": 249
+          },
+          "mask": 1799
+        },
+        {
+          "context": {
+            "mask": 3591,
+            "deadline": 201
+          },
+          "mask": 3591
+        },
+        {
+          "context": {
+            "mask": 518,
+            "deadline": 249
+          },
+          "mask": 2055
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 0,
+      "frameRandom": 28576,
+      "random": [
+        11435,
+        17446,
+        28771,
+        29349
+      ],
+      "contexts": [
+        {
+          "mask": 519,
+          "deadline": -1
+        },
+        {
+          "mask": 3079,
+          "deadline": 0
+        },
+        {
+          "mask": 775,
+          "deadline": 1
+        },
+        {
+          "mask": 3847,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 519,
+            "deadline": -1
+          },
+          "mask": 519
+        },
+        {
+          "context": {
+            "mask": 2310,
+            "deadline": 32
+          },
+          "mask": 3079
+        },
+        {
+          "context": {
+            "mask": 775,
+            "deadline": 1
+          },
+          "mask": 775
+        },
+        {
+          "context": {
+            "mask": 3847,
+            "deadline": 30
+          },
+          "mask": 3847
+        }
+      ],
+      "randomCalls": 1
+    },
+    {
+      "tick": 29,
+      "frameRandom": 11209,
+      "random": [
+        23247,
+        16543,
+        15575,
+        31248
+      ],
+      "contexts": [
+        {
+          "mask": 2311,
+          "deadline": 28
+        },
+        {
+          "mask": 3079,
+          "deadline": 29
+        },
+        {
+          "mask": 3335,
+          "deadline": 30
+        },
+        {
+          "mask": 1287,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1542,
+            "deadline": 38
+          },
+          "mask": 2311
+        },
+        {
+          "context": {
+            "mask": 1542,
+            "deadline": 38
+          },
+          "mask": 3079
+        },
+        {
+          "context": {
+            "mask": 3335,
+            "deadline": 30
+          },
+          "mask": 3335
+        },
+        {
+          "context": {
+            "mask": 1287,
+            "deadline": 30
+          },
+          "mask": 1287
+        }
+      ],
+      "randomCalls": 2
+    },
+    {
+      "tick": 30,
+      "frameRandom": 32335,
+      "random": [
+        26207,
+        1729,
+        463,
+        23473
+      ],
+      "contexts": [
+        {
+          "mask": 1799,
+          "deadline": 29
+        },
+        {
+          "mask": 3079,
+          "deadline": 30
+        },
+        {
+          "mask": 1543,
+          "deadline": 31
+        },
+        {
+          "mask": 7,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1542,
+            "deadline": 45
+          },
+          "mask": 1799
+        },
+        {
+          "context": {
+            "mask": 1030,
+            "deadline": 45
+          },
+          "mask": 3079
+        },
+        {
+          "context": {
+            "mask": 1543,
+            "deadline": 31
+          },
+          "mask": 1543
+        },
+        {
+          "context": {
+            "mask": 1542,
+            "deadline": 45
+          },
+          "mask": 7
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 31,
+      "frameRandom": 10126,
+      "random": [
+        20966,
+        14670,
+        1875,
+        10698
+      ],
+      "contexts": [
+        {
+          "mask": 3847,
+          "deadline": 30
+        },
+        {
+          "mask": 2311,
+          "deadline": 31
+        },
+        {
+          "mask": 2567,
+          "deadline": 32
+        },
+        {
+          "mask": 2311,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 518,
+            "deadline": 45
+          },
+          "mask": 3847
+        },
+        {
+          "context": {
+            "mask": 518,
+            "deadline": 45
+          },
+          "mask": 2311
+        },
+        {
+          "context": {
+            "mask": 2567,
+            "deadline": 32
+          },
+          "mask": 2567
+        },
+        {
+          "context": {
+            "mask": 2310,
+            "deadline": 45
+          },
+          "mask": 2311
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 100,
+      "frameRandom": 27846,
+      "random": [
+        30832,
+        24249,
+        25973,
+        25919
+      ],
+      "contexts": [
+        {
+          "mask": 2823,
+          "deadline": 99
+        },
+        {
+          "mask": 3591,
+          "deadline": 100
+        },
+        {
+          "mask": 2311,
+          "deadline": 101
+        },
+        {
+          "mask": 263,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1286,
+            "deadline": 106
+          },
+          "mask": 2823
+        },
+        {
+          "context": {
+            "mask": 1030,
+            "deadline": 106
+          },
+          "mask": 3591
+        },
+        {
+          "context": {
+            "mask": 2311,
+            "deadline": 101
+          },
+          "mask": 2311
+        },
+        {
+          "context": {
+            "mask": 2566,
+            "deadline": 106
+          },
+          "mask": 263
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 200,
+      "frameRandom": 8818,
+      "random": [
+        13735,
+        18794,
+        6827,
+        20361
+      ],
+      "contexts": [
+        {
+          "mask": 2055,
+          "deadline": 199
+        },
+        {
+          "mask": 2823,
+          "deadline": 200
+        },
+        {
+          "mask": 1031,
+          "deadline": 201
+        },
+        {
+          "mask": 519,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1542,
+            "deadline": 250
+          },
+          "mask": 2055
+        },
+        {
+          "context": {
+            "mask": 262,
+            "deadline": 250
+          },
+          "mask": 2823
+        },
+        {
+          "context": {
+            "mask": 1031,
+            "deadline": 201
+          },
+          "mask": 1031
+        },
+        {
+          "context": {
+            "mask": 2310,
+            "deadline": 250
+          },
+          "mask": 519
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 0,
+      "frameRandom": 17323,
+      "random": [
+        30837,
+        28816,
+        1602,
+        29526
+      ],
+      "contexts": [
+        {
+          "mask": 3847,
+          "deadline": -1
+        },
+        {
+          "mask": 3591,
+          "deadline": 0
+        },
+        {
+          "mask": 3079,
+          "deadline": 1
+        },
+        {
+          "mask": 2567,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 3847,
+            "deadline": -1
+          },
+          "mask": 3847
+        },
+        {
+          "context": {
+            "mask": 2566,
+            "deadline": 43
+          },
+          "mask": 3591
+        },
+        {
+          "context": {
+            "mask": 3079,
+            "deadline": 1
+          },
+          "mask": 3079
+        },
+        {
+          "context": {
+            "mask": 2567,
+            "deadline": 30
+          },
+          "mask": 2567
+        }
+      ],
+      "randomCalls": 1
+    },
+    {
+      "tick": 29,
+      "frameRandom": 3375,
+      "random": [
+        13334,
+        23375,
+        2924,
+        26283
+      ],
+      "contexts": [
+        {
+          "mask": 2055,
+          "deadline": 28
+        },
+        {
+          "mask": 3079,
+          "deadline": 29
+        },
+        {
+          "mask": 2311,
+          "deadline": 30
+        },
+        {
+          "mask": 519,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 518,
+            "deadline": 76
+          },
+          "mask": 2055
+        },
+        {
+          "context": {
+            "mask": 1542,
+            "deadline": 76
+          },
+          "mask": 3079
+        },
+        {
+          "context": {
+            "mask": 2311,
+            "deadline": 30
+          },
+          "mask": 2311
+        },
+        {
+          "context": {
+            "mask": 519,
+            "deadline": 30
+          },
+          "mask": 519
+        }
+      ],
+      "randomCalls": 2
+    },
+    {
+      "tick": 30,
+      "frameRandom": 13056,
+      "random": [
+        9153,
+        549,
+        12853,
+        20602
+      ],
+      "contexts": [
+        {
+          "mask": 3847,
+          "deadline": 29
+        },
+        {
+          "mask": 1543,
+          "deadline": 30
+        },
+        {
+          "mask": 2567,
+          "deadline": 31
+        },
+        {
+          "mask": 3591,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1030,
+            "deadline": 30
+          },
+          "mask": 3847
+        },
+        {
+          "context": {
+            "mask": 2566,
+            "deadline": 30
+          },
+          "mask": 1543
+        },
+        {
+          "context": {
+            "mask": 2567,
+            "deadline": 31
+          },
+          "mask": 2567
+        },
+        {
+          "context": {
+            "mask": 2566,
+            "deadline": 30
+          },
+          "mask": 3591
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 31,
+      "frameRandom": 28377,
+      "random": [
+        26731,
+        32510,
+        11525,
+        24448
+      ],
+      "contexts": [
+        {
+          "mask": 3335,
+          "deadline": 30
+        },
+        {
+          "mask": 775,
+          "deadline": 31
+        },
+        {
+          "mask": 1287,
+          "deadline": 32
+        },
+        {
+          "mask": 3079,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 2310,
+            "deadline": 56
+          },
+          "mask": 3335
+        },
+        {
+          "context": {
+            "mask": 518,
+            "deadline": 56
+          },
+          "mask": 775
+        },
+        {
+          "context": {
+            "mask": 1287,
+            "deadline": 32
+          },
+          "mask": 1287
+        },
+        {
+          "context": {
+            "mask": 2566,
+            "deadline": 56
+          },
+          "mask": 3079
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 100,
+      "frameRandom": 15533,
+      "random": [
+        13748,
+        4978,
+        25278,
+        2367
+      ],
+      "contexts": [
+        {
+          "mask": 3079,
+          "deadline": 99
+        },
+        {
+          "mask": 7,
+          "deadline": 100
+        },
+        {
+          "mask": 2055,
+          "deadline": 101
+        },
+        {
+          "mask": 1543,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 2054,
+            "deadline": 145
+          },
+          "mask": 3079
+        },
+        {
+          "context": {
+            "mask": 262,
+            "deadline": 145
+          },
+          "mask": 7
+        },
+        {
+          "context": {
+            "mask": 2055,
+            "deadline": 101
+          },
+          "mask": 2055
+        },
+        {
+          "context": {
+            "mask": 518,
+            "deadline": 145
+          },
+          "mask": 1543
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 200,
+      "frameRandom": 27376,
+      "random": [
+        32564,
+        3119,
+        11613,
+        25760
+      ],
+      "contexts": [
+        {
+          "mask": 3847,
+          "deadline": 199
+        },
+        {
+          "mask": 2567,
+          "deadline": 200
+        },
+        {
+          "mask": 2567,
+          "deadline": 201
+        },
+        {
+          "mask": 3079,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 2054,
+            "deadline": 248
+          },
+          "mask": 3847
+        },
+        {
+          "context": {
+            "mask": 1542,
+            "deadline": 248
+          },
+          "mask": 2567
+        },
+        {
+          "context": {
+            "mask": 2567,
+            "deadline": 201
+          },
+          "mask": 2567
+        },
+        {
+          "context": {
+            "mask": 2566,
+            "deadline": 248
+          },
+          "mask": 3079
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 0,
+      "frameRandom": 3088,
+      "random": [
+        11847,
+        14781,
+        9611,
+        20456
+      ],
+      "contexts": [
+        {
+          "mask": 7,
+          "deadline": -1
+        },
+        {
+          "mask": 3335,
+          "deadline": 0
+        },
+        {
+          "mask": 3847,
+          "deadline": 1
+        },
+        {
+          "mask": 3591,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 7,
+            "deadline": -1
+          },
+          "mask": 7
+        },
+        {
+          "context": {
+            "mask": 1542,
+            "deadline": 16
+          },
+          "mask": 3335
+        },
+        {
+          "context": {
+            "mask": 3847,
+            "deadline": 1
+          },
+          "mask": 3847
+        },
+        {
+          "context": {
+            "mask": 3591,
+            "deadline": 30
+          },
+          "mask": 3591
+        }
+      ],
+      "randomCalls": 1
+    },
+    {
+      "tick": 29,
+      "frameRandom": 10379,
+      "random": [
+        31305,
+        20143,
+        14012,
+        23700
+      ],
+      "contexts": [
+        {
+          "mask": 2823,
+          "deadline": 28
+        },
+        {
+          "mask": 3591,
+          "deadline": 29
+        },
+        {
+          "mask": 3079,
+          "deadline": 30
+        },
+        {
+          "mask": 519,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1031,
+            "deadline": 40
+          },
+          "mask": 2823
+        },
+        {
+          "context": {
+            "mask": 1543,
+            "deadline": 40
+          },
+          "mask": 3591
+        },
+        {
+          "context": {
+            "mask": 3079,
+            "deadline": 30
+          },
+          "mask": 3079
+        },
+        {
+          "context": {
+            "mask": 519,
+            "deadline": 30
+          },
+          "mask": 519
+        }
+      ],
+      "randomCalls": 2
+    },
+    {
+      "tick": 30,
+      "frameRandom": 1699,
+      "random": [
+        2988,
+        24862,
+        27622,
+        11809
+      ],
+      "contexts": [
+        {
+          "mask": 7,
+          "deadline": 29
+        },
+        {
+          "mask": 3591,
+          "deadline": 30
+        },
+        {
+          "mask": 3847,
+          "deadline": 31
+        },
+        {
+          "mask": 2823,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 2054,
+            "deadline": 65
+          },
+          "mask": 7
+        },
+        {
+          "context": {
+            "mask": 518,
+            "deadline": 65
+          },
+          "mask": 3591
+        },
+        {
+          "context": {
+            "mask": 3847,
+            "deadline": 31
+          },
+          "mask": 3847
+        },
+        {
+          "context": {
+            "mask": 518,
+            "deadline": 65
+          },
+          "mask": 2823
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 31,
+      "frameRandom": 3639,
+      "random": [
+        20362,
+        10661,
+        13357,
+        12663
+      ],
+      "contexts": [
+        {
+          "mask": 2567,
+          "deadline": 30
+        },
+        {
+          "mask": 1031,
+          "deadline": 31
+        },
+        {
+          "mask": 3591,
+          "deadline": 32
+        },
+        {
+          "mask": 1287,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 262,
+            "deadline": 86
+          },
+          "mask": 2567
+        },
+        {
+          "context": {
+            "mask": 2566,
+            "deadline": 86
+          },
+          "mask": 1031
+        },
+        {
+          "context": {
+            "mask": 3591,
+            "deadline": 32
+          },
+          "mask": 3591
+        },
+        {
+          "context": {
+            "mask": 2566,
+            "deadline": 86
+          },
+          "mask": 1287
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 100,
+      "frameRandom": 4325,
+      "random": [
+        11382,
+        25952,
+        17083,
+        15033
+      ],
+      "contexts": [
+        {
+          "mask": 1799,
+          "deadline": 99
+        },
+        {
+          "mask": 2567,
+          "deadline": 100
+        },
+        {
+          "mask": 2823,
+          "deadline": 101
+        },
+        {
+          "mask": 519,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 519,
+            "deadline": 137
+          },
+          "mask": 1799
+        },
+        {
+          "context": {
+            "mask": 1287,
+            "deadline": 137
+          },
+          "mask": 2567
+        },
+        {
+          "context": {
+            "mask": 2823,
+            "deadline": 101
+          },
+          "mask": 2823
+        },
+        {
+          "context": {
+            "mask": 2311,
+            "deadline": 137
+          },
+          "mask": 519
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 200,
+      "frameRandom": 26530,
+      "random": [
+        22316,
+        6861,
+        17909,
+        10298
+      ],
+      "contexts": [
+        {
+          "mask": 3079,
+          "deadline": 199
+        },
+        {
+          "mask": 1799,
+          "deadline": 200
+        },
+        {
+          "mask": 3591,
+          "deadline": 201
+        },
+        {
+          "mask": 1543,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 2054,
+            "deadline": 234
+          },
+          "mask": 3079
+        },
+        {
+          "context": {
+            "mask": 2566,
+            "deadline": 234
+          },
+          "mask": 1799
+        },
+        {
+          "context": {
+            "mask": 3591,
+            "deadline": 201
+          },
+          "mask": 3591
+        },
+        {
+          "context": {
+            "mask": 2566,
+            "deadline": 234
+          },
+          "mask": 1543
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 0,
+      "frameRandom": 8222,
+      "random": [
+        10866,
+        2075,
+        27425,
+        14735
+      ],
+      "contexts": [
+        {
+          "mask": 2823,
+          "deadline": -1
+        },
+        {
+          "mask": 519,
+          "deadline": 0
+        },
+        {
+          "mask": 2311,
+          "deadline": 1
+        },
+        {
+          "mask": 2055,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 2823,
+            "deadline": -1
+          },
+          "mask": 2823
+        },
+        {
+          "context": {
+            "mask": 263,
+            "deadline": 30
+          },
+          "mask": 519
+        },
+        {
+          "context": {
+            "mask": 2311,
+            "deadline": 1
+          },
+          "mask": 2311
+        },
+        {
+          "context": {
+            "mask": 2055,
+            "deadline": 30
+          },
+          "mask": 2055
+        }
+      ],
+      "randomCalls": 1
+    },
+    {
+      "tick": 29,
+      "frameRandom": 26089,
+      "random": [
+        31042,
+        2168,
+        27605,
+        16589
+      ],
+      "contexts": [
+        {
+          "mask": 519,
+          "deadline": 28
+        },
+        {
+          "mask": 1543,
+          "deadline": 29
+        },
+        {
+          "mask": 1287,
+          "deadline": 30
+        },
+        {
+          "mask": 2055,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 262,
+            "deadline": 70
+          },
+          "mask": 519
+        },
+        {
+          "context": {
+            "mask": 1286,
+            "deadline": 70
+          },
+          "mask": 1543
+        },
+        {
+          "context": {
+            "mask": 1287,
+            "deadline": 30
+          },
+          "mask": 1287
+        },
+        {
+          "context": {
+            "mask": 2055,
+            "deadline": 30
+          },
+          "mask": 2055
+        }
+      ],
+      "randomCalls": 2
+    },
+    {
+      "tick": 30,
+      "frameRandom": 18298,
+      "random": [
+        1604,
+        17491,
+        10158,
+        7169
+      ],
+      "contexts": [
+        {
+          "mask": 3591,
+          "deadline": 29
+        },
+        {
+          "mask": 1543,
+          "deadline": 30
+        },
+        {
+          "mask": 2055,
+          "deadline": 31
+        },
+        {
+          "mask": 3079,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 2054,
+            "deadline": 88
+          },
+          "mask": 3591
+        },
+        {
+          "context": {
+            "mask": 2310,
+            "deadline": 88
+          },
+          "mask": 1543
+        },
+        {
+          "context": {
+            "mask": 2055,
+            "deadline": 31
+          },
+          "mask": 2055
+        },
+        {
+          "context": {
+            "mask": 518,
+            "deadline": 88
+          },
+          "mask": 3079
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 31,
+      "frameRandom": 12352,
+      "random": [
+        3399,
+        29397,
+        27265,
+        20801
+      ],
+      "contexts": [
+        {
+          "mask": 3079,
+          "deadline": 30
+        },
+        {
+          "mask": 3335,
+          "deadline": 31
+        },
+        {
+          "mask": 1799,
+          "deadline": 32
+        },
+        {
+          "mask": 3079,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1543,
+            "deadline": 31
+          },
+          "mask": 3079
+        },
+        {
+          "context": {
+            "mask": 2567,
+            "deadline": 31
+          },
+          "mask": 3335
+        },
+        {
+          "context": {
+            "mask": 1799,
+            "deadline": 32
+          },
+          "mask": 1799
+        },
+        {
+          "context": {
+            "mask": 1031,
+            "deadline": 31
+          },
+          "mask": 3079
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 100,
+      "frameRandom": 9331,
+      "random": [
+        12707,
+        10881,
+        30894,
+        32114
+      ],
+      "contexts": [
+        {
+          "mask": 2823,
+          "deadline": 99
+        },
+        {
+          "mask": 263,
+          "deadline": 100
+        },
+        {
+          "mask": 1543,
+          "deadline": 101
+        },
+        {
+          "mask": 1287,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 2310,
+            "deadline": 151
+          },
+          "mask": 2823
+        },
+        {
+          "context": {
+            "mask": 1030,
+            "deadline": 151
+          },
+          "mask": 263
+        },
+        {
+          "context": {
+            "mask": 1543,
+            "deadline": 101
+          },
+          "mask": 1543
+        },
+        {
+          "context": {
+            "mask": 518,
+            "deadline": 151
+          },
+          "mask": 1287
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 200,
+      "frameRandom": 23782,
+      "random": [
+        30357,
+        22350,
+        4225,
+        5481
+      ],
+      "contexts": [
+        {
+          "mask": 7,
+          "deadline": 199
+        },
+        {
+          "mask": 3847,
+          "deadline": 200
+        },
+        {
+          "mask": 2055,
+          "deadline": 201
+        },
+        {
+          "mask": 2055,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 2566,
+            "deadline": 238
+          },
+          "mask": 7
+        },
+        {
+          "context": {
+            "mask": 518,
+            "deadline": 238
+          },
+          "mask": 3847
+        },
+        {
+          "context": {
+            "mask": 2055,
+            "deadline": 201
+          },
+          "mask": 2055
+        },
+        {
+          "context": {
+            "mask": 1030,
+            "deadline": 238
+          },
+          "mask": 2055
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 0,
+      "frameRandom": 22766,
+      "random": [
+        13591,
+        10862,
+        10618,
+        26948
+      ],
+      "contexts": [
+        {
+          "mask": 2823,
+          "deadline": -1
+        },
+        {
+          "mask": 2567,
+          "deadline": 0
+        },
+        {
+          "mask": 3335,
+          "deadline": 1
+        },
+        {
+          "mask": 1031,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 2823,
+            "deadline": -1
+          },
+          "mask": 2823
+        },
+        {
+          "context": {
+            "mask": 1543,
+            "deadline": 46
+          },
+          "mask": 2567
+        },
+        {
+          "context": {
+            "mask": 3335,
+            "deadline": 1
+          },
+          "mask": 3335
+        },
+        {
+          "context": {
+            "mask": 1031,
+            "deadline": 30
+          },
+          "mask": 1031
+        }
+      ],
+      "randomCalls": 1
+    },
+    {
+      "tick": 29,
+      "frameRandom": 29697,
+      "random": [
+        18178,
+        22803,
+        22996,
+        7784
+      ],
+      "contexts": [
+        {
+          "mask": 1031,
+          "deadline": 28
+        },
+        {
+          "mask": 3847,
+          "deadline": 29
+        },
+        {
+          "mask": 1287,
+          "deadline": 30
+        },
+        {
+          "mask": 519,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 262,
+            "deadline": 30
+          },
+          "mask": 1031
+        },
+        {
+          "context": {
+            "mask": 2310,
+            "deadline": 30
+          },
+          "mask": 3847
+        },
+        {
+          "context": {
+            "mask": 1287,
+            "deadline": 30
+          },
+          "mask": 1287
+        },
+        {
+          "context": {
+            "mask": 519,
+            "deadline": 30
+          },
+          "mask": 519
+        }
+      ],
+      "randomCalls": 2
+    },
+    {
+      "tick": 30,
+      "frameRandom": 1221,
+      "random": [
+        18586,
+        12437,
+        32626,
+        29786
+      ],
+      "contexts": [
+        {
+          "mask": 263,
+          "deadline": 29
+        },
+        {
+          "mask": 1287,
+          "deadline": 30
+        },
+        {
+          "mask": 1799,
+          "deadline": 31
+        },
+        {
+          "mask": 1031,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 262,
+            "deadline": 35
+          },
+          "mask": 263
+        },
+        {
+          "context": {
+            "mask": 2566,
+            "deadline": 35
+          },
+          "mask": 1287
+        },
+        {
+          "context": {
+            "mask": 1799,
+            "deadline": 31
+          },
+          "mask": 1799
+        },
+        {
+          "context": {
+            "mask": 262,
+            "deadline": 35
+          },
+          "mask": 1031
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 31,
+      "frameRandom": 18175,
+      "random": [
+        3447,
+        10703,
+        31269,
+        4576
+      ],
+      "contexts": [
+        {
+          "mask": 7,
+          "deadline": 30
+        },
+        {
+          "mask": 3847,
+          "deadline": 31
+        },
+        {
+          "mask": 519,
+          "deadline": 32
+        },
+        {
+          "mask": 1543,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1542,
+            "deadline": 94
+          },
+          "mask": 7
+        },
+        {
+          "context": {
+            "mask": 1542,
+            "deadline": 94
+          },
+          "mask": 3847
+        },
+        {
+          "context": {
+            "mask": 519,
+            "deadline": 32
+          },
+          "mask": 519
+        },
+        {
+          "context": {
+            "mask": 2566,
+            "deadline": 94
+          },
+          "mask": 1543
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 100,
+      "frameRandom": 29544,
+      "random": [
+        22296,
+        30880,
+        14265,
+        3262
+      ],
+      "contexts": [
+        {
+          "mask": 7,
+          "deadline": 99
+        },
+        {
+          "mask": 3591,
+          "deadline": 100
+        },
+        {
+          "mask": 3847,
+          "deadline": 101
+        },
+        {
+          "mask": 775,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1286,
+            "deadline": 140
+          },
+          "mask": 7
+        },
+        {
+          "context": {
+            "mask": 1286,
+            "deadline": 140
+          },
+          "mask": 3591
+        },
+        {
+          "context": {
+            "mask": 3847,
+            "deadline": 101
+          },
+          "mask": 3847
+        },
+        {
+          "context": {
+            "mask": 1030,
+            "deadline": 140
+          },
+          "mask": 775
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 200,
+      "frameRandom": 16438,
+      "random": [
+        2057,
+        2476,
+        4842,
+        20886
+      ],
+      "contexts": [
+        {
+          "mask": 2055,
+          "deadline": 199
+        },
+        {
+          "mask": 519,
+          "deadline": 200
+        },
+        {
+          "mask": 1031,
+          "deadline": 201
+        },
+        {
+          "mask": 2567,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1031,
+            "deadline": 254
+          },
+          "mask": 2055
+        },
+        {
+          "context": {
+            "mask": 2055,
+            "deadline": 254
+          },
+          "mask": 519
+        },
+        {
+          "context": {
+            "mask": 1031,
+            "deadline": 201
+          },
+          "mask": 1031
+        },
+        {
+          "context": {
+            "mask": 263,
+            "deadline": 254
+          },
+          "mask": 2567
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 0,
+      "frameRandom": 10973,
+      "random": [
+        8449,
+        10114,
+        51,
+        23195
+      ],
+      "contexts": [
+        {
+          "mask": 3591,
+          "deadline": -1
+        },
+        {
+          "mask": 3079,
+          "deadline": 0
+        },
+        {
+          "mask": 2055,
+          "deadline": 1
+        },
+        {
+          "mask": 1799,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 3591,
+            "deadline": -1
+          },
+          "mask": 3591
+        },
+        {
+          "context": {
+            "mask": 1030,
+            "deadline": 29
+          },
+          "mask": 3079
+        },
+        {
+          "context": {
+            "mask": 2055,
+            "deadline": 1
+          },
+          "mask": 2055
+        },
+        {
+          "context": {
+            "mask": 1799,
+            "deadline": 30
+          },
+          "mask": 1799
+        }
+      ],
+      "randomCalls": 1
+    },
+    {
+      "tick": 29,
+      "frameRandom": 11090,
+      "random": [
+        15874,
+        30052,
+        27305,
+        31990
+      ],
+      "contexts": [
+        {
+          "mask": 1287,
+          "deadline": 28
+        },
+        {
+          "mask": 519,
+          "deadline": 29
+        },
+        {
+          "mask": 519,
+          "deadline": 30
+        },
+        {
+          "mask": 2567,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 262,
+            "deadline": 47
+          },
+          "mask": 1287
+        },
+        {
+          "context": {
+            "mask": 2054,
+            "deadline": 47
+          },
+          "mask": 519
+        },
+        {
+          "context": {
+            "mask": 519,
+            "deadline": 30
+          },
+          "mask": 519
+        },
+        {
+          "context": {
+            "mask": 2567,
+            "deadline": 30
+          },
+          "mask": 2567
+        }
+      ],
+      "randomCalls": 2
+    },
+    {
+      "tick": 30,
+      "frameRandom": 1676,
+      "random": [
+        2359,
+        28985,
+        7332,
+        23117
+      ],
+      "contexts": [
+        {
+          "mask": 263,
+          "deadline": 29
+        },
+        {
+          "mask": 1287,
+          "deadline": 30
+        },
+        {
+          "mask": 3079,
+          "deadline": 31
+        },
+        {
+          "mask": 775,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1542,
+            "deadline": 42
+          },
+          "mask": 263
+        },
+        {
+          "context": {
+            "mask": 1030,
+            "deadline": 42
+          },
+          "mask": 1287
+        },
+        {
+          "context": {
+            "mask": 3079,
+            "deadline": 31
+          },
+          "mask": 3079
+        },
+        {
+          "context": {
+            "mask": 2054,
+            "deadline": 42
+          },
+          "mask": 775
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 31,
+      "frameRandom": 3646,
+      "random": [
+        18209,
+        30510,
+        1864,
+        22106
+      ],
+      "contexts": [
+        {
+          "mask": 3847,
+          "deadline": 30
+        },
+        {
+          "mask": 1287,
+          "deadline": 31
+        },
+        {
+          "mask": 1031,
+          "deadline": 32
+        },
+        {
+          "mask": 2055,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1030,
+            "deadline": 93
+          },
+          "mask": 3847
+        },
+        {
+          "context": {
+            "mask": 518,
+            "deadline": 93
+          },
+          "mask": 1287
+        },
+        {
+          "context": {
+            "mask": 1031,
+            "deadline": 32
+          },
+          "mask": 1031
+        },
+        {
+          "context": {
+            "mask": 1286,
+            "deadline": 93
+          },
+          "mask": 2055
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 100,
+      "frameRandom": 15527,
+      "random": [
+        3321,
+        22175,
+        14040,
+        23727
+      ],
+      "contexts": [
+        {
+          "mask": 3335,
+          "deadline": 99
+        },
+        {
+          "mask": 3335,
+          "deadline": 100
+        },
+        {
+          "mask": 3335,
+          "deadline": 101
+        },
+        {
+          "mask": 7,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1030,
+            "deadline": 139
+          },
+          "mask": 3335
+        },
+        {
+          "context": {
+            "mask": 1542,
+            "deadline": 139
+          },
+          "mask": 3335
+        },
+        {
+          "context": {
+            "mask": 3335,
+            "deadline": 101
+          },
+          "mask": 3335
+        },
+        {
+          "context": {
+            "mask": 1286,
+            "deadline": 139
+          },
+          "mask": 7
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 200,
+      "frameRandom": 17235,
+      "random": [
+        17590,
+        30063,
+        15149,
+        19566
+      ],
+      "contexts": [
+        {
+          "mask": 3847,
+          "deadline": 199
+        },
+        {
+          "mask": 3079,
+          "deadline": 200
+        },
+        {
+          "mask": 1799,
+          "deadline": 201
+        },
+        {
+          "mask": 1031,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 518,
+            "deadline": 219
+          },
+          "mask": 3847
+        },
+        {
+          "context": {
+            "mask": 1542,
+            "deadline": 219
+          },
+          "mask": 3079
+        },
+        {
+          "context": {
+            "mask": 1799,
+            "deadline": 201
+          },
+          "mask": 1799
+        },
+        {
+          "context": {
+            "mask": 2566,
+            "deadline": 219
+          },
+          "mask": 1031
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 0,
+      "frameRandom": 6616,
+      "random": [
+        13351,
+        29412,
+        823,
+        20564
+      ],
+      "contexts": [
+        {
+          "mask": 1799,
+          "deadline": -1
+        },
+        {
+          "mask": 2055,
+          "deadline": 0
+        },
+        {
+          "mask": 2311,
+          "deadline": 1
+        },
+        {
+          "mask": 2055,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1799,
+            "deadline": -1
+          },
+          "mask": 1799
+        },
+        {
+          "context": {
+            "mask": 1542,
+            "deadline": 24
+          },
+          "mask": 2055
+        },
+        {
+          "context": {
+            "mask": 2311,
+            "deadline": 1
+          },
+          "mask": 2311
+        },
+        {
+          "context": {
+            "mask": 2055,
+            "deadline": 30
+          },
+          "mask": 2055
+        }
+      ],
+      "randomCalls": 1
+    },
+    {
+      "tick": 29,
+      "frameRandom": 696,
+      "random": [
+        5410,
+        30637,
+        24293,
+        12416
+      ],
+      "contexts": [
+        {
+          "mask": 519,
+          "deadline": 28
+        },
+        {
+          "mask": 519,
+          "deadline": 29
+        },
+        {
+          "mask": 263,
+          "deadline": 30
+        },
+        {
+          "mask": 2311,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 262,
+            "deadline": 85
+          },
+          "mask": 519
+        },
+        {
+          "context": {
+            "mask": 2566,
+            "deadline": 85
+          },
+          "mask": 519
+        },
+        {
+          "context": {
+            "mask": 263,
+            "deadline": 30
+          },
+          "mask": 263
+        },
+        {
+          "context": {
+            "mask": 2311,
+            "deadline": 30
+          },
+          "mask": 2311
+        }
+      ],
+      "randomCalls": 2
+    },
+    {
+      "tick": 30,
+      "frameRandom": 5853,
+      "random": [
+        27306,
+        13891,
+        32320,
+        17455
+      ],
+      "contexts": [
+        {
+          "mask": 519,
+          "deadline": 29
+        },
+        {
+          "mask": 3591,
+          "deadline": 30
+        },
+        {
+          "mask": 7,
+          "deadline": 31
+        },
+        {
+          "mask": 3591,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 262,
+            "deadline": 59
+          },
+          "mask": 519
+        },
+        {
+          "context": {
+            "mask": 2310,
+            "deadline": 59
+          },
+          "mask": 3591
+        },
+        {
+          "context": {
+            "mask": 7,
+            "deadline": 31
+          },
+          "mask": 7
+        },
+        {
+          "context": {
+            "mask": 1286,
+            "deadline": 59
+          },
+          "mask": 3591
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 31,
+      "frameRandom": 10815,
+      "random": [
+        20610,
+        26894,
+        21022,
+        31365
+      ],
+      "contexts": [
+        {
+          "mask": 3079,
+          "deadline": 30
+        },
+        {
+          "mask": 2823,
+          "deadline": 31
+        },
+        {
+          "mask": 2311,
+          "deadline": 32
+        },
+        {
+          "mask": 2823,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 262,
+            "deadline": 94
+          },
+          "mask": 3079
+        },
+        {
+          "context": {
+            "mask": 518,
+            "deadline": 94
+          },
+          "mask": 2823
+        },
+        {
+          "context": {
+            "mask": 2311,
+            "deadline": 32
+          },
+          "mask": 2311
+        },
+        {
+          "context": {
+            "mask": 518,
+            "deadline": 94
+          },
+          "mask": 2823
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 100,
+      "frameRandom": 16956,
+      "random": [
+        24584,
+        2143,
+        1064,
+        19332
+      ],
+      "contexts": [
+        {
+          "mask": 3079,
+          "deadline": 99
+        },
+        {
+          "mask": 1031,
+          "deadline": 100
+        },
+        {
+          "mask": 3847,
+          "deadline": 101
+        },
+        {
+          "mask": 775,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1286,
+            "deadline": 160
+          },
+          "mask": 3079
+        },
+        {
+          "context": {
+            "mask": 1542,
+            "deadline": 160
+          },
+          "mask": 1031
+        },
+        {
+          "context": {
+            "mask": 3847,
+            "deadline": 101
+          },
+          "mask": 3847
+        },
+        {
+          "context": {
+            "mask": 1286,
+            "deadline": 160
+          },
+          "mask": 775
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 200,
+      "frameRandom": 26011,
+      "random": [
+        7464,
+        4001,
+        10347,
+        5939
+      ],
+      "contexts": [
+        {
+          "mask": 1031,
+          "deadline": 199
+        },
+        {
+          "mask": 2567,
+          "deadline": 200
+        },
+        {
+          "mask": 2567,
+          "deadline": 201
+        },
+        {
+          "mask": 2823,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1286,
+            "deadline": 227
+          },
+          "mask": 1031
+        },
+        {
+          "context": {
+            "mask": 1030,
+            "deadline": 227
+          },
+          "mask": 2567
+        },
+        {
+          "context": {
+            "mask": 2567,
+            "deadline": 201
+          },
+          "mask": 2567
+        },
+        {
+          "context": {
+            "mask": 2310,
+            "deadline": 227
+          },
+          "mask": 2823
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 0,
+      "frameRandom": 9588,
+      "random": [
+        2103,
+        21067,
+        8384,
+        27439
+      ],
+      "contexts": [
+        {
+          "mask": 2823,
+          "deadline": -1
+        },
+        {
+          "mask": 1287,
+          "deadline": 0
+        },
+        {
+          "mask": 2823,
+          "deadline": 1
+        },
+        {
+          "mask": 3591,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 2823,
+            "deadline": -1
+          },
+          "mask": 2823
+        },
+        {
+          "context": {
+            "mask": 1542,
+            "deadline": 52
+          },
+          "mask": 1287
+        },
+        {
+          "context": {
+            "mask": 2823,
+            "deadline": 1
+          },
+          "mask": 2823
+        },
+        {
+          "context": {
+            "mask": 3591,
+            "deadline": 30
+          },
+          "mask": 3591
+        }
+      ],
+      "randomCalls": 1
+    },
+    {
+      "tick": 29,
+      "frameRandom": 12145,
+      "random": [
+        23251,
+        7133,
+        17570,
+        24769
+      ],
+      "contexts": [
+        {
+          "mask": 2567,
+          "deadline": 28
+        },
+        {
+          "mask": 1543,
+          "deadline": 29
+        },
+        {
+          "mask": 2567,
+          "deadline": 30
+        },
+        {
+          "mask": 775,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 2310,
+            "deadline": 78
+          },
+          "mask": 2567
+        },
+        {
+          "context": {
+            "mask": 2566,
+            "deadline": 78
+          },
+          "mask": 1543
+        },
+        {
+          "context": {
+            "mask": 2567,
+            "deadline": 30
+          },
+          "mask": 2567
+        },
+        {
+          "context": {
+            "mask": 775,
+            "deadline": 30
+          },
+          "mask": 775
+        }
+      ],
+      "randomCalls": 2
+    },
+    {
+      "tick": 30,
+      "frameRandom": 26595,
+      "random": [
+        2078,
+        27031,
+        16786,
+        5331
+      ],
+      "contexts": [
+        {
+          "mask": 1287,
+          "deadline": 29
+        },
+        {
+          "mask": 7,
+          "deadline": 30
+        },
+        {
+          "mask": 2055,
+          "deadline": 31
+        },
+        {
+          "mask": 3079,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 518,
+            "deadline": 65
+          },
+          "mask": 1287
+        },
+        {
+          "context": {
+            "mask": 1542,
+            "deadline": 65
+          },
+          "mask": 7
+        },
+        {
+          "context": {
+            "mask": 2055,
+            "deadline": 31
+          },
+          "mask": 2055
+        },
+        {
+          "context": {
+            "mask": 262,
+            "deadline": 65
+          },
+          "mask": 3079
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 31,
+      "frameRandom": 9196,
+      "random": [
+        29984,
+        14644,
+        18762,
+        13808
+      ],
+      "contexts": [
+        {
+          "mask": 2055,
+          "deadline": 30
+        },
+        {
+          "mask": 3847,
+          "deadline": 31
+        },
+        {
+          "mask": 775,
+          "deadline": 32
+        },
+        {
+          "mask": 263,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1286,
+            "deadline": 75
+          },
+          "mask": 2055
+        },
+        {
+          "context": {
+            "mask": 2054,
+            "deadline": 75
+          },
+          "mask": 3847
+        },
+        {
+          "context": {
+            "mask": 775,
+            "deadline": 32
+          },
+          "mask": 775
+        },
+        {
+          "context": {
+            "mask": 262,
+            "deadline": 75
+          },
+          "mask": 263
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 100,
+      "frameRandom": 29300,
+      "random": [
+        8247,
+        32246,
+        24732,
+        20971
+      ],
+      "contexts": [
+        {
+          "mask": 1543,
+          "deadline": 99
+        },
+        {
+          "mask": 775,
+          "deadline": 100
+        },
+        {
+          "mask": 1287,
+          "deadline": 101
+        },
+        {
+          "mask": 1543,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1542,
+            "deadline": 152
+          },
+          "mask": 1543
+        },
+        {
+          "context": {
+            "mask": 518,
+            "deadline": 152
+          },
+          "mask": 775
+        },
+        {
+          "context": {
+            "mask": 1287,
+            "deadline": 101
+          },
+          "mask": 1287
+        },
+        {
+          "context": {
+            "mask": 2054,
+            "deadline": 152
+          },
+          "mask": 1543
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 200,
+      "frameRandom": 1035,
+      "random": [
+        15126,
+        27607,
+        16968,
+        7056
+      ],
+      "contexts": [
+        {
+          "mask": 263,
+          "deadline": 199
+        },
+        {
+          "mask": 2567,
+          "deadline": 200
+        },
+        {
+          "mask": 1543,
+          "deadline": 201
+        },
+        {
+          "mask": 775,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 518,
+            "deadline": 211
+          },
+          "mask": 263
+        },
+        {
+          "context": {
+            "mask": 1542,
+            "deadline": 211
+          },
+          "mask": 2567
+        },
+        {
+          "context": {
+            "mask": 1543,
+            "deadline": 201
+          },
+          "mask": 1543
+        },
+        {
+          "context": {
+            "mask": 1286,
+            "deadline": 211
+          },
+          "mask": 775
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 0,
+      "frameRandom": 12899,
+      "random": [
+        26927,
+        21219,
+        6760,
+        28282
+      ],
+      "contexts": [
+        {
+          "mask": 3335,
+          "deadline": -1
+        },
+        {
+          "mask": 263,
+          "deadline": 0
+        },
+        {
+          "mask": 775,
+          "deadline": 1
+        },
+        {
+          "mask": 519,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 3335,
+            "deadline": -1
+          },
+          "mask": 3335
+        },
+        {
+          "context": {
+            "mask": 1542,
+            "deadline": 35
+          },
+          "mask": 263
+        },
+        {
+          "context": {
+            "mask": 775,
+            "deadline": 1
+          },
+          "mask": 775
+        },
+        {
+          "context": {
+            "mask": 519,
+            "deadline": 30
+          },
+          "mask": 519
+        }
+      ],
+      "randomCalls": 1
+    },
+    {
+      "tick": 29,
+      "frameRandom": 28353,
+      "random": [
+        25714,
+        5734,
+        31057,
+        32190
+      ],
+      "contexts": [
+        {
+          "mask": 2567,
+          "deadline": 28
+        },
+        {
+          "mask": 1031,
+          "deadline": 29
+        },
+        {
+          "mask": 775,
+          "deadline": 30
+        },
+        {
+          "mask": 263,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 262,
+            "deadline": 30
+          },
+          "mask": 2567
+        },
+        {
+          "context": {
+            "mask": 518,
+            "deadline": 30
+          },
+          "mask": 1031
+        },
+        {
+          "context": {
+            "mask": 775,
+            "deadline": 30
+          },
+          "mask": 775
+        },
+        {
+          "context": {
+            "mask": 263,
+            "deadline": 30
+          },
+          "mask": 263
+        }
+      ],
+      "randomCalls": 2
+    },
+    {
+      "tick": 30,
+      "frameRandom": 4385,
+      "random": [
+        11931,
+        14583,
+        31576,
+        5485
+      ],
+      "contexts": [
+        {
+          "mask": 7,
+          "deadline": 29
+        },
+        {
+          "mask": 775,
+          "deadline": 30
+        },
+        {
+          "mask": 3847,
+          "deadline": 31
+        },
+        {
+          "mask": 7,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 2310,
+            "deadline": 63
+          },
+          "mask": 7
+        },
+        {
+          "context": {
+            "mask": 1542,
+            "deadline": 63
+          },
+          "mask": 775
+        },
+        {
+          "context": {
+            "mask": 3847,
+            "deadline": 31
+          },
+          "mask": 3847
+        },
+        {
+          "context": {
+            "mask": 1286,
+            "deadline": 63
+          },
+          "mask": 7
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 31,
+      "frameRandom": 5356,
+      "random": [
+        4088,
+        7884,
+        28280,
+        12941
+      ],
+      "contexts": [
+        {
+          "mask": 3847,
+          "deadline": 30
+        },
+        {
+          "mask": 1031,
+          "deadline": 31
+        },
+        {
+          "mask": 1543,
+          "deadline": 32
+        },
+        {
+          "mask": 3847,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1286,
+            "deadline": 75
+          },
+          "mask": 3847
+        },
+        {
+          "context": {
+            "mask": 2054,
+            "deadline": 75
+          },
+          "mask": 1031
+        },
+        {
+          "context": {
+            "mask": 1543,
+            "deadline": 32
+          },
+          "mask": 1543
+        },
+        {
+          "context": {
+            "mask": 1286,
+            "deadline": 75
+          },
+          "mask": 3847
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 100,
+      "frameRandom": 5907,
+      "random": [
+        15849,
+        29046,
+        27771,
+        3317
+      ],
+      "contexts": [
+        {
+          "mask": 1287,
+          "deadline": 99
+        },
+        {
+          "mask": 1287,
+          "deadline": 100
+        },
+        {
+          "mask": 1031,
+          "deadline": 101
+        },
+        {
+          "mask": 1543,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1030,
+            "deadline": 119
+          },
+          "mask": 1287
+        },
+        {
+          "context": {
+            "mask": 518,
+            "deadline": 119
+          },
+          "mask": 1287
+        },
+        {
+          "context": {
+            "mask": 1031,
+            "deadline": 101
+          },
+          "mask": 1031
+        },
+        {
+          "context": {
+            "mask": 2310,
+            "deadline": 119
+          },
+          "mask": 1543
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 200,
+      "frameRandom": 1560,
+      "random": [
+        9895,
+        8652,
+        4070,
+        28731
+      ],
+      "contexts": [
+        {
+          "mask": 2311,
+          "deadline": 199
+        },
+        {
+          "mask": 775,
+          "deadline": 200
+        },
+        {
+          "mask": 2311,
+          "deadline": 201
+        },
+        {
+          "mask": 519,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1542,
+            "deadline": 224
+          },
+          "mask": 2311
+        },
+        {
+          "context": {
+            "mask": 2054,
+            "deadline": 224
+          },
+          "mask": 775
+        },
+        {
+          "context": {
+            "mask": 2311,
+            "deadline": 201
+          },
+          "mask": 2311
+        },
+        {
+          "context": {
+            "mask": 518,
+            "deadline": 224
+          },
+          "mask": 519
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 0,
+      "frameRandom": 5295,
+      "random": [
+        7817,
+        14724,
+        3291,
+        5724
+      ],
+      "contexts": [
+        {
+          "mask": 3079,
+          "deadline": -1
+        },
+        {
+          "mask": 1543,
+          "deadline": 0
+        },
+        {
+          "mask": 1799,
+          "deadline": 1
+        },
+        {
+          "mask": 519,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 3079,
+            "deadline": -1
+          },
+          "mask": 3079
+        },
+        {
+          "context": {
+            "mask": 1030,
+            "deadline": 47
+          },
+          "mask": 1543
+        },
+        {
+          "context": {
+            "mask": 1799,
+            "deadline": 1
+          },
+          "mask": 1799
+        },
+        {
+          "context": {
+            "mask": 519,
+            "deadline": 30
+          },
+          "mask": 519
+        }
+      ],
+      "randomCalls": 1
+    },
+    {
+      "tick": 29,
+      "frameRandom": 26362,
+      "random": [
+        18804,
+        9849,
+        16518,
+        17590
+      ],
+      "contexts": [
+        {
+          "mask": 3591,
+          "deadline": 28
+        },
+        {
+          "mask": 1031,
+          "deadline": 29
+        },
+        {
+          "mask": 1799,
+          "deadline": 30
+        },
+        {
+          "mask": 1543,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 2054,
+            "deadline": 87
+          },
+          "mask": 3591
+        },
+        {
+          "context": {
+            "mask": 1030,
+            "deadline": 87
+          },
+          "mask": 1031
+        },
+        {
+          "context": {
+            "mask": 1799,
+            "deadline": 30
+          },
+          "mask": 1799
+        },
+        {
+          "context": {
+            "mask": 1543,
+            "deadline": 30
+          },
+          "mask": 1543
+        }
+      ],
+      "randomCalls": 2
+    },
+    {
+      "tick": 30,
+      "frameRandom": 28608,
+      "random": [
+        9570,
+        20152,
+        8353,
+        11915
+      ],
+      "contexts": [
+        {
+          "mask": 3591,
+          "deadline": 29
+        },
+        {
+          "mask": 3847,
+          "deadline": 30
+        },
+        {
+          "mask": 2823,
+          "deadline": 31
+        },
+        {
+          "mask": 2311,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 262,
+            "deadline": 30
+          },
+          "mask": 3591
+        },
+        {
+          "context": {
+            "mask": 1286,
+            "deadline": 30
+          },
+          "mask": 3847
+        },
+        {
+          "context": {
+            "mask": 2823,
+            "deadline": 31
+          },
+          "mask": 2823
+        },
+        {
+          "context": {
+            "mask": 1030,
+            "deadline": 30
+          },
+          "mask": 2311
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 31,
+      "frameRandom": 20669,
+      "random": [
+        9932,
+        12954,
+        27235,
+        18571
+      ],
+      "contexts": [
+        {
+          "mask": 3847,
+          "deadline": 30
+        },
+        {
+          "mask": 1543,
+          "deadline": 31
+        },
+        {
+          "mask": 1031,
+          "deadline": 32
+        },
+        {
+          "mask": 3847,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 2055,
+            "deadline": 92
+          },
+          "mask": 3847
+        },
+        {
+          "context": {
+            "mask": 263,
+            "deadline": 92
+          },
+          "mask": 1543
+        },
+        {
+          "context": {
+            "mask": 1031,
+            "deadline": 32
+          },
+          "mask": 1031
+        },
+        {
+          "context": {
+            "mask": 2311,
+            "deadline": 92
+          },
+          "mask": 3847
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 100,
+      "frameRandom": 5356,
+      "random": [
+        15994,
+        32731,
+        19483,
+        2575
+      ],
+      "contexts": [
+        {
+          "mask": 519,
+          "deadline": 99
+        },
+        {
+          "mask": 3079,
+          "deadline": 100
+        },
+        {
+          "mask": 2055,
+          "deadline": 101
+        },
+        {
+          "mask": 519,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 262,
+            "deadline": 144
+          },
+          "mask": 519
+        },
+        {
+          "context": {
+            "mask": 2310,
+            "deadline": 144
+          },
+          "mask": 3079
+        },
+        {
+          "context": {
+            "mask": 2055,
+            "deadline": 101
+          },
+          "mask": 2055
+        },
+        {
+          "context": {
+            "mask": 2310,
+            "deadline": 144
+          },
+          "mask": 519
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 200,
+      "frameRandom": 8884,
+      "random": [
+        12561,
+        31954,
+        10888,
+        11085
+      ],
+      "contexts": [
+        {
+          "mask": 7,
+          "deadline": 199
+        },
+        {
+          "mask": 519,
+          "deadline": 200
+        },
+        {
+          "mask": 3079,
+          "deadline": 201
+        },
+        {
+          "mask": 1287,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1030,
+            "deadline": 252
+          },
+          "mask": 7
+        },
+        {
+          "context": {
+            "mask": 262,
+            "deadline": 252
+          },
+          "mask": 519
+        },
+        {
+          "context": {
+            "mask": 3079,
+            "deadline": 201
+          },
+          "mask": 3079
+        },
+        {
+          "context": {
+            "mask": 1286,
+            "deadline": 252
+          },
+          "mask": 1287
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 0,
+      "frameRandom": 12274,
+      "random": [
+        23674,
+        5846,
+        27285,
+        4665
+      ],
+      "contexts": [
+        {
+          "mask": 2567,
+          "deadline": -1
+        },
+        {
+          "mask": 775,
+          "deadline": 0
+        },
+        {
+          "mask": 519,
+          "deadline": 1
+        },
+        {
+          "mask": 1031,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 2567,
+            "deadline": -1
+          },
+          "mask": 2567
+        },
+        {
+          "context": {
+            "mask": 262,
+            "deadline": 50
+          },
+          "mask": 775
+        },
+        {
+          "context": {
+            "mask": 519,
+            "deadline": 1
+          },
+          "mask": 519
+        },
+        {
+          "context": {
+            "mask": 1031,
+            "deadline": 30
+          },
+          "mask": 1031
+        }
+      ],
+      "randomCalls": 1
+    },
+    {
+      "tick": 29,
+      "frameRandom": 22456,
+      "random": [
+        6686,
+        16594,
+        1764,
+        29213
+      ],
+      "contexts": [
+        {
+          "mask": 2055,
+          "deadline": 28
+        },
+        {
+          "mask": 263,
+          "deadline": 29
+        },
+        {
+          "mask": 1287,
+          "deadline": 30
+        },
+        {
+          "mask": 2567,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 518,
+            "deadline": 85
+          },
+          "mask": 2055
+        },
+        {
+          "context": {
+            "mask": 262,
+            "deadline": 85
+          },
+          "mask": 263
+        },
+        {
+          "context": {
+            "mask": 1287,
+            "deadline": 30
+          },
+          "mask": 1287
+        },
+        {
+          "context": {
+            "mask": 2567,
+            "deadline": 30
+          },
+          "mask": 2567
+        }
+      ],
+      "randomCalls": 2
+    },
+    {
+      "tick": 30,
+      "frameRandom": 16272,
+      "random": [
+        8628,
+        8675,
+        1045,
+        23648
+      ],
+      "contexts": [
+        {
+          "mask": 1543,
+          "deadline": 29
+        },
+        {
+          "mask": 2823,
+          "deadline": 30
+        },
+        {
+          "mask": 3335,
+          "deadline": 31
+        },
+        {
+          "mask": 2311,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 2054,
+            "deadline": 46
+          },
+          "mask": 1543
+        },
+        {
+          "context": {
+            "mask": 2310,
+            "deadline": 46
+          },
+          "mask": 2823
+        },
+        {
+          "context": {
+            "mask": 3335,
+            "deadline": 31
+          },
+          "mask": 3335
+        },
+        {
+          "context": {
+            "mask": 2566,
+            "deadline": 46
+          },
+          "mask": 2311
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 31,
+      "frameRandom": 3689,
+      "random": [
+        20502,
+        25974,
+        26988,
+        20955
+      ],
+      "contexts": [
+        {
+          "mask": 775,
+          "deadline": 30
+        },
+        {
+          "mask": 519,
+          "deadline": 31
+        },
+        {
+          "mask": 3079,
+          "deadline": 32
+        },
+        {
+          "mask": 519,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 518,
+            "deadline": 72
+          },
+          "mask": 775
+        },
+        {
+          "context": {
+            "mask": 518,
+            "deadline": 72
+          },
+          "mask": 519
+        },
+        {
+          "context": {
+            "mask": 3079,
+            "deadline": 32
+          },
+          "mask": 3079
+        },
+        {
+          "context": {
+            "mask": 2054,
+            "deadline": 72
+          },
+          "mask": 519
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 100,
+      "frameRandom": 19203,
+      "random": [
+        20792,
+        30124,
+        19323,
+        5937
+      ],
+      "contexts": [
+        {
+          "mask": 3847,
+          "deadline": 99
+        },
+        {
+          "mask": 263,
+          "deadline": 100
+        },
+        {
+          "mask": 2055,
+          "deadline": 101
+        },
+        {
+          "mask": 3847,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1286,
+            "deadline": 103
+          },
+          "mask": 3847
+        },
+        {
+          "context": {
+            "mask": 2054,
+            "deadline": 103
+          },
+          "mask": 263
+        },
+        {
+          "context": {
+            "mask": 2055,
+            "deadline": 101
+          },
+          "mask": 2055
+        },
+        {
+          "context": {
+            "mask": 2310,
+            "deadline": 103
+          },
+          "mask": 3847
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 200,
+      "frameRandom": 11585,
+      "random": [
+        22972,
+        2051,
+        23782,
+        23602
+      ],
+      "contexts": [
+        {
+          "mask": 263,
+          "deadline": 199
+        },
+        {
+          "mask": 775,
+          "deadline": 200
+        },
+        {
+          "mask": 2823,
+          "deadline": 201
+        },
+        {
+          "mask": 1287,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 2054,
+            "deadline": 201
+          },
+          "mask": 263
+        },
+        {
+          "context": {
+            "mask": 2310,
+            "deadline": 201
+          },
+          "mask": 775
+        },
+        {
+          "context": {
+            "mask": 2823,
+            "deadline": 201
+          },
+          "mask": 2823
+        },
+        {
+          "context": {
+            "mask": 518,
+            "deadline": 201
+          },
+          "mask": 1287
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 0,
+      "frameRandom": 7089,
+      "random": [
+        27523,
+        15070,
+        1106,
+        10168
+      ],
+      "contexts": [
+        {
+          "mask": 7,
+          "deadline": -1
+        },
+        {
+          "mask": 7,
+          "deadline": 0
+        },
+        {
+          "mask": 1543,
+          "deadline": 1
+        },
+        {
+          "mask": 1031,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 7,
+            "deadline": -1
+          },
+          "mask": 7
+        },
+        {
+          "context": {
+            "mask": 2310,
+            "deadline": 49
+          },
+          "mask": 7
+        },
+        {
+          "context": {
+            "mask": 1543,
+            "deadline": 1
+          },
+          "mask": 1543
+        },
+        {
+          "context": {
+            "mask": 1031,
+            "deadline": 30
+          },
+          "mask": 1031
+        }
+      ],
+      "randomCalls": 1
+    },
+    {
+      "tick": 29,
+      "frameRandom": 19353,
+      "random": [
+        29920,
+        25667,
+        7300,
+        8216
+      ],
+      "contexts": [
+        {
+          "mask": 1287,
+          "deadline": 28
+        },
+        {
+          "mask": 2055,
+          "deadline": 29
+        },
+        {
+          "mask": 1031,
+          "deadline": 30
+        },
+        {
+          "mask": 3847,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1286,
+            "deadline": 54
+          },
+          "mask": 1287
+        },
+        {
+          "context": {
+            "mask": 2310,
+            "deadline": 54
+          },
+          "mask": 2055
+        },
+        {
+          "context": {
+            "mask": 1031,
+            "deadline": 30
+          },
+          "mask": 1031
+        },
+        {
+          "context": {
+            "mask": 3847,
+            "deadline": 30
+          },
+          "mask": 3847
+        }
+      ],
+      "randomCalls": 2
+    },
+    {
+      "tick": 30,
+      "frameRandom": 31254,
+      "random": [
+        18046,
+        14439,
+        1485,
+        11083
+      ],
+      "contexts": [
+        {
+          "mask": 2823,
+          "deadline": 29
+        },
+        {
+          "mask": 3335,
+          "deadline": 30
+        },
+        {
+          "mask": 7,
+          "deadline": 31
+        },
+        {
+          "mask": 1287,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 518,
+            "deadline": 52
+          },
+          "mask": 2823
+        },
+        {
+          "context": {
+            "mask": 1542,
+            "deadline": 52
+          },
+          "mask": 3335
+        },
+        {
+          "context": {
+            "mask": 7,
+            "deadline": 31
+          },
+          "mask": 7
+        },
+        {
+          "context": {
+            "mask": 2566,
+            "deadline": 52
+          },
+          "mask": 1287
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 31,
+      "frameRandom": 29152,
+      "random": [
+        12719,
+        16569,
+        15764,
+        27698
+      ],
+      "contexts": [
+        {
+          "mask": 3591,
+          "deadline": 30
+        },
+        {
+          "mask": 2823,
+          "deadline": 31
+        },
+        {
+          "mask": 7,
+          "deadline": 32
+        },
+        {
+          "mask": 1543,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1542,
+            "deadline": 63
+          },
+          "mask": 3591
+        },
+        {
+          "context": {
+            "mask": 1030,
+            "deadline": 63
+          },
+          "mask": 2823
+        },
+        {
+          "context": {
+            "mask": 7,
+            "deadline": 32
+          },
+          "mask": 7
+        },
+        {
+          "context": {
+            "mask": 2054,
+            "deadline": 63
+          },
+          "mask": 1543
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 100,
+      "frameRandom": 29589,
+      "random": [
+        10863,
+        3161,
+        19093,
+        15168
+      ],
+      "contexts": [
+        {
+          "mask": 1543,
+          "deadline": 99
+        },
+        {
+          "mask": 1543,
+          "deadline": 100
+        },
+        {
+          "mask": 3079,
+          "deadline": 101
+        },
+        {
+          "mask": 3335,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1542,
+            "deadline": 121
+          },
+          "mask": 1543
+        },
+        {
+          "context": {
+            "mask": 1030,
+            "deadline": 121
+          },
+          "mask": 1543
+        },
+        {
+          "context": {
+            "mask": 3079,
+            "deadline": 101
+          },
+          "mask": 3079
+        },
+        {
+          "context": {
+            "mask": 2566,
+            "deadline": 121
+          },
+          "mask": 3335
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 200,
+      "frameRandom": 1382,
+      "random": [
+        405,
+        23480,
+        21752,
+        8905
+      ],
+      "contexts": [
+        {
+          "mask": 3847,
+          "deadline": 199
+        },
+        {
+          "mask": 2567,
+          "deadline": 200
+        },
+        {
+          "mask": 1287,
+          "deadline": 201
+        },
+        {
+          "mask": 519,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 2566,
+            "deadline": 238
+          },
+          "mask": 3847
+        },
+        {
+          "context": {
+            "mask": 1286,
+            "deadline": 238
+          },
+          "mask": 2567
+        },
+        {
+          "context": {
+            "mask": 1287,
+            "deadline": 201
+          },
+          "mask": 1287
+        },
+        {
+          "context": {
+            "mask": 1286,
+            "deadline": 238
+          },
+          "mask": 519
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 0,
+      "frameRandom": 4723,
+      "random": [
+        11993,
+        12060,
+        15501,
+        7711
+      ],
+      "contexts": [
+        {
+          "mask": 3847,
+          "deadline": -1
+        },
+        {
+          "mask": 1799,
+          "deadline": 0
+        },
+        {
+          "mask": 263,
+          "deadline": 1
+        },
+        {
+          "mask": 1543,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 3847,
+            "deadline": -1
+          },
+          "mask": 3847
+        },
+        {
+          "context": {
+            "mask": 1030,
+            "deadline": 51
+          },
+          "mask": 1799
+        },
+        {
+          "context": {
+            "mask": 263,
+            "deadline": 1
+          },
+          "mask": 263
+        },
+        {
+          "context": {
+            "mask": 1543,
+            "deadline": 30
+          },
+          "mask": 1543
+        }
+      ],
+      "randomCalls": 1
+    },
+    {
+      "tick": 29,
+      "frameRandom": 10162,
+      "random": [
+        10014,
+        19150,
+        31184,
+        23997
+      ],
+      "contexts": [
+        {
+          "mask": 2567,
+          "deadline": 28
+        },
+        {
+          "mask": 3847,
+          "deadline": 29
+        },
+        {
+          "mask": 3591,
+          "deadline": 30
+        },
+        {
+          "mask": 1031,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 518,
+            "deadline": 79
+          },
+          "mask": 2567
+        },
+        {
+          "context": {
+            "mask": 518,
+            "deadline": 79
+          },
+          "mask": 3847
+        },
+        {
+          "context": {
+            "mask": 3591,
+            "deadline": 30
+          },
+          "mask": 3591
+        },
+        {
+          "context": {
+            "mask": 1031,
+            "deadline": 30
+          },
+          "mask": 1031
+        }
+      ],
+      "randomCalls": 2
+    },
+    {
+      "tick": 30,
+      "frameRandom": 6287,
+      "random": [
+        21119,
+        21730,
+        27524,
+        9906
+      ],
+      "contexts": [
+        {
+          "mask": 2311,
+          "deadline": 29
+        },
+        {
+          "mask": 2055,
+          "deadline": 30
+        },
+        {
+          "mask": 1031,
+          "deadline": 31
+        },
+        {
+          "mask": 3079,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1543,
+            "deadline": 45
+          },
+          "mask": 2311
+        },
+        {
+          "context": {
+            "mask": 263,
+            "deadline": 45
+          },
+          "mask": 2055
+        },
+        {
+          "context": {
+            "mask": 1031,
+            "deadline": 31
+          },
+          "mask": 1031
+        },
+        {
+          "context": {
+            "mask": 2055,
+            "deadline": 45
+          },
+          "mask": 3079
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 31,
+      "frameRandom": 22272,
+      "random": [
+        30614,
+        1965,
+        20896,
+        7574
+      ],
+      "contexts": [
+        {
+          "mask": 775,
+          "deadline": 30
+        },
+        {
+          "mask": 3591,
+          "deadline": 31
+        },
+        {
+          "mask": 3847,
+          "deadline": 32
+        },
+        {
+          "mask": 1799,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 518,
+            "deadline": 31
+          },
+          "mask": 775
+        },
+        {
+          "context": {
+            "mask": 2566,
+            "deadline": 31
+          },
+          "mask": 3591
+        },
+        {
+          "context": {
+            "mask": 3847,
+            "deadline": 32
+          },
+          "mask": 3847
+        },
+        {
+          "context": {
+            "mask": 1286,
+            "deadline": 31
+          },
+          "mask": 1799
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 100,
+      "frameRandom": 13532,
+      "random": [
+        25224,
+        9373,
+        24598,
+        768
+      ],
+      "contexts": [
+        {
+          "mask": 3335,
+          "deadline": 99
+        },
+        {
+          "mask": 2055,
+          "deadline": 100
+        },
+        {
+          "mask": 1031,
+          "deadline": 101
+        },
+        {
+          "mask": 7,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1286,
+            "deadline": 128
+          },
+          "mask": 3335
+        },
+        {
+          "context": {
+            "mask": 2566,
+            "deadline": 128
+          },
+          "mask": 2055
+        },
+        {
+          "context": {
+            "mask": 1031,
+            "deadline": 101
+          },
+          "mask": 1031
+        },
+        {
+          "context": {
+            "mask": 518,
+            "deadline": 128
+          },
+          "mask": 7
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 200,
+      "frameRandom": 895,
+      "random": [
+        3735,
+        13038,
+        21029,
+        6415
+      ],
+      "contexts": [
+        {
+          "mask": 2055,
+          "deadline": 199
+        },
+        {
+          "mask": 7,
+          "deadline": 200
+        },
+        {
+          "mask": 7,
+          "deadline": 201
+        },
+        {
+          "mask": 3335,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1542,
+            "deadline": 263
+          },
+          "mask": 2055
+        },
+        {
+          "context": {
+            "mask": 518,
+            "deadline": 263
+          },
+          "mask": 7
+        },
+        {
+          "context": {
+            "mask": 7,
+            "deadline": 201
+          },
+          "mask": 7
+        },
+        {
+          "context": {
+            "mask": 2566,
+            "deadline": 263
+          },
+          "mask": 3335
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 0,
+      "frameRandom": 16702,
+      "random": [
+        21055,
+        18000,
+        26133,
+        23568
+      ],
+      "contexts": [
+        {
+          "mask": 519,
+          "deadline": -1
+        },
+        {
+          "mask": 1543,
+          "deadline": 0
+        },
+        {
+          "mask": 775,
+          "deadline": 1
+        },
+        {
+          "mask": 2823,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 519,
+            "deadline": -1
+          },
+          "mask": 519
+        },
+        {
+          "context": {
+            "mask": 1542,
+            "deadline": 62
+          },
+          "mask": 1543
+        },
+        {
+          "context": {
+            "mask": 775,
+            "deadline": 1
+          },
+          "mask": 775
+        },
+        {
+          "context": {
+            "mask": 2823,
+            "deadline": 30
+          },
+          "mask": 2823
+        }
+      ],
+      "randomCalls": 1
+    },
+    {
+      "tick": 29,
+      "frameRandom": 20850,
+      "random": [
+        23553,
+        407,
+        8192,
+        15426
+      ],
+      "contexts": [
+        {
+          "mask": 3079,
+          "deadline": 28
+        },
+        {
+          "mask": 2055,
+          "deadline": 29
+        },
+        {
+          "mask": 263,
+          "deadline": 30
+        },
+        {
+          "mask": 1031,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1030,
+            "deadline": 79
+          },
+          "mask": 3079
+        },
+        {
+          "context": {
+            "mask": 1542,
+            "deadline": 79
+          },
+          "mask": 2055
+        },
+        {
+          "context": {
+            "mask": 263,
+            "deadline": 30
+          },
+          "mask": 263
+        },
+        {
+          "context": {
+            "mask": 1031,
+            "deadline": 30
+          },
+          "mask": 1031
+        }
+      ],
+      "randomCalls": 2
+    },
+    {
+      "tick": 30,
+      "frameRandom": 22440,
+      "random": [
+        22931,
+        17244,
+        18505,
+        9773
+      ],
+      "contexts": [
+        {
+          "mask": 3847,
+          "deadline": 29
+        },
+        {
+          "mask": 7,
+          "deadline": 30
+        },
+        {
+          "mask": 263,
+          "deadline": 31
+        },
+        {
+          "mask": 3079,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 2310,
+            "deadline": 70
+          },
+          "mask": 3847
+        },
+        {
+          "context": {
+            "mask": 2054,
+            "deadline": 70
+          },
+          "mask": 7
+        },
+        {
+          "context": {
+            "mask": 263,
+            "deadline": 31
+          },
+          "mask": 263
+        },
+        {
+          "context": {
+            "mask": 1030,
+            "deadline": 70
+          },
+          "mask": 3079
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 31,
+      "frameRandom": 14675,
+      "random": [
+        24067,
+        2754,
+        11875,
+        32306
+      ],
+      "contexts": [
+        {
+          "mask": 1543,
+          "deadline": 30
+        },
+        {
+          "mask": 1287,
+          "deadline": 31
+        },
+        {
+          "mask": 519,
+          "deadline": 32
+        },
+        {
+          "mask": 775,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 2310,
+            "deadline": 50
+          },
+          "mask": 1543
+        },
+        {
+          "context": {
+            "mask": 262,
+            "deadline": 50
+          },
+          "mask": 1287
+        },
+        {
+          "context": {
+            "mask": 519,
+            "deadline": 32
+          },
+          "mask": 519
+        },
+        {
+          "context": {
+            "mask": 2310,
+            "deadline": 50
+          },
+          "mask": 775
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 100,
+      "frameRandom": 17458,
+      "random": [
+        15423,
+        6238,
+        20419,
+        2111
+      ],
+      "contexts": [
+        {
+          "mask": 7,
+          "deadline": 99
+        },
+        {
+          "mask": 2311,
+          "deadline": 100
+        },
+        {
+          "mask": 263,
+          "deadline": 101
+        },
+        {
+          "mask": 3591,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1542,
+            "deadline": 150
+          },
+          "mask": 7
+        },
+        {
+          "context": {
+            "mask": 518,
+            "deadline": 150
+          },
+          "mask": 2311
+        },
+        {
+          "context": {
+            "mask": 263,
+            "deadline": 101
+          },
+          "mask": 263
+        },
+        {
+          "context": {
+            "mask": 2310,
+            "deadline": 150
+          },
+          "mask": 3591
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 200,
+      "frameRandom": 1032,
+      "random": [
+        4499,
+        9827,
+        11745,
+        24664
+      ],
+      "contexts": [
+        {
+          "mask": 3079,
+          "deadline": 199
+        },
+        {
+          "mask": 3847,
+          "deadline": 200
+        },
+        {
+          "mask": 7,
+          "deadline": 201
+        },
+        {
+          "mask": 2567,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 2310,
+            "deadline": 208
+          },
+          "mask": 3079
+        },
+        {
+          "context": {
+            "mask": 2310,
+            "deadline": 208
+          },
+          "mask": 3847
+        },
+        {
+          "context": {
+            "mask": 7,
+            "deadline": 201
+          },
+          "mask": 7
+        },
+        {
+          "context": {
+            "mask": 1030,
+            "deadline": 208
+          },
+          "mask": 2567
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 0,
+      "frameRandom": 16272,
+      "random": [
+        21451,
+        17167,
+        31434,
+        25441
+      ],
+      "contexts": [
+        {
+          "mask": 3335,
+          "deadline": -1
+        },
+        {
+          "mask": 2311,
+          "deadline": 0
+        },
+        {
+          "mask": 7,
+          "deadline": 1
+        },
+        {
+          "mask": 3079,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 3335,
+            "deadline": -1
+          },
+          "mask": 3335
+        },
+        {
+          "context": {
+            "mask": 2310,
+            "deadline": 16
+          },
+          "mask": 2311
+        },
+        {
+          "context": {
+            "mask": 7,
+            "deadline": 1
+          },
+          "mask": 7
+        },
+        {
+          "context": {
+            "mask": 3079,
+            "deadline": 30
+          },
+          "mask": 3079
+        }
+      ],
+      "randomCalls": 1
+    },
+    {
+      "tick": 29,
+      "frameRandom": 6509,
+      "random": [
+        17381,
+        29429,
+        18423,
+        17737
+      ],
+      "contexts": [
+        {
+          "mask": 3591,
+          "deadline": 28
+        },
+        {
+          "mask": 7,
+          "deadline": 29
+        },
+        {
+          "mask": 1799,
+          "deadline": 30
+        },
+        {
+          "mask": 1031,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 2566,
+            "deadline": 74
+          },
+          "mask": 3591
+        },
+        {
+          "context": {
+            "mask": 2566,
+            "deadline": 74
+          },
+          "mask": 7
+        },
+        {
+          "context": {
+            "mask": 1799,
+            "deadline": 30
+          },
+          "mask": 1799
+        },
+        {
+          "context": {
+            "mask": 1031,
+            "deadline": 30
+          },
+          "mask": 1031
+        }
+      ],
+      "randomCalls": 2
+    },
+    {
+      "tick": 30,
+      "frameRandom": 281,
+      "random": [
+        20554,
+        24306,
+        26073,
+        22070
+      ],
+      "contexts": [
+        {
+          "mask": 7,
+          "deadline": 29
+        },
+        {
+          "mask": 2823,
+          "deadline": 30
+        },
+        {
+          "mask": 7,
+          "deadline": 31
+        },
+        {
+          "mask": 1799,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 262,
+            "deadline": 55
+          },
+          "mask": 7
+        },
+        {
+          "context": {
+            "mask": 262,
+            "deadline": 55
+          },
+          "mask": 2823
+        },
+        {
+          "context": {
+            "mask": 7,
+            "deadline": 31
+          },
+          "mask": 7
+        },
+        {
+          "context": {
+            "mask": 1030,
+            "deadline": 55
+          },
+          "mask": 1799
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 31,
+      "frameRandom": 5535,
+      "random": [
+        565,
+        11275,
+        2349,
+        27969
+      ],
+      "contexts": [
+        {
+          "mask": 1543,
+          "deadline": 30
+        },
+        {
+          "mask": 2055,
+          "deadline": 31
+        },
+        {
+          "mask": 1543,
+          "deadline": 32
+        },
+        {
+          "mask": 3335,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 2566,
+            "deadline": 62
+          },
+          "mask": 1543
+        },
+        {
+          "context": {
+            "mask": 2310,
+            "deadline": 62
+          },
+          "mask": 2055
+        },
+        {
+          "context": {
+            "mask": 1543,
+            "deadline": 32
+          },
+          "mask": 1543
+        },
+        {
+          "context": {
+            "mask": 2566,
+            "deadline": 62
+          },
+          "mask": 3335
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 100,
+      "frameRandom": 27492,
+      "random": [
+        22376,
+        5053,
+        7156,
+        18138
+      ],
+      "contexts": [
+        {
+          "mask": 3335,
+          "deadline": 99
+        },
+        {
+          "mask": 3591,
+          "deadline": 100
+        },
+        {
+          "mask": 3847,
+          "deadline": 101
+        },
+        {
+          "mask": 3591,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1286,
+            "deadline": 136
+          },
+          "mask": 3335
+        },
+        {
+          "context": {
+            "mask": 2566,
+            "deadline": 136
+          },
+          "mask": 3591
+        },
+        {
+          "context": {
+            "mask": 3847,
+            "deadline": 101
+          },
+          "mask": 3847
+        },
+        {
+          "context": {
+            "mask": 2054,
+            "deadline": 136
+          },
+          "mask": 3591
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 200,
+      "frameRandom": 12343,
+      "random": [
+        21182,
+        20537,
+        11973,
+        811
+      ],
+      "contexts": [
+        {
+          "mask": 1543,
+          "deadline": 199
+        },
+        {
+          "mask": 1287,
+          "deadline": 200
+        },
+        {
+          "mask": 519,
+          "deadline": 201
+        },
+        {
+          "mask": 1031,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 519,
+            "deadline": 255
+          },
+          "mask": 1543
+        },
+        {
+          "context": {
+            "mask": 1031,
+            "deadline": 255
+          },
+          "mask": 1287
+        },
+        {
+          "context": {
+            "mask": 519,
+            "deadline": 201
+          },
+          "mask": 519
+        },
+        {
+          "context": {
+            "mask": 2567,
+            "deadline": 255
+          },
+          "mask": 1031
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 0,
+      "frameRandom": 30092,
+      "random": [
+        19873,
+        26143,
+        11739,
+        878
+      ],
+      "contexts": [
+        {
+          "mask": 3591,
+          "deadline": -1
+        },
+        {
+          "mask": 2823,
+          "deadline": 0
+        },
+        {
+          "mask": 2055,
+          "deadline": 1
+        },
+        {
+          "mask": 2055,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 3591,
+            "deadline": -1
+          },
+          "mask": 3591
+        },
+        {
+          "context": {
+            "mask": 1030,
+            "deadline": 12
+          },
+          "mask": 2823
+        },
+        {
+          "context": {
+            "mask": 2055,
+            "deadline": 1
+          },
+          "mask": 2055
+        },
+        {
+          "context": {
+            "mask": 2055,
+            "deadline": 30
+          },
+          "mask": 2055
+        }
+      ],
+      "randomCalls": 1
+    },
+    {
+      "tick": 29,
+      "frameRandom": 22510,
+      "random": [
+        10039,
+        4721,
+        5840,
+        25349
+      ],
+      "contexts": [
+        {
+          "mask": 3079,
+          "deadline": 28
+        },
+        {
+          "mask": 263,
+          "deadline": 29
+        },
+        {
+          "mask": 519,
+          "deadline": 30
+        },
+        {
+          "mask": 1031,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1542,
+            "deadline": 75
+          },
+          "mask": 3079
+        },
+        {
+          "context": {
+            "mask": 1030,
+            "deadline": 75
+          },
+          "mask": 263
+        },
+        {
+          "context": {
+            "mask": 519,
+            "deadline": 30
+          },
+          "mask": 519
+        },
+        {
+          "context": {
+            "mask": 1031,
+            "deadline": 30
+          },
+          "mask": 1031
+        }
+      ],
+      "randomCalls": 2
+    },
+    {
+      "tick": 30,
+      "frameRandom": 21336,
+      "random": [
+        29906,
+        13848,
+        23335,
+        2408
+      ],
+      "contexts": [
+        {
+          "mask": 1031,
+          "deadline": 29
+        },
+        {
+          "mask": 7,
+          "deadline": 30
+        },
+        {
+          "mask": 1543,
+          "deadline": 31
+        },
+        {
+          "mask": 3591,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 262,
+            "deadline": 54
+          },
+          "mask": 1031
+        },
+        {
+          "context": {
+            "mask": 1286,
+            "deadline": 54
+          },
+          "mask": 7
+        },
+        {
+          "context": {
+            "mask": 1543,
+            "deadline": 31
+          },
+          "mask": 1543
+        },
+        {
+          "context": {
+            "mask": 1542,
+            "deadline": 54
+          },
+          "mask": 3591
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 31,
+      "frameRandom": 6517,
+      "random": [
+        22338,
+        5447,
+        6630,
+        17101
+      ],
+      "contexts": [
+        {
+          "mask": 2823,
+          "deadline": 30
+        },
+        {
+          "mask": 2823,
+          "deadline": 31
+        },
+        {
+          "mask": 3591,
+          "deadline": 32
+        },
+        {
+          "mask": 2823,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 262,
+            "deadline": 84
+          },
+          "mask": 2823
+        },
+        {
+          "context": {
+            "mask": 1542,
+            "deadline": 84
+          },
+          "mask": 2823
+        },
+        {
+          "context": {
+            "mask": 3591,
+            "deadline": 32
+          },
+          "mask": 3591
+        },
+        {
+          "context": {
+            "mask": 518,
+            "deadline": 84
+          },
+          "mask": 2823
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 100,
+      "frameRandom": 5145,
+      "random": [
+        22940,
+        27233,
+        30267,
+        30005
+      ],
+      "contexts": [
+        {
+          "mask": 2823,
+          "deadline": 99
+        },
+        {
+          "mask": 3847,
+          "deadline": 100
+        },
+        {
+          "mask": 3847,
+          "deadline": 101
+        },
+        {
+          "mask": 2823,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 2054,
+            "deadline": 125
+          },
+          "mask": 2823
+        },
+        {
+          "context": {
+            "mask": 1030,
+            "deadline": 125
+          },
+          "mask": 3847
+        },
+        {
+          "context": {
+            "mask": 3847,
+            "deadline": 101
+          },
+          "mask": 3847
+        },
+        {
+          "context": {
+            "mask": 2310,
+            "deadline": 125
+          },
+          "mask": 2823
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 200,
+      "frameRandom": 26226,
+      "random": [
+        26069,
+        16101,
+        31435,
+        10015
+      ],
+      "contexts": [
+        {
+          "mask": 263,
+          "deadline": 199
+        },
+        {
+          "mask": 1287,
+          "deadline": 200
+        },
+        {
+          "mask": 1799,
+          "deadline": 201
+        },
+        {
+          "mask": 1031,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 2566,
+            "deadline": 250
+          },
+          "mask": 263
+        },
+        {
+          "context": {
+            "mask": 2566,
+            "deadline": 250
+          },
+          "mask": 1287
+        },
+        {
+          "context": {
+            "mask": 1799,
+            "deadline": 201
+          },
+          "mask": 1799
+        },
+        {
+          "context": {
+            "mask": 2310,
+            "deadline": 250
+          },
+          "mask": 1031
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 0,
+      "frameRandom": 19891,
+      "random": [
+        1862,
+        24805,
+        32757,
+        25382
+      ],
+      "contexts": [
+        {
+          "mask": 519,
+          "deadline": -1
+        },
+        {
+          "mask": 519,
+          "deadline": 0
+        },
+        {
+          "mask": 2823,
+          "deadline": 1
+        },
+        {
+          "mask": 1031,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 519,
+            "deadline": -1
+          },
+          "mask": 519
+        },
+        {
+          "context": {
+            "mask": 518,
+            "deadline": 51
+          },
+          "mask": 519
+        },
+        {
+          "context": {
+            "mask": 2823,
+            "deadline": 1
+          },
+          "mask": 2823
+        },
+        {
+          "context": {
+            "mask": 1031,
+            "deadline": 30
+          },
+          "mask": 1031
+        }
+      ],
+      "randomCalls": 1
+    },
+    {
+      "tick": 29,
+      "frameRandom": 3526,
+      "random": [
+        27107,
+        30677,
+        4237,
+        15856
+      ],
+      "contexts": [
+        {
+          "mask": 2567,
+          "deadline": 28
+        },
+        {
+          "mask": 1799,
+          "deadline": 29
+        },
+        {
+          "mask": 263,
+          "deadline": 30
+        },
+        {
+          "mask": 3591,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 2310,
+            "deadline": 35
+          },
+          "mask": 2567
+        },
+        {
+          "context": {
+            "mask": 2566,
+            "deadline": 35
+          },
+          "mask": 1799
+        },
+        {
+          "context": {
+            "mask": 263,
+            "deadline": 30
+          },
+          "mask": 263
+        },
+        {
+          "context": {
+            "mask": 3591,
+            "deadline": 30
+          },
+          "mask": 3591
+        }
+      ],
+      "randomCalls": 2
+    },
+    {
+      "tick": 30,
+      "frameRandom": 4203,
+      "random": [
+        7657,
+        24577,
+        17155,
+        10309
+      ],
+      "contexts": [
+        {
+          "mask": 1287,
+          "deadline": 29
+        },
+        {
+          "mask": 7,
+          "deadline": 30
+        },
+        {
+          "mask": 3079,
+          "deadline": 31
+        },
+        {
+          "mask": 7,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1031,
+            "deadline": 73
+          },
+          "mask": 1287
+        },
+        {
+          "context": {
+            "mask": 1031,
+            "deadline": 73
+          },
+          "mask": 7
+        },
+        {
+          "context": {
+            "mask": 3079,
+            "deadline": 31
+          },
+          "mask": 3079
+        },
+        {
+          "context": {
+            "mask": 2311,
+            "deadline": 73
+          },
+          "mask": 7
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 31,
+      "frameRandom": 7742,
+      "random": [
+        16868,
+        27758,
+        8908,
+        12012
+      ],
+      "contexts": [
+        {
+          "mask": 263,
+          "deadline": 30
+        },
+        {
+          "mask": 263,
+          "deadline": 31
+        },
+        {
+          "mask": 1543,
+          "deadline": 32
+        },
+        {
+          "mask": 7,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 2054,
+            "deadline": 93
+          },
+          "mask": 263
+        },
+        {
+          "context": {
+            "mask": 518,
+            "deadline": 93
+          },
+          "mask": 263
+        },
+        {
+          "context": {
+            "mask": 1543,
+            "deadline": 32
+          },
+          "mask": 1543
+        },
+        {
+          "context": {
+            "mask": 2054,
+            "deadline": 93
+          },
+          "mask": 7
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 100,
+      "frameRandom": 7879,
+      "random": [
+        22640,
+        24490,
+        905,
+        30706
+      ],
+      "contexts": [
+        {
+          "mask": 1031,
+          "deadline": 99
+        },
+        {
+          "mask": 7,
+          "deadline": 100
+        },
+        {
+          "mask": 1031,
+          "deadline": 101
+        },
+        {
+          "mask": 7,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1286,
+            "deadline": 107
+          },
+          "mask": 1031
+        },
+        {
+          "context": {
+            "mask": 262,
+            "deadline": 107
+          },
+          "mask": 7
+        },
+        {
+          "context": {
+            "mask": 1031,
+            "deadline": 101
+          },
+          "mask": 1031
+        },
+        {
+          "context": {
+            "mask": 1030,
+            "deadline": 107
+          },
+          "mask": 7
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 200,
+      "frameRandom": 26239,
+      "random": [
+        26455,
+        20563,
+        24500,
+        9411
+      ],
+      "contexts": [
+        {
+          "mask": 2567,
+          "deadline": 199
+        },
+        {
+          "mask": 263,
+          "deadline": 200
+        },
+        {
+          "mask": 2055,
+          "deadline": 201
+        },
+        {
+          "mask": 263,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1542,
+            "deadline": 263
+          },
+          "mask": 2567
+        },
+        {
+          "context": {
+            "mask": 2310,
+            "deadline": 263
+          },
+          "mask": 263
+        },
+        {
+          "context": {
+            "mask": 2055,
+            "deadline": 201
+          },
+          "mask": 2055
+        },
+        {
+          "context": {
+            "mask": 2054,
+            "deadline": 263
+          },
+          "mask": 263
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 0,
+      "frameRandom": 26277,
+      "random": [
+        1855,
+        30287,
+        3347,
+        29325
+      ],
+      "contexts": [
+        {
+          "mask": 1799,
+          "deadline": -1
+        },
+        {
+          "mask": 1543,
+          "deadline": 0
+        },
+        {
+          "mask": 2055,
+          "deadline": 1
+        },
+        {
+          "mask": 1031,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1799,
+            "deadline": -1
+          },
+          "mask": 1799
+        },
+        {
+          "context": {
+            "mask": 1542,
+            "deadline": 37
+          },
+          "mask": 1543
+        },
+        {
+          "context": {
+            "mask": 2055,
+            "deadline": 1
+          },
+          "mask": 2055
+        },
+        {
+          "context": {
+            "mask": 1031,
+            "deadline": 30
+          },
+          "mask": 1031
+        }
+      ],
+      "randomCalls": 1
+    },
+    {
+      "tick": 29,
+      "frameRandom": 19740,
+      "random": [
+        32429,
+        1075,
+        24015,
+        2439
+      ],
+      "contexts": [
+        {
+          "mask": 7,
+          "deadline": 28
+        },
+        {
+          "mask": 3079,
+          "deadline": 29
+        },
+        {
+          "mask": 3079,
+          "deadline": 30
+        },
+        {
+          "mask": 3335,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 2566,
+            "deadline": 57
+          },
+          "mask": 7
+        },
+        {
+          "context": {
+            "mask": 2310,
+            "deadline": 57
+          },
+          "mask": 3079
+        },
+        {
+          "context": {
+            "mask": 3079,
+            "deadline": 30
+          },
+          "mask": 3079
+        },
+        {
+          "context": {
+            "mask": 3335,
+            "deadline": 30
+          },
+          "mask": 3335
+        }
+      ],
+      "randomCalls": 2
+    },
+    {
+      "tick": 30,
+      "frameRandom": 16356,
+      "random": [
+        20568,
+        4646,
+        8361,
+        23056
+      ],
+      "contexts": [
+        {
+          "mask": 775,
+          "deadline": 29
+        },
+        {
+          "mask": 1799,
+          "deadline": 30
+        },
+        {
+          "mask": 1799,
+          "deadline": 31
+        },
+        {
+          "mask": 7,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1286,
+            "deadline": 66
+          },
+          "mask": 775
+        },
+        {
+          "context": {
+            "mask": 518,
+            "deadline": 66
+          },
+          "mask": 1799
+        },
+        {
+          "context": {
+            "mask": 1799,
+            "deadline": 31
+          },
+          "mask": 1799
+        },
+        {
+          "context": {
+            "mask": 1030,
+            "deadline": 66
+          },
+          "mask": 7
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 31,
+      "frameRandom": 28881,
+      "random": [
+        14525,
+        8413,
+        4810,
+        25853
+      ],
+      "contexts": [
+        {
+          "mask": 2311,
+          "deadline": 30
+        },
+        {
+          "mask": 3847,
+          "deadline": 31
+        },
+        {
+          "mask": 1287,
+          "deadline": 32
+        },
+        {
+          "mask": 3335,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 2567,
+            "deadline": 48
+          },
+          "mask": 2311
+        },
+        {
+          "context": {
+            "mask": 2567,
+            "deadline": 48
+          },
+          "mask": 3847
+        },
+        {
+          "context": {
+            "mask": 1287,
+            "deadline": 32
+          },
+          "mask": 1287
+        },
+        {
+          "context": {
+            "mask": 263,
+            "deadline": 48
+          },
+          "mask": 3335
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 100,
+      "frameRandom": 23675,
+      "random": [
+        17025,
+        7005,
+        15070,
+        8487
+      ],
+      "contexts": [
+        {
+          "mask": 519,
+          "deadline": 99
+        },
+        {
+          "mask": 519,
+          "deadline": 100
+        },
+        {
+          "mask": 3079,
+          "deadline": 101
+        },
+        {
+          "mask": 263,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1030,
+            "deadline": 159
+          },
+          "mask": 519
+        },
+        {
+          "context": {
+            "mask": 2566,
+            "deadline": 159
+          },
+          "mask": 519
+        },
+        {
+          "context": {
+            "mask": 3079,
+            "deadline": 101
+          },
+          "mask": 3079
+        },
+        {
+          "context": {
+            "mask": 518,
+            "deadline": 159
+          },
+          "mask": 263
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 200,
+      "frameRandom": 32378,
+      "random": [
+        24720,
+        12472,
+        14840,
+        16254
+      ],
+      "contexts": [
+        {
+          "mask": 2823,
+          "deadline": 199
+        },
+        {
+          "mask": 2311,
+          "deadline": 200
+        },
+        {
+          "mask": 3079,
+          "deadline": 201
+        },
+        {
+          "mask": 1287,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1286,
+            "deadline": 258
+          },
+          "mask": 2823
+        },
+        {
+          "context": {
+            "mask": 1286,
+            "deadline": 258
+          },
+          "mask": 2311
+        },
+        {
+          "context": {
+            "mask": 3079,
+            "deadline": 201
+          },
+          "mask": 3079
+        },
+        {
+          "context": {
+            "mask": 1286,
+            "deadline": 258
+          },
+          "mask": 1287
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 0,
+      "frameRandom": 32765,
+      "random": [
+        1306,
+        21453,
+        17062,
+        30958
+      ],
+      "contexts": [
+        {
+          "mask": 263,
+          "deadline": -1
+        },
+        {
+          "mask": 3847,
+          "deadline": 0
+        },
+        {
+          "mask": 7,
+          "deadline": 1
+        },
+        {
+          "mask": 3591,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 263,
+            "deadline": -1
+          },
+          "mask": 263
+        },
+        {
+          "context": {
+            "mask": 262,
+            "deadline": 61
+          },
+          "mask": 3847
+        },
+        {
+          "context": {
+            "mask": 7,
+            "deadline": 1
+          },
+          "mask": 7
+        },
+        {
+          "context": {
+            "mask": 3591,
+            "deadline": 30
+          },
+          "mask": 3591
+        }
+      ],
+      "randomCalls": 1
+    },
+    {
+      "tick": 29,
+      "frameRandom": 18278,
+      "random": [
+        19020,
+        15906,
+        28803,
+        22172
+      ],
+      "contexts": [
+        {
+          "mask": 7,
+          "deadline": 28
+        },
+        {
+          "mask": 2567,
+          "deadline": 29
+        },
+        {
+          "mask": 2823,
+          "deadline": 30
+        },
+        {
+          "mask": 1287,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 2054,
+            "deadline": 67
+          },
+          "mask": 7
+        },
+        {
+          "context": {
+            "mask": 262,
+            "deadline": 67
+          },
+          "mask": 2567
+        },
+        {
+          "context": {
+            "mask": 2823,
+            "deadline": 30
+          },
+          "mask": 2823
+        },
+        {
+          "context": {
+            "mask": 1287,
+            "deadline": 30
+          },
+          "mask": 1287
+        }
+      ],
+      "randomCalls": 2
+    },
+    {
+      "tick": 30,
+      "frameRandom": 5462,
+      "random": [
+        1679,
+        18338,
+        14215,
+        30542
+      ],
+      "contexts": [
+        {
+          "mask": 7,
+          "deadline": 29
+        },
+        {
+          "mask": 2567,
+          "deadline": 30
+        },
+        {
+          "mask": 1287,
+          "deadline": 31
+        },
+        {
+          "mask": 3335,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1542,
+            "deadline": 52
+          },
+          "mask": 7
+        },
+        {
+          "context": {
+            "mask": 262,
+            "deadline": 52
+          },
+          "mask": 2567
+        },
+        {
+          "context": {
+            "mask": 1287,
+            "deadline": 31
+          },
+          "mask": 1287
+        },
+        {
+          "context": {
+            "mask": 1542,
+            "deadline": 52
+          },
+          "mask": 3335
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 31,
+      "frameRandom": 5127,
+      "random": [
+        11480,
+        29197,
+        8447,
+        25591
+      ],
+      "contexts": [
+        {
+          "mask": 519,
+          "deadline": 30
+        },
+        {
+          "mask": 3847,
+          "deadline": 31
+        },
+        {
+          "mask": 775,
+          "deadline": 32
+        },
+        {
+          "mask": 775,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1286,
+            "deadline": 38
+          },
+          "mask": 519
+        },
+        {
+          "context": {
+            "mask": 2566,
+            "deadline": 38
+          },
+          "mask": 3847
+        },
+        {
+          "context": {
+            "mask": 775,
+            "deadline": 32
+          },
+          "mask": 775
+        },
+        {
+          "context": {
+            "mask": 1542,
+            "deadline": 38
+          },
+          "mask": 775
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 100,
+      "frameRandom": 28169,
+      "random": [
+        24918,
+        299,
+        13324,
+        61
+      ],
+      "contexts": [
+        {
+          "mask": 519,
+          "deadline": 99
+        },
+        {
+          "mask": 1031,
+          "deadline": 100
+        },
+        {
+          "mask": 3079,
+          "deadline": 101
+        },
+        {
+          "mask": 2567,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 518,
+            "deadline": 109
+          },
+          "mask": 519
+        },
+        {
+          "context": {
+            "mask": 2310,
+            "deadline": 109
+          },
+          "mask": 1031
+        },
+        {
+          "context": {
+            "mask": 3079,
+            "deadline": 101
+          },
+          "mask": 3079
+        },
+        {
+          "context": {
+            "mask": 2054,
+            "deadline": 109
+          },
+          "mask": 2567
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 200,
+      "frameRandom": 21114,
+      "random": [
+        19101,
+        21601,
+        18652,
+        12357
+      ],
+      "contexts": [
+        {
+          "mask": 2311,
+          "deadline": 199
+        },
+        {
+          "mask": 7,
+          "deadline": 200
+        },
+        {
+          "mask": 3847,
+          "deadline": 201
+        },
+        {
+          "mask": 1543,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 2566,
+            "deadline": 258
+          },
+          "mask": 2311
+        },
+        {
+          "context": {
+            "mask": 1030,
+            "deadline": 258
+          },
+          "mask": 7
+        },
+        {
+          "context": {
+            "mask": 3847,
+            "deadline": 201
+          },
+          "mask": 3847
+        },
+        {
+          "context": {
+            "mask": 2054,
+            "deadline": 258
+          },
+          "mask": 1543
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 0,
+      "frameRandom": 12659,
+      "random": [
+        16292,
+        5368,
+        26436,
+        24643
+      ],
+      "contexts": [
+        {
+          "mask": 1287,
+          "deadline": -1
+        },
+        {
+          "mask": 263,
+          "deadline": 0
+        },
+        {
+          "mask": 263,
+          "deadline": 1
+        },
+        {
+          "mask": 1799,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1287,
+            "deadline": -1
+          },
+          "mask": 1287
+        },
+        {
+          "context": {
+            "mask": 2054,
+            "deadline": 51
+          },
+          "mask": 263
+        },
+        {
+          "context": {
+            "mask": 263,
+            "deadline": 1
+          },
+          "mask": 263
+        },
+        {
+          "context": {
+            "mask": 1799,
+            "deadline": 30
+          },
+          "mask": 1799
+        }
+      ],
+      "randomCalls": 1
+    },
+    {
+      "tick": 29,
+      "frameRandom": 2000,
+      "random": [
+        11699,
+        17326,
+        18927,
+        6957
+      ],
+      "contexts": [
+        {
+          "mask": 3847,
+          "deadline": 28
+        },
+        {
+          "mask": 1031,
+          "deadline": 29
+        },
+        {
+          "mask": 1543,
+          "deadline": 30
+        },
+        {
+          "mask": 3847,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 2310,
+            "deadline": 45
+          },
+          "mask": 3847
+        },
+        {
+          "context": {
+            "mask": 518,
+            "deadline": 45
+          },
+          "mask": 1031
+        },
+        {
+          "context": {
+            "mask": 1543,
+            "deadline": 30
+          },
+          "mask": 1543
+        },
+        {
+          "context": {
+            "mask": 3847,
+            "deadline": 30
+          },
+          "mask": 3847
+        }
+      ],
+      "randomCalls": 2
+    },
+    {
+      "tick": 30,
+      "frameRandom": 31661,
+      "random": [
+        6827,
+        31843,
+        29461,
+        25215
+      ],
+      "contexts": [
+        {
+          "mask": 1543,
+          "deadline": 29
+        },
+        {
+          "mask": 2567,
+          "deadline": 30
+        },
+        {
+          "mask": 1287,
+          "deadline": 31
+        },
+        {
+          "mask": 3591,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 2310,
+            "deadline": 75
+          },
+          "mask": 1543
+        },
+        {
+          "context": {
+            "mask": 2310,
+            "deadline": 75
+          },
+          "mask": 2567
+        },
+        {
+          "context": {
+            "mask": 1287,
+            "deadline": 31
+          },
+          "mask": 1287
+        },
+        {
+          "context": {
+            "mask": 2566,
+            "deadline": 75
+          },
+          "mask": 3591
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 31,
+      "frameRandom": 2618,
+      "random": [
+        15541,
+        27833,
+        19192,
+        26845
+      ],
+      "contexts": [
+        {
+          "mask": 2567,
+          "deadline": 30
+        },
+        {
+          "mask": 1799,
+          "deadline": 31
+        },
+        {
+          "mask": 2567,
+          "deadline": 32
+        },
+        {
+          "mask": 2567,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 2566,
+            "deadline": 89
+          },
+          "mask": 2567
+        },
+        {
+          "context": {
+            "mask": 1030,
+            "deadline": 89
+          },
+          "mask": 1799
+        },
+        {
+          "context": {
+            "mask": 2567,
+            "deadline": 32
+          },
+          "mask": 2567
+        },
+        {
+          "context": {
+            "mask": 1286,
+            "deadline": 89
+          },
+          "mask": 2567
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 100,
+      "frameRandom": 11801,
+      "random": [
+        18759,
+        26283,
+        10435,
+        23099
+      ],
+      "contexts": [
+        {
+          "mask": 1543,
+          "deadline": 99
+        },
+        {
+          "mask": 3847,
+          "deadline": 100
+        },
+        {
+          "mask": 2823,
+          "deadline": 101
+        },
+        {
+          "mask": 2311,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1542,
+            "deadline": 125
+          },
+          "mask": 1543
+        },
+        {
+          "context": {
+            "mask": 2310,
+            "deadline": 125
+          },
+          "mask": 3847
+        },
+        {
+          "context": {
+            "mask": 2823,
+            "deadline": 101
+          },
+          "mask": 2823
+        },
+        {
+          "context": {
+            "mask": 2310,
+            "deadline": 125
+          },
+          "mask": 2311
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 200,
+      "frameRandom": 14225,
+      "random": [
+        1486,
+        9951,
+        28294,
+        18809
+      ],
+      "contexts": [
+        {
+          "mask": 3847,
+          "deadline": 199
+        },
+        {
+          "mask": 519,
+          "deadline": 200
+        },
+        {
+          "mask": 2055,
+          "deadline": 201
+        },
+        {
+          "mask": 1031,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 518,
+            "deadline": 217
+          },
+          "mask": 3847
+        },
+        {
+          "context": {
+            "mask": 1542,
+            "deadline": 217
+          },
+          "mask": 519
+        },
+        {
+          "context": {
+            "mask": 2055,
+            "deadline": 201
+          },
+          "mask": 2055
+        },
+        {
+          "context": {
+            "mask": 518,
+            "deadline": 217
+          },
+          "mask": 1031
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 0,
+      "frameRandom": 3775,
+      "random": [
+        25863,
+        13318,
+        17529,
+        16772
+      ],
+      "contexts": [
+        {
+          "mask": 7,
+          "deadline": -1
+        },
+        {
+          "mask": 1543,
+          "deadline": 0
+        },
+        {
+          "mask": 7,
+          "deadline": 1
+        },
+        {
+          "mask": 263,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 7,
+            "deadline": -1
+          },
+          "mask": 7
+        },
+        {
+          "context": {
+            "mask": 1542,
+            "deadline": 63
+          },
+          "mask": 1543
+        },
+        {
+          "context": {
+            "mask": 7,
+            "deadline": 1
+          },
+          "mask": 7
+        },
+        {
+          "context": {
+            "mask": 263,
+            "deadline": 30
+          },
+          "mask": 263
+        }
+      ],
+      "randomCalls": 1
+    },
+    {
+      "tick": 29,
+      "frameRandom": 7761,
+      "random": [
+        1505,
+        13984,
+        25131,
+        8851
+      ],
+      "contexts": [
+        {
+          "mask": 2055,
+          "deadline": 28
+        },
+        {
+          "mask": 1031,
+          "deadline": 29
+        },
+        {
+          "mask": 7,
+          "deadline": 30
+        },
+        {
+          "mask": 1543,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1030,
+            "deadline": 46
+          },
+          "mask": 2055
+        },
+        {
+          "context": {
+            "mask": 1286,
+            "deadline": 46
+          },
+          "mask": 1031
+        },
+        {
+          "context": {
+            "mask": 7,
+            "deadline": 30
+          },
+          "mask": 7
+        },
+        {
+          "context": {
+            "mask": 1543,
+            "deadline": 30
+          },
+          "mask": 1543
+        }
+      ],
+      "randomCalls": 2
+    },
+    {
+      "tick": 30,
+      "frameRandom": 7448,
+      "random": [
+        16784,
+        16914,
+        7420,
+        5529
+      ],
+      "contexts": [
+        {
+          "mask": 519,
+          "deadline": 29
+        },
+        {
+          "mask": 1799,
+          "deadline": 30
+        },
+        {
+          "mask": 7,
+          "deadline": 31
+        },
+        {
+          "mask": 2567,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1286,
+            "deadline": 54
+          },
+          "mask": 519
+        },
+        {
+          "context": {
+            "mask": 262,
+            "deadline": 54
+          },
+          "mask": 1799
+        },
+        {
+          "context": {
+            "mask": 7,
+            "deadline": 31
+          },
+          "mask": 7
+        },
+        {
+          "context": {
+            "mask": 2054,
+            "deadline": 54
+          },
+          "mask": 2567
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 31,
+      "frameRandom": 4004,
+      "random": [
+        21937,
+        25705,
+        516,
+        3941
+      ],
+      "contexts": [
+        {
+          "mask": 3335,
+          "deadline": 30
+        },
+        {
+          "mask": 775,
+          "deadline": 31
+        },
+        {
+          "mask": 3591,
+          "deadline": 32
+        },
+        {
+          "mask": 2823,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1030,
+            "deadline": 67
+          },
+          "mask": 3335
+        },
+        {
+          "context": {
+            "mask": 1030,
+            "deadline": 67
+          },
+          "mask": 775
+        },
+        {
+          "context": {
+            "mask": 3591,
+            "deadline": 32
+          },
+          "mask": 3591
+        },
+        {
+          "context": {
+            "mask": 2054,
+            "deadline": 67
+          },
+          "mask": 2823
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 100,
+      "frameRandom": 30041,
+      "random": [
+        20385,
+        4954,
+        8012,
+        12671
+      ],
+      "contexts": [
+        {
+          "mask": 3079,
+          "deadline": 99
+        },
+        {
+          "mask": 3079,
+          "deadline": 100
+        },
+        {
+          "mask": 1287,
+          "deadline": 101
+        },
+        {
+          "mask": 3591,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1030,
+            "deadline": 125
+          },
+          "mask": 3079
+        },
+        {
+          "context": {
+            "mask": 262,
+            "deadline": 125
+          },
+          "mask": 3079
+        },
+        {
+          "context": {
+            "mask": 1287,
+            "deadline": 101
+          },
+          "mask": 1287
+        },
+        {
+          "context": {
+            "mask": 2054,
+            "deadline": 125
+          },
+          "mask": 3591
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 200,
+      "frameRandom": 22334,
+      "random": [
+        21646,
+        19689,
+        2942,
+        32654
+      ],
+      "contexts": [
+        {
+          "mask": 3591,
+          "deadline": 199
+        },
+        {
+          "mask": 1031,
+          "deadline": 200
+        },
+        {
+          "mask": 1287,
+          "deadline": 201
+        },
+        {
+          "mask": 1543,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 518,
+            "deadline": 262
+          },
+          "mask": 3591
+        },
+        {
+          "context": {
+            "mask": 1030,
+            "deadline": 262
+          },
+          "mask": 1031
+        },
+        {
+          "context": {
+            "mask": 1287,
+            "deadline": 201
+          },
+          "mask": 1287
+        },
+        {
+          "context": {
+            "mask": 518,
+            "deadline": 262
+          },
+          "mask": 1543
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 0,
+      "frameRandom": 1704,
+      "random": [
+        27953,
+        13592,
+        12823,
+        22154
+      ],
+      "contexts": [
+        {
+          "mask": 1031,
+          "deadline": -1
+        },
+        {
+          "mask": 2311,
+          "deadline": 0
+        },
+        {
+          "mask": 1031,
+          "deadline": 1
+        },
+        {
+          "mask": 1287,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1031,
+            "deadline": -1
+          },
+          "mask": 1031
+        },
+        {
+          "context": {
+            "mask": 1030,
+            "deadline": 40
+          },
+          "mask": 2311
+        },
+        {
+          "context": {
+            "mask": 1031,
+            "deadline": 1
+          },
+          "mask": 1031
+        },
+        {
+          "context": {
+            "mask": 1287,
+            "deadline": 30
+          },
+          "mask": 1287
+        }
+      ],
+      "randomCalls": 1
+    },
+    {
+      "tick": 29,
+      "frameRandom": 1348,
+      "random": [
+        12910,
+        25661,
+        2029,
+        17826
+      ],
+      "contexts": [
+        {
+          "mask": 1799,
+          "deadline": 28
+        },
+        {
+          "mask": 3079,
+          "deadline": 29
+        },
+        {
+          "mask": 775,
+          "deadline": 30
+        },
+        {
+          "mask": 263,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 518,
+            "deadline": 33
+          },
+          "mask": 1799
+        },
+        {
+          "context": {
+            "mask": 2566,
+            "deadline": 33
+          },
+          "mask": 3079
+        },
+        {
+          "context": {
+            "mask": 775,
+            "deadline": 30
+          },
+          "mask": 775
+        },
+        {
+          "context": {
+            "mask": 263,
+            "deadline": 30
+          },
+          "mask": 263
+        }
+      ],
+      "randomCalls": 2
+    },
+    {
+      "tick": 30,
+      "frameRandom": 31149,
+      "random": [
+        9456,
+        30127,
+        19787,
+        15628
+      ],
+      "contexts": [
+        {
+          "mask": 519,
+          "deadline": 29
+        },
+        {
+          "mask": 3591,
+          "deadline": 30
+        },
+        {
+          "mask": 519,
+          "deadline": 31
+        },
+        {
+          "mask": 7,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1286,
+            "deadline": 75
+          },
+          "mask": 519
+        },
+        {
+          "context": {
+            "mask": 1542,
+            "deadline": 75
+          },
+          "mask": 3591
+        },
+        {
+          "context": {
+            "mask": 519,
+            "deadline": 31
+          },
+          "mask": 519
+        },
+        {
+          "context": {
+            "mask": 2310,
+            "deadline": 75
+          },
+          "mask": 7
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 31,
+      "frameRandom": 11238,
+      "random": [
+        30539,
+        29476,
+        23026,
+        13400
+      ],
+      "contexts": [
+        {
+          "mask": 3079,
+          "deadline": 30
+        },
+        {
+          "mask": 519,
+          "deadline": 31
+        },
+        {
+          "mask": 2567,
+          "deadline": 32
+        },
+        {
+          "mask": 7,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 2310,
+            "deadline": 69
+          },
+          "mask": 3079
+        },
+        {
+          "context": {
+            "mask": 2054,
+            "deadline": 69
+          },
+          "mask": 519
+        },
+        {
+          "context": {
+            "mask": 2567,
+            "deadline": 32
+          },
+          "mask": 2567
+        },
+        {
+          "context": {
+            "mask": 262,
+            "deadline": 69
+          },
+          "mask": 7
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 100,
+      "frameRandom": 15051,
+      "random": [
+        25953,
+        23880,
+        21537,
+        1672
+      ],
+      "contexts": [
+        {
+          "mask": 3847,
+          "deadline": 99
+        },
+        {
+          "mask": 3079,
+          "deadline": 100
+        },
+        {
+          "mask": 2823,
+          "deadline": 101
+        },
+        {
+          "mask": 2823,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1030,
+            "deadline": 111
+          },
+          "mask": 3847
+        },
+        {
+          "context": {
+            "mask": 1286,
+            "deadline": 111
+          },
+          "mask": 3079
+        },
+        {
+          "context": {
+            "mask": 2823,
+            "deadline": 101
+          },
+          "mask": 2823
+        },
+        {
+          "context": {
+            "mask": 1030,
+            "deadline": 111
+          },
+          "mask": 2823
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 200,
+      "frameRandom": 16832,
+      "random": [
+        30683,
+        10284,
+        11682,
+        31853
+      ],
+      "contexts": [
+        {
+          "mask": 775,
+          "deadline": 199
+        },
+        {
+          "mask": 3847,
+          "deadline": 200
+        },
+        {
+          "mask": 2567,
+          "deadline": 201
+        },
+        {
+          "mask": 263,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 2310,
+            "deadline": 200
+          },
+          "mask": 775
+        },
+        {
+          "context": {
+            "mask": 2054,
+            "deadline": 200
+          },
+          "mask": 3847
+        },
+        {
+          "context": {
+            "mask": 2567,
+            "deadline": 201
+          },
+          "mask": 2567
+        },
+        {
+          "context": {
+            "mask": 262,
+            "deadline": 200
+          },
+          "mask": 263
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 0,
+      "frameRandom": 6627,
+      "random": [
+        16595,
+        21363,
+        10125,
+        31101
+      ],
+      "contexts": [
+        {
+          "mask": 263,
+          "deadline": -1
+        },
+        {
+          "mask": 2823,
+          "deadline": 0
+        },
+        {
+          "mask": 3847,
+          "deadline": 1
+        },
+        {
+          "mask": 1287,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 263,
+            "deadline": -1
+          },
+          "mask": 263
+        },
+        {
+          "context": {
+            "mask": 2310,
+            "deadline": 35
+          },
+          "mask": 2823
+        },
+        {
+          "context": {
+            "mask": 3847,
+            "deadline": 1
+          },
+          "mask": 3847
+        },
+        {
+          "context": {
+            "mask": 1287,
+            "deadline": 30
+          },
+          "mask": 1287
+        }
+      ],
+      "randomCalls": 1
+    },
+    {
+      "tick": 29,
+      "frameRandom": 17594,
+      "random": [
+        25291,
+        12699,
+        12389,
+        14426
+      ],
+      "contexts": [
+        {
+          "mask": 3335,
+          "deadline": 28
+        },
+        {
+          "mask": 3591,
+          "deadline": 29
+        },
+        {
+          "mask": 7,
+          "deadline": 30
+        },
+        {
+          "mask": 1799,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 2310,
+            "deadline": 87
+          },
+          "mask": 3335
+        },
+        {
+          "context": {
+            "mask": 2310,
+            "deadline": 87
+          },
+          "mask": 3591
+        },
+        {
+          "context": {
+            "mask": 7,
+            "deadline": 30
+          },
+          "mask": 7
+        },
+        {
+          "context": {
+            "mask": 1799,
+            "deadline": 30
+          },
+          "mask": 1799
+        }
+      ],
+      "randomCalls": 2
+    },
+    {
+      "tick": 30,
+      "frameRandom": 21179,
+      "random": [
+        24881,
+        29781,
+        10920,
+        4762
+      ],
+      "contexts": [
+        {
+          "mask": 1799,
+          "deadline": 29
+        },
+        {
+          "mask": 775,
+          "deadline": 30
+        },
+        {
+          "mask": 1287,
+          "deadline": 31
+        },
+        {
+          "mask": 3335,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1030,
+            "deadline": 89
+          },
+          "mask": 1799
+        },
+        {
+          "context": {
+            "mask": 2566,
+            "deadline": 89
+          },
+          "mask": 775
+        },
+        {
+          "context": {
+            "mask": 1287,
+            "deadline": 31
+          },
+          "mask": 1287
+        },
+        {
+          "context": {
+            "mask": 1286,
+            "deadline": 89
+          },
+          "mask": 3335
+        }
+      ],
+      "randomCalls": 3
+    },
+    {
+      "tick": 31,
+      "frameRandom": 12966,
+      "random": [
+        26257,
+        23435,
+        19786,
+        7363
+      ],
+      "contexts": [
+        {
+          "mask": 263,
+          "deadline": 30
+        },
+        {
+          "mask": 7,
+          "deadline": 31
+        },
+        {
+          "mask": 2055,
+          "deadline": 32
+        },
+        {
+          "mask": 519,
+          "deadline": 30
+        }
+      ],
+      "result": [
+        {
+          "context": {
+            "mask": 1030,
+            "deadline": 69
+          },
+          "mask": 263
+        },
+        {
+          "context": {
+            "mask": 2310,
+            "deadline": 69
+          },
+          "mask": 7
+        },
+        {
+          "context": {
+            "mask": 2055,
+            "deadline": 32
+          },
+          "mask": 2055
+        },
+        {
+          "context": {
+            "mask": 262,
+            "deadline": 69
+          },
+          "mask": 519
+        }
+      ],
+      "randomCalls": 3
+    }
+  ]
+}

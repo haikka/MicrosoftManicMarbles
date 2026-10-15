@@ -64,6 +64,9 @@ export const nativeChargeStart=(cool,tick,random)=>nativeActionReady(cool)?{stat
 export const nativeOffenseStart=(cool,mask)=>nativeActionReady(cool)?{state:0x8000,mask:mask|4}:null;
 
 // 0x40f480: snapshot the nearest arena hazard before any actor control updates.
+// Original arena constructors followed immediately by0x40edf0's one-time scan.
+// Glass is selected but ignored by0x40f480; elevators are still type-1 here.
+export const nativeInitialHazards=arena=>arena===8?[{type:0x8001,position:[0,0],size:[0,0]}]:arena===1?Array.from({length:8},(_,n)=>({type:0x1002,position:[(3-n)*65536,8*65536],size:[0,0]})):[];
 export const NATIVE_ARENA_HAZARD_FLAGS={1:6,5:8,8:0};
 export function nativeHazardContext(position,flags,objects=[],previous={hazard:0,hazardPosition:[0,0]}){
  const [x,y]=position,B=0x80000;
@@ -192,4 +195,17 @@ export function nativeDuelControl(context,liveCount,cpuCount,tick){
  if(next.deadline===0){if(liveCount===cpuCount&&liveCount<3)next.deadline=tick+300;}
  else if(!next.marked){next.marked=true;lowerSkill=true;}
  return {context:next,lowerSkill};
+}
+
+// Missing-player branch0x40efa0, polled for CPUs by0x425420 even after deletion.
+export function nativeDeadCPUInput(context,tick,frameRandom,random){
+ const mask=context.mask,next={...context};
+ if((tick>>>0)>=(context.deadline>>>0)){
+  next.deadline=(tick+(frameRandom&63))>>>0;
+  next.mask=[0x500,0x400,0x100,0x900,0x800,0xa00,0x200,0x600][random()&7];
+  if(!(frameRandom&0x700))next.mask|=1;
+  if(!(frameRandom&0x70000))next.mask|=2;
+  if(!(frameRandom&0x700000))next.mask|=4;
+ }
+ return {mask,context:next};
 }

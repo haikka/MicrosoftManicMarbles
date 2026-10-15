@@ -93,3 +93,7 @@ Milk tracking now uses the original raw first mesh vertex, applies quarter-gravi
 ## Target and platform projectile recovery (v0.22.0)
 
 Directional acquisition now uses native angle-table sector edges and includes eligible live falling opponents. Neutral keyboard auto-aim remains an explicit adaptation. Platform contacts use native directional reflection priority; milk loses its lock and stores its reflected heading, spit stops horizontally, bubbles pop.1024 additional native callback cases support these changes. See TARGET_PLATFORM_FIDELITY.md.
+
+## Live hazards and Second Chance (v0.23.0)
+
+Original constructors and AI initialization establish the center-point Trap Door hazard and no elevator hazard membership at startup. Normal AI now follows the recovered root without the prior browser edge/door avoidance overrides. Eliminated CPUs retain native timed input; Second Chance bumper assignments/speed/bounds and elevator pairs/held-J timer are recovered. Live falling actors still receive global AI polls but their fall callbacks ignore controls and freeze counters.191 tests pass. See LIVE_AI_SECOND_CHANCE_FIDELITY.md for evidence and residual scheduling limits.

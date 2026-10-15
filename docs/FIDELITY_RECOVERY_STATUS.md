@@ -2,16 +2,16 @@
 
 Goal: exhaust meaningful evidence-backed improvements recoverable from available files. A Git checkpoint is an intermediate result, not a reason to stop the investigation.
 
-Initial baseline: v0.18.0 / 42a629f. Current working checkpoint: v0.22.0 (targeting/platform projectiles). Original files remain unchanged. Automated x86 helper comparisons are sampled proofs; no complete Windows runtime trace exists yet.
+Initial baseline: v0.18.0 / 42a629f. Current working checkpoint: v0.23.0 (live hazard initialization/Second Chance). Original files remain unchanged. Automated x86 helper comparisons are sampled proofs; no complete Windows runtime trace exists yet.
 
 | Area | Current evidence / integration | Next defensible investigation | Status |
 |---|---|---|---|
 | Physics/math/contact | Native tables, normalization, ordered/asymmetric contact and selected surfaces integrated | Remaining perimeter grid, fall callbacks, nuke physics and combined scheduling | Nuke and base perimeter/fall translated; next: combined scheduling |
 | Abilities/projectiles | Trial callbacks, impulses, holding, reflection and capture partly recovered | Milk vertical/contact branches, projectile/arena contacts, eligibility/animation transitions | Milk vertical/contact translated; next: remaining arena/projectile scheduling |
 | Controls/aim | Keyboard adaptation and native input masks; directional acquisition partial | Original 0x416c90 translated; action eligibility remains | Target acquisition integrated; eligibility pending |
-| AI | Both root skill branches, boundary hazards and CPU-duel switch sampled and integrated on Normal | Live object initialization/extents/order, wrapper paths, escape entries and difficulty mapping | Pending audit |
+| AI | Both root skill branches, boundary hazards and CPU-duel switch sampled and integrated on Normal | Live hazard initialization and dead-CPU polling now recovered; remaining full scheduling/unused entries | Ongoing |
 | Timing/runtime | Fixed36Hz is provisional; isolated native execution available | Inspect original timing/Windows launch feasibility; collect actual trace if feasible | Pending feasibility check |
-| Arena/environment | Door/tilt/platform/bumper/glass callbacks sampled | Complete boundary/fall grids, Second Chance movement/lifecycle and glass fragments | Pending audit |
+| Arena/environment | Door/tilt/platform/bumper/glass callbacks sampled | Perimeter/fall and sampled Second Chance controls integrated; remaining glass/particles | Ongoing |
 | Rendering/animation | Original sprites/palettes with browser projection | Raster/lighting/eligibility and frame timing | Pending audit |
 | Audio/UI/rules | Original screens/media mostly integrated; keyboard/UI adaptations documented | Mixer/animation gates and rare round endings | Pending audit |
 
@@ -26,3 +26,9 @@ Runtime tool check: no Wine, wine64 or QEMU executable currently on PATH. This i
 Milk recovery:240 native flight callbacks and240 native spit/milk impacts. Raw mesh tracking offset, target vertical force, native milk normalization, pending-force overwrite and arena-specific projectile exit predicates integrated. Next: live hazard construction/AI context and remaining scheduling. Goal remains active.
 
 Targeting/platform follow-up:640 native acquisition cases and384 platform projectile cases. Live directional targeting and milk ricochet lock reset/impact heading now use recovered rules.182 tests and216 stability scenarios pass. Next: actual hazard-object constructors and AI list initialization.
+
+Live hazard/Second Chance recovery: actual constructors + one-time AI scan across all three scenes,300 combined hazard searches,160 complete four-CPU input polls(640 dead-CPU decisions),160 bumper and192 platform controls, plus first/second elimination entry/bindings.191 tests and216 stability scenarios pass. Normal browser avoidance overrides removed in favor of original root decisions.
+
+Correction: global input0x425420 invokes CPU0x40efa0 before player updates, including live falling actors.0x415a60 reads input and never calls AI. Earlier speculation about per-player AI polling was incorrect; corrected code/tests preserve global polling while fall counters stay frozen. Original arena setter0x4123c0 is not difficulty; all native AI initialize skill4. Easy/Hard remain browser presets.
+
+Cadence investigation:0x405410 polls input, updates through0x41d980→arena adapter→0x439140, increments global tick and calls rand once per update. Rendering0x4050e0 uses DirectDraw surface operations; no explicit wall-clock limiter has been found in these inspected paths.36Hz remains an adaptation pending runtime evidence.

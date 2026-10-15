@@ -1,0 +1,4540 @@
+{
+  "executable_sha256": "e737e7ab7b004b58de60f226edd562d47c71157c7850cf88d943f3903ae89f46",
+  "scope": "Original platform/trap constructors, linked-list insertion and AI init.\n\nAllocator supplied; only debug logging and depth-list presentation bypassed.\nNo hazard dimensions/types/AI-list writes are stubbed.\n",
+  "arenas": [
+    {
+      "deaths": [
+        {
+          "death": 0,
+          "entryCallback": "0x404100",
+          "boundPositions": [
+            [
+              0,
+              262144
+            ]
+          ]
+        },
+        {
+          "death": 1,
+          "entryCallback": "0x404170",
+          "boundPositions": [
+            [
+              0,
+              -262144
+            ]
+          ]
+        }
+      ],
+      "arena": 1,
+      "objectsBeforeFirstUpdate": [
+        {
+          "address": 3152880,
+          "species": 4098,
+          "position": [
+            196608,
+            524288,
+            0
+          ],
+          "extents": [
+            0,
+            0
+          ]
+        },
+        {
+          "address": 3152384,
+          "species": 4098,
+          "position": [
+            131072,
+            524288,
+            0
+          ],
+          "extents": [
+            0,
+            0
+          ]
+        },
+        {
+          "address": 3151888,
+          "species": 4098,
+          "position": [
+            65536,
+            524288,
+            0
+          ],
+          "extents": [
+            0,
+            0
+          ]
+        },
+        {
+          "address": 3151392,
+          "species": 4098,
+          "position": [
+            0,
+            524288,
+            0
+          ],
+          "extents": [
+            0,
+            0
+          ]
+        },
+        {
+          "address": 3150896,
+          "species": 4098,
+          "position": [
+            -65536,
+            524288,
+            0
+          ],
+          "extents": [
+            0,
+            0
+          ]
+        },
+        {
+          "address": 3150400,
+          "species": 4098,
+          "position": [
+            -131072,
+            524288,
+            0
+          ],
+          "extents": [
+            0,
+            0
+          ]
+        },
+        {
+          "address": 3149904,
+          "species": 4098,
+          "position": [
+            -196608,
+            524288,
+            0
+          ],
+          "extents": [
+            0,
+            0
+          ]
+        },
+        {
+          "address": 3149408,
+          "species": 4098,
+          "position": [
+            -262144,
+            524288,
+            0
+          ],
+          "extents": [
+            0,
+            0
+          ]
+        },
+        {
+          "address": 3147568,
+          "species": 4097,
+          "position": [
+            0,
+            262144,
+            0
+          ],
+          "extents": [
+            131072,
+            0
+          ]
+        },
+        {
+          "address": 3145728,
+          "species": 4097,
+          "position": [
+            0,
+            -262144,
+            0
+          ],
+          "extents": [
+            131072,
+            0
+          ]
+        }
+      ],
+      "aiHazardAddresses": [
+        3152880,
+        3152384,
+        3151888,
+        3151392,
+        3150896,
+        3150400,
+        3149904,
+        3149408,
+        0,
+        0
+      ],
+      "samples": [
+        {
+          "position": [
+            -589824,
+            -589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              -589824,
+              -589824
+            ]
+          }
+        },
+        {
+          "position": [
+            -589824,
+            -458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              -589824,
+              -458752
+            ]
+          }
+        },
+        {
+          "position": [
+            -589824,
+            -327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              -589824,
+              -327680
+            ]
+          }
+        },
+        {
+          "position": [
+            -589824,
+            -196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              -589824,
+              -196608
+            ]
+          }
+        },
+        {
+          "position": [
+            -589824,
+            -65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              -589824,
+              -65536
+            ]
+          }
+        },
+        {
+          "position": [
+            -589824,
+            65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              -589824,
+              65536
+            ]
+          }
+        },
+        {
+          "position": [
+            -589824,
+            196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              -589824,
+              196608
+            ]
+          }
+        },
+        {
+          "position": [
+            -589824,
+            327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              -589824,
+              327680
+            ]
+          }
+        },
+        {
+          "position": [
+            -589824,
+            458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              -589824,
+              458752
+            ]
+          }
+        },
+        {
+          "position": [
+            -589824,
+            589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              -589824,
+              589824
+            ]
+          }
+        },
+        {
+          "position": [
+            -458752,
+            -589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              -458752,
+              -589824
+            ]
+          }
+        },
+        {
+          "position": [
+            -458752,
+            -458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 65536,
+            "hazardPosition": [
+              -524288,
+              -458752
+            ]
+          }
+        },
+        {
+          "position": [
+            -458752,
+            -327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 65536,
+            "hazardPosition": [
+              -524288,
+              -327680
+            ]
+          }
+        },
+        {
+          "position": [
+            -458752,
+            -196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 65536,
+            "hazardPosition": [
+              -524288,
+              -196608
+            ]
+          }
+        },
+        {
+          "position": [
+            -458752,
+            -65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 65536,
+            "hazardPosition": [
+              -524288,
+              -65536
+            ]
+          }
+        },
+        {
+          "position": [
+            -458752,
+            65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 65536,
+            "hazardPosition": [
+              -524288,
+              65536
+            ]
+          }
+        },
+        {
+          "position": [
+            -458752,
+            196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 65536,
+            "hazardPosition": [
+              -524288,
+              196608
+            ]
+          }
+        },
+        {
+          "position": [
+            -458752,
+            327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 65536,
+            "hazardPosition": [
+              -524288,
+              327680
+            ]
+          }
+        },
+        {
+          "position": [
+            -458752,
+            458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 65536,
+            "hazardPosition": [
+              -524288,
+              458752
+            ]
+          }
+        },
+        {
+          "position": [
+            -458752,
+            589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              -458752,
+              589824
+            ]
+          }
+        },
+        {
+          "position": [
+            -327680,
+            -589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              -327680,
+              -589824
+            ]
+          }
+        },
+        {
+          "position": [
+            -327680,
+            -458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 65536,
+            "hazardPosition": [
+              -327680,
+              -524288
+            ]
+          }
+        },
+        {
+          "position": [
+            -327680,
+            -327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 196608,
+            "hazardPosition": [
+              -524288,
+              -327680
+            ]
+          }
+        },
+        {
+          "position": [
+            -327680,
+            -196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 196608,
+            "hazardPosition": [
+              -524288,
+              -196608
+            ]
+          }
+        },
+        {
+          "position": [
+            -327680,
+            -65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 196608,
+            "hazardPosition": [
+              -524288,
+              -65536
+            ]
+          }
+        },
+        {
+          "position": [
+            -327680,
+            65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 196608,
+            "hazardPosition": [
+              -524288,
+              65536
+            ]
+          }
+        },
+        {
+          "position": [
+            -327680,
+            196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 196608,
+            "hazardPosition": [
+              -524288,
+              196608
+            ]
+          }
+        },
+        {
+          "position": [
+            -327680,
+            327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 196608,
+            "hazardPosition": [
+              -524288,
+              327680
+            ]
+          }
+        },
+        {
+          "position": [
+            -327680,
+            458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 65536,
+            "hazardPosition": [
+              -327680,
+              524288
+            ]
+          }
+        },
+        {
+          "position": [
+            -327680,
+            589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              -327680,
+              589824
+            ]
+          }
+        },
+        {
+          "position": [
+            -196608,
+            -589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              -196608,
+              -589824
+            ]
+          }
+        },
+        {
+          "position": [
+            -196608,
+            -458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 65536,
+            "hazardPosition": [
+              -196608,
+              -524288
+            ]
+          }
+        },
+        {
+          "position": [
+            -196608,
+            -327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 196608,
+            "hazardPosition": [
+              -196608,
+              -524288
+            ]
+          }
+        },
+        {
+          "position": [
+            -196608,
+            -196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 327680,
+            "hazardPosition": [
+              -524288,
+              -196608
+            ]
+          }
+        },
+        {
+          "position": [
+            -196608,
+            -65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 327680,
+            "hazardPosition": [
+              -524288,
+              -65536
+            ]
+          }
+        },
+        {
+          "position": [
+            -196608,
+            65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 327680,
+            "hazardPosition": [
+              -524288,
+              65536
+            ]
+          }
+        },
+        {
+          "position": [
+            -196608,
+            196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 327680,
+            "hazardPosition": [
+              -524288,
+              196608
+            ]
+          }
+        },
+        {
+          "position": [
+            -196608,
+            327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 196608,
+            "hazardPosition": [
+              -196608,
+              524288
+            ]
+          }
+        },
+        {
+          "position": [
+            -196608,
+            458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 65536,
+            "hazardPosition": [
+              -196608,
+              524288
+            ]
+          }
+        },
+        {
+          "position": [
+            -196608,
+            589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              -196608,
+              589824
+            ]
+          }
+        },
+        {
+          "position": [
+            -65536,
+            -589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              -65536,
+              -589824
+            ]
+          }
+        },
+        {
+          "position": [
+            -65536,
+            -458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 65536,
+            "hazardPosition": [
+              -65536,
+              -524288
+            ]
+          }
+        },
+        {
+          "position": [
+            -65536,
+            -327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 196608,
+            "hazardPosition": [
+              -65536,
+              -524288
+            ]
+          }
+        },
+        {
+          "position": [
+            -65536,
+            -196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 327680,
+            "hazardPosition": [
+              -65536,
+              -524288
+            ]
+          }
+        },
+        {
+          "position": [
+            -65536,
+            -65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 458752,
+            "hazardPosition": [
+              -524288,
+              -65536
+            ]
+          }
+        },
+        {
+          "position": [
+            -65536,
+            65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 458752,
+            "hazardPosition": [
+              -524288,
+              65536
+            ]
+          }
+        },
+        {
+          "position": [
+            -65536,
+            196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 327680,
+            "hazardPosition": [
+              -65536,
+              524288
+            ]
+          }
+        },
+        {
+          "position": [
+            -65536,
+            327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 196608,
+            "hazardPosition": [
+              -65536,
+              524288
+            ]
+          }
+        },
+        {
+          "position": [
+            -65536,
+            458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 65536,
+            "hazardPosition": [
+              -65536,
+              524288
+            ]
+          }
+        },
+        {
+          "position": [
+            -65536,
+            589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              -65536,
+              589824
+            ]
+          }
+        },
+        {
+          "position": [
+            65536,
+            -589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              65536,
+              -589824
+            ]
+          }
+        },
+        {
+          "position": [
+            65536,
+            -458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 65536,
+            "hazardPosition": [
+              65536,
+              -524288
+            ]
+          }
+        },
+        {
+          "position": [
+            65536,
+            -327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 196608,
+            "hazardPosition": [
+              65536,
+              -524288
+            ]
+          }
+        },
+        {
+          "position": [
+            65536,
+            -196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 327680,
+            "hazardPosition": [
+              65536,
+              -524288
+            ]
+          }
+        },
+        {
+          "position": [
+            65536,
+            -65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 458752,
+            "hazardPosition": [
+              524288,
+              -65536
+            ]
+          }
+        },
+        {
+          "position": [
+            65536,
+            65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 458752,
+            "hazardPosition": [
+              524288,
+              65536
+            ]
+          }
+        },
+        {
+          "position": [
+            65536,
+            196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 327680,
+            "hazardPosition": [
+              65536,
+              524288
+            ]
+          }
+        },
+        {
+          "position": [
+            65536,
+            327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 196608,
+            "hazardPosition": [
+              65536,
+              524288
+            ]
+          }
+        },
+        {
+          "position": [
+            65536,
+            458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 65536,
+            "hazardPosition": [
+              65536,
+              524288
+            ]
+          }
+        },
+        {
+          "position": [
+            65536,
+            589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              65536,
+              589824
+            ]
+          }
+        },
+        {
+          "position": [
+            196608,
+            -589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              196608,
+              -589824
+            ]
+          }
+        },
+        {
+          "position": [
+            196608,
+            -458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 65536,
+            "hazardPosition": [
+              196608,
+              -524288
+            ]
+          }
+        },
+        {
+          "position": [
+            196608,
+            -327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 196608,
+            "hazardPosition": [
+              196608,
+              -524288
+            ]
+          }
+        },
+        {
+          "position": [
+            196608,
+            -196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 327680,
+            "hazardPosition": [
+              524288,
+              -196608
+            ]
+          }
+        },
+        {
+          "position": [
+            196608,
+            -65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 327680,
+            "hazardPosition": [
+              524288,
+              -65536
+            ]
+          }
+        },
+        {
+          "position": [
+            196608,
+            65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 327680,
+            "hazardPosition": [
+              524288,
+              65536
+            ]
+          }
+        },
+        {
+          "position": [
+            196608,
+            196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 327680,
+            "hazardPosition": [
+              524288,
+              196608
+            ]
+          }
+        },
+        {
+          "position": [
+            196608,
+            327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 196608,
+            "hazardPosition": [
+              196608,
+              524288
+            ]
+          }
+        },
+        {
+          "position": [
+            196608,
+            458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 65536,
+            "hazardPosition": [
+              196608,
+              524288
+            ]
+          }
+        },
+        {
+          "position": [
+            196608,
+            589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              196608,
+              589824
+            ]
+          }
+        },
+        {
+          "position": [
+            327680,
+            -589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              327680,
+              -589824
+            ]
+          }
+        },
+        {
+          "position": [
+            327680,
+            -458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 65536,
+            "hazardPosition": [
+              327680,
+              -524288
+            ]
+          }
+        },
+        {
+          "position": [
+            327680,
+            -327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 196608,
+            "hazardPosition": [
+              524288,
+              -327680
+            ]
+          }
+        },
+        {
+          "position": [
+            327680,
+            -196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 196608,
+            "hazardPosition": [
+              524288,
+              -196608
+            ]
+          }
+        },
+        {
+          "position": [
+            327680,
+            -65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 196608,
+            "hazardPosition": [
+              524288,
+              -65536
+            ]
+          }
+        },
+        {
+          "position": [
+            327680,
+            65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 196608,
+            "hazardPosition": [
+              524288,
+              65536
+            ]
+          }
+        },
+        {
+          "position": [
+            327680,
+            196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 196608,
+            "hazardPosition": [
+              524288,
+              196608
+            ]
+          }
+        },
+        {
+          "position": [
+            327680,
+            327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 196608,
+            "hazardPosition": [
+              524288,
+              327680
+            ]
+          }
+        },
+        {
+          "position": [
+            327680,
+            458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 65536,
+            "hazardPosition": [
+              327680,
+              524288
+            ]
+          }
+        },
+        {
+          "position": [
+            327680,
+            589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              327680,
+              589824
+            ]
+          }
+        },
+        {
+          "position": [
+            458752,
+            -589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              458752,
+              -589824
+            ]
+          }
+        },
+        {
+          "position": [
+            458752,
+            -458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 65536,
+            "hazardPosition": [
+              524288,
+              -458752
+            ]
+          }
+        },
+        {
+          "position": [
+            458752,
+            -327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 65536,
+            "hazardPosition": [
+              524288,
+              -327680
+            ]
+          }
+        },
+        {
+          "position": [
+            458752,
+            -196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 65536,
+            "hazardPosition": [
+              524288,
+              -196608
+            ]
+          }
+        },
+        {
+          "position": [
+            458752,
+            -65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 65536,
+            "hazardPosition": [
+              524288,
+              -65536
+            ]
+          }
+        },
+        {
+          "position": [
+            458752,
+            65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 65536,
+            "hazardPosition": [
+              524288,
+              65536
+            ]
+          }
+        },
+        {
+          "position": [
+            458752,
+            196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 65536,
+            "hazardPosition": [
+              524288,
+              196608
+            ]
+          }
+        },
+        {
+          "position": [
+            458752,
+            327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 65536,
+            "hazardPosition": [
+              524288,
+              327680
+            ]
+          }
+        },
+        {
+          "position": [
+            458752,
+            458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 65536,
+            "hazardPosition": [
+              524288,
+              458752
+            ]
+          }
+        },
+        {
+          "position": [
+            458752,
+            589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              458752,
+              589824
+            ]
+          }
+        },
+        {
+          "position": [
+            589824,
+            -589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              589824,
+              -589824
+            ]
+          }
+        },
+        {
+          "position": [
+            589824,
+            -458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              589824,
+              -458752
+            ]
+          }
+        },
+        {
+          "position": [
+            589824,
+            -327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              589824,
+              -327680
+            ]
+          }
+        },
+        {
+          "position": [
+            589824,
+            -196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              589824,
+              -196608
+            ]
+          }
+        },
+        {
+          "position": [
+            589824,
+            -65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              589824,
+              -65536
+            ]
+          }
+        },
+        {
+          "position": [
+            589824,
+            65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              589824,
+              65536
+            ]
+          }
+        },
+        {
+          "position": [
+            589824,
+            196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              589824,
+              196608
+            ]
+          }
+        },
+        {
+          "position": [
+            589824,
+            327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              589824,
+              327680
+            ]
+          }
+        },
+        {
+          "position": [
+            589824,
+            458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              589824,
+              458752
+            ]
+          }
+        },
+        {
+          "position": [
+            589824,
+            589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              589824,
+              589824
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "deaths": [
+        {
+          "death": 0,
+          "entryCallback": "0x404340",
+          "boundPositions": [
+            [
+              327680,
+              -327680
+            ],
+            [
+              -327680,
+              -327680
+            ]
+          ]
+        },
+        {
+          "death": 1,
+          "entryCallback": "0x404390",
+          "boundPositions": [
+            [
+              -327680,
+              327680
+            ],
+            [
+              327680,
+              327680
+            ]
+          ]
+        }
+      ],
+      "arena": 5,
+      "objectsBeforeFirstUpdate": [
+        {
+          "address": 3149504,
+          "species": -1,
+          "position": [
+            327680,
+            -327680,
+            0
+          ],
+          "extents": [
+            0,
+            0
+          ]
+        },
+        {
+          "address": 3148560,
+          "species": -1,
+          "position": [
+            -327680,
+            -327680,
+            0
+          ],
+          "extents": [
+            0,
+            0
+          ]
+        },
+        {
+          "address": 3147616,
+          "species": -1,
+          "position": [
+            -327680,
+            327680,
+            0
+          ],
+          "extents": [
+            0,
+            0
+          ]
+        },
+        {
+          "address": 3146672,
+          "species": -1,
+          "position": [
+            327680,
+            327680,
+            0
+          ],
+          "extents": [
+            0,
+            0
+          ]
+        },
+        {
+          "address": 3145728,
+          "species": -1,
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "extents": [
+            0,
+            0
+          ]
+        }
+      ],
+      "aiHazardAddresses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "samples": [
+        {
+          "position": [
+            -589824,
+            -589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              -589824,
+              -589824
+            ]
+          }
+        },
+        {
+          "position": [
+            -589824,
+            -458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              -589824,
+              -458752
+            ]
+          }
+        },
+        {
+          "position": [
+            -589824,
+            -327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              -589824,
+              -327680
+            ]
+          }
+        },
+        {
+          "position": [
+            -589824,
+            -196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              -589824,
+              -196608
+            ]
+          }
+        },
+        {
+          "position": [
+            -589824,
+            -65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              -589824,
+              -65536
+            ]
+          }
+        },
+        {
+          "position": [
+            -589824,
+            65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              -589824,
+              65536
+            ]
+          }
+        },
+        {
+          "position": [
+            -589824,
+            196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              -589824,
+              196608
+            ]
+          }
+        },
+        {
+          "position": [
+            -589824,
+            327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              -589824,
+              327680
+            ]
+          }
+        },
+        {
+          "position": [
+            -589824,
+            458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              -589824,
+              458752
+            ]
+          }
+        },
+        {
+          "position": [
+            -589824,
+            589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              -589824,
+              589824
+            ]
+          }
+        },
+        {
+          "position": [
+            -458752,
+            -589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              -458752,
+              -589824
+            ]
+          }
+        },
+        {
+          "position": [
+            -458752,
+            -458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 98304,
+            "hazardPosition": [
+              -524288,
+              -524288
+            ]
+          }
+        },
+        {
+          "position": [
+            -458752,
+            -327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 229376,
+            "hazardPosition": [
+              -524288,
+              -524288
+            ]
+          }
+        },
+        {
+          "position": [
+            -458752,
+            -196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 360448,
+            "hazardPosition": [
+              -524288,
+              -524288
+            ]
+          }
+        },
+        {
+          "position": [
+            -458752,
+            -65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 491520,
+            "hazardPosition": [
+              -524288,
+              -524288
+            ]
+          }
+        },
+        {
+          "position": [
+            -458752,
+            65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 491520,
+            "hazardPosition": [
+              -524288,
+              524288
+            ]
+          }
+        },
+        {
+          "position": [
+            -458752,
+            196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 360448,
+            "hazardPosition": [
+              -524288,
+              524288
+            ]
+          }
+        },
+        {
+          "position": [
+            -458752,
+            327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 229376,
+            "hazardPosition": [
+              -524288,
+              524288
+            ]
+          }
+        },
+        {
+          "position": [
+            -458752,
+            458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 98304,
+            "hazardPosition": [
+              -524288,
+              524288
+            ]
+          }
+        },
+        {
+          "position": [
+            -458752,
+            589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              -458752,
+              589824
+            ]
+          }
+        },
+        {
+          "position": [
+            -327680,
+            -589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              -327680,
+              -589824
+            ]
+          }
+        },
+        {
+          "position": [
+            -327680,
+            -458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 229376,
+            "hazardPosition": [
+              -524288,
+              -524288
+            ]
+          }
+        },
+        {
+          "position": [
+            -327680,
+            -327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 294912,
+            "hazardPosition": [
+              -524288,
+              -524288
+            ]
+          }
+        },
+        {
+          "position": [
+            -327680,
+            -196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 425984,
+            "hazardPosition": [
+              -524288,
+              -524288
+            ]
+          }
+        },
+        {
+          "position": [
+            -327680,
+            -65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 557056,
+            "hazardPosition": [
+              -524288,
+              -524288
+            ]
+          }
+        },
+        {
+          "position": [
+            -327680,
+            65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 557056,
+            "hazardPosition": [
+              -524288,
+              524288
+            ]
+          }
+        },
+        {
+          "position": [
+            -327680,
+            196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 425984,
+            "hazardPosition": [
+              -524288,
+              524288
+            ]
+          }
+        },
+        {
+          "position": [
+            -327680,
+            327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 294912,
+            "hazardPosition": [
+              -524288,
+              524288
+            ]
+          }
+        },
+        {
+          "position": [
+            -327680,
+            458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 229376,
+            "hazardPosition": [
+              -524288,
+              524288
+            ]
+          }
+        },
+        {
+          "position": [
+            -327680,
+            589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              -327680,
+              589824
+            ]
+          }
+        },
+        {
+          "position": [
+            -196608,
+            -589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              -196608,
+              -589824
+            ]
+          }
+        },
+        {
+          "position": [
+            -196608,
+            -458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 360448,
+            "hazardPosition": [
+              -524288,
+              -524288
+            ]
+          }
+        },
+        {
+          "position": [
+            -196608,
+            -327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 425984,
+            "hazardPosition": [
+              -524288,
+              -524288
+            ]
+          }
+        },
+        {
+          "position": [
+            -196608,
+            -196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 491520,
+            "hazardPosition": [
+              -524288,
+              -524288
+            ]
+          }
+        },
+        {
+          "position": [
+            -196608,
+            -65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 622592,
+            "hazardPosition": [
+              -524288,
+              -524288
+            ]
+          }
+        },
+        {
+          "position": [
+            -196608,
+            65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 622592,
+            "hazardPosition": [
+              -524288,
+              524288
+            ]
+          }
+        },
+        {
+          "position": [
+            -196608,
+            196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 491520,
+            "hazardPosition": [
+              -524288,
+              524288
+            ]
+          }
+        },
+        {
+          "position": [
+            -196608,
+            327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 425984,
+            "hazardPosition": [
+              -524288,
+              524288
+            ]
+          }
+        },
+        {
+          "position": [
+            -196608,
+            458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 360448,
+            "hazardPosition": [
+              -524288,
+              524288
+            ]
+          }
+        },
+        {
+          "position": [
+            -196608,
+            589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              -196608,
+              589824
+            ]
+          }
+        },
+        {
+          "position": [
+            -65536,
+            -589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              -65536,
+              -589824
+            ]
+          }
+        },
+        {
+          "position": [
+            -65536,
+            -458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 491520,
+            "hazardPosition": [
+              -524288,
+              -524288
+            ]
+          }
+        },
+        {
+          "position": [
+            -65536,
+            -327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 557056,
+            "hazardPosition": [
+              -524288,
+              -524288
+            ]
+          }
+        },
+        {
+          "position": [
+            -65536,
+            -196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 622592,
+            "hazardPosition": [
+              -524288,
+              -524288
+            ]
+          }
+        },
+        {
+          "position": [
+            -65536,
+            -65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 688128,
+            "hazardPosition": [
+              -524288,
+              -524288
+            ]
+          }
+        },
+        {
+          "position": [
+            -65536,
+            65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 688128,
+            "hazardPosition": [
+              -524288,
+              524288
+            ]
+          }
+        },
+        {
+          "position": [
+            -65536,
+            196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 622592,
+            "hazardPosition": [
+              -524288,
+              524288
+            ]
+          }
+        },
+        {
+          "position": [
+            -65536,
+            327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 557056,
+            "hazardPosition": [
+              -524288,
+              524288
+            ]
+          }
+        },
+        {
+          "position": [
+            -65536,
+            458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 491520,
+            "hazardPosition": [
+              -524288,
+              524288
+            ]
+          }
+        },
+        {
+          "position": [
+            -65536,
+            589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              -65536,
+              589824
+            ]
+          }
+        },
+        {
+          "position": [
+            65536,
+            -589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              65536,
+              -589824
+            ]
+          }
+        },
+        {
+          "position": [
+            65536,
+            -458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 491520,
+            "hazardPosition": [
+              524288,
+              -524288
+            ]
+          }
+        },
+        {
+          "position": [
+            65536,
+            -327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 557056,
+            "hazardPosition": [
+              524288,
+              -524288
+            ]
+          }
+        },
+        {
+          "position": [
+            65536,
+            -196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 622592,
+            "hazardPosition": [
+              524288,
+              -524288
+            ]
+          }
+        },
+        {
+          "position": [
+            65536,
+            -65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 688128,
+            "hazardPosition": [
+              524288,
+              -524288
+            ]
+          }
+        },
+        {
+          "position": [
+            65536,
+            65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 688128,
+            "hazardPosition": [
+              524288,
+              524288
+            ]
+          }
+        },
+        {
+          "position": [
+            65536,
+            196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 622592,
+            "hazardPosition": [
+              524288,
+              524288
+            ]
+          }
+        },
+        {
+          "position": [
+            65536,
+            327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 557056,
+            "hazardPosition": [
+              524288,
+              524288
+            ]
+          }
+        },
+        {
+          "position": [
+            65536,
+            458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 491520,
+            "hazardPosition": [
+              524288,
+              524288
+            ]
+          }
+        },
+        {
+          "position": [
+            65536,
+            589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              65536,
+              589824
+            ]
+          }
+        },
+        {
+          "position": [
+            196608,
+            -589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              196608,
+              -589824
+            ]
+          }
+        },
+        {
+          "position": [
+            196608,
+            -458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 360448,
+            "hazardPosition": [
+              524288,
+              -524288
+            ]
+          }
+        },
+        {
+          "position": [
+            196608,
+            -327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 425984,
+            "hazardPosition": [
+              524288,
+              -524288
+            ]
+          }
+        },
+        {
+          "position": [
+            196608,
+            -196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 491520,
+            "hazardPosition": [
+              524288,
+              -524288
+            ]
+          }
+        },
+        {
+          "position": [
+            196608,
+            -65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 622592,
+            "hazardPosition": [
+              524288,
+              -524288
+            ]
+          }
+        },
+        {
+          "position": [
+            196608,
+            65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 622592,
+            "hazardPosition": [
+              524288,
+              524288
+            ]
+          }
+        },
+        {
+          "position": [
+            196608,
+            196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 491520,
+            "hazardPosition": [
+              524288,
+              524288
+            ]
+          }
+        },
+        {
+          "position": [
+            196608,
+            327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 425984,
+            "hazardPosition": [
+              524288,
+              524288
+            ]
+          }
+        },
+        {
+          "position": [
+            196608,
+            458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 360448,
+            "hazardPosition": [
+              524288,
+              524288
+            ]
+          }
+        },
+        {
+          "position": [
+            196608,
+            589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              196608,
+              589824
+            ]
+          }
+        },
+        {
+          "position": [
+            327680,
+            -589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              327680,
+              -589824
+            ]
+          }
+        },
+        {
+          "position": [
+            327680,
+            -458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 229376,
+            "hazardPosition": [
+              524288,
+              -524288
+            ]
+          }
+        },
+        {
+          "position": [
+            327680,
+            -327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 294912,
+            "hazardPosition": [
+              524288,
+              -524288
+            ]
+          }
+        },
+        {
+          "position": [
+            327680,
+            -196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 425984,
+            "hazardPosition": [
+              524288,
+              -524288
+            ]
+          }
+        },
+        {
+          "position": [
+            327680,
+            -65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 557056,
+            "hazardPosition": [
+              524288,
+              -524288
+            ]
+          }
+        },
+        {
+          "position": [
+            327680,
+            65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 557056,
+            "hazardPosition": [
+              524288,
+              524288
+            ]
+          }
+        },
+        {
+          "position": [
+            327680,
+            196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 425984,
+            "hazardPosition": [
+              524288,
+              524288
+            ]
+          }
+        },
+        {
+          "position": [
+            327680,
+            327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 294912,
+            "hazardPosition": [
+              524288,
+              524288
+            ]
+          }
+        },
+        {
+          "position": [
+            327680,
+            458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 229376,
+            "hazardPosition": [
+              524288,
+              524288
+            ]
+          }
+        },
+        {
+          "position": [
+            327680,
+            589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              327680,
+              589824
+            ]
+          }
+        },
+        {
+          "position": [
+            458752,
+            -589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              458752,
+              -589824
+            ]
+          }
+        },
+        {
+          "position": [
+            458752,
+            -458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 98304,
+            "hazardPosition": [
+              524288,
+              -524288
+            ]
+          }
+        },
+        {
+          "position": [
+            458752,
+            -327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 229376,
+            "hazardPosition": [
+              524288,
+              -524288
+            ]
+          }
+        },
+        {
+          "position": [
+            458752,
+            -196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 360448,
+            "hazardPosition": [
+              524288,
+              -524288
+            ]
+          }
+        },
+        {
+          "position": [
+            458752,
+            -65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 491520,
+            "hazardPosition": [
+              524288,
+              -524288
+            ]
+          }
+        },
+        {
+          "position": [
+            458752,
+            65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 491520,
+            "hazardPosition": [
+              524288,
+              524288
+            ]
+          }
+        },
+        {
+          "position": [
+            458752,
+            196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 360448,
+            "hazardPosition": [
+              524288,
+              524288
+            ]
+          }
+        },
+        {
+          "position": [
+            458752,
+            327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 229376,
+            "hazardPosition": [
+              524288,
+              524288
+            ]
+          }
+        },
+        {
+          "position": [
+            458752,
+            458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 98304,
+            "hazardPosition": [
+              524288,
+              524288
+            ]
+          }
+        },
+        {
+          "position": [
+            458752,
+            589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              458752,
+              589824
+            ]
+          }
+        },
+        {
+          "position": [
+            589824,
+            -589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              589824,
+              -589824
+            ]
+          }
+        },
+        {
+          "position": [
+            589824,
+            -458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              589824,
+              -458752
+            ]
+          }
+        },
+        {
+          "position": [
+            589824,
+            -327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              589824,
+              -327680
+            ]
+          }
+        },
+        {
+          "position": [
+            589824,
+            -196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              589824,
+              -196608
+            ]
+          }
+        },
+        {
+          "position": [
+            589824,
+            -65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              589824,
+              -65536
+            ]
+          }
+        },
+        {
+          "position": [
+            589824,
+            65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              589824,
+              65536
+            ]
+          }
+        },
+        {
+          "position": [
+            589824,
+            196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              589824,
+              196608
+            ]
+          }
+        },
+        {
+          "position": [
+            589824,
+            327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              589824,
+              327680
+            ]
+          }
+        },
+        {
+          "position": [
+            589824,
+            458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              589824,
+              458752
+            ]
+          }
+        },
+        {
+          "position": [
+            589824,
+            589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              589824,
+              589824
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "deaths": [
+        {
+          "death": 0,
+          "entryCallback": "0x4043e0",
+          "boundPositions": []
+        },
+        {
+          "death": 1,
+          "entryCallback": "0x404470",
+          "boundPositions": [
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      ],
+      "arena": 8,
+      "objectsBeforeFirstUpdate": [
+        {
+          "address": 3145728,
+          "species": 32769,
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "extents": [
+            0,
+            0
+          ]
+        }
+      ],
+      "aiHazardAddresses": [
+        3145728,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "samples": [
+        {
+          "position": [
+            -589824,
+            -589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              -589824,
+              -589824
+            ]
+          }
+        },
+        {
+          "position": [
+            -589824,
+            -458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              -589824,
+              -458752
+            ]
+          }
+        },
+        {
+          "position": [
+            -589824,
+            -327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              -589824,
+              -327680
+            ]
+          }
+        },
+        {
+          "position": [
+            -589824,
+            -196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              -589824,
+              -196608
+            ]
+          }
+        },
+        {
+          "position": [
+            -589824,
+            -65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              -589824,
+              -65536
+            ]
+          }
+        },
+        {
+          "position": [
+            -589824,
+            65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              -589824,
+              65536
+            ]
+          }
+        },
+        {
+          "position": [
+            -589824,
+            196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              -589824,
+              196608
+            ]
+          }
+        },
+        {
+          "position": [
+            -589824,
+            327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              -589824,
+              327680
+            ]
+          }
+        },
+        {
+          "position": [
+            -589824,
+            458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              -589824,
+              458752
+            ]
+          }
+        },
+        {
+          "position": [
+            -589824,
+            589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              -589824,
+              589824
+            ]
+          }
+        },
+        {
+          "position": [
+            -458752,
+            -589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              -458752,
+              -589824
+            ]
+          }
+        },
+        {
+          "position": [
+            -458752,
+            -458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 688128,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            -458752,
+            -327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 622592,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            -458752,
+            -196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 557056,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            -458752,
+            -65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 491520,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            -458752,
+            65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 491520,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            -458752,
+            196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 557056,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            -458752,
+            327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 622592,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            -458752,
+            458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 688128,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            -458752,
+            589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              -458752,
+              589824
+            ]
+          }
+        },
+        {
+          "position": [
+            -327680,
+            -589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              -327680,
+              -589824
+            ]
+          }
+        },
+        {
+          "position": [
+            -327680,
+            -458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 622592,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            -327680,
+            -327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 491520,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            -327680,
+            -196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 425984,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            -327680,
+            -65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 360448,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            -327680,
+            65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 360448,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            -327680,
+            196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 425984,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            -327680,
+            327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 491520,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            -327680,
+            458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 622592,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            -327680,
+            589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              -327680,
+              589824
+            ]
+          }
+        },
+        {
+          "position": [
+            -196608,
+            -589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              -196608,
+              -589824
+            ]
+          }
+        },
+        {
+          "position": [
+            -196608,
+            -458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 557056,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            -196608,
+            -327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 425984,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            -196608,
+            -196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 294912,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            -196608,
+            -65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 229376,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            -196608,
+            65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 229376,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            -196608,
+            196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 294912,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            -196608,
+            327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 425984,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            -196608,
+            458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 557056,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            -196608,
+            589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              -196608,
+              589824
+            ]
+          }
+        },
+        {
+          "position": [
+            -65536,
+            -589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              -65536,
+              -589824
+            ]
+          }
+        },
+        {
+          "position": [
+            -65536,
+            -458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 491520,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            -65536,
+            -327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 360448,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            -65536,
+            -196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 229376,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            -65536,
+            -65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 98304,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            -65536,
+            65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 98304,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            -65536,
+            196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 229376,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            -65536,
+            327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 360448,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            -65536,
+            458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 491520,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            -65536,
+            589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              -65536,
+              589824
+            ]
+          }
+        },
+        {
+          "position": [
+            65536,
+            -589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              65536,
+              -589824
+            ]
+          }
+        },
+        {
+          "position": [
+            65536,
+            -458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 491520,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            65536,
+            -327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 360448,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            65536,
+            -196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 229376,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            65536,
+            -65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 98304,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            65536,
+            65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 98304,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            65536,
+            196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 229376,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            65536,
+            327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 360448,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            65536,
+            458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 491520,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            65536,
+            589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              65536,
+              589824
+            ]
+          }
+        },
+        {
+          "position": [
+            196608,
+            -589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              196608,
+              -589824
+            ]
+          }
+        },
+        {
+          "position": [
+            196608,
+            -458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 557056,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            196608,
+            -327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 425984,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            196608,
+            -196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 294912,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            196608,
+            -65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 229376,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            196608,
+            65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 229376,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            196608,
+            196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 294912,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            196608,
+            327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 425984,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            196608,
+            458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 557056,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            196608,
+            589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              196608,
+              589824
+            ]
+          }
+        },
+        {
+          "position": [
+            327680,
+            -589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              327680,
+              -589824
+            ]
+          }
+        },
+        {
+          "position": [
+            327680,
+            -458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 622592,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            327680,
+            -327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 491520,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            327680,
+            -196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 425984,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            327680,
+            -65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 360448,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            327680,
+            65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 360448,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            327680,
+            196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 425984,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            327680,
+            327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 491520,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            327680,
+            458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 622592,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            327680,
+            589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              327680,
+              589824
+            ]
+          }
+        },
+        {
+          "position": [
+            458752,
+            -589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              458752,
+              -589824
+            ]
+          }
+        },
+        {
+          "position": [
+            458752,
+            -458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 688128,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            458752,
+            -327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 622592,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            458752,
+            -196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 557056,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            458752,
+            -65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 491520,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            458752,
+            65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 491520,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            458752,
+            196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 557056,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            458752,
+            327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 622592,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            458752,
+            458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 688128,
+            "hazardPosition": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": [
+            458752,
+            589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              458752,
+              589824
+            ]
+          }
+        },
+        {
+          "position": [
+            589824,
+            -589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              589824,
+              -589824
+            ]
+          }
+        },
+        {
+          "position": [
+            589824,
+            -458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              589824,
+              -458752
+            ]
+          }
+        },
+        {
+          "position": [
+            589824,
+            -327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              589824,
+              -327680
+            ]
+          }
+        },
+        {
+          "position": [
+            589824,
+            -196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              589824,
+              -196608
+            ]
+          }
+        },
+        {
+          "position": [
+            589824,
+            -65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              589824,
+              -65536
+            ]
+          }
+        },
+        {
+          "position": [
+            589824,
+            65536
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              589824,
+              65536
+            ]
+          }
+        },
+        {
+          "position": [
+            589824,
+            196608
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              589824,
+              196608
+            ]
+          }
+        },
+        {
+          "position": [
+            589824,
+            327680
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              589824,
+              327680
+            ]
+          }
+        },
+        {
+          "position": [
+            589824,
+            458752
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              589824,
+              458752
+            ]
+          }
+        },
+        {
+          "position": [
+            589824,
+            589824
+          ],
+          "result": {
+            "previousHazard": 1048576,
+            "hazard": 0,
+            "hazardPosition": [
+              589824,
+              589824
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

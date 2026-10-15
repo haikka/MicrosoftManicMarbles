@@ -57,3 +57,7 @@ node --test tests/*.test.mjs
 Combined actor ordering/input sampling, exact platform/door overrides adjacent to perimeter cells, pending object deletion relative to manager callbacks and Second Chance assignment require further traces. The colored rail guides are browser presentation; matching the physics span does not certify native raster geometry. Live object hazards, projectile/arena callbacks, milk vertical interaction, animation eligibility and runtime cadence remain ongoing work in FIDELITY_RECOVERY_STATUS.md.
 
 No original archive, resources or executable bytes were changed. This is an intermediate checkpoint under the persistent goal.
+
+## Correction from global input recovery (v0.23.0)
+
+The fall callback itself does not poll input, but0x425420 globally polls all configured CPUs before object updates. Therefore live falling actors still advance AI/RNG; their callbacks ignore the resulting controls and do not decrement action counters. The earlier claim that falling actors should not poll AI was incomplete. Code and regression tests now preserve global polling.
