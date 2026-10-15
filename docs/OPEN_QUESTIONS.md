@@ -163,3 +163,7 @@ The recovered single-winner rise/camera/placement/transformation/final-hold now 
 ## v0.49.0: milk, winner duration and scripted scene interactions
 
 Recovered milk control boundaries and retained its native force/reset; verified no added presenter spin delay.4,320 scripted native updates across12 arena/roster combinations match after stored-floor, shared-target-handle, below-floor velocity and bumper/projectile corrections.512 native bumper callbacks and1,080 milk control updates provide additional scoped evidence. See MILK_WINNER_AND_SCRIPTED_FIDELITY.md for reproduction and limits. Goal remains active; next checks include additional seeds, forced milk-enable flags and shared ability target lifetimes.
+
+## v0.50.0 follow-up
+
+Retained native milk-enable state during forced fall/blast controllers, verified against54 native flag callbacks and1,080 milk input samples. Another1,080 seed42 Pete/Bessie scene updates match, now also checking stored floor. See MILK_WINNER_AND_SCRIPTED_FIDELITY.md. Goal remains active; investigate further input/seed/controller combinations and presentation gaps.

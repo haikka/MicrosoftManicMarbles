@@ -19,7 +19,7 @@ h.u.hook_add(UC_HOOK_CODE,hook);h.w(0x4db350,-2424)
 for address,value in [(0x4deb20,-8*Q),(0x4deb24,-8*Q),(0x4deb28,8*Q),(0x4deb2c,8*Q)]:h.w(address,value)
 cases=[]
 for n in range(240):
- arena=[1,5,8][n%3];tick=n%8;angle=rng.randrange(0x1000000)
+ arena=[1,5,8][n%3];tick=n%8;age=[0,74,75,76,1000][n%5];angle=rng.randrange(0x1000000)
  position=[rng.randrange(-8*Q,8*Q),rng.randrange(-8*Q,8*Q),rng.randrange(-Q,4*Q)]
  direction=[h.call(0x40b020,[angle]),h.call(0x40b000,[angle]),0]
  target=[rng.randrange(-8*Q,8*Q),rng.randrange(-8*Q,8*Q),position[2]+[-Q,0,Q][n%3]]
@@ -31,11 +31,11 @@ for n in range(240):
  for frame in range(72):h.w(0x20a000+frame*4,frame*65536)
  h.w(0x2040e0,0x20a000);h.w(0x204010,0x400 if n%5 else 0)
  for slot,ptr in enumerate([0x204000,0x206000,0,0]):h.w(0x4e0fe0+slot*4,ptr)
- h.w(0x202168,0);h.w(0x20216c,1 if n%7 else -1);h.w(0x202170,angle);h.w(0x202028,0xe666);h.w(0x20200c,0x20000000)
+ h.w(0x202010,age);h.w(0x202168,0);h.w(0x20216c,1 if n%7 else -1);h.w(0x202170,angle);h.w(0x202028,0xe666);h.w(0x20200c,0x20000000)
  h.w(0x44b5a0,tick);h.w(0x4deb04,{1:0x439520,5:0x40c700,8:0x427ab0}[arena])
  for i,v in enumerate(pending):h.w(0x202190+4*i,v)
  for i,v in enumerate(targetPending):h.w(0x206190+4*i,v)
  h.call(0x4353b0,[0x202000])
- cases.append({'arena':arena,'tick':tick,'held':bool(n%5),'targetSlot':1 if n%7 else -1,'angle':angle,'actor':actor,'target':target,'targetPending':targetPending,'result':{'position':[h.r(0x20280c+4*i) for i in range(3)],**h.state(0x202000),'angle':h.r(0x202170),'frame':h.r(0x202104)//65536,'remove':h.r(0x20200c)<0,'targetPending':[h.r(0x206190+4*i) for i in range(3)]}})
+ cases.append({'arena':arena,'tick':tick,'age':age,'held':bool(n%5),'targetSlot':1 if n%7 else -1,'angle':angle,'actor':actor,'target':target,'targetPending':targetPending,'result':{'position':[h.r(0x20280c+4*i) for i in range(3)],**h.state(0x202000),'angle':h.r(0x202170),'frame':h.r(0x202104)//65536,'remove':h.r(0x20200c)<0,'targetPending':[h.r(0x206190+4*i) for i in range(3)]}})
 report={'executable_sha256':hashlib.sha256(exe.read_bytes()).hexdigest(),'scope':__doc__,'cases':cases}
 (root/'analysis/native_milk_flight.json').write_text(json.dumps(report,indent=2)+'\n');(root/'tests/fixtures/native-milk-flight.json').write_text(json.dumps(report,separators=(',',':'))+'\n');print({'milkFlightCases':len(cases)})

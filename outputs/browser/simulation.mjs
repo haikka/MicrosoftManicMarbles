@@ -187,7 +187,7 @@ export class World {
   if(this.controlsEnabled){p.chargeActive=false;for(let j=0;j<4;j++)p.cool[j]=Math.max(0,p.cool[j]-1);p.defTime=Math.max(0,p.defTime-1);p.offTime=Math.max(0,p.offTime-1);
    if(previousDefTime>0&&p.defTime===0){if(p.id===0)this.closeFlatten(p);if(p.id===5){p.radius=0xe666/2;p.cool[2]=Math.min(p.cool[2],s[14]-s[15]);}}
    if(p.prev.jump&&!i.jump){p.cool[1]=Math.min(p.cool[1],s[10]-s[11]);if(p.cool[1]<s[10]-10&&p.motion.dir.z>0)p.motion.dir.z=0;}
-   if(p.prev.offense&&!i.offense){if(p.id!==8)p.cool[2]=Math.min(p.cool[2],s[14]-s[15]);p.offTime=0;}
+   if(p.prev.offense&&!i.offense){if(p.id!==8)p.cool[2]=Math.min(p.cool[2],s[14]-s[15]);p.offTime=0;if(p.id===8)p.milkActive=false;}
    if(p.prev.defense&&!i.defense){p.defTime=0;if(p.id===0)this.closeFlatten(p);if(p.id===5)p.radius=0xe666/2;if(p.id===5)p.cool[2]=Math.min(p.cool[2],s[14]-s[15]);if(p.id===0||p.id===2)p.cool[3]=Math.min(p.cool[3],s[18]-s[19]);if(p.id===8){p.brakesActive=false;p.cool[1]=Math.min(p.cool[1],s[10]-s[11]);}}
    if(i.charge&&p.cool[0]===0){this.aimAt(p,i);p.chargeAngle=radiansToTurn(p.aim);p.chargeHeld=true;}
    if(!i.charge&&p.prev.charge&&p.cool[0]===0){p.chargeHeld=false;p.motion.speed=s[5];p.motion.dir.x=nativeCos(p.chargeAngle);p.motion.dir.y=nativeSin(p.chargeAngle);p.cool[0]=s[6];p.chargeActive=true;this.event('CHARGE');}
@@ -196,6 +196,7 @@ export class World {
    if(i.offense&&!p.prev.offense&&p.cool[2]===0){this.aimAt(p,i,'offense');if(this.offense(p)!==false)p.cool[2]=s[14];}
    if(i.defense&&!p.prev.defense&&p.cool[3]===0){defenseStarted=true;p.cool[3]=s[18];p.defTime=s[19];if(p.id===0){p.flattenActive=true;p.flatten={phase:0,closing:false,solid:true,meshDiameter:0xe666};impulse.x=impulse.y=0;p.motion.dir.x=p.motion.dir.y=0;}if(p.id===2){p.enlarging=true;p.motion.speed-=Math.trunc(p.motion.speed/4);}if(p.id===8)p.brakesActive=true;this.event({0:'FLATTEN',2:'BIG',5:'SHIELD',8:'BRAKES'}[p.id]);}
    if(p.id===0&&i.defense&&p.cool[3]>0&&!p.flatten?.closing){p.motion.dir.x=p.motion.dir.y=0;p.flattenActive=true;if(p.cool[3]===s[18]-s[19])this.closeFlatten(p);}
+   if(p.id===8&&i.offense&&p.cool[2]>0&&p.cool[2]<s[14]-s[15])p.milkActive=false;
    if(p.id===2&&p.cool[2]>0&&p.cool[2]>=s[14]-s[15]&&i.offense){this.aimAt(p,i,'offense');this.scream(p);}
   }
   this.animate(p);this.updateFlattenAnimation(p);
@@ -291,8 +292,9 @@ export class World {
   //0x418c50 rejects a neutral acquisition; keyboard auto-aim is human-only.
   if(p.slot!==0&&p.id===5&&!p.input.x&&!p.input.y)return false;
   if(p.id===2){p.offTime=stat(p)[15];this.event('SCREAM');return;}
+  if(p.id===8)p.milkActive=true;
   const kind={0:'spit',5:'bubble',8:'milk'}[p.id],speed={spit:0x6147,bubble:0x4a3d,milk:0x570a}[kind];
-  const shot={objectId:this.nextObjectId++,readyTick:this.tick+(this.spawnDeferred?1:0),kind,force:stat(p)[13],owner:p.slot,creator:p.slot,target:kind==='milk'&&p.aimFound===false?-1:p.aimTarget??-1,angle:radiansToTurn(p.aim),age:0,radius:{spit:0x7333/2,bubble:0x9999/2,milk:0xe666/2}[kind],vz:kind==='spit'?0x1999:0,pending:[0,0,kind==='spit'?0x1999:0],x:p.x,y:p.y,z:p.z+(kind==='milk'?0x4ccc:0),dx:nativeCos(radiansToTurn(p.aim)),dy:nativeSin(radiansToTurn(p.aim)),speed,life:kind==='bubble'?61:75};
+  const shot={objectId:this.nextObjectId++,readyTick:this.tick+(this.spawnDeferred?1:0),kind,force:stat(p)[13],owner:p.slot,creator:p.slot,target:kind==='milk'&&p.aimFound===false?-1:p.aimTarget??-1,angle:radiansToTurn(p.aim),age:0,radius:{spit:0x7333/2,bubble:0x9999/2,milk:0xe666/2}[kind],vz:kind==='spit'?0x1999:0,pending:[0,0,kind==='spit'?0x1999:0],x:p.x,y:p.y,z:p.z+(kind==='milk'?0x4ccc:0),dx:nativeCos(radiansToTurn(p.aim)),dy:nativeSin(radiansToTurn(p.aim)),speed,life:kind==='bubble'?61:kind==='milk'?1:75};
   if(kind==='bubble'){const initial=nativeProjectileMotion({position:[shot.x,shot.y,shot.z],direction:[shot.dx,shot.dy,0],speed:shot.speed,pending:[0,0,0]});[shot.x,shot.y,shot.z]=initial.position;[shot.dx,shot.dy,shot.dz]=initial.direction;shot.speed=initial.speed;}
   this.projectiles.push(shot);this.event({0:'SPIT',5:'BUBBLE',8:'MOO'}[p.id]);
  }
@@ -376,8 +378,9 @@ export class World {
    const creator=this.players[shot.creator??shot.owner];
    if(shot.removePending){shot.life=0;shot.deleted=true;continue;}
    if(shot.life<=0||!creator?.alive){shot.life=0;continue;}
-   const milkReleased=shot.kind==='milk'&&(!creator.input.offense||creator.cool[2]<stat(creator)[14]-stat(creator)[15]);
-   shot.life--;shot.age=(shot.age??0)+1;
+   const milkReleased=shot.kind==='milk'&&(creator.falling?creator.milkActive===false:!creator.input.offense||creator.cool[2]<stat(creator)[14]-stat(creator)[15]);
+   // Milk has no native age timeout; its finite life field is an enabled sentinel.
+   if(shot.kind!=='milk')shot.life--;shot.age=(shot.age??0)+1;
    if(shot.kind==='bubble'){if(shot.age>=61){shot.removePending=true;shot.life=0;continue;}if((this.tick&7)===0&&(creator.aimLocked??creator.aimTarget>=0))this.trackProjectile(shot,creator.aimHandle??creator.aimTarget);shot.speed=0x2852+(this.frameRandom&0x1fff);}
    const motion=nativeProjectileMotion({position:[shot.x,shot.y,shot.z],direction:[shot.dx,shot.dy,shot.dz??0],speed:shot.speed,pending:shot.pending});[shot.x,shot.y,shot.z]=motion.position;[shot.dx,shot.dy,shot.dz]=motion.direction;shot.speed=motion.speed;shot.pending=motion.pending;shot.vz=motion.velocity[2];
    if(this.arena===5)for(const e of this.elevators){const result=nativePlatformProjectile({species:{spit:0x102,bubble:0x1be,milk:0x1bc}[shot.kind],position:[shot.x,shot.y,shot.z],direction:[shot.dx,shot.dy,shot.dz??0],diameter:Math.round(shot.radius*2)},e,this.tick,shot.angle,shot.target);[shot.x,shot.y,shot.z]=result.position;[shot.dx,shot.dy,shot.dz]=result.direction;shot.angle=result.angle;shot.target=result.target;if(result.lower){e.mode='lowering';this.event('ELEVDOWN');}if(result.remove){shot.life=0;shot.removePending=true;continue shots;}}

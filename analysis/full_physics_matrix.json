@@ -1,6 +1,6 @@
 {
   "scenarioCount": 216,
-  "totalChecks": 18862330,
+  "totalChecks": 18862537,
   "maxTicks": 4343,
   "draws": 40,
   "nukeScenarios": 22,
@@ -1391,7 +1391,7 @@
       "mode": "CPU",
       "ticks": 826,
       "winner": 0,
-      "checks": 45620,
+      "checks": 45755,
       "contacts": 34,
       "capturedPlayerTicks": 87,
       "nuke": false
@@ -1456,7 +1456,7 @@
       "mode": "scripted",
       "ticks": 447,
       "winner": 2,
-      "checks": 25257,
+      "checks": 25311,
       "contacts": 37,
       "capturedPlayerTicks": 48,
       "nuke": false
@@ -2626,7 +2626,7 @@
       "mode": "scripted",
       "ticks": 1564,
       "winner": 1,
-      "checks": 87733,
+      "checks": 87751,
       "contacts": 99,
       "capturedPlayerTicks": 439,
       "nuke": false

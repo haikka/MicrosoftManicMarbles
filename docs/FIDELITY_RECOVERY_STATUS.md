@@ -2,7 +2,7 @@
 
 Goal: exhaust meaningful evidence-backed improvements recoverable from available files. A Git checkpoint is an intermediate result, not a reason to stop the investigation.
 
-Initial baseline: v0.18.0 / 42a629f. Current working checkpoint: v0.49.0 (milk audit and scripted native scenes). Original files remain unchanged. Automated x86 helper comparisons are sampled proofs; no complete Windows runtime trace exists yet.
+Initial baseline: v0.18.0 / 42a629f. Current working checkpoint: v0.50.0 (forced milk state and second-seed scenes). Original files remain unchanged. Automated x86 helper comparisons are sampled proofs; no complete Windows runtime trace exists yet.
 
 | Area | Current evidence / integration | Next defensible investigation | Status |
 |---|---|---|---|
@@ -102,3 +102,7 @@ Full startup/scene recovery: twelve actual constructors plus240 input/list updat
 ## v0.49.0: milk, winner duration and scripted scene interactions
 
 Recovered milk control boundaries and retained its native force/reset; verified no added presenter spin delay.4,320 scripted native updates across12 arena/roster combinations match after stored-floor, shared-target-handle, below-floor velocity and bumper/projectile corrections.512 native bumper callbacks and1,080 milk control updates provide additional scoped evidence. See MILK_WINNER_AND_SCRIPTED_FIDELITY.md for reproduction and limits. Goal remains active; next checks include additional seeds, forced milk-enable flags and shared ability target lifetimes.
+
+## v0.50.0 follow-up
+
+Retained native milk-enable state during forced fall/blast controllers, verified against54 native flag callbacks and1,080 milk input samples. Another1,080 seed42 Pete/Bessie scene updates match, now also checking stored floor. See MILK_WINNER_AND_SCRIPTED_FIDELITY.md. Goal remains active; investigate further input/seed/controller combinations and presentation gaps.

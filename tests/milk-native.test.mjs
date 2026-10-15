@@ -7,7 +7,7 @@ import {nativeBoundaryMask} from '../outputs/browser/perimeter-physics.mjs';
 const fixture=JSON.parse(fs.readFileSync(new URL('./fixtures/native-milk-flight.json',import.meta.url)));
 test('240 complete native milk callbacks: motion, normalized speed, raw-mesh tracking, vertical target force and arena removal',()=>{
  for(const c of fixture.cases){
-  const {frame,...expected}=c.result;assert.equal(frame,nativeProjectileFrame('milk',1));const motion=nativeMilkMotion(c.actor),track=nativeMilkTracking(motion,c.angle,c.targetSlot>=0?{position:c.target,pending:c.targetPending}:null,c.tick);
+  const {frame,...expected}=c.result;assert.equal(frame,nativeProjectileFrame('milk',(c.age??0)+1));const motion=nativeMilkMotion(c.actor),track=nativeMilkTracking(motion,c.angle,c.targetSlot>=0?{position:c.target,pending:c.targetPending}:null,c.tick);
   assert.deepEqual({temporary:[0,0,0],...motion,direction:track.direction,angle:track.angle,remove:!c.held||!!(nativeBoundaryMask(c.arena,...motion.position.slice(0,2),0xe666)&255),targetPending:c.targetSlot>=0?track.targetPending:c.targetPending},expected,JSON.stringify(c));
  }
 });

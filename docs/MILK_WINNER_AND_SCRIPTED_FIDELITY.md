@@ -65,3 +65,13 @@ Continue different seeds, later rounds, more input schedules, deletion/forced-co
 ## Validation
 
 Source and portable-source suites:255 tests pass each. The216-scenario browser stability matrix passes; its check count and round lengths are recorded in analysis/full_physics_matrix.json. The standalone module passes a syntax check. The packaged game was opened through title/character/arena selection, Pete/Bessie milk input and cooldown feedback were exercised, and the tab reported no browser console errors. A missing glass-impact UI label noticed in that check was corrected. These smoke checks are browser evidence, not original Windows runtime observations.
+
+## Follow-up v0.50.0: forced milk state and seed42
+
+Original forced fall `0x4169b0` and blast entry/flight `0x4160d0/0x415fc0` preserve flag0x400. The expanded `emulate_forced_action_flags.py` fixture covers18 sequences /54 callbacks, now including enabled offense bits. Browser milk records the real start/hold/release enable state; all1,080 control samples compare that bit. During forced controllers, projectile lifetime consults the retained flag instead of current hardware K. Previously releasing K after a fall/blast could cancel milk even though the original controller never dispatched a release. A browser regression checks retained live milk in both forced paths. Ordinary cooldown/force is unchanged. This is a flag-lifetime correction, not permission to fire a new shot while falling.
+
+A second run uses CRT seed42 with Pete/Bessie as the human in all three arenas. Another1,080 native callbacks match motion/forces/counters, navigation, RNG, heading, camera, cached projection **and stored floor height**. The checked-in fixture omits optional raw effect-list traces to keep it compact. Regenerate with `--character 8 --seed 42 --ticks 360 --input scripted --output work/native-pete-seed42.json`. This broadens the finite sample; it does not prove arbitrary seeds or forced milk in a full Windows process.
+
+The follow-up also removes the browser's unsupported75-update milk timeout. Native0x4353b0 increments animation age but has no age-expiry branch; owner enable/presence, contacts and arena bounds govern removal. The240 flight samples now include initial ages74,75,76 and1000 with unchanged native removal rules. Browser milk uses a finite enabled sentinel rather than decrementing a lifetime, and forced-controller regression covers an already100-update-old shot. This does not change ordinary72-update firing reset.
+
+Final v0.50.0 validation:257 source tests and257 portable-source tests pass; the216-scenario stability matrix and standalone syntax check pass. The prior v0.49.0 validation above describes that earlier checkpoint.

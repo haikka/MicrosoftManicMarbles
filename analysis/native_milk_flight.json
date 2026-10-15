@@ -5,6 +5,7 @@
     {
       "arena": 1,
       "tick": 0,
+      "age": 0,
       "held": false,
       "targetSlot": -1,
       "angle": 9855267,
@@ -76,6 +77,7 @@
     {
       "arena": 5,
       "tick": 1,
+      "age": 74,
       "held": true,
       "targetSlot": 1,
       "angle": 2259651,
@@ -135,7 +137,7 @@
           0
         ],
         "angle": 1741413,
-        "frame": 50,
+        "frame": 49,
         "remove": false,
         "targetPending": [
           123,
@@ -147,6 +149,7 @@
     {
       "arena": 8,
       "tick": 2,
+      "age": 75,
       "held": true,
       "targetSlot": 1,
       "angle": 12311388,
@@ -218,6 +221,7 @@
     {
       "arena": 1,
       "tick": 3,
+      "age": 76,
       "held": true,
       "targetSlot": 1,
       "angle": 11488701,
@@ -277,7 +281,7 @@
           0
         ],
         "angle": 11488701,
-        "frame": 50,
+        "frame": 51,
         "remove": true,
         "targetPending": [
           123,
@@ -289,6 +293,7 @@
     {
       "arena": 5,
       "tick": 4,
+      "age": 1000,
       "held": true,
       "targetSlot": 1,
       "angle": 9512658,
@@ -348,7 +353,7 @@
           0
         ],
         "angle": 9512658,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -360,6 +365,7 @@
     {
       "arena": 8,
       "tick": 5,
+      "age": 0,
       "held": false,
       "targetSlot": 1,
       "angle": 6667742,
@@ -431,6 +437,7 @@
     {
       "arena": 1,
       "tick": 6,
+      "age": 74,
       "held": true,
       "targetSlot": 1,
       "angle": 16421910,
@@ -490,7 +497,7 @@
           0
         ],
         "angle": 16421910,
-        "frame": 50,
+        "frame": 49,
         "remove": false,
         "targetPending": [
           123,
@@ -502,6 +509,7 @@
     {
       "arena": 5,
       "tick": 7,
+      "age": 75,
       "held": true,
       "targetSlot": -1,
       "angle": 4162963,
@@ -573,6 +581,7 @@
     {
       "arena": 8,
       "tick": 0,
+      "age": 76,
       "held": true,
       "targetSlot": 1,
       "angle": 14645856,
@@ -632,7 +641,7 @@
           0
         ],
         "angle": 14645856,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -644,6 +653,7 @@
     {
       "arena": 1,
       "tick": 1,
+      "age": 1000,
       "held": true,
       "targetSlot": 1,
       "angle": 9252648,
@@ -703,7 +713,7 @@
           0
         ],
         "angle": 9252648,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -715,6 +725,7 @@
     {
       "arena": 5,
       "tick": 2,
+      "age": 0,
       "held": false,
       "targetSlot": 1,
       "angle": 948097,
@@ -786,6 +797,7 @@
     {
       "arena": 8,
       "tick": 3,
+      "age": 74,
       "held": true,
       "targetSlot": 1,
       "angle": 3740858,
@@ -845,7 +857,7 @@
           0
         ],
         "angle": 3740858,
-        "frame": 50,
+        "frame": 49,
         "remove": false,
         "targetPending": [
           123,
@@ -857,6 +869,7 @@
     {
       "arena": 1,
       "tick": 4,
+      "age": 75,
       "held": true,
       "targetSlot": 1,
       "angle": 507674,
@@ -928,6 +941,7 @@
     {
       "arena": 5,
       "tick": 5,
+      "age": 76,
       "held": true,
       "targetSlot": 1,
       "angle": 8822872,
@@ -987,7 +1001,7 @@
           0
         ],
         "angle": 8822872,
-        "frame": 50,
+        "frame": 51,
         "remove": true,
         "targetPending": [
           123,
@@ -999,6 +1013,7 @@
     {
       "arena": 8,
       "tick": 6,
+      "age": 1000,
       "held": true,
       "targetSlot": -1,
       "angle": 16173585,
@@ -1058,7 +1073,7 @@
           0
         ],
         "angle": 16173585,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -1070,6 +1085,7 @@
     {
       "arena": 1,
       "tick": 7,
+      "age": 0,
       "held": false,
       "targetSlot": 1,
       "angle": 12267939,
@@ -1141,6 +1157,7 @@
     {
       "arena": 5,
       "tick": 0,
+      "age": 74,
       "held": true,
       "targetSlot": 1,
       "angle": 3919387,
@@ -1200,7 +1217,7 @@
           0
         ],
         "angle": 3919387,
-        "frame": 50,
+        "frame": 49,
         "remove": false,
         "targetPending": [
           123,
@@ -1212,6 +1229,7 @@
     {
       "arena": 8,
       "tick": 1,
+      "age": 75,
       "held": true,
       "targetSlot": 1,
       "angle": 9420192,
@@ -1283,6 +1301,7 @@
     {
       "arena": 1,
       "tick": 2,
+      "age": 76,
       "held": true,
       "targetSlot": 1,
       "angle": 16739095,
@@ -1342,7 +1361,7 @@
           0
         ],
         "angle": 16739095,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -1354,6 +1373,7 @@
     {
       "arena": 5,
       "tick": 3,
+      "age": 1000,
       "held": true,
       "targetSlot": 1,
       "angle": 4124847,
@@ -1413,7 +1433,7 @@
           0
         ],
         "angle": 4124847,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -1425,6 +1445,7 @@
     {
       "arena": 8,
       "tick": 4,
+      "age": 0,
       "held": false,
       "targetSlot": 1,
       "angle": 12126279,
@@ -1496,6 +1517,7 @@
     {
       "arena": 1,
       "tick": 5,
+      "age": 74,
       "held": true,
       "targetSlot": -1,
       "angle": 15139135,
@@ -1555,7 +1577,7 @@
           0
         ],
         "angle": 15139135,
-        "frame": 50,
+        "frame": 49,
         "remove": false,
         "targetPending": [
           123,
@@ -1567,6 +1589,7 @@
     {
       "arena": 5,
       "tick": 6,
+      "age": 75,
       "held": true,
       "targetSlot": 1,
       "angle": 5450716,
@@ -1638,6 +1661,7 @@
     {
       "arena": 8,
       "tick": 7,
+      "age": 76,
       "held": true,
       "targetSlot": 1,
       "angle": 10522649,
@@ -1697,7 +1721,7 @@
           0
         ],
         "angle": 10522649,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -1709,6 +1733,7 @@
     {
       "arena": 1,
       "tick": 0,
+      "age": 1000,
       "held": true,
       "targetSlot": 1,
       "angle": 11742431,
@@ -1768,7 +1793,7 @@
           0
         ],
         "angle": 11742431,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -1780,6 +1805,7 @@
     {
       "arena": 5,
       "tick": 1,
+      "age": 0,
       "held": false,
       "targetSlot": 1,
       "angle": 10168227,
@@ -1851,6 +1877,7 @@
     {
       "arena": 8,
       "tick": 2,
+      "age": 74,
       "held": true,
       "targetSlot": 1,
       "angle": 1671652,
@@ -1910,7 +1937,7 @@
           0
         ],
         "angle": 1671652,
-        "frame": 50,
+        "frame": 49,
         "remove": false,
         "targetPending": [
           123,
@@ -1922,6 +1949,7 @@
     {
       "arena": 1,
       "tick": 3,
+      "age": 75,
       "held": true,
       "targetSlot": 1,
       "angle": 9812250,
@@ -1993,6 +2021,7 @@
     {
       "arena": 5,
       "tick": 4,
+      "age": 76,
       "held": true,
       "targetSlot": -1,
       "angle": 15446094,
@@ -2052,7 +2081,7 @@
           0
         ],
         "angle": 15446094,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -2064,6 +2093,7 @@
     {
       "arena": 8,
       "tick": 5,
+      "age": 1000,
       "held": true,
       "targetSlot": 1,
       "angle": 7036626,
@@ -2123,7 +2153,7 @@
           0
         ],
         "angle": 7036626,
-        "frame": 50,
+        "frame": 51,
         "remove": true,
         "targetPending": [
           123,
@@ -2135,6 +2165,7 @@
     {
       "arena": 1,
       "tick": 6,
+      "age": 0,
       "held": false,
       "targetSlot": 1,
       "angle": 7393436,
@@ -2206,6 +2237,7 @@
     {
       "arena": 5,
       "tick": 7,
+      "age": 74,
       "held": true,
       "targetSlot": 1,
       "angle": 7756945,
@@ -2265,7 +2297,7 @@
           0
         ],
         "angle": 7756945,
-        "frame": 50,
+        "frame": 49,
         "remove": false,
         "targetPending": [
           123,
@@ -2277,6 +2309,7 @@
     {
       "arena": 8,
       "tick": 0,
+      "age": 75,
       "held": true,
       "targetSlot": 1,
       "angle": 3296374,
@@ -2348,6 +2381,7 @@
     {
       "arena": 1,
       "tick": 1,
+      "age": 76,
       "held": true,
       "targetSlot": 1,
       "angle": 12037285,
@@ -2407,7 +2441,7 @@
           0
         ],
         "angle": 12037285,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -2419,6 +2453,7 @@
     {
       "arena": 5,
       "tick": 2,
+      "age": 1000,
       "held": true,
       "targetSlot": 1,
       "angle": 16549624,
@@ -2478,7 +2513,7 @@
           0
         ],
         "angle": 16549624,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -2490,6 +2525,7 @@
     {
       "arena": 8,
       "tick": 3,
+      "age": 0,
       "held": false,
       "targetSlot": -1,
       "angle": 15361361,
@@ -2561,6 +2597,7 @@
     {
       "arena": 1,
       "tick": 4,
+      "age": 74,
       "held": true,
       "targetSlot": 1,
       "angle": 9781039,
@@ -2620,7 +2657,7 @@
           0
         ],
         "angle": 9781039,
-        "frame": 50,
+        "frame": 49,
         "remove": false,
         "targetPending": [
           123,
@@ -2632,6 +2669,7 @@
     {
       "arena": 5,
       "tick": 5,
+      "age": 75,
       "held": true,
       "targetSlot": 1,
       "angle": 9084593,
@@ -2703,6 +2741,7 @@
     {
       "arena": 8,
       "tick": 6,
+      "age": 76,
       "held": true,
       "targetSlot": 1,
       "angle": 10695271,
@@ -2762,7 +2801,7 @@
           0
         ],
         "angle": 10695271,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -2774,6 +2813,7 @@
     {
       "arena": 1,
       "tick": 7,
+      "age": 1000,
       "held": true,
       "targetSlot": 1,
       "angle": 7586459,
@@ -2833,7 +2873,7 @@
           0
         ],
         "angle": 7586459,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -2845,6 +2885,7 @@
     {
       "arena": 5,
       "tick": 0,
+      "age": 0,
       "held": false,
       "targetSlot": 1,
       "angle": 9418848,
@@ -2916,6 +2957,7 @@
     {
       "arena": 8,
       "tick": 1,
+      "age": 74,
       "held": true,
       "targetSlot": 1,
       "angle": 15854948,
@@ -2975,7 +3017,7 @@
           0
         ],
         "angle": 15854948,
-        "frame": 50,
+        "frame": 49,
         "remove": true,
         "targetPending": [
           123,
@@ -2987,6 +3029,7 @@
     {
       "arena": 1,
       "tick": 2,
+      "age": 75,
       "held": true,
       "targetSlot": -1,
       "angle": 12092673,
@@ -3058,6 +3101,7 @@
     {
       "arena": 5,
       "tick": 3,
+      "age": 76,
       "held": true,
       "targetSlot": 1,
       "angle": 13189882,
@@ -3117,7 +3161,7 @@
           0
         ],
         "angle": 11965859,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -3129,6 +3173,7 @@
     {
       "arena": 8,
       "tick": 4,
+      "age": 1000,
       "held": true,
       "targetSlot": 1,
       "angle": 14581730,
@@ -3188,7 +3233,7 @@
           0
         ],
         "angle": 14581730,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -3200,6 +3245,7 @@
     {
       "arena": 1,
       "tick": 5,
+      "age": 0,
       "held": false,
       "targetSlot": 1,
       "angle": 5045432,
@@ -3271,6 +3317,7 @@
     {
       "arena": 5,
       "tick": 6,
+      "age": 74,
       "held": true,
       "targetSlot": 1,
       "angle": 8244422,
@@ -3330,7 +3377,7 @@
           0
         ],
         "angle": 8244422,
-        "frame": 50,
+        "frame": 49,
         "remove": true,
         "targetPending": [
           123,
@@ -3342,6 +3389,7 @@
     {
       "arena": 8,
       "tick": 7,
+      "age": 75,
       "held": true,
       "targetSlot": 1,
       "angle": 12474574,
@@ -3413,6 +3461,7 @@
     {
       "arena": 1,
       "tick": 0,
+      "age": 76,
       "held": true,
       "targetSlot": 1,
       "angle": 2792525,
@@ -3472,7 +3521,7 @@
           0
         ],
         "angle": 2792525,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -3484,6 +3533,7 @@
     {
       "arena": 5,
       "tick": 1,
+      "age": 1000,
       "held": true,
       "targetSlot": -1,
       "angle": 11296287,
@@ -3543,7 +3593,7 @@
           0
         ],
         "angle": 11296287,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -3555,6 +3605,7 @@
     {
       "arena": 8,
       "tick": 2,
+      "age": 0,
       "held": false,
       "targetSlot": 1,
       "angle": 12129684,
@@ -3626,6 +3677,7 @@
     {
       "arena": 1,
       "tick": 3,
+      "age": 74,
       "held": true,
       "targetSlot": 1,
       "angle": 7536748,
@@ -3685,7 +3737,7 @@
           0
         ],
         "angle": 8972492,
-        "frame": 50,
+        "frame": 49,
         "remove": false,
         "targetPending": [
           123,
@@ -3697,6 +3749,7 @@
     {
       "arena": 5,
       "tick": 4,
+      "age": 75,
       "held": true,
       "targetSlot": 1,
       "angle": 122116,
@@ -3768,6 +3821,7 @@
     {
       "arena": 8,
       "tick": 5,
+      "age": 76,
       "held": true,
       "targetSlot": 1,
       "angle": 2345446,
@@ -3827,7 +3881,7 @@
           0
         ],
         "angle": 2345446,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -3839,6 +3893,7 @@
     {
       "arena": 1,
       "tick": 6,
+      "age": 1000,
       "held": true,
       "targetSlot": 1,
       "angle": 4259750,
@@ -3898,7 +3953,7 @@
           0
         ],
         "angle": 4259750,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -3910,6 +3965,7 @@
     {
       "arena": 5,
       "tick": 7,
+      "age": 0,
       "held": false,
       "targetSlot": 1,
       "angle": 10760757,
@@ -3981,6 +4037,7 @@
     {
       "arena": 8,
       "tick": 0,
+      "age": 74,
       "held": true,
       "targetSlot": -1,
       "angle": 9789882,
@@ -4040,7 +4097,7 @@
           0
         ],
         "angle": 9789882,
-        "frame": 50,
+        "frame": 49,
         "remove": true,
         "targetPending": [
           123,
@@ -4052,6 +4109,7 @@
     {
       "arena": 1,
       "tick": 1,
+      "age": 75,
       "held": true,
       "targetSlot": 1,
       "angle": 14383191,
@@ -4123,6 +4181,7 @@
     {
       "arena": 5,
       "tick": 2,
+      "age": 76,
       "held": true,
       "targetSlot": 1,
       "angle": 11085766,
@@ -4182,7 +4241,7 @@
           0
         ],
         "angle": 11085766,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -4194,6 +4253,7 @@
     {
       "arena": 8,
       "tick": 3,
+      "age": 1000,
       "held": true,
       "targetSlot": 1,
       "angle": 8949626,
@@ -4253,7 +4313,7 @@
           0
         ],
         "angle": 10406471,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -4265,6 +4325,7 @@
     {
       "arena": 1,
       "tick": 4,
+      "age": 0,
       "held": false,
       "targetSlot": 1,
       "angle": 4118756,
@@ -4336,6 +4397,7 @@
     {
       "arena": 5,
       "tick": 5,
+      "age": 74,
       "held": true,
       "targetSlot": 1,
       "angle": 10237994,
@@ -4395,7 +4457,7 @@
           0
         ],
         "angle": 11629894,
-        "frame": 50,
+        "frame": 49,
         "remove": false,
         "targetPending": [
           123,
@@ -4407,6 +4469,7 @@
     {
       "arena": 8,
       "tick": 6,
+      "age": 75,
       "held": true,
       "targetSlot": 1,
       "angle": 3393423,
@@ -4478,6 +4541,7 @@
     {
       "arena": 1,
       "tick": 7,
+      "age": 76,
       "held": true,
       "targetSlot": -1,
       "angle": 9787412,
@@ -4537,7 +4601,7 @@
           0
         ],
         "angle": 9787412,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -4549,6 +4613,7 @@
     {
       "arena": 5,
       "tick": 0,
+      "age": 1000,
       "held": true,
       "targetSlot": 1,
       "angle": 14761007,
@@ -4608,7 +4673,7 @@
           0
         ],
         "angle": 14761007,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -4620,6 +4685,7 @@
     {
       "arena": 8,
       "tick": 1,
+      "age": 0,
       "held": false,
       "targetSlot": 1,
       "angle": 13936574,
@@ -4691,6 +4757,7 @@
     {
       "arena": 1,
       "tick": 2,
+      "age": 74,
       "held": true,
       "targetSlot": 1,
       "angle": 12116450,
@@ -4750,7 +4817,7 @@
           0
         ],
         "angle": 12116450,
-        "frame": 50,
+        "frame": 49,
         "remove": false,
         "targetPending": [
           123,
@@ -4762,6 +4829,7 @@
     {
       "arena": 5,
       "tick": 3,
+      "age": 75,
       "held": true,
       "targetSlot": 1,
       "angle": 7323232,
@@ -4833,6 +4901,7 @@
     {
       "arena": 8,
       "tick": 4,
+      "age": 76,
       "held": true,
       "targetSlot": 1,
       "angle": 12831958,
@@ -4892,7 +4961,7 @@
           0
         ],
         "angle": 12831958,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -4904,6 +4973,7 @@
     {
       "arena": 1,
       "tick": 5,
+      "age": 1000,
       "held": true,
       "targetSlot": 1,
       "angle": 13399617,
@@ -4963,7 +5033,7 @@
           0
         ],
         "angle": 13399617,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -4975,6 +5045,7 @@
     {
       "arena": 5,
       "tick": 6,
+      "age": 0,
       "held": false,
       "targetSlot": -1,
       "angle": 54894,
@@ -5046,6 +5117,7 @@
     {
       "arena": 8,
       "tick": 7,
+      "age": 74,
       "held": true,
       "targetSlot": 1,
       "angle": 4834265,
@@ -5105,7 +5177,7 @@
           0
         ],
         "angle": 2751288,
-        "frame": 50,
+        "frame": 49,
         "remove": false,
         "targetPending": [
           123,
@@ -5117,6 +5189,7 @@
     {
       "arena": 1,
       "tick": 0,
+      "age": 75,
       "held": true,
       "targetSlot": 1,
       "angle": 5179663,
@@ -5188,6 +5261,7 @@
     {
       "arena": 5,
       "tick": 1,
+      "age": 76,
       "held": true,
       "targetSlot": 1,
       "angle": 5527178,
@@ -5247,7 +5321,7 @@
           0
         ],
         "angle": 3451194,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -5259,6 +5333,7 @@
     {
       "arena": 8,
       "tick": 2,
+      "age": 1000,
       "held": true,
       "targetSlot": 1,
       "angle": 5237654,
@@ -5318,7 +5393,7 @@
           0
         ],
         "angle": 5237654,
-        "frame": 50,
+        "frame": 51,
         "remove": true,
         "targetPending": [
           123,
@@ -5330,6 +5405,7 @@
     {
       "arena": 1,
       "tick": 3,
+      "age": 0,
       "held": false,
       "targetSlot": 1,
       "angle": 14404916,
@@ -5401,6 +5477,7 @@
     {
       "arena": 5,
       "tick": 4,
+      "age": 74,
       "held": true,
       "targetSlot": 1,
       "angle": 14412530,
@@ -5460,7 +5537,7 @@
           0
         ],
         "angle": 14412530,
-        "frame": 50,
+        "frame": 49,
         "remove": false,
         "targetPending": [
           123,
@@ -5472,6 +5549,7 @@
     {
       "arena": 8,
       "tick": 5,
+      "age": 75,
       "held": true,
       "targetSlot": -1,
       "angle": 16693414,
@@ -5543,6 +5621,7 @@
     {
       "arena": 1,
       "tick": 6,
+      "age": 76,
       "held": true,
       "targetSlot": 1,
       "angle": 6214758,
@@ -5602,7 +5681,7 @@
           0
         ],
         "angle": 6214758,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -5614,6 +5693,7 @@
     {
       "arena": 5,
       "tick": 7,
+      "age": 1000,
       "held": true,
       "targetSlot": 1,
       "angle": 839035,
@@ -5673,7 +5753,7 @@
           0
         ],
         "angle": 839035,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -5685,6 +5765,7 @@
     {
       "arena": 8,
       "tick": 0,
+      "age": 0,
       "held": false,
       "targetSlot": 1,
       "angle": 10736938,
@@ -5756,6 +5837,7 @@
     {
       "arena": 1,
       "tick": 1,
+      "age": 74,
       "held": true,
       "targetSlot": 1,
       "angle": 9484290,
@@ -5815,7 +5897,7 @@
           0
         ],
         "angle": 9484290,
-        "frame": 50,
+        "frame": 49,
         "remove": false,
         "targetPending": [
           123,
@@ -5827,6 +5909,7 @@
     {
       "arena": 5,
       "tick": 2,
+      "age": 75,
       "held": true,
       "targetSlot": 1,
       "angle": 4614928,
@@ -5898,6 +5981,7 @@
     {
       "arena": 8,
       "tick": 3,
+      "age": 76,
       "held": true,
       "targetSlot": 1,
       "angle": 7224123,
@@ -5957,7 +6041,7 @@
           0
         ],
         "angle": 7224123,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -5969,6 +6053,7 @@
     {
       "arena": 1,
       "tick": 4,
+      "age": 1000,
       "held": true,
       "targetSlot": -1,
       "angle": 11539229,
@@ -6028,7 +6113,7 @@
           0
         ],
         "angle": 11539229,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -6040,6 +6125,7 @@
     {
       "arena": 5,
       "tick": 5,
+      "age": 0,
       "held": false,
       "targetSlot": 1,
       "angle": 2327299,
@@ -6111,6 +6197,7 @@
     {
       "arena": 8,
       "tick": 6,
+      "age": 74,
       "held": true,
       "targetSlot": 1,
       "angle": 2408262,
@@ -6170,7 +6257,7 @@
           0
         ],
         "angle": 2408262,
-        "frame": 50,
+        "frame": 49,
         "remove": false,
         "targetPending": [
           123,
@@ -6182,6 +6269,7 @@
     {
       "arena": 1,
       "tick": 7,
+      "age": 75,
       "held": true,
       "targetSlot": 1,
       "angle": 13744962,
@@ -6253,6 +6341,7 @@
     {
       "arena": 5,
       "tick": 0,
+      "age": 76,
       "held": true,
       "targetSlot": 1,
       "angle": 7558822,
@@ -6312,7 +6401,7 @@
           0
         ],
         "angle": 7558822,
-        "frame": 50,
+        "frame": 51,
         "remove": true,
         "targetPending": [
           123,
@@ -6324,6 +6413,7 @@
     {
       "arena": 8,
       "tick": 1,
+      "age": 1000,
       "held": true,
       "targetSlot": 1,
       "angle": 13617566,
@@ -6383,7 +6473,7 @@
           0
         ],
         "angle": 13617566,
-        "frame": 50,
+        "frame": 51,
         "remove": true,
         "targetPending": [
           123,
@@ -6395,6 +6485,7 @@
     {
       "arena": 1,
       "tick": 2,
+      "age": 0,
       "held": false,
       "targetSlot": 1,
       "angle": 8664368,
@@ -6466,6 +6557,7 @@
     {
       "arena": 5,
       "tick": 3,
+      "age": 74,
       "held": true,
       "targetSlot": -1,
       "angle": 4560696,
@@ -6525,7 +6617,7 @@
           0
         ],
         "angle": 4560696,
-        "frame": 50,
+        "frame": 49,
         "remove": false,
         "targetPending": [
           123,
@@ -6537,6 +6629,7 @@
     {
       "arena": 8,
       "tick": 4,
+      "age": 75,
       "held": true,
       "targetSlot": 1,
       "angle": 14501811,
@@ -6608,6 +6701,7 @@
     {
       "arena": 1,
       "tick": 5,
+      "age": 76,
       "held": true,
       "targetSlot": 1,
       "angle": 12809318,
@@ -6667,7 +6761,7 @@
           0
         ],
         "angle": 11428306,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -6679,6 +6773,7 @@
     {
       "arena": 5,
       "tick": 6,
+      "age": 1000,
       "held": true,
       "targetSlot": 1,
       "angle": 5938178,
@@ -6738,7 +6833,7 @@
           0
         ],
         "angle": 5938178,
-        "frame": 50,
+        "frame": 51,
         "remove": true,
         "targetPending": [
           123,
@@ -6750,6 +6845,7 @@
     {
       "arena": 8,
       "tick": 7,
+      "age": 0,
       "held": false,
       "targetSlot": 1,
       "angle": 1766079,
@@ -6821,6 +6917,7 @@
     {
       "arena": 1,
       "tick": 0,
+      "age": 74,
       "held": true,
       "targetSlot": 1,
       "angle": 8983767,
@@ -6880,7 +6977,7 @@
           0
         ],
         "angle": 8983767,
-        "frame": 50,
+        "frame": 49,
         "remove": false,
         "targetPending": [
           123,
@@ -6892,6 +6989,7 @@
     {
       "arena": 5,
       "tick": 1,
+      "age": 75,
       "held": true,
       "targetSlot": 1,
       "angle": 8410482,
@@ -6963,6 +7061,7 @@
     {
       "arena": 8,
       "tick": 2,
+      "age": 76,
       "held": true,
       "targetSlot": -1,
       "angle": 9344241,
@@ -7022,7 +7121,7 @@
           0
         ],
         "angle": 9344241,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -7034,6 +7133,7 @@
     {
       "arena": 1,
       "tick": 3,
+      "age": 1000,
       "held": true,
       "targetSlot": 1,
       "angle": 13188269,
@@ -7093,7 +7193,7 @@
           0
         ],
         "angle": 13188269,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -7105,6 +7205,7 @@
     {
       "arena": 5,
       "tick": 4,
+      "age": 0,
       "held": false,
       "targetSlot": 1,
       "angle": 10704904,
@@ -7176,6 +7277,7 @@
     {
       "arena": 8,
       "tick": 5,
+      "age": 74,
       "held": true,
       "targetSlot": 1,
       "angle": 8436653,
@@ -7235,7 +7337,7 @@
           0
         ],
         "angle": 10075333,
-        "frame": 50,
+        "frame": 49,
         "remove": false,
         "targetPending": [
           123,
@@ -7247,6 +7349,7 @@
     {
       "arena": 1,
       "tick": 6,
+      "age": 75,
       "held": true,
       "targetSlot": 1,
       "angle": 14360635,
@@ -7318,6 +7421,7 @@
     {
       "arena": 5,
       "tick": 7,
+      "age": 76,
       "held": true,
       "targetSlot": 1,
       "angle": 953985,
@@ -7377,7 +7481,7 @@
           0
         ],
         "angle": 953985,
-        "frame": 50,
+        "frame": 51,
         "remove": true,
         "targetPending": [
           123,
@@ -7389,6 +7493,7 @@
     {
       "arena": 8,
       "tick": 0,
+      "age": 1000,
       "held": true,
       "targetSlot": 1,
       "angle": 8013022,
@@ -7448,7 +7553,7 @@
           0
         ],
         "angle": 8013022,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -7460,6 +7565,7 @@
     {
       "arena": 1,
       "tick": 1,
+      "age": 0,
       "held": false,
       "targetSlot": -1,
       "angle": 4934076,
@@ -7531,6 +7637,7 @@
     {
       "arena": 5,
       "tick": 2,
+      "age": 74,
       "held": true,
       "targetSlot": 1,
       "angle": 6744335,
@@ -7590,7 +7697,7 @@
           0
         ],
         "angle": 6744335,
-        "frame": 50,
+        "frame": 49,
         "remove": false,
         "targetPending": [
           123,
@@ -7602,6 +7709,7 @@
     {
       "arena": 8,
       "tick": 3,
+      "age": 75,
       "held": true,
       "targetSlot": 1,
       "angle": 4354338,
@@ -7673,6 +7781,7 @@
     {
       "arena": 1,
       "tick": 4,
+      "age": 76,
       "held": true,
       "targetSlot": 1,
       "angle": 13514148,
@@ -7732,7 +7841,7 @@
           0
         ],
         "angle": 13514148,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -7744,6 +7853,7 @@
     {
       "arena": 5,
       "tick": 5,
+      "age": 1000,
       "held": true,
       "targetSlot": 1,
       "angle": 4809562,
@@ -7803,7 +7913,7 @@
           0
         ],
         "angle": 4809562,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -7815,6 +7925,7 @@
     {
       "arena": 8,
       "tick": 6,
+      "age": 0,
       "held": false,
       "targetSlot": 1,
       "angle": 10153097,
@@ -7886,6 +7997,7 @@
     {
       "arena": 1,
       "tick": 7,
+      "age": 74,
       "held": true,
       "targetSlot": 1,
       "angle": 15226618,
@@ -7945,7 +8057,7 @@
           0
         ],
         "angle": 15226618,
-        "frame": 50,
+        "frame": 49,
         "remove": false,
         "targetPending": [
           123,
@@ -7957,6 +8069,7 @@
     {
       "arena": 5,
       "tick": 0,
+      "age": 75,
       "held": true,
       "targetSlot": -1,
       "angle": 16501368,
@@ -8028,6 +8141,7 @@
     {
       "arena": 8,
       "tick": 1,
+      "age": 76,
       "held": true,
       "targetSlot": 1,
       "angle": 8501274,
@@ -8087,7 +8201,7 @@
           0
         ],
         "angle": 8501274,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -8099,6 +8213,7 @@
     {
       "arena": 1,
       "tick": 2,
+      "age": 1000,
       "held": true,
       "targetSlot": 1,
       "angle": 16615611,
@@ -8158,7 +8273,7 @@
           0
         ],
         "angle": 16615611,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -8170,6 +8285,7 @@
     {
       "arena": 5,
       "tick": 3,
+      "age": 0,
       "held": false,
       "targetSlot": 1,
       "angle": 5267447,
@@ -8241,6 +8357,7 @@
     {
       "arena": 8,
       "tick": 4,
+      "age": 74,
       "held": true,
       "targetSlot": 1,
       "angle": 7579129,
@@ -8300,7 +8417,7 @@
           0
         ],
         "angle": 7579129,
-        "frame": 50,
+        "frame": 49,
         "remove": false,
         "targetPending": [
           123,
@@ -8312,6 +8429,7 @@
     {
       "arena": 1,
       "tick": 5,
+      "age": 75,
       "held": true,
       "targetSlot": 1,
       "angle": 15426903,
@@ -8383,6 +8501,7 @@
     {
       "arena": 5,
       "tick": 6,
+      "age": 76,
       "held": true,
       "targetSlot": 1,
       "angle": 10735624,
@@ -8442,7 +8561,7 @@
           0
         ],
         "angle": 10735624,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -8454,6 +8573,7 @@
     {
       "arena": 8,
       "tick": 7,
+      "age": 1000,
       "held": true,
       "targetSlot": -1,
       "angle": 2556260,
@@ -8513,7 +8633,7 @@
           0
         ],
         "angle": 2556260,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -8525,6 +8645,7 @@
     {
       "arena": 1,
       "tick": 0,
+      "age": 0,
       "held": false,
       "targetSlot": 1,
       "angle": 3866248,
@@ -8596,6 +8717,7 @@
     {
       "arena": 5,
       "tick": 1,
+      "age": 74,
       "held": true,
       "targetSlot": 1,
       "angle": 9039669,
@@ -8655,7 +8777,7 @@
           0
         ],
         "angle": 6557589,
-        "frame": 50,
+        "frame": 49,
         "remove": false,
         "targetPending": [
           123,
@@ -8667,6 +8789,7 @@
     {
       "arena": 8,
       "tick": 2,
+      "age": 75,
       "held": true,
       "targetSlot": 1,
       "angle": 201244,
@@ -8738,6 +8861,7 @@
     {
       "arena": 1,
       "tick": 3,
+      "age": 76,
       "held": true,
       "targetSlot": 1,
       "angle": 11224619,
@@ -8797,7 +8921,7 @@
           0
         ],
         "angle": 11224619,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -8809,6 +8933,7 @@
     {
       "arena": 5,
       "tick": 4,
+      "age": 1000,
       "held": true,
       "targetSlot": 1,
       "angle": 6110956,
@@ -8868,7 +8993,7 @@
           0
         ],
         "angle": 6110956,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -8880,6 +9005,7 @@
     {
       "arena": 8,
       "tick": 5,
+      "age": 0,
       "held": false,
       "targetSlot": 1,
       "angle": 9531011,
@@ -8951,6 +9077,7 @@
     {
       "arena": 1,
       "tick": 6,
+      "age": 74,
       "held": true,
       "targetSlot": -1,
       "angle": 8525774,
@@ -9010,7 +9137,7 @@
           0
         ],
         "angle": 8525774,
-        "frame": 50,
+        "frame": 49,
         "remove": false,
         "targetPending": [
           123,
@@ -9022,6 +9149,7 @@
     {
       "arena": 5,
       "tick": 7,
+      "age": 75,
       "held": true,
       "targetSlot": 1,
       "angle": 1773003,
@@ -9093,6 +9221,7 @@
     {
       "arena": 8,
       "tick": 0,
+      "age": 76,
       "held": true,
       "targetSlot": 1,
       "angle": 15111639,
@@ -9152,7 +9281,7 @@
           0
         ],
         "angle": 15111639,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -9164,6 +9293,7 @@
     {
       "arena": 1,
       "tick": 1,
+      "age": 1000,
       "held": true,
       "targetSlot": 1,
       "angle": 10159193,
@@ -9223,7 +9353,7 @@
           0
         ],
         "angle": 11460912,
-        "frame": 50,
+        "frame": 51,
         "remove": true,
         "targetPending": [
           123,
@@ -9235,6 +9365,7 @@
     {
       "arena": 5,
       "tick": 2,
+      "age": 0,
       "held": false,
       "targetSlot": 1,
       "angle": 1057853,
@@ -9306,6 +9437,7 @@
     {
       "arena": 8,
       "tick": 3,
+      "age": 74,
       "held": true,
       "targetSlot": 1,
       "angle": 13478058,
@@ -9365,7 +9497,7 @@
           0
         ],
         "angle": 12648026,
-        "frame": 50,
+        "frame": 49,
         "remove": false,
         "targetPending": [
           123,
@@ -9377,6 +9509,7 @@
     {
       "arena": 1,
       "tick": 4,
+      "age": 75,
       "held": true,
       "targetSlot": 1,
       "angle": 16132167,
@@ -9448,6 +9581,7 @@
     {
       "arena": 5,
       "tick": 5,
+      "age": 76,
       "held": true,
       "targetSlot": -1,
       "angle": 16484923,
@@ -9507,7 +9641,7 @@
           0
         ],
         "angle": 16484923,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -9519,6 +9653,7 @@
     {
       "arena": 8,
       "tick": 6,
+      "age": 1000,
       "held": true,
       "targetSlot": 1,
       "angle": 3571676,
@@ -9578,7 +9713,7 @@
           0
         ],
         "angle": 3571676,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -9590,6 +9725,7 @@
     {
       "arena": 1,
       "tick": 7,
+      "age": 0,
       "held": false,
       "targetSlot": 1,
       "angle": 5835005,
@@ -9661,6 +9797,7 @@
     {
       "arena": 5,
       "tick": 0,
+      "age": 74,
       "held": true,
       "targetSlot": 1,
       "angle": 9008477,
@@ -9720,7 +9857,7 @@
           0
         ],
         "angle": 9008477,
-        "frame": 50,
+        "frame": 49,
         "remove": false,
         "targetPending": [
           123,
@@ -9732,6 +9869,7 @@
     {
       "arena": 8,
       "tick": 1,
+      "age": 75,
       "held": true,
       "targetSlot": 1,
       "angle": 8913333,
@@ -9803,6 +9941,7 @@
     {
       "arena": 1,
       "tick": 2,
+      "age": 76,
       "held": true,
       "targetSlot": 1,
       "angle": 2572767,
@@ -9862,7 +10001,7 @@
           0
         ],
         "angle": 2572767,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -9874,6 +10013,7 @@
     {
       "arena": 5,
       "tick": 3,
+      "age": 1000,
       "held": true,
       "targetSlot": 1,
       "angle": 2703194,
@@ -9933,7 +10073,7 @@
           0
         ],
         "angle": 2703194,
-        "frame": 50,
+        "frame": 51,
         "remove": true,
         "targetPending": [
           123,
@@ -9945,6 +10085,7 @@
     {
       "arena": 8,
       "tick": 4,
+      "age": 0,
       "held": false,
       "targetSlot": -1,
       "angle": 9346434,
@@ -10016,6 +10157,7 @@
     {
       "arena": 1,
       "tick": 5,
+      "age": 74,
       "held": true,
       "targetSlot": 1,
       "angle": 14954292,
@@ -10075,7 +10217,7 @@
           0
         ],
         "angle": 13461533,
-        "frame": 50,
+        "frame": 49,
         "remove": false,
         "targetPending": [
           123,
@@ -10087,6 +10229,7 @@
     {
       "arena": 5,
       "tick": 6,
+      "age": 75,
       "held": true,
       "targetSlot": 1,
       "angle": 2076372,
@@ -10158,6 +10301,7 @@
     {
       "arena": 8,
       "tick": 7,
+      "age": 76,
       "held": true,
       "targetSlot": 1,
       "angle": 5708071,
@@ -10217,7 +10361,7 @@
           0
         ],
         "angle": 5708071,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -10229,6 +10373,7 @@
     {
       "arena": 1,
       "tick": 0,
+      "age": 1000,
       "held": true,
       "targetSlot": 1,
       "angle": 5755068,
@@ -10288,7 +10433,7 @@
           0
         ],
         "angle": 5755068,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -10300,6 +10445,7 @@
     {
       "arena": 5,
       "tick": 1,
+      "age": 0,
       "held": false,
       "targetSlot": 1,
       "angle": 1172834,
@@ -10371,6 +10517,7 @@
     {
       "arena": 8,
       "tick": 2,
+      "age": 74,
       "held": true,
       "targetSlot": 1,
       "angle": 11756664,
@@ -10430,7 +10577,7 @@
           0
         ],
         "angle": 11756664,
-        "frame": 50,
+        "frame": 49,
         "remove": false,
         "targetPending": [
           123,
@@ -10442,6 +10589,7 @@
     {
       "arena": 1,
       "tick": 3,
+      "age": 75,
       "held": true,
       "targetSlot": -1,
       "angle": 16339525,
@@ -10513,6 +10661,7 @@
     {
       "arena": 5,
       "tick": 4,
+      "age": 76,
       "held": true,
       "targetSlot": 1,
       "angle": 15733821,
@@ -10572,7 +10721,7 @@
           0
         ],
         "angle": 15733821,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -10584,6 +10733,7 @@
     {
       "arena": 8,
       "tick": 5,
+      "age": 1000,
       "held": true,
       "targetSlot": 1,
       "angle": 14799103,
@@ -10643,7 +10793,7 @@
           0
         ],
         "angle": 14799103,
-        "frame": 50,
+        "frame": 51,
         "remove": true,
         "targetPending": [
           123,
@@ -10655,6 +10805,7 @@
     {
       "arena": 1,
       "tick": 6,
+      "age": 0,
       "held": false,
       "targetSlot": 1,
       "angle": 16406020,
@@ -10726,6 +10877,7 @@
     {
       "arena": 5,
       "tick": 7,
+      "age": 74,
       "held": true,
       "targetSlot": 1,
       "angle": 1971796,
@@ -10785,7 +10937,7 @@
           0
         ],
         "angle": 1971796,
-        "frame": 50,
+        "frame": 49,
         "remove": true,
         "targetPending": [
           123,
@@ -10797,6 +10949,7 @@
     {
       "arena": 8,
       "tick": 0,
+      "age": 75,
       "held": true,
       "targetSlot": 1,
       "angle": 884494,
@@ -10868,6 +11021,7 @@
     {
       "arena": 1,
       "tick": 1,
+      "age": 76,
       "held": true,
       "targetSlot": 1,
       "angle": 5032400,
@@ -10927,7 +11081,7 @@
           0
         ],
         "angle": 6528183,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -10939,6 +11093,7 @@
     {
       "arena": 5,
       "tick": 2,
+      "age": 1000,
       "held": true,
       "targetSlot": -1,
       "angle": 12212337,
@@ -10998,7 +11153,7 @@
           0
         ],
         "angle": 12212337,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -11010,6 +11165,7 @@
     {
       "arena": 8,
       "tick": 3,
+      "age": 0,
       "held": false,
       "targetSlot": 1,
       "angle": 5204536,
@@ -11081,6 +11237,7 @@
     {
       "arena": 1,
       "tick": 4,
+      "age": 74,
       "held": true,
       "targetSlot": 1,
       "angle": 16403208,
@@ -11140,7 +11297,7 @@
           0
         ],
         "angle": 16403208,
-        "frame": 50,
+        "frame": 49,
         "remove": false,
         "targetPending": [
           123,
@@ -11152,6 +11309,7 @@
     {
       "arena": 5,
       "tick": 5,
+      "age": 75,
       "held": true,
       "targetSlot": 1,
       "angle": 3640676,
@@ -11223,6 +11381,7 @@
     {
       "arena": 8,
       "tick": 6,
+      "age": 76,
       "held": true,
       "targetSlot": 1,
       "angle": 8066842,
@@ -11282,7 +11441,7 @@
           0
         ],
         "angle": 8066842,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -11294,6 +11453,7 @@
     {
       "arena": 1,
       "tick": 7,
+      "age": 1000,
       "held": true,
       "targetSlot": 1,
       "angle": 12919369,
@@ -11353,7 +11513,7 @@
           0
         ],
         "angle": 12919369,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -11365,6 +11525,7 @@
     {
       "arena": 5,
       "tick": 0,
+      "age": 0,
       "held": false,
       "targetSlot": 1,
       "angle": 4462292,
@@ -11436,6 +11597,7 @@
     {
       "arena": 8,
       "tick": 1,
+      "age": 74,
       "held": true,
       "targetSlot": -1,
       "angle": 10296767,
@@ -11495,7 +11657,7 @@
           0
         ],
         "angle": 10296767,
-        "frame": 50,
+        "frame": 49,
         "remove": false,
         "targetPending": [
           123,
@@ -11507,6 +11669,7 @@
     {
       "arena": 1,
       "tick": 2,
+      "age": 75,
       "held": true,
       "targetSlot": 1,
       "angle": 8880734,
@@ -11578,6 +11741,7 @@
     {
       "arena": 5,
       "tick": 3,
+      "age": 76,
       "held": true,
       "targetSlot": 1,
       "angle": 14127614,
@@ -11637,7 +11801,7 @@
           0
         ],
         "angle": 14127614,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -11649,6 +11813,7 @@
     {
       "arena": 8,
       "tick": 4,
+      "age": 1000,
       "held": true,
       "targetSlot": 1,
       "angle": 12738935,
@@ -11708,7 +11873,7 @@
           0
         ],
         "angle": 12738935,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -11720,6 +11885,7 @@
     {
       "arena": 1,
       "tick": 5,
+      "age": 0,
       "held": false,
       "targetSlot": 1,
       "angle": 13715526,
@@ -11791,6 +11957,7 @@
     {
       "arena": 5,
       "tick": 6,
+      "age": 74,
       "held": true,
       "targetSlot": 1,
       "angle": 2029604,
@@ -11850,7 +12017,7 @@
           0
         ],
         "angle": 2029604,
-        "frame": 50,
+        "frame": 49,
         "remove": false,
         "targetPending": [
           123,
@@ -11862,6 +12029,7 @@
     {
       "arena": 8,
       "tick": 7,
+      "age": 75,
       "held": true,
       "targetSlot": 1,
       "angle": 473360,
@@ -11933,6 +12101,7 @@
     {
       "arena": 1,
       "tick": 0,
+      "age": 76,
       "held": true,
       "targetSlot": -1,
       "angle": 8484642,
@@ -11992,7 +12161,7 @@
           0
         ],
         "angle": 8484642,
-        "frame": 50,
+        "frame": 51,
         "remove": true,
         "targetPending": [
           123,
@@ -12004,6 +12173,7 @@
     {
       "arena": 5,
       "tick": 1,
+      "age": 1000,
       "held": true,
       "targetSlot": 1,
       "angle": 2671174,
@@ -12063,7 +12233,7 @@
           0
         ],
         "angle": 372329,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -12075,6 +12245,7 @@
     {
       "arena": 8,
       "tick": 2,
+      "age": 0,
       "held": false,
       "targetSlot": 1,
       "angle": 3201410,
@@ -12146,6 +12317,7 @@
     {
       "arena": 1,
       "tick": 3,
+      "age": 74,
       "held": true,
       "targetSlot": 1,
       "angle": 11486993,
@@ -12205,7 +12377,7 @@
           0
         ],
         "angle": 11486993,
-        "frame": 50,
+        "frame": 49,
         "remove": false,
         "targetPending": [
           123,
@@ -12217,6 +12389,7 @@
     {
       "arena": 5,
       "tick": 4,
+      "age": 75,
       "held": true,
       "targetSlot": 1,
       "angle": 12734840,
@@ -12288,6 +12461,7 @@
     {
       "arena": 8,
       "tick": 5,
+      "age": 76,
       "held": true,
       "targetSlot": 1,
       "angle": 13773895,
@@ -12347,7 +12521,7 @@
           0
         ],
         "angle": 13773895,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -12359,6 +12533,7 @@
     {
       "arena": 1,
       "tick": 6,
+      "age": 1000,
       "held": true,
       "targetSlot": 1,
       "angle": 4781369,
@@ -12418,7 +12593,7 @@
           0
         ],
         "angle": 4781369,
-        "frame": 50,
+        "frame": 51,
         "remove": true,
         "targetPending": [
           123,
@@ -12430,6 +12605,7 @@
     {
       "arena": 5,
       "tick": 7,
+      "age": 0,
       "held": false,
       "targetSlot": -1,
       "angle": 2363223,
@@ -12501,6 +12677,7 @@
     {
       "arena": 8,
       "tick": 0,
+      "age": 74,
       "held": true,
       "targetSlot": 1,
       "angle": 7301600,
@@ -12560,7 +12737,7 @@
           0
         ],
         "angle": 7301600,
-        "frame": 50,
+        "frame": 49,
         "remove": false,
         "targetPending": [
           123,
@@ -12572,6 +12749,7 @@
     {
       "arena": 1,
       "tick": 1,
+      "age": 75,
       "held": true,
       "targetSlot": 1,
       "angle": 8562521,
@@ -12643,6 +12821,7 @@
     {
       "arena": 5,
       "tick": 2,
+      "age": 76,
       "held": true,
       "targetSlot": 1,
       "angle": 840771,
@@ -12702,7 +12881,7 @@
           0
         ],
         "angle": 840771,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -12714,6 +12893,7 @@
     {
       "arena": 8,
       "tick": 3,
+      "age": 1000,
       "held": true,
       "targetSlot": 1,
       "angle": 14882292,
@@ -12773,7 +12953,7 @@
           0
         ],
         "angle": 14882292,
-        "frame": 50,
+        "frame": 51,
         "remove": true,
         "targetPending": [
           123,
@@ -12785,6 +12965,7 @@
     {
       "arena": 1,
       "tick": 4,
+      "age": 0,
       "held": false,
       "targetSlot": 1,
       "angle": 6309530,
@@ -12856,6 +13037,7 @@
     {
       "arena": 5,
       "tick": 5,
+      "age": 74,
       "held": true,
       "targetSlot": 1,
       "angle": 6550954,
@@ -12915,7 +13097,7 @@
           0
         ],
         "angle": 6550954,
-        "frame": 50,
+        "frame": 49,
         "remove": false,
         "targetPending": [
           123,
@@ -12927,6 +13109,7 @@
     {
       "arena": 8,
       "tick": 6,
+      "age": 75,
       "held": true,
       "targetSlot": -1,
       "angle": 14419967,
@@ -12998,6 +13181,7 @@
     {
       "arena": 1,
       "tick": 7,
+      "age": 76,
       "held": true,
       "targetSlot": 1,
       "angle": 13090366,
@@ -13057,7 +13241,7 @@
           0
         ],
         "angle": 14384590,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -13069,6 +13253,7 @@
     {
       "arena": 5,
       "tick": 0,
+      "age": 1000,
       "held": true,
       "targetSlot": 1,
       "angle": 12119950,
@@ -13128,7 +13313,7 @@
           0
         ],
         "angle": 12119950,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -13140,6 +13325,7 @@
     {
       "arena": 8,
       "tick": 1,
+      "age": 0,
       "held": false,
       "targetSlot": 1,
       "angle": 14020220,
@@ -13211,6 +13397,7 @@
     {
       "arena": 1,
       "tick": 2,
+      "age": 74,
       "held": true,
       "targetSlot": 1,
       "angle": 9033277,
@@ -13270,7 +13457,7 @@
           0
         ],
         "angle": 9033277,
-        "frame": 50,
+        "frame": 49,
         "remove": true,
         "targetPending": [
           123,
@@ -13282,6 +13469,7 @@
     {
       "arena": 5,
       "tick": 3,
+      "age": 75,
       "held": true,
       "targetSlot": 1,
       "angle": 12287681,
@@ -13353,6 +13541,7 @@
     {
       "arena": 8,
       "tick": 4,
+      "age": 76,
       "held": true,
       "targetSlot": 1,
       "angle": 3131386,
@@ -13412,7 +13601,7 @@
           0
         ],
         "angle": 3131386,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -13424,6 +13613,7 @@
     {
       "arena": 1,
       "tick": 5,
+      "age": 1000,
       "held": true,
       "targetSlot": -1,
       "angle": 1946398,
@@ -13483,7 +13673,7 @@
           0
         ],
         "angle": 1946398,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -13495,6 +13685,7 @@
     {
       "arena": 5,
       "tick": 6,
+      "age": 0,
       "held": false,
       "targetSlot": 1,
       "angle": 5865519,
@@ -13566,6 +13757,7 @@
     {
       "arena": 8,
       "tick": 7,
+      "age": 74,
       "held": true,
       "targetSlot": 1,
       "angle": 7276935,
@@ -13625,7 +13817,7 @@
           0
         ],
         "angle": 7276935,
-        "frame": 50,
+        "frame": 49,
         "remove": false,
         "targetPending": [
           123,
@@ -13637,6 +13829,7 @@
     {
       "arena": 1,
       "tick": 0,
+      "age": 75,
       "held": true,
       "targetSlot": 1,
       "angle": 15719824,
@@ -13708,6 +13901,7 @@
     {
       "arena": 5,
       "tick": 1,
+      "age": 76,
       "held": true,
       "targetSlot": 1,
       "angle": 3709404,
@@ -13767,7 +13961,7 @@
           0
         ],
         "angle": 3709404,
-        "frame": 50,
+        "frame": 51,
         "remove": true,
         "targetPending": [
           123,
@@ -13779,6 +13973,7 @@
     {
       "arena": 8,
       "tick": 2,
+      "age": 1000,
       "held": true,
       "targetSlot": 1,
       "angle": 2345898,
@@ -13838,7 +14033,7 @@
           0
         ],
         "angle": 2345898,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -13850,6 +14045,7 @@
     {
       "arena": 1,
       "tick": 3,
+      "age": 0,
       "held": false,
       "targetSlot": 1,
       "angle": 13622740,
@@ -13921,6 +14117,7 @@
     {
       "arena": 5,
       "tick": 4,
+      "age": 74,
       "held": true,
       "targetSlot": -1,
       "angle": 15183798,
@@ -13980,7 +14177,7 @@
           0
         ],
         "angle": 15183798,
-        "frame": 50,
+        "frame": 49,
         "remove": false,
         "targetPending": [
           123,
@@ -13992,6 +14189,7 @@
     {
       "arena": 8,
       "tick": 5,
+      "age": 75,
       "held": true,
       "targetSlot": 1,
       "angle": 3107858,
@@ -14063,6 +14261,7 @@
     {
       "arena": 1,
       "tick": 6,
+      "age": 76,
       "held": true,
       "targetSlot": 1,
       "angle": 51928,
@@ -14122,7 +14321,7 @@
           0
         ],
         "angle": 51928,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -14134,6 +14333,7 @@
     {
       "arena": 5,
       "tick": 7,
+      "age": 1000,
       "held": true,
       "targetSlot": 1,
       "angle": 12563927,
@@ -14193,7 +14393,7 @@
           0
         ],
         "angle": 12563927,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -14205,6 +14405,7 @@
     {
       "arena": 8,
       "tick": 0,
+      "age": 0,
       "held": false,
       "targetSlot": 1,
       "angle": 2660200,
@@ -14276,6 +14477,7 @@
     {
       "arena": 1,
       "tick": 1,
+      "age": 74,
       "held": true,
       "targetSlot": 1,
       "angle": 8670563,
@@ -14335,7 +14537,7 @@
           0
         ],
         "angle": 8670563,
-        "frame": 50,
+        "frame": 49,
         "remove": false,
         "targetPending": [
           123,
@@ -14347,6 +14549,7 @@
     {
       "arena": 5,
       "tick": 2,
+      "age": 75,
       "held": true,
       "targetSlot": 1,
       "angle": 5621416,
@@ -14418,6 +14621,7 @@
     {
       "arena": 8,
       "tick": 3,
+      "age": 76,
       "held": true,
       "targetSlot": -1,
       "angle": 13594897,
@@ -14477,7 +14681,7 @@
           0
         ],
         "angle": 13594897,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -14489,6 +14693,7 @@
     {
       "arena": 1,
       "tick": 4,
+      "age": 1000,
       "held": true,
       "targetSlot": 1,
       "angle": 9394451,
@@ -14548,7 +14753,7 @@
           0
         ],
         "angle": 9394451,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -14560,6 +14765,7 @@
     {
       "arena": 5,
       "tick": 5,
+      "age": 0,
       "held": false,
       "targetSlot": 1,
       "angle": 9294880,
@@ -14631,6 +14837,7 @@
     {
       "arena": 8,
       "tick": 6,
+      "age": 74,
       "held": true,
       "targetSlot": 1,
       "angle": 10359268,
@@ -14690,7 +14897,7 @@
           0
         ],
         "angle": 10359268,
-        "frame": 50,
+        "frame": 49,
         "remove": false,
         "targetPending": [
           123,
@@ -14702,6 +14909,7 @@
     {
       "arena": 1,
       "tick": 7,
+      "age": 75,
       "held": true,
       "targetSlot": 1,
       "angle": 1741274,
@@ -14773,6 +14981,7 @@
     {
       "arena": 5,
       "tick": 0,
+      "age": 76,
       "held": true,
       "targetSlot": 1,
       "angle": 8953142,
@@ -14832,7 +15041,7 @@
           0
         ],
         "angle": 8953142,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -14844,6 +15053,7 @@
     {
       "arena": 8,
       "tick": 1,
+      "age": 1000,
       "held": true,
       "targetSlot": 1,
       "angle": 3162927,
@@ -14903,7 +15113,7 @@
           0
         ],
         "angle": 4489779,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -14915,6 +15125,7 @@
     {
       "arena": 1,
       "tick": 2,
+      "age": 0,
       "held": false,
       "targetSlot": -1,
       "angle": 9969150,
@@ -14986,6 +15197,7 @@
     {
       "arena": 5,
       "tick": 3,
+      "age": 74,
       "held": true,
       "targetSlot": 1,
       "angle": 11597521,
@@ -15045,7 +15257,7 @@
           0
         ],
         "angle": 11597521,
-        "frame": 50,
+        "frame": 49,
         "remove": true,
         "targetPending": [
           123,
@@ -15057,6 +15269,7 @@
     {
       "arena": 8,
       "tick": 4,
+      "age": 75,
       "held": true,
       "targetSlot": 1,
       "angle": 9652755,
@@ -15128,6 +15341,7 @@
     {
       "arena": 1,
       "tick": 5,
+      "age": 76,
       "held": true,
       "targetSlot": 1,
       "angle": 1294985,
@@ -15187,7 +15401,7 @@
           0
         ],
         "angle": 1294985,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -15199,6 +15413,7 @@
     {
       "arena": 5,
       "tick": 6,
+      "age": 1000,
       "held": true,
       "targetSlot": 1,
       "angle": 16337918,
@@ -15258,7 +15473,7 @@
           0
         ],
         "angle": 16337918,
-        "frame": 50,
+        "frame": 51,
         "remove": true,
         "targetPending": [
           123,
@@ -15270,6 +15485,7 @@
     {
       "arena": 8,
       "tick": 7,
+      "age": 0,
       "held": false,
       "targetSlot": 1,
       "angle": 841538,
@@ -15341,6 +15557,7 @@
     {
       "arena": 1,
       "tick": 0,
+      "age": 74,
       "held": true,
       "targetSlot": 1,
       "angle": 13721283,
@@ -15400,7 +15617,7 @@
           0
         ],
         "angle": 13721283,
-        "frame": 50,
+        "frame": 49,
         "remove": false,
         "targetPending": [
           123,
@@ -15412,6 +15629,7 @@
     {
       "arena": 5,
       "tick": 1,
+      "age": 75,
       "held": true,
       "targetSlot": -1,
       "angle": 3690267,
@@ -15483,6 +15701,7 @@
     {
       "arena": 8,
       "tick": 2,
+      "age": 76,
       "held": true,
       "targetSlot": 1,
       "angle": 11504323,
@@ -15542,7 +15761,7 @@
           0
         ],
         "angle": 11504323,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -15554,6 +15773,7 @@
     {
       "arena": 1,
       "tick": 3,
+      "age": 1000,
       "held": true,
       "targetSlot": 1,
       "angle": 16406954,
@@ -15613,7 +15833,7 @@
           0
         ],
         "angle": 16406954,
-        "frame": 50,
+        "frame": 51,
         "remove": true,
         "targetPending": [
           123,
@@ -15625,6 +15845,7 @@
     {
       "arena": 5,
       "tick": 4,
+      "age": 0,
       "held": false,
       "targetSlot": 1,
       "angle": 1972278,
@@ -15696,6 +15917,7 @@
     {
       "arena": 8,
       "tick": 5,
+      "age": 74,
       "held": true,
       "targetSlot": 1,
       "angle": 13917320,
@@ -15755,7 +15977,7 @@
           0
         ],
         "angle": 13917320,
-        "frame": 50,
+        "frame": 49,
         "remove": true,
         "targetPending": [
           123,
@@ -15767,6 +15989,7 @@
     {
       "arena": 1,
       "tick": 6,
+      "age": 75,
       "held": true,
       "targetSlot": 1,
       "angle": 105212,
@@ -15838,6 +16061,7 @@
     {
       "arena": 5,
       "tick": 7,
+      "age": 76,
       "held": true,
       "targetSlot": 1,
       "angle": 12888324,
@@ -15897,7 +16121,7 @@
           0
         ],
         "angle": 12888324,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -15909,6 +16133,7 @@
     {
       "arena": 8,
       "tick": 0,
+      "age": 1000,
       "held": true,
       "targetSlot": -1,
       "angle": 7671494,
@@ -15968,7 +16193,7 @@
           0
         ],
         "angle": 7671494,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -15980,6 +16205,7 @@
     {
       "arena": 1,
       "tick": 1,
+      "age": 0,
       "held": false,
       "targetSlot": 1,
       "angle": 2545499,
@@ -16051,6 +16277,7 @@
     {
       "arena": 5,
       "tick": 2,
+      "age": 74,
       "held": true,
       "targetSlot": 1,
       "angle": 12654728,
@@ -16110,7 +16337,7 @@
           0
         ],
         "angle": 12654728,
-        "frame": 50,
+        "frame": 49,
         "remove": false,
         "targetPending": [
           123,
@@ -16122,6 +16349,7 @@
     {
       "arena": 8,
       "tick": 3,
+      "age": 75,
       "held": true,
       "targetSlot": 1,
       "angle": 5531562,
@@ -16193,6 +16421,7 @@
     {
       "arena": 1,
       "tick": 4,
+      "age": 76,
       "held": true,
       "targetSlot": 1,
       "angle": 15691460,
@@ -16252,7 +16481,7 @@
           0
         ],
         "angle": 15691460,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -16264,6 +16493,7 @@
     {
       "arena": 5,
       "tick": 5,
+      "age": 1000,
       "held": true,
       "targetSlot": 1,
       "angle": 10237059,
@@ -16323,7 +16553,7 @@
           0
         ],
         "angle": 10237059,
-        "frame": 50,
+        "frame": 51,
         "remove": true,
         "targetPending": [
           123,
@@ -16335,6 +16565,7 @@
     {
       "arena": 8,
       "tick": 6,
+      "age": 0,
       "held": false,
       "targetSlot": 1,
       "angle": 7001074,
@@ -16406,6 +16637,7 @@
     {
       "arena": 1,
       "tick": 7,
+      "age": 74,
       "held": true,
       "targetSlot": -1,
       "angle": 8670435,
@@ -16465,7 +16697,7 @@
           0
         ],
         "angle": 8670435,
-        "frame": 50,
+        "frame": 49,
         "remove": false,
         "targetPending": [
           123,
@@ -16477,6 +16709,7 @@
     {
       "arena": 5,
       "tick": 0,
+      "age": 75,
       "held": true,
       "targetSlot": 1,
       "angle": 4803662,
@@ -16548,6 +16781,7 @@
     {
       "arena": 8,
       "tick": 1,
+      "age": 76,
       "held": true,
       "targetSlot": 1,
       "angle": 11819381,
@@ -16607,7 +16841,7 @@
           0
         ],
         "angle": 11819381,
-        "frame": 50,
+        "frame": 51,
         "remove": true,
         "targetPending": [
           123,
@@ -16619,6 +16853,7 @@
     {
       "arena": 1,
       "tick": 2,
+      "age": 1000,
       "held": true,
       "targetSlot": 1,
       "angle": 13147721,
@@ -16678,7 +16913,7 @@
           0
         ],
         "angle": 13147721,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -16690,6 +16925,7 @@
     {
       "arena": 5,
       "tick": 3,
+      "age": 0,
       "held": false,
       "targetSlot": 1,
       "angle": 15356496,
@@ -16761,6 +16997,7 @@
     {
       "arena": 8,
       "tick": 4,
+      "age": 74,
       "held": true,
       "targetSlot": 1,
       "angle": 8288286,
@@ -16820,7 +17057,7 @@
           0
         ],
         "angle": 8288286,
-        "frame": 50,
+        "frame": 49,
         "remove": false,
         "targetPending": [
           123,
@@ -16832,6 +17069,7 @@
     {
       "arena": 1,
       "tick": 5,
+      "age": 75,
       "held": true,
       "targetSlot": 1,
       "angle": 3212531,
@@ -16903,6 +17141,7 @@
     {
       "arena": 5,
       "tick": 6,
+      "age": 76,
       "held": true,
       "targetSlot": -1,
       "angle": 4162129,
@@ -16962,7 +17201,7 @@
           0
         ],
         "angle": 4162129,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,
@@ -16974,6 +17213,7 @@
     {
       "arena": 8,
       "tick": 7,
+      "age": 1000,
       "held": true,
       "targetSlot": 1,
       "angle": 5684149,
@@ -17033,7 +17273,7 @@
           0
         ],
         "angle": 5303742,
-        "frame": 50,
+        "frame": 51,
         "remove": false,
         "targetPending": [
           123,

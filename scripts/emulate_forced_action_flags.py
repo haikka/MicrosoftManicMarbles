@@ -15,7 +15,7 @@ def hook(uc,entry,size,user):
  if entry not in skip:return
  sp=uc.reg_read(UC_X86_REG_ESP);uc.reg_write(UC_X86_REG_EIP,h.r(sp));uc.reg_write(UC_X86_REG_ESP,sp+4+skip[entry]);uc.reg_write(UC_X86_REG_EAX,0)
 h.u.hook_add(UC_HOOK_CODE,hook)
-for path,flags in product(['fall','nuke'],[3,0x43,0x83,0xc3,0x200c3,0x201c3,0x220c3]):
+for path,flags in product(['fall','nuke'],[3,0x43,0x83,0xc3,0x200c3,0x201c3,0x220c3,0x403,0x204c3]):
  h.actor(0x202000,{'species':0,'position':[65536,0,65536],'direction':[0,0,0],'speed':0,'active':flags});h.w(0x20200c,0x20000000);h.w(0x202804,0x206000);h.w(0x202808,0x207000);h.w(0x202564,12);h.w(0x202574,23);h.w(0x202584,34);h.w(0x202594,45);steps=[]
  for entry in ([0x4160d0,0x415fc0,0x415fc0] if path=='nuke' else [0x4169b0]*3):
   h.call(entry,[0x202000]);steps.append({'entry':hex(entry),'flags':h.r(0x202010),'cool':[h.r(0x202564+i*16) for i in range(4)]})

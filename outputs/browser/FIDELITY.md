@@ -4,7 +4,7 @@ This build is a **behavioral reconstruction of the supplied SideWinder trial**, 
 
 The distinction below applies to the implementation, not just the investigation. A recovered parameter inside a new algorithm does not make that algorithm original.
 
-## Current state — v0.49.0
+## Current state — v0.50.0
 
 Executable-backed translations now cover fixed-point math; ordinary and forced motion; ordered body/projectile contacts; the four active species’ action flags/counters and abilities; arena and Second Chance control callbacks; normal AI branches; nuke motion; ordinary camera matrix/projection/tracking; rolling/flatten frames; primary sprite bounds and squash/stretch. Native fixtures validate isolated helpers and selected full callback sequences, rather than every possible combined game state.
 
@@ -313,3 +313,9 @@ Twelve real arena/roster openings now match2,880 native updates for actor motion
 ## v0.49.0 — milk audit and input-driven scenes
 
 Corrected milk's one-update held-flight expiry; its original72-update reset and hit force remain. The native winner spin/timing is verified without shortening. All4,320 scripted native scene updates now match after preserving cached surface height/target handles, restoring flat-floor Z snapping and adding bumper/projectile responses. Bumpers absorb spit/milk and deflect bubble positions.512 additional native bumper callbacks and1,080 milk control updates support these changes.36Hz, neutral keyboard assistance and full-runtime/raster limits remain. See MILK_WINNER_AND_SCRIPTED_FIDELITY.md.
+
+## v0.50.0 — forced milk-enable state and another scene seed
+
+Milk now retains its original enable flag when a fall or blast replaces normal controls; releasing K during those forced callbacks no longer cancels an otherwise enabled projectile. Expanded native flag fixtures cover54 forced callbacks, and the1,080 milk input samples also verify the enable bit. Another1,080 scripted Pete/Bessie scene updates with seed42 match all sampled physical/AI/camera/RNG fields plus stored floors. Normal milk reset and hit force are unchanged. See MILK_WINNER_AND_SCRIPTED_FIDELITY.md.
+
+The follow-up also removes the browser's unsupported75-update milk timeout. Native0x4353b0 increments animation age but has no age-expiry branch; owner enable/presence, contacts and arena bounds govern removal. The240 flight samples now include initial ages74,75,76 and1000 with unchanged native removal rules. Browser milk uses a finite enabled sentinel rather than decrementing a lifetime, and forced-controller regression covers an already100-update-old shot. This does not change ordinary72-update firing reset.
