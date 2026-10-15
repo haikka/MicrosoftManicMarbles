@@ -1,4 +1,6 @@
-# Browser reconstruction — build 0.8.0
+# Historical browser implementation notes — through build 0.8.0
+
+For current implementation status, see FIDELITY_RECOVERY_STATUS.md and the dated fidelity reports. v0.44.0 replaces the old ordinary-win outro with the recovered winner sequence; draw/nuke endings remain separate.
 
 The user authorized implementation after the initial investigation, including new behavior where original recovery is impractical, with explicit disclosure. The resulting build is playable with a keyboard and uses original-derived media and recovered constants. It is **not** a completed literal port of the native game.
 

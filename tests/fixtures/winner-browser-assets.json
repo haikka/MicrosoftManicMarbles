@@ -1,0 +1,170 @@
+[
+  {
+    "arena": 1,
+    "species": 0,
+    "source_sha256": "3e4a30bb3d03d096c3a6846d67f2cb7110d17e333dd979277e8e0fe2f9839af4",
+    "palette_sha256": "0617b8bf836a06c87810c1f853fbffac3b77dfd0a53e050b33ab862f51dd21a9",
+    "palette255": [
+      0,
+      0,
+      0
+    ],
+    "frames": 34,
+    "asset": "outputs/browser/assets/winner/level1/char0.png",
+    "png_sha256": "df3a58befa637d46d8aaec03e55482cba26279d2b6cbb66ba9d4b191018205e7"
+  },
+  {
+    "arena": 1,
+    "species": 2,
+    "source_sha256": "f943a6d04f8da7826d17574ec40fc755314edbbfa81f677bdaa9ee8589cef343",
+    "palette_sha256": "0617b8bf836a06c87810c1f853fbffac3b77dfd0a53e050b33ab862f51dd21a9",
+    "palette255": [
+      0,
+      0,
+      0
+    ],
+    "frames": 22,
+    "asset": "outputs/browser/assets/winner/level1/char2.png",
+    "png_sha256": "bb2572d5ee79df492feff54c1221ec16bc0ede97c282cc1472ef449a4b9c8ace"
+  },
+  {
+    "arena": 1,
+    "species": 5,
+    "source_sha256": "d88aea2af34d20f71311f9e7ba44cb9cc5b2a4d59aa6b80c945b8f2bc62a58f2",
+    "palette_sha256": "0617b8bf836a06c87810c1f853fbffac3b77dfd0a53e050b33ab862f51dd21a9",
+    "palette255": [
+      0,
+      0,
+      0
+    ],
+    "frames": 35,
+    "asset": "outputs/browser/assets/winner/level1/char5.png",
+    "png_sha256": "a1ae5217e05a63c7abef107b74a9ead62225199ff5941c17688fd073ae713486"
+  },
+  {
+    "arena": 1,
+    "species": 8,
+    "source_sha256": "9b71bcec0797815966aa35fc49e55f098d3f7316919c86e92cb4e20f84011d38",
+    "palette_sha256": "0617b8bf836a06c87810c1f853fbffac3b77dfd0a53e050b33ab862f51dd21a9",
+    "palette255": [
+      0,
+      0,
+      0
+    ],
+    "frames": 25,
+    "asset": "outputs/browser/assets/winner/level1/char8.png",
+    "png_sha256": "4cef9b2ce85d3dd8248c1a14b57a01c024d28ee70ae7a8b9c884c99e1c6eeced"
+  },
+  {
+    "arena": 5,
+    "species": 0,
+    "source_sha256": "3e4a30bb3d03d096c3a6846d67f2cb7110d17e333dd979277e8e0fe2f9839af4",
+    "palette_sha256": "2f958e2142e354c8c9c9445dff3f94aaf136b5e5e613741f82b3c478815f5165",
+    "palette255": [
+      248,
+      240,
+      248
+    ],
+    "frames": 34,
+    "asset": "outputs/browser/assets/winner/level5/char0.png",
+    "png_sha256": "df3a58befa637d46d8aaec03e55482cba26279d2b6cbb66ba9d4b191018205e7"
+  },
+  {
+    "arena": 5,
+    "species": 2,
+    "source_sha256": "f943a6d04f8da7826d17574ec40fc755314edbbfa81f677bdaa9ee8589cef343",
+    "palette_sha256": "2f958e2142e354c8c9c9445dff3f94aaf136b5e5e613741f82b3c478815f5165",
+    "palette255": [
+      248,
+      240,
+      248
+    ],
+    "frames": 22,
+    "asset": "outputs/browser/assets/winner/level5/char2.png",
+    "png_sha256": "bb2572d5ee79df492feff54c1221ec16bc0ede97c282cc1472ef449a4b9c8ace"
+  },
+  {
+    "arena": 5,
+    "species": 5,
+    "source_sha256": "d88aea2af34d20f71311f9e7ba44cb9cc5b2a4d59aa6b80c945b8f2bc62a58f2",
+    "palette_sha256": "2f958e2142e354c8c9c9445dff3f94aaf136b5e5e613741f82b3c478815f5165",
+    "palette255": [
+      248,
+      240,
+      248
+    ],
+    "frames": 35,
+    "asset": "outputs/browser/assets/winner/level5/char5.png",
+    "png_sha256": "a1ae5217e05a63c7abef107b74a9ead62225199ff5941c17688fd073ae713486"
+  },
+  {
+    "arena": 5,
+    "species": 8,
+    "source_sha256": "9b71bcec0797815966aa35fc49e55f098d3f7316919c86e92cb4e20f84011d38",
+    "palette_sha256": "2f958e2142e354c8c9c9445dff3f94aaf136b5e5e613741f82b3c478815f5165",
+    "palette255": [
+      248,
+      240,
+      248
+    ],
+    "frames": 25,
+    "asset": "outputs/browser/assets/winner/level5/char8.png",
+    "png_sha256": "9f014c402ec01173aeb8aa48048b4ea4d2f94976f3036a8fc0723ea017e2ea43"
+  },
+  {
+    "arena": 8,
+    "species": 0,
+    "source_sha256": "3e4a30bb3d03d096c3a6846d67f2cb7110d17e333dd979277e8e0fe2f9839af4",
+    "palette_sha256": "5e3d327ecb46c7ed9ddb68c1e0aabfd371a37473c5a3652afd63f3b314d1b64a",
+    "palette255": [
+      248,
+      240,
+      240
+    ],
+    "frames": 34,
+    "asset": "outputs/browser/assets/winner/level8/char0.png",
+    "png_sha256": "df3a58befa637d46d8aaec03e55482cba26279d2b6cbb66ba9d4b191018205e7"
+  },
+  {
+    "arena": 8,
+    "species": 2,
+    "source_sha256": "f943a6d04f8da7826d17574ec40fc755314edbbfa81f677bdaa9ee8589cef343",
+    "palette_sha256": "5e3d327ecb46c7ed9ddb68c1e0aabfd371a37473c5a3652afd63f3b314d1b64a",
+    "palette255": [
+      248,
+      240,
+      240
+    ],
+    "frames": 22,
+    "asset": "outputs/browser/assets/winner/level8/char2.png",
+    "png_sha256": "bb2572d5ee79df492feff54c1221ec16bc0ede97c282cc1472ef449a4b9c8ace"
+  },
+  {
+    "arena": 8,
+    "species": 5,
+    "source_sha256": "d88aea2af34d20f71311f9e7ba44cb9cc5b2a4d59aa6b80c945b8f2bc62a58f2",
+    "palette_sha256": "5e3d327ecb46c7ed9ddb68c1e0aabfd371a37473c5a3652afd63f3b314d1b64a",
+    "palette255": [
+      248,
+      240,
+      240
+    ],
+    "frames": 35,
+    "asset": "outputs/browser/assets/winner/level8/char5.png",
+    "png_sha256": "a1ae5217e05a63c7abef107b74a9ead62225199ff5941c17688fd073ae713486"
+  },
+  {
+    "arena": 8,
+    "species": 8,
+    "source_sha256": "9b71bcec0797815966aa35fc49e55f098d3f7316919c86e92cb4e20f84011d38",
+    "palette_sha256": "5e3d327ecb46c7ed9ddb68c1e0aabfd371a37473c5a3652afd63f3b314d1b64a",
+    "palette255": [
+      248,
+      240,
+      240
+    ],
+    "frames": 25,
+    "asset": "outputs/browser/assets/winner/level8/char8.png",
+    "png_sha256": "f715d5103190e8fbb91545f4fd9f5c6353ffb56b4409ea1e06ef940a156c5b2e"
+  }
+]

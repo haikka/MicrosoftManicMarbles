@@ -4,11 +4,11 @@ This build is a **behavioral reconstruction of the supplied SideWinder trial**, 
 
 The distinction below applies to the implementation, not just the investigation. A recovered parameter inside a new algorithm does not make that algorithm original.
 
-## Current state — v0.43.0
+## Current state — v0.44.0
 
 Executable-backed translations now cover fixed-point math; ordinary and forced motion; ordered body/projectile contacts; the four active species’ action flags/counters and abilities; arena and Second Chance control callbacks; normal AI branches; nuke motion; ordinary camera matrix/projection/tracking; rolling/flatten frames; primary sprite bounds and squash/stretch. Native fixtures validate isolated helpers and selected full callback sequences, rather than every possible combined game state.
 
-Remaining limits include provisional36Hz cadence, browser keyboard/neutral-aim choices, full RNG/object scheduling, difficulty adaptations, introductory/winner/nuke cameras and shake, auxiliary layers, rasterization/clipping/palette variation and audio mixing. No full original-runtime comparison has succeeded. The dated build sections below and project reports contain the evidence and scope for each recovery.
+Remaining limits include provisional36Hz cadence, browser keyboard/neutral-aim choices, full RNG/object scheduling, difficulty adaptations, introductory/nuke cameras and shake, auxiliary layers, rasterization/clipping/palette variation and audio mixing. No full original-runtime comparison has succeeded. The dated build sections below and project reports contain the evidence and scope for each recovery.
 
 ## Historical baseline — v0.14.0
 
@@ -289,3 +289,7 @@ The original pan/zoom controller is integrated using previous player callbacks�
 ## Build0.43.0: primary sprite deformation
 
 Restored original squash/stretch for vertical motion, jump-start, Wiggly’s recent spit and Pete’s active brakes. Cached base rectangles precede enlargement mesh updates, fixing an early visual size change.2,041 ordinary and384 forced player callbacks match primary visual results;64 unhooked synthetic raster calls verify scale anchors and correct a one-pixel placement offset. Gameplay strength/physics are unchanged. Auxiliary layers, clipping/sampling and special cameras remain partial. See SPRITE_DEFORMATION_FIDELITY.md.
+
+## Build0.44.0: recovered single-winner ending
+
+Wins now show the original rise, following camera, rectangle placement,112×112 character transformation and final hold.12 sequences /4,125 native update pairs match the translated helper, including controller handoff and phase/mesh variants. Twelve arena-conditioned sheets preserve116 original frames and the live high palette entries. Original framebuffer clear and near-depth rejection replace the unsupported gray backdrop and uncapped textured quads. Draw/nuke outros remain adapted; secondary effects, non-winner object updates and complete raster/palette composition remain partial. See WINNER_ENDING_FIDELITY.md.

@@ -31,10 +31,11 @@ export function nativePlayerQuad(position,meshDiameter=0xe666,matrix=NORMAL_CAME
 
 // Ordinary scene0x42e1e0, bounds0x42d9e0 and zoom0x42e0c0.
 // Inputs are the PREVIOUS player callbacks' stored first projected vertices.
-// Winner/intro/nuke cameras and shake are separate callbacks, outside this helper.
+// The first winner handoff shares this one-player branch; subsequent winner,
+// intro/nuke cameras and shake use separate callbacks.
 export function nativeTrackCamera(state,players,tick){
  const eye=state.eye.slice(),target=state.target.slice(),up=state.up.slice();let dirty=false;
- if(tick>=200&&(players.length===2||players.length===3)){
+ if(tick>=200&&(players.length>=1&&players.length<=3)){
   const bounds=[0x1400000,0x1400000,null,-65536,-65536,null,0x1400000,0x1400000,null,-65536,-65536,null];
   for(const p of players){const [x,y]=p.projected;if(x<bounds[0]){bounds[0]=x;bounds[1]=p.position[0];}if(x>bounds[3]){bounds[3]=x;bounds[4]=p.position[0];}if(y<bounds[6]){bounds[6]=y;bounds[7]=p.position[1];}if(y>bounds[9]){bounds[9]=y;bounds[10]=p.position[1];}}
   const spanX=(bounds[4]-bounds[1])|0;
@@ -43,7 +44,7 @@ export function nativeTrackCamera(state,players,tick){
   const spanY=(bounds[10]-bounds[7])|0;
   if(spanY<0xb0000){const step=Math.trunc(((Math.trunc(spanY/2)-target[1])+bounds[7])/16);if(step){eye[1]=(eye[1]+step)|0;target[1]=(target[1]+step)|0;dirty=true;}}
   else{const step=-Math.trunc(target[1]/16);if(step){eye[1]=(eye[1]+step)|0;target[1]=(target[1]+step)|0;dirty=true;}}
-  if(players.length===2){const margin=Math.min(0x12c0000-bounds[3],bounds[0],0xdc0000-bounds[9],bounds[6]),step=Math.trunc((0x340000-margin)/64);
+  if(players.length<=2){const margin=Math.min(0x12c0000-bounds[3],bounds[0],0xdc0000-bounds[9],bounds[6]),step=Math.trunc((0x340000-margin)/64);
    if(step<0){eye[1]=Math.max(0xdc000,(eye[1]+(step>>1))|0);eye[2]=Math.max(0x68000,(eye[2]+step)|0);dirty=true;}
    else if(step>0){eye[1]=Math.min(0x140000,(eye[1]+(step>>1))|0);eye[2]=Math.min(0x130000,(eye[2]+step)|0);dirty=true;}
   }

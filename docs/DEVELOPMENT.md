@@ -140,3 +140,7 @@ node --test tests/winner-recovery-evidence.test.mjs
 ```
 
 The first command creates116 original-code-decoded frames/four sheets under `assets/victory/` and a gallery in `outputs/`. The native sequence uses a controlled clock and documented platform/presentation boundaries. These reports support an upcoming winner-presentation port; they do not change the playable v0.43.0 outro. See WINNER_SEQUENCE_RECOVERY.md.
+
+## Recovered winner ending (v0.44.0)
+
+`build_browser_assets.py` now also runs the native winner frame extractor and `build_winner_assets.py`, creating twelve arena-conditioned runtime sheets. Existing checked-in runtime assets need no extraction to play. The single-winner presenter is verified against12 sequences /4,125 native updates and is integrated into the app; see WINNER_ENDING_FIDELITY.md. Draw/nuke endings and secondary effects remain separate work.

@@ -76,4 +76,8 @@ analysis/action_frame_manifest.json catalogs42 valid entries48–71 from native 
 
 ## Recovered in-game winner animations
 
-The external112×112 RLE victory streams are now split into116 original-code-decoded frames: Wiggly34, Schreck22, Bertha35, Pete/Bessie25. These differ from embedded VS trophy sheets. Frames/sheets are in `assets/victory/`; `analysis/native_winner_animation.json` records source/decoded/PNG hashes and stream offsets. Native0x41a600 verifies display row order. Gallery: `outputs/WINNER_ANIMATION_GALLERY.png`. Final live palette handling remains to be integrated, particularly Pete/Bessie index255. See WINNER_SEQUENCE_RECOVERY.md.
+The external112×112 RLE victory streams are now split into116 original-code-decoded frames: Wiggly34, Schreck22, Bertha35, Pete/Bessie25. These differ from embedded VS trophy sheets. Frames/sheets are in `assets/victory/`; `analysis/native_winner_animation.json` records source/decoded/PNG hashes and stream offsets. Native0x41a600 verifies display row order. Gallery: `outputs/WINNER_ANIMATION_GALLERY.png`. v0.44.0 packages twelve arena-conditioned runtime sheets and preserves live high palette entries, particularly Pete/Bessie index255; broader scene palette composition remains partial. See WINNER_SEQUENCE_RECOVERY.md.
+
+## Runtime winner assets and corrected clear
+
+v0.44.0 adds12 native-derived winner sheets under `outputs/browser/assets/winner/`, with source/palette/PNG hashes in `analysis/winner_browser_assets.json`. The original `parallax.bmp` remains preserved/cataloged; its unsupported browser runtime copy has been removed in favor of the verified zero-index/black clear. See WINNER_ENDING_FIDELITY.md.

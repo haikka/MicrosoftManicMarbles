@@ -4,17 +4,16 @@ import {nativeCos,nativeSin} from './fixed-math.mjs';
 import {nativeProject,nativePerspectiveFactor,nativePlayerQuad,nativeSpriteDisplayRect,NORMAL_CAMERA_MATRIX} from './camera.mjs';
 export class Renderer {
  constructor(canvas,images){this.canvas=canvas;this.c=canvas.getContext('2d',{alpha:false});this.images=images;this.cameraMatrix=NORMAL_CAMERA_MATRIX;this.c.imageSmoothingEnabled=false;}
- project(x,y,z=0){const p=nativeProject([Math.round(x*Q),Math.round(y*Q),Math.round(z*Q)],this.cameraMatrix);return {x:p[0]/Q,y:239-p[1]/Q,s:nativePerspectiveFactor(p[2])/nativePerspectiveFactor(NORMAL_CAMERA_MATRIX[14])};}
+ project(x,y,z=0){const p=nativeProject([Math.round(x*Q),Math.round(y*Q),Math.round(z*Q)],this.cameraMatrix);return {x:p[0]/Q,y:239-p[1]/Q,depth:p[2],s:nativePerspectiveFactor(p[2])/nativePerspectiveFactor(NORMAL_CAMERA_MATRIX[14])};}
  poly(points,fill,stroke){const c=this.c;c.beginPath();points.forEach((p,i)=>i?c.lineTo(p.x,p.y):c.moveTo(p.x,p.y));c.closePath();if(fill){c.fillStyle=fill;c.fill();}if(stroke){c.strokeStyle=stroke;c.lineWidth=.6;c.stroke();}}
  tri(image,p,uv){const c=this.c;const [a,b,d]=p,[u,v,w]=uv,den=u.x*(v.y-w.y)+v.x*(w.y-u.y)+w.x*(u.y-v.y);if(Math.abs(den)<.0001)return;
   const solve=k=>[(a[k]*(v.y-w.y)+b[k]*(w.y-u.y)+d[k]*(u.y-v.y))/den,(a[k]*(w.x-v.x)+b[k]*(u.x-w.x)+d[k]*(v.x-u.x))/den,(a[k]*(v.x*w.y-w.x*v.y)+b[k]*(w.x*u.y-u.x*w.y)+d[k]*(u.x*v.y-v.x*u.y))/den];const x=solve('x'),y=solve('y');
   c.save();this.poly(p);c.clip();c.setTransform(x[0],y[0],x[1],y[1],x[2],y[2]);c.drawImage(image,0,0);c.restore();
  }
- quad(image,vertices,uv){this.tri(image,[vertices[0],vertices[1],vertices[2]],[uv[0],uv[1],uv[2]]);this.tri(image,[vertices[0],vertices[2],vertices[3]],[uv[0],uv[2],uv[3]]);}
+ quad(image,vertices,uv){if(vertices.some(v=>v.depth!==undefined&&v.depth<65536))return;this.tri(image,[vertices[0],vertices[1],vertices[2]],[uv[0],uv[1],uv[2]]);this.tri(image,[vertices[0],vertices[2],vertices[3]],[uv[0],uv[2],uv[3]]);}
  height(world,x,y){if(world.arena===1)return Math.max(0,Math.abs(x)-4);if(world.arena===8)return x*world.tilt;return 0;}
- render(w){this.cameraMatrix=w.camera?.matrix??NORMAL_CAMERA_MATRIX;const c=this.c;c.setTransform(1,0,0,1,0,0);c.imageSmoothingEnabled=false;c.fillStyle='#16191b';c.fillRect(0,0,320,240);
-  // Original parallax bitmap is mostly dark gray; retain it under the arena.
-  if(this.images.parallax)c.drawImage(this.images.parallax,0,0,320,240);
+ render(w){this.cameraMatrix=w.camera?.matrix??NORMAL_CAMERA_MATRIX;const c=this.c;c.setTransform(1,0,0,1,0,0);c.imageSmoothingEnabled=false;c.fillStyle='#000';c.fillRect(0,0,320,240);
+  const ending=w.winnerPresentation;if(ending?.bitmapVisible){const index=ending.animationFrame;if(index>=0)c.drawImage(this.images[`winner${w.arena}_${ending.species}`],(index%8)*112,Math.floor(index/8)*112,112,112,ending.screenPosition[0]/Q,ending.screenPosition[1]/Q-1,112,112);return;}
   const tex=this.images[`floor${w.arena}`];
   for(let y=-8;y<8;y+=2)for(let x=-8;x<8;x+=2){if(w.arena===8&&x>=-2&&x<2&&y>=-2&&y<2)continue;
    const coords=[[x,y],[x+2,y],[x+2,y+2],[x,y+2]],points=coords.map(([a,b])=>this.project(a,b,this.height(w,a,b))),uv=coords.map(([a,b])=>({x:(a+8)*16,y:(8-b)*16}));this.quad(tex,points,uv);
@@ -49,6 +48,7 @@ export class Renderer {
    if(e.type==='scream'){const age=16-e.life,r=age*2;const center=this.project(e.x/Q+Math.cos(e.angle)*age*.12,e.y/Q+Math.sin(e.angle)*age*.12,.5);c.beginPath();c.ellipse(center.x,center.y,Math.max(1,r/2),Math.max(1,r/3),0,0,Math.PI*2);c.stroke();}
    else {c.beginPath();c.arc(s.x,s.y,e.type==='nuke'?(80-e.life)*3:Math.max(1,12-e.life),0,Math.PI*2);c.stroke();}}
   if(w.arena===8&&!w.nuke)wall([-8,8],[8,8]);
+  if(ending)return;
   c.fillStyle='#000a';c.fillRect(0,0,320,18);c.font='bold 9px monospace';c.textBaseline='middle';c.fillStyle='#dfd7b5';c.textAlign='left';c.fillText({1:'BUMPERS',5:'4 CORNERS',8:'TRAP DOOR'}[w.arena],7,9);c.textAlign='right';c.fillText(`${w.players.filter(p=>p.alive).length} MARBLES LEFT`,313,9);
   if(w.tick<180){c.textAlign='center';c.fillStyle='#f5e6a8';c.font='8px monospace';c.fillText('HAZARDS WAKING UP',160,227);}
  }
@@ -59,12 +59,12 @@ export class Renderer {
   this.quad(image,points,[{x:fx,y:fy+55},{x:fx+55,y:fy+55},{x:fx+55,y:fy},{x:fx,y:fy}]);
  }
  player(p,w){const c=this.c,floor=w.floor(p.x,p.y)??-1,ground=this.project(p.x/Q,p.y/Q,floor/Q),s=this.project(p.x/Q,p.y/Q,p.z/Q),quad=p.visual?.quad??nativePlayerQuad([p.x,p.y,p.z],p.flatten?.meshDiameter??p.meshDiameter??0xe666,this.cameraMatrix),rect=nativeSpriteDisplayRect(quad,p.visual),size=rect[2],spriteHeight=rect[3];
-  if(!p.falling&&!p.flatten){c.fillStyle='#0007';c.beginPath();c.ellipse(ground.x,ground.y,Math.max(2,size*.44),Math.max(1,size*.18),0,0,Math.PI*2);c.fill();}
+  if(!p.falling&&!p.flatten&&!w.winnerPresentation){c.fillStyle='#0007';c.beginPath();c.ellipse(ground.x,ground.y,Math.max(2,size*.44),Math.max(1,size*.18),0,0,Math.PI*2);c.fill();}
   const h=spriteHeight;
   const frame=p.id===5&&p.defTime>0?55:p.frame;
   c.drawImage(this.images[`char${w.arena}_${p.id}`],(frame%12)*56,Math.floor(frame/12)*56,56,56,rect[0],rect[1],size,h);
-  if(p.captured){c.strokeStyle='#aeebff';c.beginPath();c.ellipse(s.x,s.y-h/2,size*.68,size*.66,0,0,Math.PI*2);c.stroke();}
+  if(p.captured&&!w.winnerPresentation){c.strokeStyle='#aeebff';c.beginPath();c.ellipse(s.x,s.y-h/2,size*.68,size*.66,0,0,Math.PI*2);c.stroke();}
   if(p.chargeHeld){const end=this.project(p.x/Q+Math.cos(p.aim)*2,p.y/Q+Math.sin(p.aim)*2,p.z/Q+.4);c.strokeStyle='#fff6a5';c.beginPath();c.moveTo(s.x,s.y-h/2);c.lineTo(end.x,end.y);c.stroke();c.fillStyle='#fff6a5';c.fillRect(end.x-1,end.y-1,3,3);}
-  if(p.slot===0&&!p.falling){c.fillStyle='#ffffad';this.poly([{x:s.x-3,y:s.y-h-7},{x:s.x+3,y:s.y-h-7},{x:s.x,y:s.y-h-3}],'#ffffad');}
+  if(p.slot===0&&!p.falling&&!w.winnerPresentation){c.fillStyle='#ffffad';this.poly([{x:s.x-3,y:s.y-h-7},{x:s.x+3,y:s.y-h-7},{x:s.x,y:s.y-h-3}],'#ffffad');}
  }
 }

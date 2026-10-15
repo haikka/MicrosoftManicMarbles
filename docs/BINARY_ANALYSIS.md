@@ -152,3 +152,7 @@ Thus embedded music is active; external james*.wav and missing `characters\\*.wa
 ## Original winner callback chain
 
 Executed1,396 coupled winner player/camera updates through0x416640 (rise),0x416530 (departure),0x416290 (screen placement),0x416220/0x416170 (external RLE display/clocked decoding) and0x4161f0 (three-second final hold), with original0x42dc50/0x42dbb0 camera follow/freeze. Allocation/file/clock/platform boundaries are controlled; projection and primary animation execute. Independent decoder/display and palette-sink experiments correlate116 frames and1,024 RGB entries. This sequence is recoverable but not yet substituted for the browser outro. See WINNER_SEQUENCE_RECOVERY.md for exact scope and timing caveats.
+
+## Winner translation and framebuffer checks (v0.44.0)
+
+The single-winner player/camera helper now matches12 sequences /4,125 native update pairs, including ordinary-controller handoff, retained phase, visual mesh size and an elevated edge position. The app uses it for ordinary wins. Original0x41dad0 clears76,800 bytes to zero, and active roster293 palette entry0 is black; original0x41a2a0 rejects textured quads with any depth below65536. Browser drawing now follows these scoped rules. Tests/renders do not establish full rasterizer or manager/palette equivalence. See WINNER_ENDING_FIDELITY.md.

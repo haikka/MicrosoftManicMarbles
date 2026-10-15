@@ -4,7 +4,7 @@ test('independent native winner runs decode the same116 frames as the media reco
  assert.equal(animations.animations.reduce((n,a)=>n+a.frame_count,0),116);
  for(const c of sequences.cases){const a=animations.animations.find(a=>a.species===c.species),rows=c.rows.filter(r=>r.stage==='animation');assert.equal(rows.at(-1).animationIndex,a.frame_count+1);assert.equal(rows.at(-1).nextStage,'hold');
   for(const r of rows){const index=Math.min(r.animationIndex-1,a.frame_count-1);assert.equal(r.decoded_sha256,a.frames[index].indexed_sha256,`${c.species} tick${r.tick}`);}
-  assert.equal(c.rows.at(-1).finished,true);assert.equal(c.rows.filter(r=>r.stage==='rise').length,126);assert.equal(c.rows.filter(r=>r.stage==='depart').length,32);
+  assert.equal(c.rows.at(-1).finished,true);if(c.scenario!=='edge'){assert.equal(c.rows.filter(r=>r.stage==='rise').length,126);assert.equal(c.rows.filter(r=>r.stage==='depart').length,32);}
  }
 });
 test('native DirectDraw palette update uses only128 source entries at the requested base',()=>{

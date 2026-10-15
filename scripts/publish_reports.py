@@ -10,3 +10,6 @@ for name in ['asset_manifest','frame_manifest','character_tables','sound_ids','v
 # Structured manifest for the independently decoded in-game winner animations.
 if (root/'analysis/native_winner_animation.json').exists():
  shutil.copy2(root/'analysis/native_winner_animation.json',out/'WINNER_ANIMATION_MANIFEST.json')
+
+if (root/'analysis/winner_browser_assets.json').exists():
+ shutil.copy2(root/'analysis/winner_browser_assets.json',out/'WINNER_BROWSER_ASSETS.json')

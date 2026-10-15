@@ -86,3 +86,7 @@ Recovered vertical-motion, jump, recent-spit and active-brakes squash/stretch, r
 ## Winner sequence evidence after v0.43.0
 
 Recovered116 external in-game winner frames, verified their native display orientation, executed1,396 coupled winner/camera callbacks through scene completion, and checked1,024 RGB values via native palette conversion. These animations and the original rise/placement/hold are not yet integrated; the browser remains v0.43.0. This is progress in original-file/code recovery and establishes the next implementation target. Goal remains active. See WINNER_SEQUENCE_RECOVERY.md.
+
+## v0.44.0 winner ending integration
+
+The recovered single-winner rise/camera/placement/transformation/final-hold now replaces the win hold/fade.4,125 native update pairs verify12 sequences and retained phase/mesh/camera variants;116 frames are packaged with arena-dependent high palette entries. Black framebuffer clear and textured-quad near-depth eligibility are also native-backed. Draw/nuke endings, secondary effects, non-winner scheduling and full raster composition remain incomplete. Goal remains active. See WINNER_ENDING_FIDELITY.md.
