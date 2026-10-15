@@ -18,6 +18,8 @@ export const Q=65536, GRAVITY=-2424, MAX_SPEED=0x7333;
 export const CHARACTER_IDS=[0,2,5,8];
 export const CHARACTERS=tables.characters;
 export const ARENAS={1:'Bumpers',5:'4 Corners',8:'Trap Door'};
+// Native arena descriptors0x44fa10/0x44ac70/0x44cc98, consumed by0x41df30.
+export const ARENA_SPAWNS={1:[[-3,-6],[3,-6],[3,6],[-3,6]],5:[[-6,0],[0,-6],[6,0],[0,6]],8:[[-6,-6],[6,-6],[6,6],[-6,6]]};
 export const ABILITIES={0:['Yarnish spit','Flatten'],2:['Sonic scream','Enlarge'],5:['Bubble burp','Bubble shield'],8:['Milk squirt','Brakes']};
 export const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
 export const fixed=v=>Math.round(v*Q);
@@ -30,7 +32,7 @@ export class World {
  constructor({arena=1,character=0,seed=1996,difficulty='normal'}={}){
   this.arena=Number(arena);this.aiHazardObjects=nativeInitialHazards(this.arena);this.seed=seed>>>0;this.difficulty=difficulty;this.tick=0;this.frameRandom=0;this.aiDuel={deadline:0,marked:false};this.nextObjectId=0;this.events=[];this.projectiles=[];this.captures=[];this.passiveEffects=[];this.effects=[];this.winner=null;this.finished=false;this.nuke=false;this.nukeObject=null;this.tilt=0;this.tiltAngle=0;this.pendingTilt=0;this.deaths=[];this.door={angle:0,rawAngle:0,state:'opening',hold:0};this.glass=Array(8).fill(0);this.glassPanels=Array.from({length:8},(_,n)=>({x:(n-4)*Q,y:8*Q,normal:0x400000,damage:0,phase:0,step:0x4000,frameCount:4,active:true}));this.bumpers=[{x:0,y:fixed(-4)},{x:0,y:fixed(4)}];
   this.elevators=[[0,0],[5,5],[-5,5],[-5,-5],[5,-5]].map(([x,y])=>({x:fixed(x),y:fixed(y),height:0,target:0x24000,kind:-1,mode:'rising'}));
-  const ids=[character,...CHARACTER_IDS.filter(id=>id!==character)],spawn=[[-3,-3],[3,3],[3,-3],[-3,3]];
+  const ids=[character,...CHARACTER_IDS.filter(id=>id!==character)],spawn=ARENA_SPAWNS[this.arena];
   this.players=ids.map((id,slot)=>({slot,id,spec:CHARACTERS.find(c=>c.id===id),x:fixed(spawn[slot][0]),y:fixed(spawn[slot][1]),z:0,meshDiameter:0xe666,vx:0,vy:0,vz:0,alive:true,falling:false,radius:Math.round((0xe666-0x170a)/2),aim:slot%2?Math.PI:0,aimTarget:-1,heading:0,doorCounter:90,secondObjectId:null,chargeHeld:false,chargeActive:false,chargeAngle:0,motionCapped:true,cool:[0,0,0,0],defTime:0,offTime:0,enlarging:false,flattenActive:false,brakesActive:false,prev:blank(),input:blank(),phase:0,frame:0,deadCPU:{mask:0,deadline:30},ai:{state:'seek',until:0,target:-1,skill:4},captured:null,pending:{x:0,y:0,z:0},motion:{speed:0,dir:{x:0,y:0,z:0}},motionVelocity:{x:0,y:0,z:0},second:-1}));
   for(const p of this.players)p.z=this.floor(p.x,p.y)??0;
   this.camera={eye:[...NORMAL_CAMERA.eye],target:[...NORMAL_CAMERA.target],up:[...NORMAL_CAMERA.up],matrix:[...NORMAL_CAMERA_MATRIX],dirty:false};this.cacheCameraVertices();

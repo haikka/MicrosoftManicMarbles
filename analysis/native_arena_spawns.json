@@ -1,0 +1,195 @@
+{
+  "executable_sha256": "e737e7ab7b004b58de60f226edd562d47c71157c7850cf88d943f3903ae89f46",
+  "scope": "Original player constructor0x414a00 at the three arena spawn descriptors.\n\nMalloc and HUD object boundary supplied; depth-list/debug writes and sprite\nanimation dispatch are bypassed. Player geometry, stats, species, input mapping\nand original spawn position writes execute. No Windows startup or asset loads.\n",
+  "arenas": [
+    {
+      "arena": 1,
+      "descriptor": "0x44fa10",
+      "descriptorBytes": "0000fdff0000faff000003000000faff00000300000006000000fdff00000600",
+      "players": [
+        {
+          "slot": 0,
+          "species": 0,
+          "position": [
+            -196608,
+            -393216,
+            0
+          ],
+          "diameter": 53084,
+          "meshDiameter": 58982,
+          "chargeAngle": 0,
+          "heading": 0,
+          "inputPointer": 4726724
+        },
+        {
+          "slot": 1,
+          "species": 2,
+          "position": [
+            196608,
+            -393216,
+            0
+          ],
+          "diameter": 53084,
+          "meshDiameter": 58982,
+          "chargeAngle": 0,
+          "heading": 0,
+          "inputPointer": 4726784
+        },
+        {
+          "slot": 2,
+          "species": 5,
+          "position": [
+            196608,
+            393216,
+            0
+          ],
+          "diameter": 53084,
+          "meshDiameter": 58982,
+          "chargeAngle": 0,
+          "heading": 0,
+          "inputPointer": 4726844
+        },
+        {
+          "slot": 3,
+          "species": 8,
+          "position": [
+            -196608,
+            393216,
+            0
+          ],
+          "diameter": 53084,
+          "meshDiameter": 58982,
+          "chargeAngle": 0,
+          "heading": 0,
+          "inputPointer": 4726904
+        }
+      ]
+    },
+    {
+      "arena": 5,
+      "descriptor": "0x44ac70",
+      "descriptorBytes": "0000faff00000000000000000000faff00000600000000000000000000000600",
+      "players": [
+        {
+          "slot": 0,
+          "species": 0,
+          "position": [
+            -393216,
+            0,
+            0
+          ],
+          "diameter": 53084,
+          "meshDiameter": 58982,
+          "chargeAngle": 0,
+          "heading": 0,
+          "inputPointer": 4726724
+        },
+        {
+          "slot": 1,
+          "species": 2,
+          "position": [
+            0,
+            -393216,
+            0
+          ],
+          "diameter": 53084,
+          "meshDiameter": 58982,
+          "chargeAngle": 0,
+          "heading": 0,
+          "inputPointer": 4726784
+        },
+        {
+          "slot": 2,
+          "species": 5,
+          "position": [
+            393216,
+            0,
+            0
+          ],
+          "diameter": 53084,
+          "meshDiameter": 58982,
+          "chargeAngle": 0,
+          "heading": 0,
+          "inputPointer": 4726844
+        },
+        {
+          "slot": 3,
+          "species": 8,
+          "position": [
+            0,
+            393216,
+            0
+          ],
+          "diameter": 53084,
+          "meshDiameter": 58982,
+          "chargeAngle": 0,
+          "heading": 0,
+          "inputPointer": 4726904
+        }
+      ]
+    },
+    {
+      "arena": 8,
+      "descriptor": "0x44cc98",
+      "descriptorBytes": "0000faff0000faff000006000000faff00000600000006000000faff00000600",
+      "players": [
+        {
+          "slot": 0,
+          "species": 0,
+          "position": [
+            -393216,
+            -393216,
+            0
+          ],
+          "diameter": 53084,
+          "meshDiameter": 58982,
+          "chargeAngle": 0,
+          "heading": 0,
+          "inputPointer": 4726724
+        },
+        {
+          "slot": 1,
+          "species": 2,
+          "position": [
+            393216,
+            -393216,
+            0
+          ],
+          "diameter": 53084,
+          "meshDiameter": 58982,
+          "chargeAngle": 0,
+          "heading": 0,
+          "inputPointer": 4726784
+        },
+        {
+          "slot": 2,
+          "species": 5,
+          "position": [
+            393216,
+            393216,
+            0
+          ],
+          "diameter": 53084,
+          "meshDiameter": 58982,
+          "chargeAngle": 0,
+          "heading": 0,
+          "inputPointer": 4726844
+        },
+        {
+          "slot": 3,
+          "species": 8,
+          "position": [
+            -393216,
+            393216,
+            0
+          ],
+          "diameter": 53084,
+          "meshDiameter": 58982,
+          "chargeAngle": 0,
+          "heading": 0,
+          "inputPointer": 4726904
+        }
+      ]
+    }
+  ]
+}

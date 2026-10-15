@@ -4,7 +4,7 @@ This build is a **behavioral reconstruction of the supplied SideWinder trial**, 
 
 The distinction below applies to the implementation, not just the investigation. A recovered parameter inside a new algorithm does not make that algorithm original.
 
-## Current state — v0.44.0
+## Current state — v0.45.0
 
 Executable-backed translations now cover fixed-point math; ordinary and forced motion; ordered body/projectile contacts; the four active species’ action flags/counters and abilities; arena and Second Chance control callbacks; normal AI branches; nuke motion; ordinary camera matrix/projection/tracking; rolling/flatten frames; primary sprite bounds and squash/stretch. Native fixtures validate isolated helpers and selected full callback sequences, rather than every possible combined game state.
 
@@ -293,3 +293,7 @@ Restored original squash/stretch for vertical motion, jump-start, Wiggly’s rec
 ## Build0.44.0: recovered single-winner ending
 
 Wins now show the original rise, following camera, rectangle placement,112×112 character transformation and final hold.12 sequences /4,125 native update pairs match the translated helper, including controller handoff and phase/mesh variants. Twelve arena-conditioned sheets preserve116 original frames and the live high palette entries. Original framebuffer clear and near-depth rejection replace the unsupported gray backdrop and uncapped textured quads. Draw/nuke outros remain adapted; secondary effects, non-winner object updates and complete raster/palette composition remain partial. See WINNER_ENDING_FIDELITY.md.
+
+## v0.45.0 — arena starting positions and AI audit
+
+Replaced the shared browser spawn layout with the original arena-specific slot coordinates, verified by executing the player constructor. Openings now have the recovered spacing.1,040 complete original CPU input polls match decisions, state and1,434 random draws; no AI/attack-strength/cooldown retuning was justified. Full-scene RNG scheduling and the first-round character fly-in remain open. See the project report AI_INPUT_STARTUP_FIDELITY.md.

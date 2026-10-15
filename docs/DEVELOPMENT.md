@@ -144,3 +144,7 @@ The first command creates116 original-code-decoded frames/four sheets under `ass
 ## Recovered winner ending (v0.44.0)
 
 `build_browser_assets.py` now also runs the native winner frame extractor and `build_winner_assets.py`, creating twelve arena-conditioned runtime sheets. Existing checked-in runtime assets need no extraction to play. The single-winner presenter is verified against12 sequences /4,125 native updates and is integrated into the app; see WINNER_ENDING_FIDELITY.md. Draw/nuke endings and secondary effects remain separate work.
+
+## Arena starts and complete input polling (v0.45.0)
+
+Run `work/venv/bin/python scripts/emulate_arena_spawns.py` and `work/venv/bin/python scripts/emulate_ai_input_poll.py` to regenerate the constructor/poll fixtures. The latter executes actual CRT RNG and logs all draws; no AI helper is stubbed. `tests/ai-input-poll-fidelity.test.mjs` compares the complete resulting CPU context and draw sequence. See AI_INPUT_STARTUP_FIDELITY.md for boundaries and unresolved lifecycle work.

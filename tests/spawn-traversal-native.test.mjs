@@ -12,7 +12,8 @@ test('50 original scream-wave and milk-attachment callbacks verify retained prio
 });
 test('36 actual player/offense constructor/manager runs match live birth position, normalization and first flight',()=>{
  for(const c of read('native-live-attack-spawn').cases){const w=new World({arena:5});w.elevators=[];w.rand=()=>0;
-  for(const p of w.players){p.id=c.species[p.slot];p.spec=CHARACTERS.find(s=>s.id===p.id);}
+  // This native fixture supplies a synthetic contact layout, not an arena descriptor.
+  for(const p of w.players){const [x,y]=[[-3,-3],[3,3],[3,-3],[-3,3]][p.slot];p.x=x*65536;p.y=y*65536;p.id=c.species[p.slot];p.spec=CHARACTERS.find(s=>s.id===p.id);}
   for(let n=0;n<c.existing200;n++)w.passiveEffects.push({objectId:w.nextObjectId++,type:'screamWave',value:0x51e,readyTick:0});
   w.aiInput=p=>p.slot===c.attacker?{x:1,offense:true}:{};w.step(c.attacker===0?{x:1,offense:true}:{});
   const shot=w.projectiles[0];assert.ok(shot,JSON.stringify(c));assert.deepEqual({age:shot.age,position:[shot.x,shot.y,shot.z],direction:[shot.dx,shot.dy,shot.dz??0],speed:shot.speed,pending:shot.pending},c.result,JSON.stringify(c));
