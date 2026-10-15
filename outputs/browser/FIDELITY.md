@@ -259,3 +259,7 @@ Replaced post-movement atan2 selection with original pre-contact normalized head
 ## Build0.38.0: charge flags and stored steering heading
 
 947 complete player updates now verify charge/windup/jump bits and cooldown-boundary inputs.192 complete tracked-charge cases recover the stored pre-contact steering reference;42 forced callbacks verify retained flags/counters. Fixed false AI charge threats, held-through-cooldown activation and reflected-direction steering mismatches. See CHARGE_FLAG_HEADING_FIDELITY.md.
+
+## Build0.39.0: mixed aim and long-held defense
+
+2,041 complete native actor callbacks verify separate stored charge aim and original long-held defense continuation. Wiggly retains the source momentum-limiting behavior after unfolding; Pete queues braking during the held cooldown beyond the presentation timer. Raw activity is separate from pose/timer. See MIXED_INPUT_HELD_DEFENSE_FIDELITY.md.

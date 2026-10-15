@@ -2,7 +2,7 @@
 
 Goal: exhaust meaningful evidence-backed improvements recoverable from available files. A Git checkpoint is an intermediate result, not a reason to stop the investigation.
 
-Initial baseline: v0.18.0 / 42a629f. Current working checkpoint: v0.38.0 (charge flags/stored heading). Original files remain unchanged. Automated x86 helper comparisons are sampled proofs; no complete Windows runtime trace exists yet.
+Initial baseline: v0.18.0 / 42a629f. Current working checkpoint: v0.39.0 (mixed input/held defense). Original files remain unchanged. Automated x86 helper comparisons are sampled proofs; no complete Windows runtime trace exists yet.
 
 | Area | Current evidence / integration | Next defensible investigation | Status |
 |---|---|---|---|
@@ -64,3 +64,5 @@ Attack spawn recovery:72 original manager spawn cases,36 real four-player/offens
 Capture/forced-state recovery:108 sequences/432 actual manager updates compare normal/fall/nuke/entry/fall-to-nuke combinations, steering, expiry and owner removal. Retained capture controllers, direction-only damping, delayed nuke entry, carried forced-fall temporary fields and deferred capture list removal now match. Full scene/RNG/renderer and unusual list/rule combinations remain open. Goal remains active.
 
 Charge flags/heading recovery:947 complete control callbacks,192 complete tracked-charge updates and42 forced-state callbacks. Fixed false unguided charge threats, cooldown-buffered input, native release-boundary dispatch and steering from the stored pre-contact heading. Forced nuke flags remain intact. Raw acquisition/target handle lifetimes and overlapping controls are next; goal remains active.
+
+Mixed input/held-defense recovery:64 sequences/2,041 complete original player callbacks. Charge release retains its dedicated windup angle despite offense aim changes. Long-held Wiggly/Pete defense continuation and raw activity now match after pose/window end. Additional unready/overlapping inputs, raw acquisition handles, full scene/RNG/renderer remain open. Goal remains active.

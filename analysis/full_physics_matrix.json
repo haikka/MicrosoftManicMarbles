@@ -1,9 +1,9 @@
 {
   "scenarioCount": 216,
-  "totalChecks": 17340557,
+  "totalChecks": 17632982,
   "maxTicks": 4335,
-  "draws": 32,
-  "nukeScenarios": 14,
+  "draws": 35,
+  "nukeScenarios": 17,
   "rows": [
     {
       "arena": 1,
@@ -492,10 +492,10 @@
       "difficulty": "easy",
       "seed": 1996,
       "mode": "scripted",
-      "ticks": 584,
+      "ticks": 3046,
       "winner": 2,
-      "checks": 32634,
-      "contacts": 42,
+      "checks": 166656,
+      "contacts": 237,
       "capturedPlayerTicks": 0,
       "nuke": false
     },
@@ -1012,11 +1012,11 @@
       "difficulty": "easy",
       "seed": 712,
       "mode": "scripted",
-      "ticks": 802,
+      "ticks": 667,
       "winner": 1,
-      "checks": 48952,
-      "contacts": 83,
-      "capturedPlayerTicks": 149,
+      "checks": 41471,
+      "contacts": 55,
+      "capturedPlayerTicks": 58,
       "nuke": false
     },
     {
@@ -1116,10 +1116,10 @@
       "difficulty": "hard",
       "seed": 1996,
       "mode": "scripted",
-      "ticks": 802,
+      "ticks": 1334,
       "winner": 1,
-      "checks": 50295,
-      "contacts": 23,
+      "checks": 79955,
+      "contacts": 34,
       "capturedPlayerTicks": 75,
       "nuke": false
     },
@@ -1701,11 +1701,11 @@
       "difficulty": "easy",
       "seed": 712,
       "mode": "CPU",
-      "ticks": 807,
+      "ticks": 375,
       "winner": 2,
-      "checks": 43916,
-      "contacts": 93,
-      "capturedPlayerTicks": 266,
+      "checks": 20362,
+      "contacts": 55,
+      "capturedPlayerTicks": 91,
       "nuke": false
     },
     {
@@ -1805,11 +1805,11 @@
       "difficulty": "hard",
       "seed": 1996,
       "mode": "CPU",
-      "ticks": 495,
+      "ticks": 853,
       "winner": 2,
-      "checks": 28095,
-      "contacts": 27,
-      "capturedPlayerTicks": 91,
+      "checks": 48674,
+      "contacts": 109,
+      "capturedPlayerTicks": 359,
       "nuke": false
     },
     {
@@ -2065,12 +2065,12 @@
       "difficulty": "hard",
       "seed": 213,
       "mode": "CPU",
-      "ticks": 3174,
+      "ticks": 4226,
       "winner": -1,
-      "checks": 176687,
-      "contacts": 311,
-      "capturedPlayerTicks": 759,
-      "nuke": false
+      "checks": 232852,
+      "contacts": 446,
+      "capturedPlayerTicks": 1031,
+      "nuke": true
     },
     {
       "arena": 8,
@@ -2130,11 +2130,11 @@
       "difficulty": "easy",
       "seed": 1996,
       "mode": "scripted",
-      "ticks": 1960,
-      "winner": 0,
-      "checks": 107739,
-      "contacts": 190,
-      "capturedPlayerTicks": 90,
+      "ticks": 1489,
+      "winner": -1,
+      "checks": 83621,
+      "contacts": 95,
+      "capturedPlayerTicks": 346,
       "nuke": false
     },
     {
@@ -2351,12 +2351,12 @@
       "difficulty": "easy",
       "seed": 1996,
       "mode": "CPU",
-      "ticks": 2622,
-      "winner": 2,
-      "checks": 144191,
-      "contacts": 198,
+      "ticks": 4280,
+      "winner": -1,
+      "checks": 232499,
+      "contacts": 375,
       "capturedPlayerTicks": 257,
-      "nuke": false
+      "nuke": true
     },
     {
       "arena": 8,
@@ -2416,11 +2416,11 @@
       "difficulty": "easy",
       "seed": 712,
       "mode": "scripted",
-      "ticks": 1908,
+      "ticks": 1912,
       "winner": 3,
-      "checks": 110963,
-      "contacts": 100,
-      "capturedPlayerTicks": 337,
+      "checks": 111904,
+      "contacts": 97,
+      "capturedPlayerTicks": 306,
       "nuke": false
     },
     {
@@ -2637,12 +2637,12 @@
       "difficulty": "easy",
       "seed": 712,
       "mode": "CPU",
-      "ticks": 3909,
-      "winner": 3,
-      "checks": 211676,
-      "contacts": 146,
-      "capturedPlayerTicks": 1221,
-      "nuke": false
+      "ticks": 4229,
+      "winner": -1,
+      "checks": 229579,
+      "contacts": 252,
+      "capturedPlayerTicks": 146,
+      "nuke": true
     },
     {
       "arena": 8,
