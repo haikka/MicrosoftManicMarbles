@@ -1,0 +1,510 @@
+{
+  "executable_sha256": "e737e7ab7b004b58de60f226edd562d47c71157c7850cf88d943f3903ae89f46",
+  "scope": "Actual forced fall/nuke entry/flight preserve source action flags/counters.\n\nOnly projection/depth/sprite presentation is bypassed; rand returns0.\n",
+  "cases": [
+    {
+      "path": "fall",
+      "flags": 3,
+      "steps": [
+        {
+          "entry": "0x4169b0",
+          "flags": 3,
+          "cool": [
+            12,
+            23,
+            34,
+            45
+          ]
+        },
+        {
+          "entry": "0x4169b0",
+          "flags": 3,
+          "cool": [
+            12,
+            23,
+            34,
+            45
+          ]
+        },
+        {
+          "entry": "0x4169b0",
+          "flags": 3,
+          "cool": [
+            12,
+            23,
+            34,
+            45
+          ]
+        }
+      ]
+    },
+    {
+      "path": "fall",
+      "flags": 67,
+      "steps": [
+        {
+          "entry": "0x4169b0",
+          "flags": 67,
+          "cool": [
+            12,
+            23,
+            34,
+            45
+          ]
+        },
+        {
+          "entry": "0x4169b0",
+          "flags": 67,
+          "cool": [
+            12,
+            23,
+            34,
+            45
+          ]
+        },
+        {
+          "entry": "0x4169b0",
+          "flags": 67,
+          "cool": [
+            12,
+            23,
+            34,
+            45
+          ]
+        }
+      ]
+    },
+    {
+      "path": "fall",
+      "flags": 131,
+      "steps": [
+        {
+          "entry": "0x4169b0",
+          "flags": 131,
+          "cool": [
+            12,
+            23,
+            34,
+            45
+          ]
+        },
+        {
+          "entry": "0x4169b0",
+          "flags": 131,
+          "cool": [
+            12,
+            23,
+            34,
+            45
+          ]
+        },
+        {
+          "entry": "0x4169b0",
+          "flags": 131,
+          "cool": [
+            12,
+            23,
+            34,
+            45
+          ]
+        }
+      ]
+    },
+    {
+      "path": "fall",
+      "flags": 195,
+      "steps": [
+        {
+          "entry": "0x4169b0",
+          "flags": 195,
+          "cool": [
+            12,
+            23,
+            34,
+            45
+          ]
+        },
+        {
+          "entry": "0x4169b0",
+          "flags": 195,
+          "cool": [
+            12,
+            23,
+            34,
+            45
+          ]
+        },
+        {
+          "entry": "0x4169b0",
+          "flags": 195,
+          "cool": [
+            12,
+            23,
+            34,
+            45
+          ]
+        }
+      ]
+    },
+    {
+      "path": "fall",
+      "flags": 131267,
+      "steps": [
+        {
+          "entry": "0x4169b0",
+          "flags": 131267,
+          "cool": [
+            12,
+            23,
+            34,
+            45
+          ]
+        },
+        {
+          "entry": "0x4169b0",
+          "flags": 131267,
+          "cool": [
+            12,
+            23,
+            34,
+            45
+          ]
+        },
+        {
+          "entry": "0x4169b0",
+          "flags": 131267,
+          "cool": [
+            12,
+            23,
+            34,
+            45
+          ]
+        }
+      ]
+    },
+    {
+      "path": "fall",
+      "flags": 131523,
+      "steps": [
+        {
+          "entry": "0x4169b0",
+          "flags": 131523,
+          "cool": [
+            12,
+            23,
+            34,
+            45
+          ]
+        },
+        {
+          "entry": "0x4169b0",
+          "flags": 131523,
+          "cool": [
+            12,
+            23,
+            34,
+            45
+          ]
+        },
+        {
+          "entry": "0x4169b0",
+          "flags": 131523,
+          "cool": [
+            12,
+            23,
+            34,
+            45
+          ]
+        }
+      ]
+    },
+    {
+      "path": "fall",
+      "flags": 139459,
+      "steps": [
+        {
+          "entry": "0x4169b0",
+          "flags": 139459,
+          "cool": [
+            12,
+            23,
+            34,
+            45
+          ]
+        },
+        {
+          "entry": "0x4169b0",
+          "flags": 139459,
+          "cool": [
+            12,
+            23,
+            34,
+            45
+          ]
+        },
+        {
+          "entry": "0x4169b0",
+          "flags": 139459,
+          "cool": [
+            12,
+            23,
+            34,
+            45
+          ]
+        }
+      ]
+    },
+    {
+      "path": "nuke",
+      "flags": 3,
+      "steps": [
+        {
+          "entry": "0x4160d0",
+          "flags": 3,
+          "cool": [
+            12,
+            23,
+            34,
+            45
+          ]
+        },
+        {
+          "entry": "0x415fc0",
+          "flags": 3,
+          "cool": [
+            12,
+            23,
+            34,
+            45
+          ]
+        },
+        {
+          "entry": "0x415fc0",
+          "flags": 3,
+          "cool": [
+            12,
+            23,
+            34,
+            45
+          ]
+        }
+      ]
+    },
+    {
+      "path": "nuke",
+      "flags": 67,
+      "steps": [
+        {
+          "entry": "0x4160d0",
+          "flags": 67,
+          "cool": [
+            12,
+            23,
+            34,
+            45
+          ]
+        },
+        {
+          "entry": "0x415fc0",
+          "flags": 67,
+          "cool": [
+            12,
+            23,
+            34,
+            45
+          ]
+        },
+        {
+          "entry": "0x415fc0",
+          "flags": 67,
+          "cool": [
+            12,
+            23,
+            34,
+            45
+          ]
+        }
+      ]
+    },
+    {
+      "path": "nuke",
+      "flags": 131,
+      "steps": [
+        {
+          "entry": "0x4160d0",
+          "flags": 131,
+          "cool": [
+            12,
+            23,
+            34,
+            45
+          ]
+        },
+        {
+          "entry": "0x415fc0",
+          "flags": 131,
+          "cool": [
+            12,
+            23,
+            34,
+            45
+          ]
+        },
+        {
+          "entry": "0x415fc0",
+          "flags": 131,
+          "cool": [
+            12,
+            23,
+            34,
+            45
+          ]
+        }
+      ]
+    },
+    {
+      "path": "nuke",
+      "flags": 195,
+      "steps": [
+        {
+          "entry": "0x4160d0",
+          "flags": 195,
+          "cool": [
+            12,
+            23,
+            34,
+            45
+          ]
+        },
+        {
+          "entry": "0x415fc0",
+          "flags": 195,
+          "cool": [
+            12,
+            23,
+            34,
+            45
+          ]
+        },
+        {
+          "entry": "0x415fc0",
+          "flags": 195,
+          "cool": [
+            12,
+            23,
+            34,
+            45
+          ]
+        }
+      ]
+    },
+    {
+      "path": "nuke",
+      "flags": 131267,
+      "steps": [
+        {
+          "entry": "0x4160d0",
+          "flags": 131267,
+          "cool": [
+            12,
+            23,
+            34,
+            45
+          ]
+        },
+        {
+          "entry": "0x415fc0",
+          "flags": 131267,
+          "cool": [
+            12,
+            23,
+            34,
+            45
+          ]
+        },
+        {
+          "entry": "0x415fc0",
+          "flags": 131267,
+          "cool": [
+            12,
+            23,
+            34,
+            45
+          ]
+        }
+      ]
+    },
+    {
+      "path": "nuke",
+      "flags": 131523,
+      "steps": [
+        {
+          "entry": "0x4160d0",
+          "flags": 131523,
+          "cool": [
+            12,
+            23,
+            34,
+            45
+          ]
+        },
+        {
+          "entry": "0x415fc0",
+          "flags": 131523,
+          "cool": [
+            12,
+            23,
+            34,
+            45
+          ]
+        },
+        {
+          "entry": "0x415fc0",
+          "flags": 131523,
+          "cool": [
+            12,
+            23,
+            34,
+            45
+          ]
+        }
+      ]
+    },
+    {
+      "path": "nuke",
+      "flags": 139459,
+      "steps": [
+        {
+          "entry": "0x4160d0",
+          "flags": 139459,
+          "cool": [
+            12,
+            23,
+            34,
+            45
+          ]
+        },
+        {
+          "entry": "0x415fc0",
+          "flags": 139459,
+          "cool": [
+            12,
+            23,
+            34,
+            45
+          ]
+        },
+        {
+          "entry": "0x415fc0",
+          "flags": 139459,
+          "cool": [
+            12,
+            23,
+            34,
+            45
+          ]
+        }
+      ]
+    }
+  ]
+}

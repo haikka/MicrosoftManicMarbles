@@ -24,16 +24,17 @@ h.u.hook_add(UC_HOOK_CODE,hook)
 for i in range(32):h.w(0x4bd9d0+i*4,0)
 h.w(0x4bdbbc,0x20f000);sound_names={s['id']:s['name'] for s in json.loads((root/'analysis/sound_ids.json').read_text())};characters=json.loads((root/'analysis/character_tables.json').read_text());cases=[]
 for species in [0,2,5,8]:
- for mode in range(3):
+ for mode in range(5):
   for z in [0,2*65536]:
    heap=0x300000;h.w(0x4bdc38,0);h.w(0x4bdc3c,0);h.actor(0x202000,{'species':species,'diameter':0xcf5c,'direction':[0,0,0],'speed':0,'position':[0,0,z]});h.w(0x20200c,0x20000000);h.w(0x202440,0x20b000);h.w(0x2024f4,0x20c000);h.w(0x202804,0x20d000);h.w(0x202808,0x20e000);h.w(0x2020e0,0x44d428);h.w(0x2020d8,0x42abe0);h.w(0x20d010,0xe666)
    for i,v in enumerate(characters[species]['stats_raw']):h.w(0x202544+i*4,v)
    for i in range(4):h.w(0x4e0fe0+i*4,0x202000 if i==0 else 0)
+   initialCharge=5 if mode==3 else 2 if mode==4 else 0;h.w(0x202564,initialCharge)
    rows=[];last=0
    for tick in range(24):
-    sounds.clear();x,y=rng.choice([-1,0,1]),rng.choice([-1,0,1]);charge=mode>0 and 2<=tick<6;jump=mode>0 and 7<=tick<11;defense=mode>1 and 12<=tick<20
+    sounds.clear();x,y=rng.choice([-1,0,1]),rng.choice([-1,0,1]);charge=(tick<11 if mode==3 else tick==0 if mode==4 else mode>0 and 2<=tick<6);jump=mode>0 and 7<=tick<11;defense=mode>1 and 12<=tick<20
     if charge:x,y=1,0
-    mask=(0x400 if x<0 else 0x800 if x>0 else 0)|(0x100 if y<0 else 0x200 if y>0 else 0)|(1 if charge else 0)|(2 if jump else 0)|(32 if defense else 0);h.w(0x20b024,mask);h.w(0x20b038,mask^last);last=mask;h.call(0x415e20,[0x202000]);rows.append({'soundIds':list(sounds),'soundNames':[sound_names[i] for i in sounds],'input':{'x':x,'y':y,'charge':charge,'jump':jump,'defense':defense},'position':[h.r(0x20280c+i*4) for i in range(3)],**h.state(0x202000),'cool':[h.r(0x202564+i*16) for i in range(4)],'solid':bool(h.r(0x20200c)&0x20000000),'activeDefense':bool(h.r(0x202010)&0x800),'diameter':h.r(0x202028),'rolling':{'base':h.r(0x202444),'step':h.r(0x2020c8),'phase':h.r(0x2020cc),'drift':[h.r(0x2024d8),h.r(0x2024dc)],'lastMask':h.r(0x2024e0),'heading':h.r(0x2024c8)}})
+    mask=(0x400 if x<0 else 0x800 if x>0 else 0)|(0x100 if y<0 else 0x200 if y>0 else 0)|(1 if charge else 0)|(2 if jump else 0)|(32 if defense else 0);h.w(0x20b024,mask);h.w(0x20b038,mask^last);last=mask;h.call(0x415e20,[0x202000]);rows.append({'soundIds':list(sounds),'soundNames':[sound_names[i] for i in sounds],'input':{'x':x,'y':y,'charge':charge,'jump':jump,'defense':defense},'position':[h.r(0x20280c+i*4) for i in range(3)],**h.state(0x202000),'cool':[h.r(0x202564+i*16) for i in range(4)],'actionFlags':{'charging':bool(h.r(0x202010)&0x80),'windup':bool(h.r(0x202010)&0x40),'jumpStart':bool(h.r(0x202010)&0x100)},'solid':bool(h.r(0x20200c)&0x20000000),'activeDefense':bool(h.r(0x202010)&0x800),'diameter':h.r(0x202028),'rolling':{'base':h.r(0x202444),'step':h.r(0x2020c8),'phase':h.r(0x2020cc),'drift':[h.r(0x2024d8),h.r(0x2024dc)],'lastMask':h.r(0x2024e0),'heading':h.r(0x2024c8)}})
     if max(abs(h.r(0x20280c)),abs(h.r(0x202810)))>6*65536:break
-   cases.append({'species':species,'mode':mode,'initialZ':z,'rows':rows})
+   cases.append({'species':species,'mode':mode,'initialZ':z,'initialCharge':initialCharge,'rows':rows})
 report={'executable_sha256':hashlib.sha256(exe.read_bytes()).hexdigest(),'scope':__doc__,'cases':cases};(root/'analysis/native_player_controls.json').write_text(json.dumps(report,indent=2)+'\n');(root/'tests/fixtures/native-player-controls.json').write_text(json.dumps(report,separators=(',',':'))+'\n');print({'sequences':len(cases),'playerCallbacks':sum(len(c['rows']) for c in cases)})

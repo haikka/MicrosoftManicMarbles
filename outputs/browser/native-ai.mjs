@@ -9,7 +9,7 @@ export function nativeDefenseChoice(id,cool,grounded,random){
 }
 export function nativeChargeTracking(current,target,remaining,reset,window){
  if(window<reset-remaining)return {active:false,remaining:Math.min(remaining,reset-window),angle:current};
- if(target===null)return {active:true,remaining,angle:null};
+ if(target===null)return {active:false,remaining,angle:null};
  const delta=(target-current)|0;let angle=null;
  if(Math.abs(delta)<=0x600000)angle=delta>0x200000?current-0x200000:delta< -0x200000?current+0x200000:target;
  return {active:true,remaining,angle};

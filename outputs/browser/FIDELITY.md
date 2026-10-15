@@ -255,3 +255,7 @@ Replaced post-movement atan2 selection with original pre-contact normalized head
 ## Build0.37.0: combined capture/fall/nuke state
 
 432 actual manager updates verify direction-only capture damping, retained capture controllers during nuke, the separate delayed nuke-entry update, preserved forced-fall temporary forces and deferred capture deletion. Removed the browser-only capture cleanup/velocity rewrite. Original rendering, full object-list/AI/RNG and runtime cadence remain incomplete; see CAPTURE_FORCED_STATE_FIDELITY.md.
+
+## Build0.38.0: charge flags and stored steering heading
+
+947 complete player updates now verify charge/windup/jump bits and cooldown-boundary inputs.192 complete tracked-charge cases recover the stored pre-contact steering reference;42 forced callbacks verify retained flags/counters. Fixed false AI charge threats, held-through-cooldown activation and reflected-direction steering mismatches. See CHARGE_FLAG_HEADING_FIDELITY.md.
