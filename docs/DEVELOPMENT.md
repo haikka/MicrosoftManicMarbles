@@ -90,3 +90,7 @@ CPU-only duel evidence: `work/venv/bin/python scripts/emulate_ai_low_skill.py` s
 Nuke evidence: `work/venv/bin/python scripts/emulate_nuke_physics.py` and `work/venv/bin/python scripts/emulate_nuke_lifecycle.py` execute native physics/list scheduling with documented presentation stubs. The persistent recovery ledger is FIDELITY_RECOVERY_STATUS.md.
 
 Perimeter/fall evidence: `scripts/emulate_perimeters.py`, `scripts/emulate_fall_physics.py` and `scripts/emulate_fall_contacts.py` execute native probes, base table constructors, forced-fall integration and complete contact callbacks. Run with the existing optional venv. See PERIMETER_FALL_FIDELITY.md.
+
+## Milk/projectile recovery (v0.21.0)
+
+Milk tracking now uses the original raw first mesh vertex, applies quarter-gravity to its tracked opponent on odd updates, and normalizes flight as the native callback does. Spit/milk impacts overwrite pending horizontal force. Projectiles use arena-specific native boundary predicates after contact; live falling actors remain eligible.480 native callback cases verify this pass. Attachment particles, complete shield/platform/object-list scheduling, ordinary projectile integration and whole-frame/runtime timing still need investigation. See MILK_CONTACT_FIDELITY.md.

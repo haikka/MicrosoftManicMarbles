@@ -3,7 +3,8 @@
    are native-backed translations. The whole x86 engine is not ported. */
 import tables from './tables.mjs';
 import {nativeNukeEntry,nativeNukeActor,nativeNukeFlight,nativeNukeEnd} from './nuke-physics.mjs';
-import {nativeBoundary,nativeExteriorCallback,nativeFallActor} from './perimeter-physics.mjs';
+import {nativeMilkMotion,nativeMilkTracking} from './projectile-physics.mjs';
+import {nativeBoundary,nativeExteriorCallback,nativeFallActor,nativeBoundaryMask} from './perimeter-physics.mjs';
 import {nativePlatformTop,nativePlatformSide,nativePlatformUpdate,nativeGlassImpact,nativeGlassPhase} from './platform-glass.mjs';
 import {nativeTrapSurface,nativeDoorControl,nativeTiltControl,nativeBumperContact} from './arena-surfaces.mjs';
 import {nativeBodyResponse,nativeTrapHeight,nativeSlope,nativeDistance} from './contact-surfaces.mjs';
@@ -284,13 +285,12 @@ export class World {
   shots:for(const shot of shots){
    const creator=this.players[shot.creator??shot.owner];
    if(shot.life<=0||!creator?.alive){shot.life=0;continue;}
-   if(shot.kind==='milk'&&(!creator.input.offense||creator.cool[2]<=stat(creator)[14]-stat(creator)[15])){shot.life=0;continue;}
+   const milkReleased=shot.kind==='milk'&&(!creator.input.offense||creator.cool[2]<=stat(creator)[14]-stat(creator)[15]);
    shot.life--;shot.age=(shot.age??0)+1;
    if(shot.kind==='bubble'){if(shot.age>=61){shot.life=0;continue;}if((this.tick&7)===0&&creator.aimTarget>=0)this.trackProjectile(shot,creator.aimTarget);shot.speed=0x2852+(this.frameRandom&0x1fff);}
-   shot.x+=mul(shot.dx,shot.speed);shot.y+=mul(shot.dy,shot.speed);
+   if(shot.kind==='milk'){const m=nativeMilkMotion({position:[shot.x,shot.y,shot.z],direction:[shot.dx,shot.dy,shot.dz??0],speed:shot.speed,pending:shot.pending});[shot.x,shot.y,shot.z]=m.position;[shot.dx,shot.dy,shot.dz]=m.direction;shot.speed=m.speed;shot.pending=m.pending;}else{shot.x+=mul(shot.dx,shot.speed);shot.y+=mul(shot.dy,shot.speed);}
    if(shot.kind==='spit'){shot.z+=shot.vz;shot.vz+=GRAVITY/2;}
    const floor=this.floor(shot.x,shot.y);
-   if(Math.abs(shot.x)>8*Q||Math.abs(shot.y)>8*Q||(shot.kind==='spit'&&floor!==null&&shot.z<floor)){shot.life=0;continue;}
    if(this.arena===5)for(const e of this.elevators){const dx=shot.x-e.x,dy=shot.y-e.y,edge=Q+shot.radius;if(e.height<=shot.z||Math.abs(dx)>=edge||Math.abs(dy)>=edge)continue;if(shot.kind!=='milk'){shot.life=0;continue shots;}if(edge-Math.abs(dx)<=edge-Math.abs(dy)){const sign=Math.sign(dx)||1;shot.x=e.x+sign*edge;shot.dx=sign*Math.abs(shot.dx);}else{const sign=Math.sign(dy)||1;shot.y=e.y+sign*edge;shot.dy=sign*Math.abs(shot.dy);}}
    for(const p of this.players){
     const shield=p.id===5&&p.defTime>0,bodyRadius=shield?0x1cccc/2:p.radius;
@@ -298,15 +298,17 @@ export class World {
     const dz=shot.z-p.z,vertical=shot.kind==='milk'&&!shield?(dz>=0&&dz<=p.radius):Math.abs(dz)<=contactRadius;
     const planar=shot.kind==='milk'&&!shield?(Math.abs(p.x-shot.x)<=p.radius&&Math.abs(p.y-shot.y)<=p.radius):hypot(p.x-shot.x,p.y-shot.y)<=contactRadius;
     if(shot.ignoreShield===p.slot&&(!vertical||!planar))shot.ignoreShield=null;
-    if(!p.alive||p.slot===shot.creator||p.falling||!vertical||!planar)continue;
+    if(!p.alive||p.slot===shot.creator||!vertical||!planar)continue;
     if(shot.ignoreShield===p.slot)continue;
     if(p.id===0&&p.defTime){continue;}
-    if(shield){shot.dx=-shot.dx;shot.dy=-shot.dy;shot.vz=-shot.vz;shot.ignoreShield=p.slot;shot.target=shot.creator;this.event('SHIELD');break;}
+    if(shield){shot.dx=-shot.dx;shot.dy=-shot.dy;shot.vz=-shot.vz;if(shot.dz!==undefined)shot.dz=-shot.dz;shot.ignoreShield=p.slot;shot.target=shot.creator;this.event('SHIELD');break;}
     if(shot.kind==='bubble'){this.capturePlayer(p,shot.creator,shot.age,shot.objectId);this.event('BUBBLE');}
-    else {this.queueImpulse(p,mul(nativeCos(shot.angle??nativeHeading(shot.dx,shot.dy)),shot.force),mul(nativeSin(shot.angle??nativeHeading(shot.dx,shot.dy)),shot.force));this.event('CLACK');}
+    else {p.pending.x=nativeMul(nativeCos(shot.angle??nativeHeading(shot.dx,shot.dy)),shot.force);p.pending.y=nativeMul(nativeSin(shot.angle??nativeHeading(shot.dx,shot.dy)),shot.force);if(shot.kind==='milk')shot.target=p.slot;this.event('CLACK');}
     p.lastImpact={tick:this.tick,kind:shot.kind,source:shot.owner};shot.life=0;this.effects.push({type:'hit',x:p.x,y:p.y,life:12});break;
    }
-   if(shot.life>0&&shot.kind==='milk'&&(this.tick&1))this.trackProjectile(shot,shot.target);
+   if(nativeBoundaryMask(this.arena,shot.x,shot.y,Math.round(shot.radius*2))&255)shot.life=0;
+   if(shot.kind==='spit'&&floor!==null&&shot.z<floor)shot.life=0;
+   if(shot.kind==='milk'){const target=this.players[shot.target],tracking=nativeMilkTracking({position:[shot.x,shot.y,shot.z],direction:[shot.dx,shot.dy,shot.dz??0]},shot.angle,target?.alive?{position:[target.x,target.y,target.z],pending:[target.pending.x,target.pending.y,target.pending.z]}:null,this.tick);shot.angle=tracking.angle;[shot.dx,shot.dy,shot.dz]=tracking.direction;if(target?.alive)[target.pending.x,target.pending.y,target.pending.z]=tracking.targetPending;if(milkReleased)shot.life=0;}
    if(shot.life>0&&shot.kind==='bubble'&&floor!==null)shot.z=floor;
   }this.projectiles=this.projectiles.filter(s=>s.life>0);
  }

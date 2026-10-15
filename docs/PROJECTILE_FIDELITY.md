@@ -31,7 +31,7 @@ Flight exists while age <61; capture uses the same age budget established in ear
 
 0x4359c0 stores an acquired target slot, or -1 when none is selected. 0x4353b0 updates its planar heading **after movement/contact on odd global updates**, using the same raw 0x2a0000 rejection threshold. Milk still requires held K and retains its full cooldown on release. Neutral auto-aim in the browser remains a keyboard adaptation and does not confer a homing lock; directional acquisition is required.
 
-The original milk routine contains an additional vertical interaction referencing an unresolved EDI-derived value. It has not been guessed or ported. Full native contact/attachment effects remain incomplete.
+The formerly unresolved milk tracking/vertical branch has now been recovered and integrated. See MILK_CONTACT_FIDELITY.md for native fixtures, raw-mesh tracking coordinates and target vertical force. Full attachment rendering and combined object scheduling remain incomplete.
 
 ### Reflection and impact heading
 

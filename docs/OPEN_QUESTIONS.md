@@ -85,3 +85,7 @@ Nuke entry/forced motion, fixed-point flight and separate scene end now have nat
 ## Build0.20.0 progress
 
 Base perimeter grids, probes/reflection, native forced-fall motion/removal and live falling contacts now have original-code fixtures and integration. Generic floor-null, post-wall clamps and0.8 restitution assumptions were removed. Full inter-object/input scheduling, Second Chance entry, projectile/arena contacts, live hazards and cadence remain ongoing. See PERIMETER_FALL_FIDELITY.md.
+
+## Milk/projectile recovery (v0.21.0)
+
+Milk tracking now uses the original raw first mesh vertex, applies quarter-gravity to its tracked opponent on odd updates, and normalizes flight as the native callback does. Spit/milk impacts overwrite pending horizontal force. Projectiles use arena-specific native boundary predicates after contact; live falling actors remain eligible.480 native callback cases verify this pass. Attachment particles, complete shield/platform/object-list scheduling, ordinary projectile integration and whole-frame/runtime timing still need investigation. See MILK_CONTACT_FIDELITY.md.

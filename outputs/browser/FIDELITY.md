@@ -187,3 +187,7 @@ Original fixed-point bomb flight, blast-entry direction/speed, forced actor call
 ## Build0.20.0: perimeter and forced fall
 
 Native arena boundary predicates, base cell dispatch, reflection and forced-fall motion/removal replace the browser0.8 wall bounce, post-movement clamps and invented Four Corners180-tick protection. Live fallen actors retain source contact eligibility; descending contact overwrites pending forces. Geometry/actor/input scheduling and projectile/arena details remain partial. See PERIMETER_FALL_FIDELITY.md.
+
+## Milk/projectile recovery (v0.21.0)
+
+Milk tracking now uses the original raw first mesh vertex, applies quarter-gravity to its tracked opponent on odd updates, and normalizes flight as the native callback does. Spit/milk impacts overwrite pending horizontal force. Projectiles use arena-specific native boundary predicates after contact; live falling actors remain eligible.480 native callback cases verify this pass. Attachment particles, complete shield/platform/object-list scheduling, ordinary projectile integration and whole-frame/runtime timing still need investigation. See MILK_CONTACT_FIDELITY.md.
