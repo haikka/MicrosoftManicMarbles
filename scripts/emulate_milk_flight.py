@@ -28,6 +28,7 @@ for n in range(240):
  h.actor(0x202000,actor);h.actor(0x204000,{'position':[0,0,0],'direction':[Q,0,0],'speed':0});h.actor(0x206000,{'position':target,'direction':[Q,0,0],'speed':0})
  # The raw first vertex is from actual milk mesh0x44e2b8, not a rotated point.
  h.w(0x202804,0x209000);h.u.mem_write(0x209000,h.pe.get_data(0x4e2b8,64))
+ for frame in range(72):h.w(0x20a000+frame*4,frame*65536)
  h.w(0x2040e0,0x20a000);h.w(0x204010,0x400 if n%5 else 0)
  for slot,ptr in enumerate([0x204000,0x206000,0,0]):h.w(0x4e0fe0+slot*4,ptr)
  h.w(0x202168,0);h.w(0x20216c,1 if n%7 else -1);h.w(0x202170,angle);h.w(0x202028,0xe666);h.w(0x20200c,0x20000000)
@@ -35,6 +36,6 @@ for n in range(240):
  for i,v in enumerate(pending):h.w(0x202190+4*i,v)
  for i,v in enumerate(targetPending):h.w(0x206190+4*i,v)
  h.call(0x4353b0,[0x202000])
- cases.append({'arena':arena,'tick':tick,'held':bool(n%5),'targetSlot':1 if n%7 else -1,'angle':angle,'actor':actor,'target':target,'targetPending':targetPending,'result':{'position':[h.r(0x20280c+4*i) for i in range(3)],**h.state(0x202000),'angle':h.r(0x202170),'remove':h.r(0x20200c)<0,'targetPending':[h.r(0x206190+4*i) for i in range(3)]}})
+ cases.append({'arena':arena,'tick':tick,'held':bool(n%5),'targetSlot':1 if n%7 else -1,'angle':angle,'actor':actor,'target':target,'targetPending':targetPending,'result':{'position':[h.r(0x20280c+4*i) for i in range(3)],**h.state(0x202000),'angle':h.r(0x202170),'frame':h.r(0x202104)//65536,'remove':h.r(0x20200c)<0,'targetPending':[h.r(0x206190+4*i) for i in range(3)]}})
 report={'executable_sha256':hashlib.sha256(exe.read_bytes()).hexdigest(),'scope':__doc__,'cases':cases}
 (root/'analysis/native_milk_flight.json').write_text(json.dumps(report,indent=2)+'\n');(root/'tests/fixtures/native-milk-flight.json').write_text(json.dumps(report,separators=(',',':'))+'\n');print({'milkFlightCases':len(cases)})

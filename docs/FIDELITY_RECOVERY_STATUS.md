@@ -2,7 +2,7 @@
 
 Goal: exhaust meaningful evidence-backed improvements recoverable from available files. A Git checkpoint is an intermediate result, not a reason to stop the investigation.
 
-Initial baseline: v0.18.0 / 42a629f. Current working checkpoint: v0.26.0 (exact enlargement size lifecycle). Original files remain unchanged. Automated x86 helper comparisons are sampled proofs; no complete Windows runtime trace exists yet.
+Initial baseline: v0.18.0 / 42a629f. Current working checkpoint: v0.27.0 (flatten lifecycle/original ability artwork). Original files remain unchanged. Automated x86 helper comparisons are sampled proofs; no complete Windows runtime trace exists yet.
 
 | Area | Current evidence / integration | Next defensible investigation | Status |
 |---|---|---|---|
@@ -38,3 +38,5 @@ Projectile integration recovery:322 initial states/951 native spit/bubble callba
 Additional user requests completed: Windows Start Marbles.bat added at repository/portable-source roots; shared launch.py serves a free loopback port, opens the browser and pins module MIME type. README shortened. Rear rails now draw before elevators; side-by-side browser comparison saved as outputs/PILLAR_OCCLUSION_COMPARISON.png. Windows batch execution remains untested on this Mac; shared-server HTTP checks pass. Persistent fidelity goal remains active.
 
 Enlargement recovery:60 actual0x419830 callbacks prove odd integer diameters, equality hold and end-of-shrink active flag. Resizing moved after contacts/integration to match0x415e20, and contact separation floors summed half-diameters.195 tests and216 scenarios pass. Next ability gap: Wiggly flatten animation-driven unfolding/hop and missing action-frame crops; native0x4181e0 is available.
+
+Flatten/action recovery:28 actual sprite callbacks;42 additional valid native-table crops, including Wiggly49–53 flatten,54–56 spit, Pete49–51 milk and Bertha55 bubble/shield. Unfolding restores collision then performs native exit hop; body diameter is unchanged. Native flight fixtures now verify sprite-frame selection too.198 tests and216 stability scenarios pass. Next: complete scheduler/animation combinations, notably non-solid flatten→nuke behavior; renderer/cadence/audio/rule ledger still requires systematic audit.

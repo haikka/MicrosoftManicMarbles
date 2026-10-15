@@ -211,3 +211,7 @@ Windows now has a double-click batch launcher; Mac/Windows share a Python-standa
 ## Exact enlargement lifecycle (v0.26.0)
 
 Schreck enlargement preserves odd fixed-point diameters, holds size at the exact cooldown threshold and resizes after player contacts/integration.60 actual0x419830 cases verify the branch;195 tests and216 stability scenarios pass. See ENLARGE_FIDELITY.md. Other animation-driven ability transitions remain under investigation.
+
+## Flatten and original ability artwork (v0.27.0)
+
+Recovered Wiggly flatten/unfold animation frames and callback-driven exit hop. Collision membership restores on release, and flatten no longer changes body diameter. Original spit, milk, bubble and shield artwork now replaces generic flight dots/shield outline.42 additional frame crops are cataloged;28 native flatten callbacks and existing native flight fixtures support this pass. Animation cadence/projected drawing, captured outline and combined nuke/scheduler cases remain partly approximate. See FLATTEN_ACTION_FIDELITY.md.

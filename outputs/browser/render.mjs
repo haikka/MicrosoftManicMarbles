@@ -1,4 +1,6 @@
 import {Q} from './simulation.mjs';
+import {nativeProjectileFrame} from './ability-physics.mjs';
+import {nativeCos,nativeSin} from './fixed-math.mjs';
 export class Renderer {
  constructor(canvas,images){this.canvas=canvas;this.c=canvas.getContext('2d',{alpha:false});this.images=images;this.c.imageSmoothingEnabled=false;}
  project(x,y,z=0){const d=1-y*.023;return {x:160+x*12.4/d,y:126+y*7.1/d-z*12.4/d,s:1/d};}
@@ -40,7 +42,7 @@ export class Renderer {
 
   items.sort((a,b)=>a.y-b.y);for(const item of items)item.draw();
   if(w.nukeObject&&!w.nuke){const n=w.nukeObject,s=this.project(n.x/Q,n.y/Q,n.z/Q);c.strokeStyle='#ffe88a';c.lineWidth=2;c.beginPath();c.arc(s.x,s.y,Math.max(2,6*s.s),0,Math.PI*2);c.stroke();}
-  for(const shot of w.projectiles){const s=this.project(shot.x/Q,shot.y/Q,shot.z/Q+.3);c.strokeStyle=shot.kind==='bubble'?'#b6f8ff':shot.kind==='milk'?'#fffde2':'#ebaa65';c.fillStyle=c.strokeStyle;c.beginPath();c.arc(s.x,s.y,(shot.kind==='bubble'?4:2)*s.s,0,Math.PI*2);shot.kind==='bubble'?c.stroke():c.fill();}
+  for(const shot of w.projectiles)this.projectile(shot,w);
   if(w.arena===1){for(let i=0;i<8;i++)if(w.glassPanels[i].active){const x=i-4,points=[[x,8,0],[x+1,8,0],[x+1,8,1],[x,8,1]].map(v=>this.project(...v));this.poly(points,'#a7e0e333','#b2e6e6');if((w.glassPanels[i].phase>>16)>0){c.strokeStyle='#e6ffff';c.beginPath();c.moveTo(points[0].x,points[0].y);c.lineTo(points[2].x,points[2].y);c.stroke();}}}
   for(const e of w.effects){const s=this.project(e.x/Q,e.y/Q,.5);c.strokeStyle=e.type==='nuke'?'#fff4b0':e.type==='scream'?'#e6c7ff':'#fafad5';c.lineWidth=1;
    if(e.type==='scream'){const age=16-e.life,r=age*2;const center=this.project(e.x/Q+Math.cos(e.angle)*age*.12,e.y/Q+Math.sin(e.angle)*age*.12,.5);c.beginPath();c.ellipse(center.x,center.y,Math.max(1,r/2),Math.max(1,r/3),0,0,Math.PI*2);c.stroke();}
@@ -49,11 +51,18 @@ export class Renderer {
   c.fillStyle='#000a';c.fillRect(0,0,320,18);c.font='bold 9px monospace';c.textBaseline='middle';c.fillStyle='#dfd7b5';c.textAlign='left';c.fillText({1:'BUMPERS',5:'4 CORNERS',8:'TRAP DOOR'}[w.arena],7,9);c.textAlign='right';c.fillText(`${w.players.filter(p=>p.alive).length} MARBLES LEFT`,313,9);
   if(w.tick<180){c.textAlign='center';c.fillStyle='#f5e6a8';c.font='8px monospace';c.fillText('HAZARDS WAKING UP',160,227);}
  }
- player(p,w){const c=this.c,floor=w.floor(p.x,p.y)??-1,ground=this.project(p.x/Q,p.y/Q,floor/Q),s=this.project(p.x/Q,p.y/Q,p.z/Q),size=20*s.s*(p.radius/(.4*Q));
+ projectile(shot,w){const creator=w.players[shot.creator??shot.owner],image=this.images[`char${w.arena}_${creator?.id}`];if(!image)return;const frame=nativeProjectileFrame(shot.kind,shot.age??0),fx=(frame%12)*56,fy=Math.floor(frame/12)*56,x=shot.x/Q,y=shot.y/Q,z=shot.z/Q;
+  if(shot.kind==='bubble'){const s=this.project(x,y,z+.3),size=Math.max(1,this.project(x+.6,y,z).x-s.x);this.c.drawImage(image,fx,fy,56,56,s.x-size/2,s.y-size/2,size,size);return;}
+  // Spit and milk share the original raw0.9-square XY mesh, rotated by stored heading.
+  const co=nativeCos(shot.angle)/Q,si=nativeSin(shot.angle)/Q,points=[[-.45,.45],[.45,.45],[.45,-.45],[-.45,-.45]].map(([a,b])=>this.project(x+a*co-b*si,y+a*si+b*co,z));
+  this.quad(image,points,[{x:fx,y:fy+55},{x:fx+55,y:fy+55},{x:fx+55,y:fy},{x:fx,y:fy}]);
+ }
+ player(p,w){const c=this.c,floor=w.floor(p.x,p.y)??-1,ground=this.project(p.x/Q,p.y/Q,floor/Q),s=this.project(p.x/Q,p.y/Q,p.z/Q),size=20*s.s*(p.radius/(.4*Q))*((p.flatten?.meshDiameter??0xe666)/0xe666);
   if(!p.falling){c.fillStyle='#0007';c.beginPath();c.ellipse(ground.x,ground.y,Math.max(2,size*.44),Math.max(1,size*.18),0,0,Math.PI*2);c.fill();}
-  const flatten=p.id===0&&p.defTime>0,h=flatten?size*.3:size;
-  c.drawImage(this.images[`char${w.arena}_${p.id}`],(p.frame%12)*56,Math.floor(p.frame/12)*56,56,56,Math.round(s.x-size/2),Math.round(s.y-h),Math.round(size),Math.round(h));
-  if((p.id===5&&p.defTime>0)||p.captured){c.strokeStyle='#aeebff';c.beginPath();c.ellipse(s.x,s.y-h/2,size*.68,size*.66,0,0,Math.PI*2);c.stroke();}
+  const h=size;
+  const frame=p.id===5&&p.defTime>0?55:p.frame;
+  c.drawImage(this.images[`char${w.arena}_${p.id}`],(frame%12)*56,Math.floor(frame/12)*56,56,56,Math.round(s.x-size/2),Math.round(s.y-h),Math.round(size),Math.round(h));
+  if(p.captured){c.strokeStyle='#aeebff';c.beginPath();c.ellipse(s.x,s.y-h/2,size*.68,size*.66,0,0,Math.PI*2);c.stroke();}
   if(p.chargeHeld){const end=this.project(p.x/Q+Math.cos(p.aim)*2,p.y/Q+Math.sin(p.aim)*2,p.z/Q+.4);c.strokeStyle='#fff6a5';c.beginPath();c.moveTo(s.x,s.y-h/2);c.lineTo(end.x,end.y);c.stroke();c.fillStyle='#fff6a5';c.fillRect(end.x-1,end.y-1,3,3);}
   if(p.slot===0&&!p.falling){c.fillStyle='#ffffad';this.poly([{x:s.x-3,y:s.y-h-7},{x:s.x+3,y:s.y-h-7},{x:s.x,y:s.y-h-3}],'#ffffad');}
  }

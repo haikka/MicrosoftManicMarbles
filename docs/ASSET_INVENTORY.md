@@ -69,3 +69,7 @@ Use Python 3.11 with `pefile==2024.8.26`, `capstone==5.0.9`, `pillow==12.3.0` (i
 `assets/palette_previews/` contains 27 sheets remapped to the three arena palettes for roster mask 293, using the sample slot order Wiggly, Schreck, Bertha, Bessie. The 1,026-byte PAL layout is 256 RGB0 entries followed by two shading fallback indices. The previews reproduce the shared RGB555 lookup behavior but are not original runtime screenshots.
 
 After the extraction commands above, run `scripts/extract_tables.py`, `scripts/recover_frames.py`, `scripts/build_gallery.py`, then `scripts/validate_recovery.py` using `work/venv/bin/python`. Pinned packages are in `scripts/requirements.txt`. Validation results are saved in `analysis/validation.json`.
+
+## Additional action-frame recovery (v0.27.0)
+
+analysis/action_frame_manifest.json catalogs42 valid entries48–71 from native table0x44d428 (only entries fitting each original sheet are cropped). Wiggly has identified flatten49–53 and spit54–56; Pete milk49–51; Bertha bubble/shield55. Other valid entries, including empty ones, remain unclassified. Runtime character sheets now include these original crops in three arena palettes. See outputs/ACTION_FRAME_GALLERY.png and FLATTEN_ACTION_FIDELITY.md.

@@ -62,6 +62,7 @@
               -1212
             ],
             "angle": 2152656,
+            "frame": 55,
             "age": 1,
             "remove": false
           }
@@ -97,6 +98,7 @@
               -1212
             ],
             "angle": 2152656,
+            "frame": 56,
             "age": 2,
             "remove": false
           }
@@ -132,6 +134,7 @@
               -1212
             ],
             "angle": 2152656,
+            "frame": 54,
             "age": 3,
             "remove": false
           }
@@ -198,6 +201,7 @@
               0
             ],
             "angle": 15763009,
+            "frame": 55,
             "age": 2,
             "remove": false
           }
@@ -233,6 +237,7 @@
               0
             ],
             "angle": 15763009,
+            "frame": 55,
             "age": 3,
             "remove": false
           }
@@ -268,6 +273,7 @@
               0
             ],
             "angle": 15763009,
+            "frame": 55,
             "age": 4,
             "remove": false
           }
@@ -334,6 +340,7 @@
               -1212
             ],
             "angle": 15747121,
+            "frame": 54,
             "age": 3,
             "remove": false
           }
@@ -369,6 +376,7 @@
               -1212
             ],
             "angle": 15747121,
+            "frame": 55,
             "age": 4,
             "remove": false
           }
@@ -404,6 +412,7 @@
               -1212
             ],
             "angle": 15747121,
+            "frame": 56,
             "age": 5,
             "remove": false
           }
@@ -470,6 +479,7 @@
               0
             ],
             "angle": 11594248,
+            "frame": 55,
             "age": 4,
             "remove": false
           }
@@ -505,6 +515,7 @@
               0
             ],
             "angle": 11594248,
+            "frame": 55,
             "age": 5,
             "remove": false
           }
@@ -540,6 +551,7 @@
               0
             ],
             "angle": 11594248,
+            "frame": 55,
             "age": 6,
             "remove": false
           }
@@ -606,6 +618,7 @@
               -1212
             ],
             "angle": 8316926,
+            "frame": 56,
             "age": 5,
             "remove": false
           }
@@ -641,6 +654,7 @@
               -1212
             ],
             "angle": 8316926,
+            "frame": 54,
             "age": 6,
             "remove": false
           }
@@ -676,6 +690,7 @@
               -1212
             ],
             "angle": 8316926,
+            "frame": 55,
             "age": 7,
             "remove": false
           }
@@ -742,6 +757,7 @@
               0
             ],
             "angle": 12451182,
+            "frame": 55,
             "age": 6,
             "remove": false
           }
@@ -777,6 +793,7 @@
               0
             ],
             "angle": 12451182,
+            "frame": 55,
             "age": 7,
             "remove": false
           }
@@ -812,6 +829,7 @@
               0
             ],
             "angle": 12451182,
+            "frame": 55,
             "age": 8,
             "remove": false
           }
@@ -878,6 +896,7 @@
               -1212
             ],
             "angle": 7245760,
+            "frame": 55,
             "age": 7,
             "remove": false
           }
@@ -913,6 +932,7 @@
               -1212
             ],
             "angle": 7245760,
+            "frame": 56,
             "age": 8,
             "remove": false
           }
@@ -948,6 +968,7 @@
               -1212
             ],
             "angle": 7245760,
+            "frame": 54,
             "age": 9,
             "remove": false
           }
@@ -1014,6 +1035,7 @@
               0
             ],
             "angle": 13000236,
+            "frame": 55,
             "age": 8,
             "remove": false
           }
@@ -1049,6 +1071,7 @@
               0
             ],
             "angle": 13000236,
+            "frame": 55,
             "age": 9,
             "remove": false
           }
@@ -1084,6 +1107,7 @@
               0
             ],
             "angle": 13000236,
+            "frame": 55,
             "age": 10,
             "remove": false
           }
@@ -1150,6 +1174,7 @@
               -1212
             ],
             "angle": 2409658,
+            "frame": 54,
             "age": 9,
             "remove": false
           }
@@ -1185,6 +1210,7 @@
               -1212
             ],
             "angle": 2409658,
+            "frame": 55,
             "age": 10,
             "remove": false
           }
@@ -1220,6 +1246,7 @@
               -1212
             ],
             "angle": 2409658,
+            "frame": 56,
             "age": 11,
             "remove": false
           }
@@ -1286,6 +1313,7 @@
               0
             ],
             "angle": 9505858,
+            "frame": 55,
             "age": 10,
             "remove": false
           }
@@ -1321,6 +1349,7 @@
               0
             ],
             "angle": 9505858,
+            "frame": 55,
             "age": 11,
             "remove": false
           }
@@ -1356,6 +1385,7 @@
               0
             ],
             "angle": 9505858,
+            "frame": 55,
             "age": 12,
             "remove": false
           }
@@ -1422,6 +1452,7 @@
               -1212
             ],
             "angle": 14876203,
+            "frame": 56,
             "age": 11,
             "remove": false
           }
@@ -1457,6 +1488,7 @@
               -1212
             ],
             "angle": 14876203,
+            "frame": 54,
             "age": 12,
             "remove": false
           }
@@ -1492,6 +1524,7 @@
               -1212
             ],
             "angle": 14876203,
+            "frame": 55,
             "age": 13,
             "remove": false
           }
@@ -1558,6 +1591,7 @@
               0
             ],
             "angle": 1224549,
+            "frame": 55,
             "age": 12,
             "remove": false
           }
@@ -1593,6 +1627,7 @@
               0
             ],
             "angle": 1224549,
+            "frame": 55,
             "age": 13,
             "remove": false
           }
@@ -1628,6 +1663,7 @@
               0
             ],
             "angle": 1224549,
+            "frame": 55,
             "age": 14,
             "remove": false
           }
@@ -1694,6 +1730,7 @@
               -1212
             ],
             "angle": 9278845,
+            "frame": 55,
             "age": 13,
             "remove": false
           }
@@ -1729,6 +1766,7 @@
               -1212
             ],
             "angle": 9278845,
+            "frame": 56,
             "age": 14,
             "remove": false
           }
@@ -1764,6 +1802,7 @@
               -1212
             ],
             "angle": 9278845,
+            "frame": 54,
             "age": 15,
             "remove": false
           }
@@ -1830,6 +1869,7 @@
               0
             ],
             "angle": 352936,
+            "frame": 55,
             "age": 14,
             "remove": false
           }
@@ -1865,6 +1905,7 @@
               0
             ],
             "angle": 352936,
+            "frame": 55,
             "age": 15,
             "remove": false
           }
@@ -1900,6 +1941,7 @@
               0
             ],
             "angle": 352936,
+            "frame": 55,
             "age": 16,
             "remove": false
           }
@@ -1966,6 +2008,7 @@
               -1212
             ],
             "angle": 7877273,
+            "frame": 54,
             "age": 15,
             "remove": false
           }
@@ -2001,6 +2044,7 @@
               -1212
             ],
             "angle": 7877273,
+            "frame": 55,
             "age": 16,
             "remove": false
           }
@@ -2036,6 +2080,7 @@
               -1212
             ],
             "angle": 7877273,
+            "frame": 56,
             "age": 17,
             "remove": false
           }
@@ -2102,6 +2147,7 @@
               0
             ],
             "angle": 12664107,
+            "frame": 55,
             "age": 16,
             "remove": false
           }
@@ -2137,6 +2183,7 @@
               0
             ],
             "angle": 12664107,
+            "frame": 55,
             "age": 17,
             "remove": false
           }
@@ -2172,6 +2219,7 @@
               0
             ],
             "angle": 12664107,
+            "frame": 55,
             "age": 18,
             "remove": false
           }
@@ -2238,6 +2286,7 @@
               -1212
             ],
             "angle": 4601310,
+            "frame": 56,
             "age": 17,
             "remove": false
           }
@@ -2273,6 +2322,7 @@
               -1212
             ],
             "angle": 4601310,
+            "frame": 54,
             "age": 18,
             "remove": false
           }
@@ -2308,6 +2358,7 @@
               -1212
             ],
             "angle": 4601310,
+            "frame": 55,
             "age": 19,
             "remove": false
           }
@@ -2374,6 +2425,7 @@
               0
             ],
             "angle": 13662009,
+            "frame": 55,
             "age": 18,
             "remove": false
           }
@@ -2409,6 +2461,7 @@
               0
             ],
             "angle": 13662009,
+            "frame": 55,
             "age": 19,
             "remove": false
           }
@@ -2444,6 +2497,7 @@
               0
             ],
             "angle": 13662009,
+            "frame": 55,
             "age": 20,
             "remove": false
           }
@@ -2510,6 +2564,7 @@
               -1212
             ],
             "angle": 9603319,
+            "frame": 55,
             "age": 19,
             "remove": false
           }
@@ -2545,6 +2600,7 @@
               -1212
             ],
             "angle": 9603319,
+            "frame": 56,
             "age": 20,
             "remove": false
           }
@@ -2580,6 +2636,7 @@
               -1212
             ],
             "angle": 9603319,
+            "frame": 54,
             "age": 21,
             "remove": false
           }
@@ -2646,6 +2703,7 @@
               0
             ],
             "angle": 15174405,
+            "frame": 55,
             "age": 20,
             "remove": false
           }
@@ -2681,6 +2739,7 @@
               0
             ],
             "angle": 15174405,
+            "frame": 55,
             "age": 21,
             "remove": false
           }
@@ -2716,6 +2775,7 @@
               0
             ],
             "angle": 15174405,
+            "frame": 55,
             "age": 22,
             "remove": false
           }
@@ -2782,6 +2842,7 @@
               -1212
             ],
             "angle": 16053557,
+            "frame": 54,
             "age": 21,
             "remove": false
           }
@@ -2817,6 +2878,7 @@
               -1212
             ],
             "angle": 16053557,
+            "frame": 55,
             "age": 22,
             "remove": false
           }
@@ -2852,6 +2914,7 @@
               -1212
             ],
             "angle": 16053557,
+            "frame": 56,
             "age": 23,
             "remove": false
           }
@@ -2918,6 +2981,7 @@
               0
             ],
             "angle": 2361433,
+            "frame": 55,
             "age": 22,
             "remove": false
           }
@@ -2953,6 +3017,7 @@
               0
             ],
             "angle": 2361433,
+            "frame": 55,
             "age": 23,
             "remove": false
           }
@@ -2988,6 +3053,7 @@
               0
             ],
             "angle": 2361433,
+            "frame": 55,
             "age": 24,
             "remove": false
           }
@@ -3054,6 +3120,7 @@
               -1212
             ],
             "angle": 5411643,
+            "frame": 56,
             "age": 23,
             "remove": false
           }
@@ -3089,6 +3156,7 @@
               -1212
             ],
             "angle": 5411643,
+            "frame": 54,
             "age": 24,
             "remove": false
           }
@@ -3124,6 +3192,7 @@
               -1212
             ],
             "angle": 5411643,
+            "frame": 55,
             "age": 25,
             "remove": true
           }
@@ -3190,6 +3259,7 @@
               0
             ],
             "angle": 6713919,
+            "frame": 55,
             "age": 24,
             "remove": false
           }
@@ -3225,6 +3295,7 @@
               0
             ],
             "angle": 6713919,
+            "frame": 55,
             "age": 25,
             "remove": false
           }
@@ -3260,6 +3331,7 @@
               0
             ],
             "angle": 6713919,
+            "frame": 55,
             "age": 26,
             "remove": false
           }
@@ -3326,6 +3398,7 @@
               -1212
             ],
             "angle": 3534835,
+            "frame": 55,
             "age": 25,
             "remove": false
           }
@@ -3361,6 +3434,7 @@
               -1212
             ],
             "angle": 3534835,
+            "frame": 56,
             "age": 26,
             "remove": false
           }
@@ -3396,6 +3470,7 @@
               -1212
             ],
             "angle": 3534835,
+            "frame": 54,
             "age": 27,
             "remove": false
           }
@@ -3462,6 +3537,7 @@
               0
             ],
             "angle": 3883763,
+            "frame": 55,
             "age": 26,
             "remove": false
           }
@@ -3497,6 +3573,7 @@
               0
             ],
             "angle": 3883763,
+            "frame": 55,
             "age": 27,
             "remove": false
           }
@@ -3532,6 +3609,7 @@
               0
             ],
             "angle": 3883763,
+            "frame": 55,
             "age": 28,
             "remove": false
           }
@@ -3598,6 +3676,7 @@
               -1212
             ],
             "angle": 10906797,
+            "frame": 54,
             "age": 27,
             "remove": false
           }
@@ -3633,6 +3712,7 @@
               -1212
             ],
             "angle": 10906797,
+            "frame": 55,
             "age": 28,
             "remove": false
           }
@@ -3668,6 +3748,7 @@
               -1212
             ],
             "angle": 10906797,
+            "frame": 56,
             "age": 29,
             "remove": false
           }
@@ -3734,6 +3815,7 @@
               0
             ],
             "angle": 4947603,
+            "frame": 55,
             "age": 28,
             "remove": false
           }
@@ -3769,6 +3851,7 @@
               0
             ],
             "angle": 4947603,
+            "frame": 55,
             "age": 29,
             "remove": false
           }
@@ -3804,6 +3887,7 @@
               0
             ],
             "angle": 4947603,
+            "frame": 55,
             "age": 30,
             "remove": false
           }
@@ -3870,6 +3954,7 @@
               -1212
             ],
             "angle": 4994106,
+            "frame": 56,
             "age": 29,
             "remove": false
           }
@@ -3905,6 +3990,7 @@
               -1212
             ],
             "angle": 4994106,
+            "frame": 54,
             "age": 30,
             "remove": false
           }
@@ -3940,6 +4026,7 @@
               -1212
             ],
             "angle": 4994106,
+            "frame": 55,
             "age": 31,
             "remove": false
           }
@@ -4006,6 +4093,7 @@
               0
             ],
             "angle": 4280687,
+            "frame": 55,
             "age": 30,
             "remove": false
           }
@@ -4041,6 +4129,7 @@
               0
             ],
             "angle": 4280687,
+            "frame": 55,
             "age": 31,
             "remove": false
           }
@@ -4076,6 +4165,7 @@
               0
             ],
             "angle": 4280687,
+            "frame": 55,
             "age": 32,
             "remove": false
           }
@@ -4142,6 +4232,7 @@
               -1212
             ],
             "angle": 3724771,
+            "frame": 55,
             "age": 31,
             "remove": false
           }
@@ -4177,6 +4268,7 @@
               -1212
             ],
             "angle": 3724771,
+            "frame": 56,
             "age": 32,
             "remove": false
           }
@@ -4212,6 +4304,7 @@
               -1212
             ],
             "angle": 3724771,
+            "frame": 54,
             "age": 33,
             "remove": false
           }
@@ -4278,6 +4371,7 @@
               0
             ],
             "angle": 4406989,
+            "frame": 55,
             "age": 32,
             "remove": false
           }
@@ -4313,6 +4407,7 @@
               0
             ],
             "angle": 4406989,
+            "frame": 55,
             "age": 33,
             "remove": false
           }
@@ -4348,6 +4443,7 @@
               0
             ],
             "angle": 4406989,
+            "frame": 55,
             "age": 34,
             "remove": false
           }
@@ -4414,6 +4510,7 @@
               -1212
             ],
             "angle": 3611800,
+            "frame": 54,
             "age": 33,
             "remove": false
           }
@@ -4449,6 +4546,7 @@
               -1212
             ],
             "angle": 3611800,
+            "frame": 55,
             "age": 34,
             "remove": false
           }
@@ -4484,6 +4582,7 @@
               -1212
             ],
             "angle": 3611800,
+            "frame": 56,
             "age": 35,
             "remove": false
           }
@@ -4550,6 +4649,7 @@
               0
             ],
             "angle": 5418579,
+            "frame": 55,
             "age": 34,
             "remove": false
           }
@@ -4585,6 +4685,7 @@
               0
             ],
             "angle": 5418579,
+            "frame": 55,
             "age": 35,
             "remove": false
           }
@@ -4620,6 +4721,7 @@
               0
             ],
             "angle": 5418579,
+            "frame": 55,
             "age": 36,
             "remove": false
           }
@@ -4686,6 +4788,7 @@
               -1212
             ],
             "angle": 7255383,
+            "frame": 56,
             "age": 35,
             "remove": false
           }
@@ -4721,6 +4824,7 @@
               -1212
             ],
             "angle": 7255383,
+            "frame": 54,
             "age": 36,
             "remove": false
           }
@@ -4756,6 +4860,7 @@
               -1212
             ],
             "angle": 7255383,
+            "frame": 55,
             "age": 37,
             "remove": false
           }
@@ -4822,6 +4927,7 @@
               0
             ],
             "angle": 3273292,
+            "frame": 55,
             "age": 36,
             "remove": false
           }
@@ -4857,6 +4963,7 @@
               0
             ],
             "angle": 3273292,
+            "frame": 55,
             "age": 37,
             "remove": false
           }
@@ -4892,6 +4999,7 @@
               0
             ],
             "angle": 3273292,
+            "frame": 55,
             "age": 38,
             "remove": false
           }
@@ -4958,6 +5066,7 @@
               -1212
             ],
             "angle": 7142461,
+            "frame": 55,
             "age": 37,
             "remove": false
           }
@@ -4993,6 +5102,7 @@
               -1212
             ],
             "angle": 7142461,
+            "frame": 56,
             "age": 38,
             "remove": false
           }
@@ -5028,6 +5138,7 @@
               -1212
             ],
             "angle": 7142461,
+            "frame": 54,
             "age": 39,
             "remove": false
           }
@@ -5094,6 +5205,7 @@
               0
             ],
             "angle": 1475566,
+            "frame": 55,
             "age": 38,
             "remove": false
           }
@@ -5129,6 +5241,7 @@
               0
             ],
             "angle": 1475566,
+            "frame": 55,
             "age": 39,
             "remove": false
           }
@@ -5164,6 +5277,7 @@
               0
             ],
             "angle": 1475566,
+            "frame": 55,
             "age": 40,
             "remove": false
           }
@@ -5230,6 +5344,7 @@
               -1212
             ],
             "angle": 15433338,
+            "frame": 54,
             "age": 39,
             "remove": false
           }
@@ -5265,6 +5380,7 @@
               -1212
             ],
             "angle": 15433338,
+            "frame": 55,
             "age": 40,
             "remove": false
           }
@@ -5300,6 +5416,7 @@
               -1212
             ],
             "angle": 15433338,
+            "frame": 56,
             "age": 41,
             "remove": false
           }
@@ -5366,6 +5483,7 @@
               0
             ],
             "angle": 14948839,
+            "frame": 55,
             "age": 40,
             "remove": false
           }
@@ -5401,6 +5519,7 @@
               0
             ],
             "angle": 14948839,
+            "frame": 55,
             "age": 41,
             "remove": false
           }
@@ -5436,6 +5555,7 @@
               0
             ],
             "angle": 14948839,
+            "frame": 55,
             "age": 42,
             "remove": false
           }
@@ -5502,6 +5622,7 @@
               -1212
             ],
             "angle": 3858250,
+            "frame": 56,
             "age": 41,
             "remove": false
           }
@@ -5537,6 +5658,7 @@
               -1212
             ],
             "angle": 3858250,
+            "frame": 54,
             "age": 42,
             "remove": false
           }
@@ -5572,6 +5694,7 @@
               -1212
             ],
             "angle": 3858250,
+            "frame": 55,
             "age": 43,
             "remove": false
           }
@@ -5638,6 +5761,7 @@
               0
             ],
             "angle": 12346549,
+            "frame": 55,
             "age": 42,
             "remove": false
           }
@@ -5673,6 +5797,7 @@
               0
             ],
             "angle": 12346549,
+            "frame": 55,
             "age": 43,
             "remove": false
           }
@@ -5708,6 +5833,7 @@
               0
             ],
             "angle": 12346549,
+            "frame": 55,
             "age": 44,
             "remove": false
           }
@@ -5774,6 +5900,7 @@
               -1212
             ],
             "angle": 9266323,
+            "frame": 55,
             "age": 43,
             "remove": false
           }
@@ -5809,6 +5936,7 @@
               -1212
             ],
             "angle": 9266323,
+            "frame": 56,
             "age": 44,
             "remove": false
           }
@@ -5844,6 +5972,7 @@
               -1212
             ],
             "angle": 9266323,
+            "frame": 54,
             "age": 45,
             "remove": false
           }
@@ -5910,6 +6039,7 @@
               0
             ],
             "angle": 16174182,
+            "frame": 55,
             "age": 44,
             "remove": false
           }
@@ -5945,6 +6075,7 @@
               0
             ],
             "angle": 16174182,
+            "frame": 55,
             "age": 45,
             "remove": false
           }
@@ -5980,6 +6111,7 @@
               0
             ],
             "angle": 16174182,
+            "frame": 55,
             "age": 46,
             "remove": false
           }
@@ -6046,6 +6178,7 @@
               -1212
             ],
             "angle": 5047148,
+            "frame": 54,
             "age": 45,
             "remove": false
           }
@@ -6081,6 +6214,7 @@
               -1212
             ],
             "angle": 5047148,
+            "frame": 55,
             "age": 46,
             "remove": false
           }
@@ -6116,6 +6250,7 @@
               -1212
             ],
             "angle": 5047148,
+            "frame": 56,
             "age": 47,
             "remove": false
           }
@@ -6182,6 +6317,7 @@
               0
             ],
             "angle": 2311373,
+            "frame": 55,
             "age": 46,
             "remove": false
           }
@@ -6217,6 +6353,7 @@
               0
             ],
             "angle": 2311373,
+            "frame": 55,
             "age": 47,
             "remove": false
           }
@@ -6252,6 +6389,7 @@
               0
             ],
             "angle": 2311373,
+            "frame": 55,
             "age": 48,
             "remove": false
           }
@@ -6318,6 +6456,7 @@
               -1212
             ],
             "angle": 16618923,
+            "frame": 56,
             "age": 47,
             "remove": false
           }
@@ -6353,6 +6492,7 @@
               -1212
             ],
             "angle": 16618923,
+            "frame": 54,
             "age": 48,
             "remove": false
           }
@@ -6388,6 +6528,7 @@
               -1212
             ],
             "angle": 16618923,
+            "frame": 55,
             "age": 49,
             "remove": false
           }
@@ -6454,6 +6595,7 @@
               0
             ],
             "angle": 4935405,
+            "frame": 55,
             "age": 48,
             "remove": false
           }
@@ -6489,6 +6631,7 @@
               0
             ],
             "angle": 4935405,
+            "frame": 55,
             "age": 49,
             "remove": false
           }
@@ -6524,6 +6667,7 @@
               0
             ],
             "angle": 4935405,
+            "frame": 55,
             "age": 50,
             "remove": false
           }
@@ -6590,6 +6734,7 @@
               -1212
             ],
             "angle": 5409899,
+            "frame": 55,
             "age": 49,
             "remove": false
           }
@@ -6625,6 +6770,7 @@
               -1212
             ],
             "angle": 5409899,
+            "frame": 56,
             "age": 50,
             "remove": false
           }
@@ -6660,6 +6806,7 @@
               -1212
             ],
             "angle": 5409899,
+            "frame": 54,
             "age": 51,
             "remove": false
           }
@@ -6726,6 +6873,7 @@
               0
             ],
             "angle": 10319668,
+            "frame": 55,
             "age": 50,
             "remove": false
           }
@@ -6761,6 +6909,7 @@
               0
             ],
             "angle": 10319668,
+            "frame": 55,
             "age": 51,
             "remove": false
           }
@@ -6796,6 +6945,7 @@
               0
             ],
             "angle": 10319668,
+            "frame": 55,
             "age": 52,
             "remove": false
           }
@@ -6862,6 +7012,7 @@
               -1212
             ],
             "angle": 11652409,
+            "frame": 54,
             "age": 51,
             "remove": false
           }
@@ -6897,6 +7048,7 @@
               -1212
             ],
             "angle": 11652409,
+            "frame": 55,
             "age": 52,
             "remove": false
           }
@@ -6932,6 +7084,7 @@
               -1212
             ],
             "angle": 11652409,
+            "frame": 56,
             "age": 53,
             "remove": false
           }
@@ -6998,6 +7151,7 @@
               0
             ],
             "angle": 12812491,
+            "frame": 55,
             "age": 52,
             "remove": false
           }
@@ -7033,6 +7187,7 @@
               0
             ],
             "angle": 12812491,
+            "frame": 55,
             "age": 53,
             "remove": false
           }
@@ -7068,6 +7223,7 @@
               0
             ],
             "angle": 12812491,
+            "frame": 55,
             "age": 54,
             "remove": false
           }
@@ -7134,6 +7290,7 @@
               -1212
             ],
             "angle": 10904156,
+            "frame": 56,
             "age": 53,
             "remove": false
           }
@@ -7169,6 +7326,7 @@
               -1212
             ],
             "angle": 10904156,
+            "frame": 54,
             "age": 54,
             "remove": false
           }
@@ -7204,6 +7362,7 @@
               -1212
             ],
             "angle": 10904156,
+            "frame": 55,
             "age": 55,
             "remove": false
           }
@@ -7270,6 +7429,7 @@
               0
             ],
             "angle": 12005359,
+            "frame": 55,
             "age": 54,
             "remove": false
           }
@@ -7305,6 +7465,7 @@
               0
             ],
             "angle": 12005359,
+            "frame": 55,
             "age": 55,
             "remove": false
           }
@@ -7340,6 +7501,7 @@
               0
             ],
             "angle": 12005359,
+            "frame": 55,
             "age": 56,
             "remove": false
           }
@@ -7406,6 +7568,7 @@
               -1212
             ],
             "angle": 886382,
+            "frame": 55,
             "age": 55,
             "remove": false
           }
@@ -7441,6 +7604,7 @@
               -1212
             ],
             "angle": 886382,
+            "frame": 56,
             "age": 56,
             "remove": false
           }
@@ -7476,6 +7640,7 @@
               -1212
             ],
             "angle": 886382,
+            "frame": 54,
             "age": 57,
             "remove": false
           }
@@ -7542,6 +7707,7 @@
               0
             ],
             "angle": 5917799,
+            "frame": 55,
             "age": 56,
             "remove": false
           }
@@ -7577,6 +7743,7 @@
               0
             ],
             "angle": 5917799,
+            "frame": 55,
             "age": 57,
             "remove": false
           }
@@ -7612,6 +7779,7 @@
               0
             ],
             "angle": 5917799,
+            "frame": 55,
             "age": 58,
             "remove": false
           }
@@ -7678,6 +7846,7 @@
               -1212
             ],
             "angle": 16108925,
+            "frame": 54,
             "age": 57,
             "remove": false
           }
@@ -7713,6 +7882,7 @@
               -1212
             ],
             "angle": 16108925,
+            "frame": 55,
             "age": 58,
             "remove": false
           }
@@ -7748,6 +7918,7 @@
               -1212
             ],
             "angle": 16108925,
+            "frame": 56,
             "age": 59,
             "remove": false
           }
@@ -7814,6 +7985,7 @@
               0
             ],
             "angle": 5168414,
+            "frame": 55,
             "age": 58,
             "remove": false
           }
@@ -7849,6 +8021,7 @@
               0
             ],
             "angle": 5168414,
+            "frame": 55,
             "age": 59,
             "remove": false
           }
@@ -7884,6 +8057,7 @@
               0
             ],
             "angle": 5168414,
+            "frame": 55,
             "age": 60,
             "remove": false
           }
@@ -7950,6 +8124,7 @@
               -1212
             ],
             "angle": 14579736,
+            "frame": 56,
             "age": 59,
             "remove": false
           }
@@ -7985,6 +8160,7 @@
               -1212
             ],
             "angle": 14579736,
+            "frame": 54,
             "age": 60,
             "remove": false
           }
@@ -8020,6 +8196,7 @@
               -1212
             ],
             "angle": 14579736,
+            "frame": 55,
             "age": 61,
             "remove": false
           }
@@ -8086,6 +8263,7 @@
               0
             ],
             "angle": 7830014,
+            "frame": 55,
             "age": 60,
             "remove": false
           }
@@ -8121,6 +8299,7 @@
               0
             ],
             "angle": 7830014,
+            "frame": 55,
             "age": 61,
             "remove": true
           }
@@ -8187,6 +8366,7 @@
               -1212
             ],
             "angle": 1067293,
+            "frame": 55,
             "age": 61,
             "remove": false
           }
@@ -8222,6 +8402,7 @@
               -1212
             ],
             "angle": 1067293,
+            "frame": 56,
             "age": 62,
             "remove": false
           }
@@ -8257,6 +8438,7 @@
               -1212
             ],
             "angle": 1067293,
+            "frame": 54,
             "age": 63,
             "remove": false
           }
@@ -8323,6 +8505,7 @@
               0
             ],
             "angle": 5217361,
+            "frame": 55,
             "age": 62,
             "remove": true
           }
@@ -8389,6 +8572,7 @@
               -1212
             ],
             "angle": 8500358,
+            "frame": 55,
             "age": 1,
             "remove": false
           }
@@ -8424,6 +8608,7 @@
               -1212
             ],
             "angle": 8500358,
+            "frame": 56,
             "age": 2,
             "remove": false
           }
@@ -8459,6 +8644,7 @@
               -1212
             ],
             "angle": 8500358,
+            "frame": 54,
             "age": 3,
             "remove": false
           }
@@ -8525,6 +8711,7 @@
               0
             ],
             "angle": 10810863,
+            "frame": 55,
             "age": 2,
             "remove": false
           }
@@ -8560,6 +8747,7 @@
               0
             ],
             "angle": 10810863,
+            "frame": 55,
             "age": 3,
             "remove": false
           }
@@ -8595,6 +8783,7 @@
               0
             ],
             "angle": 10810863,
+            "frame": 55,
             "age": 4,
             "remove": false
           }
@@ -8661,6 +8850,7 @@
               -1212
             ],
             "angle": 13247646,
+            "frame": 54,
             "age": 3,
             "remove": false
           }
@@ -8696,6 +8886,7 @@
               -1212
             ],
             "angle": 13247646,
+            "frame": 55,
             "age": 4,
             "remove": false
           }
@@ -8731,6 +8922,7 @@
               -1212
             ],
             "angle": 13247646,
+            "frame": 56,
             "age": 5,
             "remove": false
           }
@@ -8797,6 +8989,7 @@
               0
             ],
             "angle": 12987505,
+            "frame": 55,
             "age": 4,
             "remove": false
           }
@@ -8832,6 +9025,7 @@
               0
             ],
             "angle": 12987505,
+            "frame": 55,
             "age": 5,
             "remove": false
           }
@@ -8867,6 +9061,7 @@
               0
             ],
             "angle": 12987505,
+            "frame": 55,
             "age": 6,
             "remove": false
           }
@@ -8933,6 +9128,7 @@
               -1212
             ],
             "angle": 4775235,
+            "frame": 56,
             "age": 5,
             "remove": false
           }
@@ -8968,6 +9164,7 @@
               -1212
             ],
             "angle": 4775235,
+            "frame": 54,
             "age": 6,
             "remove": false
           }
@@ -9003,6 +9200,7 @@
               -1212
             ],
             "angle": 4775235,
+            "frame": 55,
             "age": 7,
             "remove": false
           }
@@ -9069,6 +9267,7 @@
               0
             ],
             "angle": 8145703,
+            "frame": 55,
             "age": 6,
             "remove": false
           }
@@ -9104,6 +9303,7 @@
               0
             ],
             "angle": 8145703,
+            "frame": 55,
             "age": 7,
             "remove": false
           }
@@ -9139,6 +9339,7 @@
               0
             ],
             "angle": 8145703,
+            "frame": 55,
             "age": 8,
             "remove": false
           }
@@ -9205,6 +9406,7 @@
               -1212
             ],
             "angle": 6232071,
+            "frame": 55,
             "age": 7,
             "remove": false
           }
@@ -9240,6 +9442,7 @@
               -1212
             ],
             "angle": 6232071,
+            "frame": 56,
             "age": 8,
             "remove": false
           }
@@ -9275,6 +9478,7 @@
               -1212
             ],
             "angle": 6232071,
+            "frame": 54,
             "age": 9,
             "remove": false
           }
@@ -9341,6 +9545,7 @@
               0
             ],
             "angle": 3936645,
+            "frame": 55,
             "age": 8,
             "remove": false
           }
@@ -9376,6 +9581,7 @@
               0
             ],
             "angle": 3936645,
+            "frame": 55,
             "age": 9,
             "remove": false
           }
@@ -9411,6 +9617,7 @@
               0
             ],
             "angle": 3936645,
+            "frame": 55,
             "age": 10,
             "remove": false
           }
@@ -9477,6 +9684,7 @@
               -1212
             ],
             "angle": 16224857,
+            "frame": 54,
             "age": 9,
             "remove": false
           }
@@ -9512,6 +9720,7 @@
               -1212
             ],
             "angle": 16224857,
+            "frame": 55,
             "age": 10,
             "remove": false
           }
@@ -9547,6 +9756,7 @@
               -1212
             ],
             "angle": 16224857,
+            "frame": 56,
             "age": 11,
             "remove": false
           }
@@ -9613,6 +9823,7 @@
               0
             ],
             "angle": 13137957,
+            "frame": 55,
             "age": 10,
             "remove": false
           }
@@ -9648,6 +9859,7 @@
               0
             ],
             "angle": 12430496,
+            "frame": 55,
             "age": 11,
             "remove": false
           }
@@ -9683,6 +9895,7 @@
               0
             ],
             "angle": 12430496,
+            "frame": 55,
             "age": 12,
             "remove": false
           }
@@ -9749,6 +9962,7 @@
               -1212
             ],
             "angle": 1110525,
+            "frame": 56,
             "age": 11,
             "remove": false
           }
@@ -9784,6 +9998,7 @@
               -1212
             ],
             "angle": 1110525,
+            "frame": 54,
             "age": 12,
             "remove": false
           }
@@ -9819,6 +10034,7 @@
               -1212
             ],
             "angle": 1110525,
+            "frame": 55,
             "age": 13,
             "remove": false
           }
@@ -9885,6 +10101,7 @@
               0
             ],
             "angle": 15228782,
+            "frame": 55,
             "age": 12,
             "remove": false
           }
@@ -9920,6 +10137,7 @@
               0
             ],
             "angle": 15228782,
+            "frame": 55,
             "age": 13,
             "remove": false
           }
@@ -9955,6 +10173,7 @@
               0
             ],
             "angle": 15228782,
+            "frame": 55,
             "age": 14,
             "remove": false
           }
@@ -10021,6 +10240,7 @@
               -1212
             ],
             "angle": 1134702,
+            "frame": 55,
             "age": 13,
             "remove": false
           }
@@ -10056,6 +10276,7 @@
               -1212
             ],
             "angle": 1134702,
+            "frame": 56,
             "age": 14,
             "remove": false
           }
@@ -10091,6 +10312,7 @@
               -1212
             ],
             "angle": 1134702,
+            "frame": 54,
             "age": 15,
             "remove": false
           }
@@ -10157,6 +10379,7 @@
               0
             ],
             "angle": 15412230,
+            "frame": 55,
             "age": 14,
             "remove": false
           }
@@ -10192,6 +10415,7 @@
               0
             ],
             "angle": 15412230,
+            "frame": 55,
             "age": 15,
             "remove": false
           }
@@ -10227,6 +10451,7 @@
               0
             ],
             "angle": 15412230,
+            "frame": 55,
             "age": 16,
             "remove": false
           }
@@ -10293,6 +10518,7 @@
               -1212
             ],
             "angle": 9149512,
+            "frame": 54,
             "age": 15,
             "remove": false
           }
@@ -10328,6 +10554,7 @@
               -1212
             ],
             "angle": 9149512,
+            "frame": 55,
             "age": 16,
             "remove": false
           }
@@ -10363,6 +10590,7 @@
               -1212
             ],
             "angle": 9149512,
+            "frame": 56,
             "age": 17,
             "remove": false
           }
@@ -10429,6 +10657,7 @@
               0
             ],
             "angle": 12459637,
+            "frame": 55,
             "age": 16,
             "remove": false
           }
@@ -10464,6 +10693,7 @@
               0
             ],
             "angle": 12459637,
+            "frame": 55,
             "age": 17,
             "remove": false
           }
@@ -10499,6 +10729,7 @@
               0
             ],
             "angle": 12459637,
+            "frame": 55,
             "age": 18,
             "remove": false
           }
@@ -10565,6 +10796,7 @@
               -1212
             ],
             "angle": 5530052,
+            "frame": 56,
             "age": 17,
             "remove": false
           }
@@ -10600,6 +10832,7 @@
               -1212
             ],
             "angle": 5530052,
+            "frame": 54,
             "age": 18,
             "remove": false
           }
@@ -10635,6 +10868,7 @@
               -1212
             ],
             "angle": 5530052,
+            "frame": 55,
             "age": 19,
             "remove": false
           }
@@ -10701,6 +10935,7 @@
               0
             ],
             "angle": 1451233,
+            "frame": 55,
             "age": 18,
             "remove": false
           }
@@ -10736,6 +10971,7 @@
               0
             ],
             "angle": 1451233,
+            "frame": 55,
             "age": 19,
             "remove": false
           }
@@ -10771,6 +11007,7 @@
               0
             ],
             "angle": 1451233,
+            "frame": 55,
             "age": 20,
             "remove": false
           }
@@ -10837,6 +11074,7 @@
               -1212
             ],
             "angle": 3547486,
+            "frame": 55,
             "age": 19,
             "remove": false
           }
@@ -10872,6 +11110,7 @@
               -1212
             ],
             "angle": 3547486,
+            "frame": 56,
             "age": 20,
             "remove": false
           }
@@ -10907,6 +11146,7 @@
               -1212
             ],
             "angle": 3547486,
+            "frame": 54,
             "age": 21,
             "remove": false
           }
@@ -10973,6 +11213,7 @@
               0
             ],
             "angle": 5704850,
+            "frame": 55,
             "age": 20,
             "remove": false
           }
@@ -11008,6 +11249,7 @@
               0
             ],
             "angle": 5704850,
+            "frame": 55,
             "age": 21,
             "remove": false
           }
@@ -11043,6 +11285,7 @@
               0
             ],
             "angle": 5704850,
+            "frame": 55,
             "age": 22,
             "remove": false
           }
@@ -11109,6 +11352,7 @@
               -1212
             ],
             "angle": 7578419,
+            "frame": 54,
             "age": 21,
             "remove": false
           }
@@ -11144,6 +11388,7 @@
               -1212
             ],
             "angle": 7578419,
+            "frame": 55,
             "age": 22,
             "remove": false
           }
@@ -11179,6 +11424,7 @@
               -1212
             ],
             "angle": 7578419,
+            "frame": 56,
             "age": 23,
             "remove": false
           }
@@ -11245,6 +11491,7 @@
               0
             ],
             "angle": 12106706,
+            "frame": 55,
             "age": 22,
             "remove": false
           }
@@ -11280,6 +11527,7 @@
               0
             ],
             "angle": 12106706,
+            "frame": 55,
             "age": 23,
             "remove": false
           }
@@ -11315,6 +11563,7 @@
               0
             ],
             "angle": 12106706,
+            "frame": 55,
             "age": 24,
             "remove": false
           }
@@ -11381,6 +11630,7 @@
               -1212
             ],
             "angle": 8203257,
+            "frame": 56,
             "age": 23,
             "remove": false
           }
@@ -11416,6 +11666,7 @@
               -1212
             ],
             "angle": 8203257,
+            "frame": 54,
             "age": 24,
             "remove": false
           }
@@ -11451,6 +11702,7 @@
               -1212
             ],
             "angle": 8203257,
+            "frame": 55,
             "age": 25,
             "remove": false
           }
@@ -11517,6 +11769,7 @@
               0
             ],
             "angle": 9795698,
+            "frame": 55,
             "age": 24,
             "remove": false
           }
@@ -11552,6 +11805,7 @@
               0
             ],
             "angle": 9795698,
+            "frame": 55,
             "age": 25,
             "remove": false
           }
@@ -11587,6 +11841,7 @@
               0
             ],
             "angle": 9795698,
+            "frame": 55,
             "age": 26,
             "remove": false
           }
@@ -11653,6 +11908,7 @@
               -1212
             ],
             "angle": 1935358,
+            "frame": 55,
             "age": 25,
             "remove": false
           }
@@ -11688,6 +11944,7 @@
               -1212
             ],
             "angle": 1935358,
+            "frame": 56,
             "age": 26,
             "remove": false
           }
@@ -11723,6 +11980,7 @@
               -1212
             ],
             "angle": 1935358,
+            "frame": 54,
             "age": 27,
             "remove": false
           }
@@ -11789,6 +12047,7 @@
               0
             ],
             "angle": 9906721,
+            "frame": 55,
             "age": 26,
             "remove": false
           }
@@ -11824,6 +12083,7 @@
               0
             ],
             "angle": 9906721,
+            "frame": 55,
             "age": 27,
             "remove": false
           }
@@ -11859,6 +12119,7 @@
               0
             ],
             "angle": 9906721,
+            "frame": 55,
             "age": 28,
             "remove": false
           }
@@ -11925,6 +12186,7 @@
               -1212
             ],
             "angle": 2797433,
+            "frame": 54,
             "age": 27,
             "remove": false
           }
@@ -11960,6 +12222,7 @@
               -1212
             ],
             "angle": 2797433,
+            "frame": 55,
             "age": 28,
             "remove": false
           }
@@ -11995,6 +12258,7 @@
               -1212
             ],
             "angle": 2797433,
+            "frame": 56,
             "age": 29,
             "remove": false
           }
@@ -12061,6 +12325,7 @@
               0
             ],
             "angle": 3764512,
+            "frame": 55,
             "age": 28,
             "remove": false
           }
@@ -12096,6 +12361,7 @@
               0
             ],
             "angle": 3764512,
+            "frame": 55,
             "age": 29,
             "remove": false
           }
@@ -12131,6 +12397,7 @@
               0
             ],
             "angle": 3764512,
+            "frame": 55,
             "age": 30,
             "remove": false
           }
@@ -12197,6 +12464,7 @@
               -1212
             ],
             "angle": 7289704,
+            "frame": 56,
             "age": 29,
             "remove": false
           }
@@ -12232,6 +12500,7 @@
               -1212
             ],
             "angle": 7289704,
+            "frame": 54,
             "age": 30,
             "remove": false
           }
@@ -12267,6 +12536,7 @@
               -1212
             ],
             "angle": 7289704,
+            "frame": 55,
             "age": 31,
             "remove": false
           }
@@ -12333,6 +12603,7 @@
               0
             ],
             "angle": 6576679,
+            "frame": 55,
             "age": 30,
             "remove": false
           }
@@ -12368,6 +12639,7 @@
               0
             ],
             "angle": 6576679,
+            "frame": 55,
             "age": 31,
             "remove": false
           }
@@ -12403,6 +12675,7 @@
               0
             ],
             "angle": 6576679,
+            "frame": 55,
             "age": 32,
             "remove": false
           }
@@ -12469,6 +12742,7 @@
               -1212
             ],
             "angle": 12878241,
+            "frame": 55,
             "age": 31,
             "remove": false
           }
@@ -12504,6 +12778,7 @@
               -1212
             ],
             "angle": 12878241,
+            "frame": 56,
             "age": 32,
             "remove": false
           }
@@ -12539,6 +12814,7 @@
               -1212
             ],
             "angle": 12878241,
+            "frame": 54,
             "age": 33,
             "remove": true
           }
@@ -12605,6 +12881,7 @@
               0
             ],
             "angle": 7791052,
+            "frame": 55,
             "age": 32,
             "remove": false
           }
@@ -12640,6 +12917,7 @@
               0
             ],
             "angle": 7791052,
+            "frame": 55,
             "age": 33,
             "remove": false
           }
@@ -12675,6 +12953,7 @@
               0
             ],
             "angle": 7791052,
+            "frame": 55,
             "age": 34,
             "remove": false
           }
@@ -12741,6 +13020,7 @@
               -1212
             ],
             "angle": 9471444,
+            "frame": 54,
             "age": 33,
             "remove": false
           }
@@ -12776,6 +13056,7 @@
               -1212
             ],
             "angle": 9471444,
+            "frame": 55,
             "age": 34,
             "remove": false
           }
@@ -12811,6 +13092,7 @@
               -1212
             ],
             "angle": 9471444,
+            "frame": 56,
             "age": 35,
             "remove": false
           }
@@ -12877,6 +13159,7 @@
               0
             ],
             "angle": 1002880,
+            "frame": 55,
             "age": 34,
             "remove": false
           }
@@ -12912,6 +13195,7 @@
               0
             ],
             "angle": 1002880,
+            "frame": 55,
             "age": 35,
             "remove": false
           }
@@ -12947,6 +13231,7 @@
               0
             ],
             "angle": 1002880,
+            "frame": 55,
             "age": 36,
             "remove": false
           }
@@ -13013,6 +13298,7 @@
               -1212
             ],
             "angle": 13847871,
+            "frame": 56,
             "age": 35,
             "remove": false
           }
@@ -13048,6 +13334,7 @@
               -1212
             ],
             "angle": 13847871,
+            "frame": 54,
             "age": 36,
             "remove": false
           }
@@ -13083,6 +13370,7 @@
               -1212
             ],
             "angle": 13847871,
+            "frame": 55,
             "age": 37,
             "remove": false
           }
@@ -13149,6 +13437,7 @@
               0
             ],
             "angle": 3182642,
+            "frame": 55,
             "age": 36,
             "remove": false
           }
@@ -13184,6 +13473,7 @@
               0
             ],
             "angle": 3182642,
+            "frame": 55,
             "age": 37,
             "remove": false
           }
@@ -13219,6 +13509,7 @@
               0
             ],
             "angle": 3182642,
+            "frame": 55,
             "age": 38,
             "remove": false
           }
@@ -13285,6 +13576,7 @@
               -1212
             ],
             "angle": 7252375,
+            "frame": 55,
             "age": 37,
             "remove": false
           }
@@ -13320,6 +13612,7 @@
               -1212
             ],
             "angle": 7252375,
+            "frame": 56,
             "age": 38,
             "remove": false
           }
@@ -13355,6 +13648,7 @@
               -1212
             ],
             "angle": 7252375,
+            "frame": 54,
             "age": 39,
             "remove": false
           }
@@ -13421,6 +13715,7 @@
               0
             ],
             "angle": 14001874,
+            "frame": 55,
             "age": 38,
             "remove": false
           }
@@ -13456,6 +13751,7 @@
               0
             ],
             "angle": 14001874,
+            "frame": 55,
             "age": 39,
             "remove": false
           }
@@ -13491,6 +13787,7 @@
               0
             ],
             "angle": 14001874,
+            "frame": 55,
             "age": 40,
             "remove": false
           }
@@ -13557,6 +13854,7 @@
               -1212
             ],
             "angle": 1627634,
+            "frame": 54,
             "age": 39,
             "remove": false
           }
@@ -13592,6 +13890,7 @@
               -1212
             ],
             "angle": 1627634,
+            "frame": 55,
             "age": 40,
             "remove": false
           }
@@ -13627,6 +13926,7 @@
               -1212
             ],
             "angle": 1627634,
+            "frame": 56,
             "age": 41,
             "remove": false
           }
@@ -13693,6 +13993,7 @@
               0
             ],
             "angle": 2265157,
+            "frame": 55,
             "age": 40,
             "remove": false
           }
@@ -13728,6 +14029,7 @@
               0
             ],
             "angle": 2265157,
+            "frame": 55,
             "age": 41,
             "remove": false
           }
@@ -13763,6 +14065,7 @@
               0
             ],
             "angle": 2265157,
+            "frame": 55,
             "age": 42,
             "remove": false
           }
@@ -13829,6 +14132,7 @@
               -1212
             ],
             "angle": 3069688,
+            "frame": 56,
             "age": 41,
             "remove": false
           }
@@ -13864,6 +14168,7 @@
               -1212
             ],
             "angle": 3069688,
+            "frame": 54,
             "age": 42,
             "remove": false
           }
@@ -13899,6 +14204,7 @@
               -1212
             ],
             "angle": 3069688,
+            "frame": 55,
             "age": 43,
             "remove": false
           }
@@ -13965,6 +14271,7 @@
               0
             ],
             "angle": 15312690,
+            "frame": 55,
             "age": 42,
             "remove": false
           }
@@ -14000,6 +14307,7 @@
               0
             ],
             "angle": 15312690,
+            "frame": 55,
             "age": 43,
             "remove": false
           }
@@ -14035,6 +14343,7 @@
               0
             ],
             "angle": 15312690,
+            "frame": 55,
             "age": 44,
             "remove": false
           }
@@ -14101,6 +14410,7 @@
               -1212
             ],
             "angle": 10868988,
+            "frame": 55,
             "age": 43,
             "remove": false
           }
@@ -14136,6 +14446,7 @@
               -1212
             ],
             "angle": 10868988,
+            "frame": 56,
             "age": 44,
             "remove": false
           }
@@ -14171,6 +14482,7 @@
               -1212
             ],
             "angle": 10868988,
+            "frame": 54,
             "age": 45,
             "remove": false
           }
@@ -14237,6 +14549,7 @@
               0
             ],
             "angle": 14722494,
+            "frame": 55,
             "age": 44,
             "remove": false
           }
@@ -14272,6 +14585,7 @@
               0
             ],
             "angle": 14722494,
+            "frame": 55,
             "age": 45,
             "remove": false
           }
@@ -14307,6 +14621,7 @@
               0
             ],
             "angle": 14722494,
+            "frame": 55,
             "age": 46,
             "remove": false
           }
@@ -14373,6 +14688,7 @@
               -1212
             ],
             "angle": 891065,
+            "frame": 54,
             "age": 45,
             "remove": false
           }
@@ -14408,6 +14724,7 @@
               -1212
             ],
             "angle": 891065,
+            "frame": 55,
             "age": 46,
             "remove": false
           }
@@ -14443,6 +14760,7 @@
               -1212
             ],
             "angle": 891065,
+            "frame": 56,
             "age": 47,
             "remove": false
           }
@@ -14509,6 +14827,7 @@
               0
             ],
             "angle": 2193840,
+            "frame": 55,
             "age": 46,
             "remove": false
           }
@@ -14544,6 +14863,7 @@
               0
             ],
             "angle": 2193840,
+            "frame": 55,
             "age": 47,
             "remove": false
           }
@@ -14579,6 +14899,7 @@
               0
             ],
             "angle": 2193840,
+            "frame": 55,
             "age": 48,
             "remove": true
           }
@@ -14645,6 +14966,7 @@
               -1212
             ],
             "angle": 15836220,
+            "frame": 56,
             "age": 47,
             "remove": false
           }
@@ -14680,6 +15002,7 @@
               -1212
             ],
             "angle": 15836220,
+            "frame": 54,
             "age": 48,
             "remove": false
           }
@@ -14715,6 +15038,7 @@
               -1212
             ],
             "angle": 15836220,
+            "frame": 55,
             "age": 49,
             "remove": false
           }
@@ -14781,6 +15105,7 @@
               0
             ],
             "angle": 8248438,
+            "frame": 55,
             "age": 48,
             "remove": false
           }
@@ -14816,6 +15141,7 @@
               0
             ],
             "angle": 8248438,
+            "frame": 55,
             "age": 49,
             "remove": false
           }
@@ -14851,6 +15177,7 @@
               0
             ],
             "angle": 8248438,
+            "frame": 55,
             "age": 50,
             "remove": false
           }
@@ -14917,6 +15244,7 @@
               -1212
             ],
             "angle": 5526532,
+            "frame": 55,
             "age": 49,
             "remove": false
           }
@@ -14952,6 +15280,7 @@
               -1212
             ],
             "angle": 5526532,
+            "frame": 56,
             "age": 50,
             "remove": false
           }
@@ -14987,6 +15316,7 @@
               -1212
             ],
             "angle": 5526532,
+            "frame": 54,
             "age": 51,
             "remove": false
           }
@@ -15053,6 +15383,7 @@
               0
             ],
             "angle": 4964803,
+            "frame": 55,
             "age": 50,
             "remove": false
           }
@@ -15088,6 +15419,7 @@
               0
             ],
             "angle": 4964803,
+            "frame": 55,
             "age": 51,
             "remove": false
           }
@@ -15123,6 +15455,7 @@
               0
             ],
             "angle": 4964803,
+            "frame": 55,
             "age": 52,
             "remove": false
           }
@@ -15189,6 +15522,7 @@
               -1212
             ],
             "angle": 2015137,
+            "frame": 54,
             "age": 51,
             "remove": false
           }
@@ -15224,6 +15558,7 @@
               -1212
             ],
             "angle": 2015137,
+            "frame": 55,
             "age": 52,
             "remove": false
           }
@@ -15259,6 +15594,7 @@
               -1212
             ],
             "angle": 2015137,
+            "frame": 56,
             "age": 53,
             "remove": false
           }
@@ -15325,6 +15661,7 @@
               0
             ],
             "angle": 15817543,
+            "frame": 55,
             "age": 52,
             "remove": false
           }
@@ -15360,6 +15697,7 @@
               0
             ],
             "angle": 15817543,
+            "frame": 55,
             "age": 53,
             "remove": false
           }
@@ -15395,6 +15733,7 @@
               0
             ],
             "angle": 15817543,
+            "frame": 55,
             "age": 54,
             "remove": false
           }
@@ -15461,6 +15800,7 @@
               -1212
             ],
             "angle": 6632951,
+            "frame": 56,
             "age": 53,
             "remove": false
           }
@@ -15496,6 +15836,7 @@
               -1212
             ],
             "angle": 6632951,
+            "frame": 54,
             "age": 54,
             "remove": false
           }
@@ -15531,6 +15872,7 @@
               -1212
             ],
             "angle": 6632951,
+            "frame": 55,
             "age": 55,
             "remove": false
           }
@@ -15597,6 +15939,7 @@
               0
             ],
             "angle": 9278684,
+            "frame": 55,
             "age": 54,
             "remove": false
           }
@@ -15632,6 +15975,7 @@
               0
             ],
             "angle": 9278684,
+            "frame": 55,
             "age": 55,
             "remove": false
           }
@@ -15667,6 +16011,7 @@
               0
             ],
             "angle": 9278684,
+            "frame": 55,
             "age": 56,
             "remove": false
           }
@@ -15733,6 +16078,7 @@
               -1212
             ],
             "angle": 1424272,
+            "frame": 55,
             "age": 55,
             "remove": false
           }
@@ -15768,6 +16114,7 @@
               -1212
             ],
             "angle": 1424272,
+            "frame": 56,
             "age": 56,
             "remove": false
           }
@@ -15803,6 +16150,7 @@
               -1212
             ],
             "angle": 1424272,
+            "frame": 54,
             "age": 57,
             "remove": false
           }
@@ -15869,6 +16217,7 @@
               0
             ],
             "angle": 11506845,
+            "frame": 55,
             "age": 56,
             "remove": false
           }
@@ -15904,6 +16253,7 @@
               0
             ],
             "angle": 11506845,
+            "frame": 55,
             "age": 57,
             "remove": false
           }
@@ -15939,6 +16289,7 @@
               0
             ],
             "angle": 11506845,
+            "frame": 55,
             "age": 58,
             "remove": false
           }
@@ -16005,6 +16356,7 @@
               -1212
             ],
             "angle": 5834802,
+            "frame": 54,
             "age": 57,
             "remove": false
           }
@@ -16040,6 +16392,7 @@
               -1212
             ],
             "angle": 5834802,
+            "frame": 55,
             "age": 58,
             "remove": false
           }
@@ -16075,6 +16428,7 @@
               -1212
             ],
             "angle": 5834802,
+            "frame": 56,
             "age": 59,
             "remove": false
           }
@@ -16141,6 +16495,7 @@
               0
             ],
             "angle": 16192591,
+            "frame": 55,
             "age": 58,
             "remove": false
           }
@@ -16176,6 +16531,7 @@
               0
             ],
             "angle": 16192591,
+            "frame": 55,
             "age": 59,
             "remove": false
           }
@@ -16211,6 +16567,7 @@
               0
             ],
             "angle": 16192591,
+            "frame": 55,
             "age": 60,
             "remove": false
           }
@@ -16277,6 +16634,7 @@
               -1212
             ],
             "angle": 517265,
+            "frame": 56,
             "age": 59,
             "remove": false
           }
@@ -16312,6 +16670,7 @@
               -1212
             ],
             "angle": 517265,
+            "frame": 54,
             "age": 60,
             "remove": false
           }
@@ -16347,6 +16706,7 @@
               -1212
             ],
             "angle": 517265,
+            "frame": 55,
             "age": 61,
             "remove": false
           }
@@ -16413,6 +16773,7 @@
               0
             ],
             "angle": 14715332,
+            "frame": 55,
             "age": 60,
             "remove": false
           }
@@ -16448,6 +16809,7 @@
               0
             ],
             "angle": 14715332,
+            "frame": 55,
             "age": 61,
             "remove": true
           }
@@ -16514,6 +16876,7 @@
               -1212
             ],
             "angle": 9559923,
+            "frame": 55,
             "age": 61,
             "remove": false
           }
@@ -16549,6 +16912,7 @@
               -1212
             ],
             "angle": 9559923,
+            "frame": 56,
             "age": 62,
             "remove": false
           }
@@ -16584,6 +16948,7 @@
               -1212
             ],
             "angle": 9559923,
+            "frame": 54,
             "age": 63,
             "remove": false
           }
@@ -16650,6 +17015,7 @@
               0
             ],
             "angle": 3551955,
+            "frame": 55,
             "age": 62,
             "remove": true
           }
@@ -16716,6 +17082,7 @@
               -1212
             ],
             "angle": 10175607,
+            "frame": 55,
             "age": 1,
             "remove": false
           }
@@ -16751,6 +17118,7 @@
               -1212
             ],
             "angle": 10175607,
+            "frame": 56,
             "age": 2,
             "remove": false
           }
@@ -16786,6 +17154,7 @@
               -1212
             ],
             "angle": 10175607,
+            "frame": 54,
             "age": 3,
             "remove": false
           }
@@ -16852,6 +17221,7 @@
               0
             ],
             "angle": 3186288,
+            "frame": 55,
             "age": 2,
             "remove": false
           }
@@ -16887,6 +17257,7 @@
               0
             ],
             "angle": 3186288,
+            "frame": 55,
             "age": 3,
             "remove": false
           }
@@ -16922,6 +17293,7 @@
               0
             ],
             "angle": 3186288,
+            "frame": 55,
             "age": 4,
             "remove": false
           }
@@ -16988,6 +17360,7 @@
               -1212
             ],
             "angle": 2674459,
+            "frame": 54,
             "age": 3,
             "remove": false
           }
@@ -17023,6 +17396,7 @@
               -1212
             ],
             "angle": 2674459,
+            "frame": 55,
             "age": 4,
             "remove": false
           }
@@ -17058,6 +17432,7 @@
               -1212
             ],
             "angle": 2674459,
+            "frame": 56,
             "age": 5,
             "remove": false
           }
@@ -17124,6 +17499,7 @@
               0
             ],
             "angle": 16730006,
+            "frame": 55,
             "age": 4,
             "remove": false
           }
@@ -17159,6 +17535,7 @@
               0
             ],
             "angle": 16730006,
+            "frame": 55,
             "age": 5,
             "remove": false
           }
@@ -17194,6 +17571,7 @@
               0
             ],
             "angle": 16730006,
+            "frame": 55,
             "age": 6,
             "remove": false
           }
@@ -17260,6 +17638,7 @@
               -1212
             ],
             "angle": 2668432,
+            "frame": 56,
             "age": 5,
             "remove": false
           }
@@ -17295,6 +17674,7 @@
               -1212
             ],
             "angle": 2668432,
+            "frame": 54,
             "age": 6,
             "remove": false
           }
@@ -17330,6 +17710,7 @@
               -1212
             ],
             "angle": 2668432,
+            "frame": 55,
             "age": 7,
             "remove": false
           }
@@ -17396,6 +17777,7 @@
               0
             ],
             "angle": 10674262,
+            "frame": 55,
             "age": 6,
             "remove": false
           }
@@ -17431,6 +17813,7 @@
               0
             ],
             "angle": 10674262,
+            "frame": 55,
             "age": 7,
             "remove": false
           }
@@ -17466,6 +17849,7 @@
               0
             ],
             "angle": 10674262,
+            "frame": 55,
             "age": 8,
             "remove": false
           }
@@ -17532,6 +17916,7 @@
               -1212
             ],
             "angle": 11900866,
+            "frame": 55,
             "age": 7,
             "remove": false
           }
@@ -17567,6 +17952,7 @@
               -1212
             ],
             "angle": 11900866,
+            "frame": 56,
             "age": 8,
             "remove": false
           }
@@ -17602,6 +17988,7 @@
               -1212
             ],
             "angle": 11900866,
+            "frame": 54,
             "age": 9,
             "remove": false
           }
@@ -17668,6 +18055,7 @@
               0
             ],
             "angle": 2432096,
+            "frame": 55,
             "age": 8,
             "remove": false
           }
@@ -17703,6 +18091,7 @@
               0
             ],
             "angle": 2432096,
+            "frame": 55,
             "age": 9,
             "remove": false
           }
@@ -17738,6 +18127,7 @@
               0
             ],
             "angle": 2432096,
+            "frame": 55,
             "age": 10,
             "remove": false
           }
@@ -17804,6 +18194,7 @@
               -1212
             ],
             "angle": 2722442,
+            "frame": 54,
             "age": 9,
             "remove": false
           }
@@ -17839,6 +18230,7 @@
               -1212
             ],
             "angle": 2722442,
+            "frame": 55,
             "age": 10,
             "remove": false
           }
@@ -17874,6 +18266,7 @@
               -1212
             ],
             "angle": 2722442,
+            "frame": 56,
             "age": 11,
             "remove": false
           }
@@ -17940,6 +18333,7 @@
               0
             ],
             "angle": 5261831,
+            "frame": 55,
             "age": 10,
             "remove": false
           }
@@ -17975,6 +18369,7 @@
               0
             ],
             "angle": 5261831,
+            "frame": 55,
             "age": 11,
             "remove": false
           }
@@ -18010,6 +18405,7 @@
               0
             ],
             "angle": 5261831,
+            "frame": 55,
             "age": 12,
             "remove": false
           }
@@ -18076,6 +18472,7 @@
               -1212
             ],
             "angle": 12770302,
+            "frame": 56,
             "age": 11,
             "remove": false
           }
@@ -18111,6 +18508,7 @@
               -1212
             ],
             "angle": 12770302,
+            "frame": 54,
             "age": 12,
             "remove": false
           }
@@ -18146,6 +18544,7 @@
               -1212
             ],
             "angle": 12770302,
+            "frame": 55,
             "age": 13,
             "remove": true
           }
@@ -18212,6 +18611,7 @@
               0
             ],
             "angle": 16667524,
+            "frame": 55,
             "age": 12,
             "remove": false
           }
@@ -18247,6 +18647,7 @@
               0
             ],
             "angle": 16667524,
+            "frame": 55,
             "age": 13,
             "remove": false
           }
@@ -18282,6 +18683,7 @@
               0
             ],
             "angle": 16667524,
+            "frame": 55,
             "age": 14,
             "remove": false
           }
@@ -18348,6 +18750,7 @@
               -1212
             ],
             "angle": 7466954,
+            "frame": 55,
             "age": 13,
             "remove": false
           }
@@ -18383,6 +18786,7 @@
               -1212
             ],
             "angle": 7466954,
+            "frame": 56,
             "age": 14,
             "remove": false
           }
@@ -18418,6 +18822,7 @@
               -1212
             ],
             "angle": 7466954,
+            "frame": 54,
             "age": 15,
             "remove": false
           }
@@ -18484,6 +18889,7 @@
               0
             ],
             "angle": 7804140,
+            "frame": 55,
             "age": 14,
             "remove": false
           }
@@ -18519,6 +18925,7 @@
               0
             ],
             "angle": 7804140,
+            "frame": 55,
             "age": 15,
             "remove": false
           }
@@ -18554,6 +18961,7 @@
               0
             ],
             "angle": 7804140,
+            "frame": 55,
             "age": 16,
             "remove": false
           }
@@ -18620,6 +19028,7 @@
               -1212
             ],
             "angle": 12882495,
+            "frame": 54,
             "age": 15,
             "remove": false
           }
@@ -18655,6 +19064,7 @@
               -1212
             ],
             "angle": 12882495,
+            "frame": 55,
             "age": 16,
             "remove": false
           }
@@ -18690,6 +19100,7 @@
               -1212
             ],
             "angle": 12882495,
+            "frame": 56,
             "age": 17,
             "remove": false
           }
@@ -18756,6 +19167,7 @@
               0
             ],
             "angle": 15897987,
+            "frame": 55,
             "age": 16,
             "remove": false
           }
@@ -18791,6 +19203,7 @@
               0
             ],
             "angle": 15897987,
+            "frame": 55,
             "age": 17,
             "remove": false
           }
@@ -18826,6 +19239,7 @@
               0
             ],
             "angle": 15897987,
+            "frame": 55,
             "age": 18,
             "remove": false
           }
@@ -18892,6 +19306,7 @@
               -1212
             ],
             "angle": 3622736,
+            "frame": 56,
             "age": 17,
             "remove": false
           }
@@ -18927,6 +19342,7 @@
               -1212
             ],
             "angle": 3622736,
+            "frame": 54,
             "age": 18,
             "remove": false
           }
@@ -18962,6 +19378,7 @@
               -1212
             ],
             "angle": 3622736,
+            "frame": 55,
             "age": 19,
             "remove": false
           }
@@ -19028,6 +19445,7 @@
               0
             ],
             "angle": 740633,
+            "frame": 55,
             "age": 18,
             "remove": false
           }
@@ -19063,6 +19481,7 @@
               0
             ],
             "angle": 740633,
+            "frame": 55,
             "age": 19,
             "remove": false
           }
@@ -19098,6 +19517,7 @@
               0
             ],
             "angle": 740633,
+            "frame": 55,
             "age": 20,
             "remove": false
           }
@@ -19164,6 +19584,7 @@
               -1212
             ],
             "angle": 4477210,
+            "frame": 55,
             "age": 19,
             "remove": false
           }
@@ -19199,6 +19620,7 @@
               -1212
             ],
             "angle": 4477210,
+            "frame": 56,
             "age": 20,
             "remove": false
           }
@@ -19234,6 +19656,7 @@
               -1212
             ],
             "angle": 4477210,
+            "frame": 54,
             "age": 21,
             "remove": false
           }
@@ -19300,6 +19723,7 @@
               0
             ],
             "angle": 2851489,
+            "frame": 55,
             "age": 20,
             "remove": false
           }
@@ -19335,6 +19759,7 @@
               0
             ],
             "angle": 1042989,
+            "frame": 55,
             "age": 21,
             "remove": false
           }
@@ -19370,6 +19795,7 @@
               0
             ],
             "angle": 1042989,
+            "frame": 55,
             "age": 22,
             "remove": false
           }
@@ -19436,6 +19862,7 @@
               -1212
             ],
             "angle": 15659580,
+            "frame": 54,
             "age": 21,
             "remove": false
           }
@@ -19471,6 +19898,7 @@
               -1212
             ],
             "angle": 15659580,
+            "frame": 55,
             "age": 22,
             "remove": false
           }
@@ -19506,6 +19934,7 @@
               -1212
             ],
             "angle": 15659580,
+            "frame": 56,
             "age": 23,
             "remove": false
           }
@@ -19572,6 +20001,7 @@
               0
             ],
             "angle": 12216127,
+            "frame": 55,
             "age": 22,
             "remove": false
           }
@@ -19607,6 +20037,7 @@
               0
             ],
             "angle": 12216127,
+            "frame": 55,
             "age": 23,
             "remove": false
           }
@@ -19642,6 +20073,7 @@
               0
             ],
             "angle": 12216127,
+            "frame": 55,
             "age": 24,
             "remove": false
           }
@@ -19708,6 +20140,7 @@
               -1212
             ],
             "angle": 12588748,
+            "frame": 56,
             "age": 23,
             "remove": false
           }
@@ -19743,6 +20176,7 @@
               -1212
             ],
             "angle": 12588748,
+            "frame": 54,
             "age": 24,
             "remove": false
           }
@@ -19778,6 +20212,7 @@
               -1212
             ],
             "angle": 12588748,
+            "frame": 55,
             "age": 25,
             "remove": false
           }
@@ -19844,6 +20279,7 @@
               0
             ],
             "angle": 8431702,
+            "frame": 55,
             "age": 24,
             "remove": false
           }
@@ -19879,6 +20315,7 @@
               0
             ],
             "angle": 8431702,
+            "frame": 55,
             "age": 25,
             "remove": false
           }
@@ -19914,6 +20351,7 @@
               0
             ],
             "angle": 8431702,
+            "frame": 55,
             "age": 26,
             "remove": false
           }
@@ -19980,6 +20418,7 @@
               -1212
             ],
             "angle": 1786430,
+            "frame": 55,
             "age": 25,
             "remove": false
           }
@@ -20015,6 +20454,7 @@
               -1212
             ],
             "angle": 1786430,
+            "frame": 56,
             "age": 26,
             "remove": false
           }
@@ -20050,6 +20490,7 @@
               -1212
             ],
             "angle": 1786430,
+            "frame": 54,
             "age": 27,
             "remove": false
           }
@@ -20116,6 +20557,7 @@
               0
             ],
             "angle": 6159559,
+            "frame": 55,
             "age": 26,
             "remove": false
           }
@@ -20151,6 +20593,7 @@
               0
             ],
             "angle": 6159559,
+            "frame": 55,
             "age": 27,
             "remove": false
           }
@@ -20186,6 +20629,7 @@
               0
             ],
             "angle": 6159559,
+            "frame": 55,
             "age": 28,
             "remove": false
           }
@@ -20252,6 +20696,7 @@
               -1212
             ],
             "angle": 13690163,
+            "frame": 54,
             "age": 27,
             "remove": false
           }
@@ -20287,6 +20732,7 @@
               -1212
             ],
             "angle": 13690163,
+            "frame": 55,
             "age": 28,
             "remove": false
           }
@@ -20322,6 +20768,7 @@
               -1212
             ],
             "angle": 13690163,
+            "frame": 56,
             "age": 29,
             "remove": false
           }
@@ -20388,6 +20835,7 @@
               0
             ],
             "angle": 3341089,
+            "frame": 55,
             "age": 28,
             "remove": false
           }
@@ -20423,6 +20871,7 @@
               0
             ],
             "angle": 3341089,
+            "frame": 55,
             "age": 29,
             "remove": false
           }
@@ -20458,6 +20907,7 @@
               0
             ],
             "angle": 3341089,
+            "frame": 55,
             "age": 30,
             "remove": false
           }
@@ -20524,6 +20974,7 @@
               -1212
             ],
             "angle": 15750165,
+            "frame": 56,
             "age": 29,
             "remove": false
           }
@@ -20559,6 +21010,7 @@
               -1212
             ],
             "angle": 15750165,
+            "frame": 54,
             "age": 30,
             "remove": false
           }
@@ -20594,6 +21046,7 @@
               -1212
             ],
             "angle": 15750165,
+            "frame": 55,
             "age": 31,
             "remove": false
           }
@@ -20660,6 +21113,7 @@
               0
             ],
             "angle": 10600935,
+            "frame": 55,
             "age": 30,
             "remove": false
           }
@@ -20695,6 +21149,7 @@
               0
             ],
             "angle": 10600935,
+            "frame": 55,
             "age": 31,
             "remove": false
           }
@@ -20730,6 +21185,7 @@
               0
             ],
             "angle": 10600935,
+            "frame": 55,
             "age": 32,
             "remove": false
           }
@@ -20796,6 +21252,7 @@
               -1212
             ],
             "angle": 1527760,
+            "frame": 55,
             "age": 31,
             "remove": false
           }
@@ -20831,6 +21288,7 @@
               -1212
             ],
             "angle": 1527760,
+            "frame": 56,
             "age": 32,
             "remove": false
           }
@@ -20866,6 +21324,7 @@
               -1212
             ],
             "angle": 1527760,
+            "frame": 54,
             "age": 33,
             "remove": false
           }
@@ -20932,6 +21391,7 @@
               0
             ],
             "angle": 9263553,
+            "frame": 55,
             "age": 32,
             "remove": false
           }
@@ -20967,6 +21427,7 @@
               0
             ],
             "angle": 9263553,
+            "frame": 55,
             "age": 33,
             "remove": false
           }
@@ -21002,6 +21463,7 @@
               0
             ],
             "angle": 9263553,
+            "frame": 55,
             "age": 34,
             "remove": false
           }
@@ -21068,6 +21530,7 @@
               -1212
             ],
             "angle": 7810250,
+            "frame": 54,
             "age": 33,
             "remove": false
           }
@@ -21103,6 +21566,7 @@
               -1212
             ],
             "angle": 7810250,
+            "frame": 55,
             "age": 34,
             "remove": false
           }
@@ -21138,6 +21602,7 @@
               -1212
             ],
             "angle": 7810250,
+            "frame": 56,
             "age": 35,
             "remove": false
           }
@@ -21204,6 +21669,7 @@
               0
             ],
             "angle": 7844507,
+            "frame": 55,
             "age": 34,
             "remove": false
           }
@@ -21239,6 +21705,7 @@
               0
             ],
             "angle": 7844507,
+            "frame": 55,
             "age": 35,
             "remove": false
           }
@@ -21274,6 +21741,7 @@
               0
             ],
             "angle": 7844507,
+            "frame": 55,
             "age": 36,
             "remove": false
           }
@@ -21340,6 +21808,7 @@
               -1212
             ],
             "angle": 13626686,
+            "frame": 56,
             "age": 35,
             "remove": false
           }
@@ -21375,6 +21844,7 @@
               -1212
             ],
             "angle": 13626686,
+            "frame": 54,
             "age": 36,
             "remove": false
           }
@@ -21410,6 +21880,7 @@
               -1212
             ],
             "angle": 13626686,
+            "frame": 55,
             "age": 37,
             "remove": false
           }
@@ -21476,6 +21947,7 @@
               0
             ],
             "angle": 6344774,
+            "frame": 55,
             "age": 36,
             "remove": false
           }
@@ -21511,6 +21983,7 @@
               0
             ],
             "angle": 6344774,
+            "frame": 55,
             "age": 37,
             "remove": false
           }
@@ -21546,6 +22019,7 @@
               0
             ],
             "angle": 6344774,
+            "frame": 55,
             "age": 38,
             "remove": false
           }
@@ -21612,6 +22086,7 @@
               -1212
             ],
             "angle": 8590514,
+            "frame": 55,
             "age": 37,
             "remove": false
           }
@@ -21647,6 +22122,7 @@
               -1212
             ],
             "angle": 8590514,
+            "frame": 56,
             "age": 38,
             "remove": false
           }
@@ -21682,6 +22158,7 @@
               -1212
             ],
             "angle": 8590514,
+            "frame": 54,
             "age": 39,
             "remove": false
           }
@@ -21748,6 +22225,7 @@
               0
             ],
             "angle": 10994527,
+            "frame": 55,
             "age": 38,
             "remove": false
           }
@@ -21783,6 +22261,7 @@
               0
             ],
             "angle": 10994527,
+            "frame": 55,
             "age": 39,
             "remove": false
           }
@@ -21818,6 +22297,7 @@
               0
             ],
             "angle": 10994527,
+            "frame": 55,
             "age": 40,
             "remove": true
           }
@@ -21884,6 +22364,7 @@
               -1212
             ],
             "angle": 12594806,
+            "frame": 54,
             "age": 39,
             "remove": false
           }
@@ -21919,6 +22400,7 @@
               -1212
             ],
             "angle": 12594806,
+            "frame": 55,
             "age": 40,
             "remove": false
           }
@@ -21954,6 +22436,7 @@
               -1212
             ],
             "angle": 12594806,
+            "frame": 56,
             "age": 41,
             "remove": false
           }
@@ -22020,6 +22503,7 @@
               0
             ],
             "angle": 5068375,
+            "frame": 55,
             "age": 40,
             "remove": false
           }
@@ -22055,6 +22539,7 @@
               0
             ],
             "angle": 5068375,
+            "frame": 55,
             "age": 41,
             "remove": false
           }
@@ -22090,6 +22575,7 @@
               0
             ],
             "angle": 5068375,
+            "frame": 55,
             "age": 42,
             "remove": false
           }
@@ -22156,6 +22642,7 @@
               -1212
             ],
             "angle": 6526368,
+            "frame": 56,
             "age": 41,
             "remove": false
           }
@@ -22191,6 +22678,7 @@
               -1212
             ],
             "angle": 6526368,
+            "frame": 54,
             "age": 42,
             "remove": false
           }
@@ -22226,6 +22714,7 @@
               -1212
             ],
             "angle": 6526368,
+            "frame": 55,
             "age": 43,
             "remove": false
           }
@@ -22292,6 +22781,7 @@
               0
             ],
             "angle": 10696158,
+            "frame": 55,
             "age": 42,
             "remove": false
           }
@@ -22327,6 +22817,7 @@
               0
             ],
             "angle": 10696158,
+            "frame": 55,
             "age": 43,
             "remove": false
           }
@@ -22362,6 +22853,7 @@
               0
             ],
             "angle": 10696158,
+            "frame": 55,
             "age": 44,
             "remove": false
           }
@@ -22428,6 +22920,7 @@
               -1212
             ],
             "angle": 6720746,
+            "frame": 55,
             "age": 43,
             "remove": false
           }
@@ -22463,6 +22956,7 @@
               -1212
             ],
             "angle": 6720746,
+            "frame": 56,
             "age": 44,
             "remove": false
           }
@@ -22498,6 +22992,7 @@
               -1212
             ],
             "angle": 6720746,
+            "frame": 54,
             "age": 45,
             "remove": false
           }
@@ -22564,6 +23059,7 @@
               0
             ],
             "angle": 6538415,
+            "frame": 55,
             "age": 44,
             "remove": false
           }
@@ -22599,6 +23095,7 @@
               0
             ],
             "angle": 6538415,
+            "frame": 55,
             "age": 45,
             "remove": false
           }
@@ -22634,6 +23131,7 @@
               0
             ],
             "angle": 6538415,
+            "frame": 55,
             "age": 46,
             "remove": false
           }
@@ -22700,6 +23198,7 @@
               -1212
             ],
             "angle": 9700246,
+            "frame": 54,
             "age": 45,
             "remove": false
           }
@@ -22735,6 +23234,7 @@
               -1212
             ],
             "angle": 9700246,
+            "frame": 55,
             "age": 46,
             "remove": false
           }
@@ -22770,6 +23270,7 @@
               -1212
             ],
             "angle": 9700246,
+            "frame": 56,
             "age": 47,
             "remove": false
           }
@@ -22836,6 +23337,7 @@
               0
             ],
             "angle": 5927038,
+            "frame": 55,
             "age": 46,
             "remove": false
           }
@@ -22871,6 +23373,7 @@
               0
             ],
             "angle": 5927038,
+            "frame": 55,
             "age": 47,
             "remove": false
           }
@@ -22906,6 +23409,7 @@
               0
             ],
             "angle": 5927038,
+            "frame": 55,
             "age": 48,
             "remove": false
           }
@@ -22972,6 +23476,7 @@
               -1212
             ],
             "angle": 12152342,
+            "frame": 56,
             "age": 47,
             "remove": false
           }
@@ -23007,6 +23512,7 @@
               -1212
             ],
             "angle": 12152342,
+            "frame": 54,
             "age": 48,
             "remove": false
           }
@@ -23042,6 +23548,7 @@
               -1212
             ],
             "angle": 12152342,
+            "frame": 55,
             "age": 49,
             "remove": false
           }
@@ -23108,6 +23615,7 @@
               0
             ],
             "angle": 16339535,
+            "frame": 55,
             "age": 48,
             "remove": false
           }
@@ -23143,6 +23651,7 @@
               0
             ],
             "angle": 16339535,
+            "frame": 55,
             "age": 49,
             "remove": false
           }
@@ -23178,6 +23687,7 @@
               0
             ],
             "angle": 16339535,
+            "frame": 55,
             "age": 50,
             "remove": false
           }
@@ -23244,6 +23754,7 @@
               -1212
             ],
             "angle": 290528,
+            "frame": 55,
             "age": 49,
             "remove": false
           }
@@ -23279,6 +23790,7 @@
               -1212
             ],
             "angle": 290528,
+            "frame": 56,
             "age": 50,
             "remove": false
           }
@@ -23314,6 +23826,7 @@
               -1212
             ],
             "angle": 290528,
+            "frame": 54,
             "age": 51,
             "remove": false
           }
@@ -23380,6 +23893,7 @@
               0
             ],
             "angle": 6176877,
+            "frame": 55,
             "age": 50,
             "remove": false
           }
@@ -23415,6 +23929,7 @@
               0
             ],
             "angle": 6176877,
+            "frame": 55,
             "age": 51,
             "remove": false
           }
@@ -23450,6 +23965,7 @@
               0
             ],
             "angle": 6176877,
+            "frame": 55,
             "age": 52,
             "remove": false
           }
@@ -23516,6 +24032,7 @@
               -1212
             ],
             "angle": 9110151,
+            "frame": 54,
             "age": 51,
             "remove": false
           }
@@ -23551,6 +24068,7 @@
               -1212
             ],
             "angle": 9110151,
+            "frame": 55,
             "age": 52,
             "remove": false
           }
@@ -23586,6 +24104,7 @@
               -1212
             ],
             "angle": 9110151,
+            "frame": 56,
             "age": 53,
             "remove": false
           }
@@ -23652,6 +24171,7 @@
               0
             ],
             "angle": 11591239,
+            "frame": 55,
             "age": 52,
             "remove": false
           }
@@ -23687,6 +24207,7 @@
               0
             ],
             "angle": 9270560,
+            "frame": 55,
             "age": 53,
             "remove": false
           }
@@ -23722,6 +24243,7 @@
               0
             ],
             "angle": 9270560,
+            "frame": 55,
             "age": 54,
             "remove": false
           }
@@ -23788,6 +24310,7 @@
               -1212
             ],
             "angle": 7701806,
+            "frame": 56,
             "age": 53,
             "remove": false
           }
@@ -23823,6 +24346,7 @@
               -1212
             ],
             "angle": 7701806,
+            "frame": 54,
             "age": 54,
             "remove": false
           }
@@ -23858,6 +24382,7 @@
               -1212
             ],
             "angle": 7701806,
+            "frame": 55,
             "age": 55,
             "remove": false
           }
@@ -23924,6 +24449,7 @@
               0
             ],
             "angle": 9910640,
+            "frame": 55,
             "age": 54,
             "remove": false
           }
@@ -23959,6 +24485,7 @@
               0
             ],
             "angle": 9910640,
+            "frame": 55,
             "age": 55,
             "remove": false
           }
@@ -23994,6 +24521,7 @@
               0
             ],
             "angle": 9910640,
+            "frame": 55,
             "age": 56,
             "remove": false
           }
@@ -24060,6 +24588,7 @@
               -1212
             ],
             "angle": 653329,
+            "frame": 55,
             "age": 55,
             "remove": false
           }
@@ -24095,6 +24624,7 @@
               -1212
             ],
             "angle": 653329,
+            "frame": 56,
             "age": 56,
             "remove": false
           }
@@ -24130,6 +24660,7 @@
               -1212
             ],
             "angle": 653329,
+            "frame": 54,
             "age": 57,
             "remove": false
           }
@@ -24196,6 +24727,7 @@
               0
             ],
             "angle": 6919911,
+            "frame": 55,
             "age": 56,
             "remove": false
           }
@@ -24231,6 +24763,7 @@
               0
             ],
             "angle": 6919911,
+            "frame": 55,
             "age": 57,
             "remove": false
           }
@@ -24266,6 +24799,7 @@
               0
             ],
             "angle": 6919911,
+            "frame": 55,
             "age": 58,
             "remove": false
           }
@@ -24332,6 +24866,7 @@
               -1212
             ],
             "angle": 2612264,
+            "frame": 54,
             "age": 57,
             "remove": false
           }
@@ -24367,6 +24902,7 @@
               -1212
             ],
             "angle": 2612264,
+            "frame": 55,
             "age": 58,
             "remove": false
           }
@@ -24402,6 +24938,7 @@
               -1212
             ],
             "angle": 2612264,
+            "frame": 56,
             "age": 59,
             "remove": false
           }
@@ -24468,6 +25005,7 @@
               0
             ],
             "angle": 4623495,
+            "frame": 55,
             "age": 58,
             "remove": false
           }
@@ -24503,6 +25041,7 @@
               0
             ],
             "angle": 4623495,
+            "frame": 55,
             "age": 59,
             "remove": false
           }
@@ -24538,6 +25077,7 @@
               0
             ],
             "angle": 4623495,
+            "frame": 55,
             "age": 60,
             "remove": false
           }
@@ -24604,6 +25144,7 @@
               -1212
             ],
             "angle": 5091504,
+            "frame": 56,
             "age": 59,
             "remove": false
           }
@@ -24639,6 +25180,7 @@
               -1212
             ],
             "angle": 5091504,
+            "frame": 54,
             "age": 60,
             "remove": false
           }
@@ -24674,6 +25216,7 @@
               -1212
             ],
             "angle": 5091504,
+            "frame": 55,
             "age": 61,
             "remove": false
           }
@@ -24740,6 +25283,7 @@
               0
             ],
             "angle": 13418555,
+            "frame": 55,
             "age": 60,
             "remove": false
           }
@@ -24775,6 +25319,7 @@
               0
             ],
             "angle": 13418555,
+            "frame": 55,
             "age": 61,
             "remove": true
           }
@@ -24841,6 +25386,7 @@
               -1212
             ],
             "angle": 10230090,
+            "frame": 55,
             "age": 61,
             "remove": false
           }
@@ -24876,6 +25422,7 @@
               -1212
             ],
             "angle": 10230090,
+            "frame": 56,
             "age": 62,
             "remove": false
           }
@@ -24911,6 +25458,7 @@
               -1212
             ],
             "angle": 10230090,
+            "frame": 54,
             "age": 63,
             "remove": false
           }
@@ -24977,6 +25525,7 @@
               0
             ],
             "angle": 6736630,
+            "frame": 55,
             "age": 62,
             "remove": true
           }
@@ -25043,6 +25592,7 @@
               -1212
             ],
             "angle": 14421028,
+            "frame": 55,
             "age": 1,
             "remove": false
           }
@@ -25078,6 +25628,7 @@
               -1212
             ],
             "angle": 14421028,
+            "frame": 56,
             "age": 2,
             "remove": false
           }
@@ -25113,6 +25664,7 @@
               -1212
             ],
             "angle": 14421028,
+            "frame": 54,
             "age": 3,
             "remove": false
           }
@@ -25179,6 +25731,7 @@
               0
             ],
             "angle": 7698717,
+            "frame": 55,
             "age": 2,
             "remove": false
           }
@@ -25214,6 +25767,7 @@
               0
             ],
             "angle": 7698717,
+            "frame": 55,
             "age": 3,
             "remove": false
           }
@@ -25249,6 +25803,7 @@
               0
             ],
             "angle": 7698717,
+            "frame": 55,
             "age": 4,
             "remove": false
           }
@@ -25315,6 +25870,7 @@
               -1212
             ],
             "angle": 3926033,
+            "frame": 54,
             "age": 3,
             "remove": false
           }
@@ -25350,6 +25906,7 @@
               -1212
             ],
             "angle": 3926033,
+            "frame": 55,
             "age": 4,
             "remove": false
           }
@@ -25385,6 +25942,7 @@
               -1212
             ],
             "angle": 3926033,
+            "frame": 56,
             "age": 5,
             "remove": false
           }
@@ -25451,6 +26009,7 @@
               0
             ],
             "angle": 4722527,
+            "frame": 55,
             "age": 4,
             "remove": false
           }
@@ -25486,6 +26045,7 @@
               0
             ],
             "angle": 4722527,
+            "frame": 55,
             "age": 5,
             "remove": false
           }
@@ -25521,6 +26081,7 @@
               0
             ],
             "angle": 4722527,
+            "frame": 55,
             "age": 6,
             "remove": false
           }
@@ -25587,6 +26148,7 @@
               -1212
             ],
             "angle": 10554931,
+            "frame": 56,
             "age": 5,
             "remove": false
           }
@@ -25622,6 +26184,7 @@
               -1212
             ],
             "angle": 10554931,
+            "frame": 54,
             "age": 6,
             "remove": false
           }
@@ -25657,6 +26220,7 @@
               -1212
             ],
             "angle": 10554931,
+            "frame": 55,
             "age": 7,
             "remove": false
           }
@@ -25723,6 +26287,7 @@
               0
             ],
             "angle": 4345710,
+            "frame": 55,
             "age": 6,
             "remove": false
           }
@@ -25758,6 +26323,7 @@
               0
             ],
             "angle": 1625308,
+            "frame": 55,
             "age": 7,
             "remove": false
           }
@@ -25793,6 +26359,7 @@
               0
             ],
             "angle": 1625308,
+            "frame": 55,
             "age": 8,
             "remove": false
           }
@@ -25859,6 +26426,7 @@
               -1212
             ],
             "angle": 14245966,
+            "frame": 55,
             "age": 7,
             "remove": false
           }
@@ -25894,6 +26462,7 @@
               -1212
             ],
             "angle": 14245966,
+            "frame": 56,
             "age": 8,
             "remove": false
           }
@@ -25929,6 +26498,7 @@
               -1212
             ],
             "angle": 14245966,
+            "frame": 54,
             "age": 9,
             "remove": false
           }
@@ -25995,6 +26565,7 @@
               0
             ],
             "angle": 6341065,
+            "frame": 55,
             "age": 8,
             "remove": false
           }
@@ -26030,6 +26601,7 @@
               0
             ],
             "angle": 6341065,
+            "frame": 55,
             "age": 9,
             "remove": false
           }
@@ -26065,6 +26637,7 @@
               0
             ],
             "angle": 6341065,
+            "frame": 55,
             "age": 10,
             "remove": false
           }
@@ -26131,6 +26704,7 @@
               -1212
             ],
             "angle": 13567789,
+            "frame": 54,
             "age": 9,
             "remove": false
           }
@@ -26166,6 +26740,7 @@
               -1212
             ],
             "angle": 13567789,
+            "frame": 55,
             "age": 10,
             "remove": false
           }
@@ -26201,6 +26776,7 @@
               -1212
             ],
             "angle": 13567789,
+            "frame": 56,
             "age": 11,
             "remove": false
           }
@@ -26267,6 +26843,7 @@
               0
             ],
             "angle": 12753650,
+            "frame": 55,
             "age": 10,
             "remove": false
           }
@@ -26302,6 +26879,7 @@
               0
             ],
             "angle": 12753650,
+            "frame": 55,
             "age": 11,
             "remove": false
           }
@@ -26337,6 +26915,7 @@
               0
             ],
             "angle": 12753650,
+            "frame": 55,
             "age": 12,
             "remove": false
           }
@@ -26403,6 +26982,7 @@
               -1212
             ],
             "angle": 6457679,
+            "frame": 56,
             "age": 11,
             "remove": false
           }
@@ -26438,6 +27018,7 @@
               -1212
             ],
             "angle": 6457679,
+            "frame": 54,
             "age": 12,
             "remove": false
           }
@@ -26473,6 +27054,7 @@
               -1212
             ],
             "angle": 6457679,
+            "frame": 55,
             "age": 13,
             "remove": false
           }
@@ -26539,6 +27121,7 @@
               0
             ],
             "angle": 6099558,
+            "frame": 55,
             "age": 12,
             "remove": false
           }
@@ -26574,6 +27157,7 @@
               0
             ],
             "angle": 6099558,
+            "frame": 55,
             "age": 13,
             "remove": false
           }
@@ -26609,6 +27193,7 @@
               0
             ],
             "angle": 6099558,
+            "frame": 55,
             "age": 14,
             "remove": false
           }
@@ -26675,6 +27260,7 @@
               -1212
             ],
             "angle": 5508842,
+            "frame": 55,
             "age": 13,
             "remove": false
           }
@@ -26710,6 +27296,7 @@
               -1212
             ],
             "angle": 5508842,
+            "frame": 56,
             "age": 14,
             "remove": false
           }
@@ -26745,6 +27332,7 @@
               -1212
             ],
             "angle": 5508842,
+            "frame": 54,
             "age": 15,
             "remove": false
           }
@@ -26811,6 +27399,7 @@
               0
             ],
             "angle": 6267712,
+            "frame": 55,
             "age": 14,
             "remove": false
           }
@@ -26846,6 +27435,7 @@
               0
             ],
             "angle": 8343356,
+            "frame": 55,
             "age": 15,
             "remove": false
           }
@@ -26881,6 +27471,7 @@
               0
             ],
             "angle": 8343356,
+            "frame": 55,
             "age": 16,
             "remove": false
           }
@@ -26947,6 +27538,7 @@
               -1212
             ],
             "angle": 7279045,
+            "frame": 54,
             "age": 15,
             "remove": false
           }
@@ -26982,6 +27574,7 @@
               -1212
             ],
             "angle": 7279045,
+            "frame": 55,
             "age": 16,
             "remove": false
           }
@@ -27017,6 +27610,7 @@
               -1212
             ],
             "angle": 7279045,
+            "frame": 56,
             "age": 17,
             "remove": false
           }
@@ -27083,6 +27677,7 @@
               0
             ],
             "angle": 1599440,
+            "frame": 55,
             "age": 16,
             "remove": false
           }
@@ -27118,6 +27713,7 @@
               0
             ],
             "angle": 1599440,
+            "frame": 55,
             "age": 17,
             "remove": false
           }
@@ -27153,6 +27749,7 @@
               0
             ],
             "angle": 1599440,
+            "frame": 55,
             "age": 18,
             "remove": false
           }
@@ -27219,6 +27816,7 @@
               -1212
             ],
             "angle": 1428320,
+            "frame": 56,
             "age": 17,
             "remove": false
           }
@@ -27254,6 +27852,7 @@
               -1212
             ],
             "angle": 1428320,
+            "frame": 54,
             "age": 18,
             "remove": false
           }
@@ -27289,6 +27888,7 @@
               -1212
             ],
             "angle": 1428320,
+            "frame": 55,
             "age": 19,
             "remove": false
           }
@@ -27355,6 +27955,7 @@
               0
             ],
             "angle": 6209969,
+            "frame": 55,
             "age": 18,
             "remove": false
           }
@@ -27390,6 +27991,7 @@
               0
             ],
             "angle": 6209969,
+            "frame": 55,
             "age": 19,
             "remove": false
           }
@@ -27425,6 +28027,7 @@
               0
             ],
             "angle": 6209969,
+            "frame": 55,
             "age": 20,
             "remove": false
           }
@@ -27491,6 +28094,7 @@
               -1212
             ],
             "angle": 9882000,
+            "frame": 55,
             "age": 19,
             "remove": false
           }
@@ -27526,6 +28130,7 @@
               -1212
             ],
             "angle": 9882000,
+            "frame": 56,
             "age": 20,
             "remove": false
           }
@@ -27561,6 +28166,7 @@
               -1212
             ],
             "angle": 9882000,
+            "frame": 54,
             "age": 21,
             "remove": true
           }
@@ -27627,6 +28233,7 @@
               0
             ],
             "angle": 11047515,
+            "frame": 55,
             "age": 20,
             "remove": false
           }
@@ -27662,6 +28269,7 @@
               0
             ],
             "angle": 11047515,
+            "frame": 55,
             "age": 21,
             "remove": false
           }
@@ -27697,6 +28305,7 @@
               0
             ],
             "angle": 11047515,
+            "frame": 55,
             "age": 22,
             "remove": false
           }
@@ -27763,6 +28372,7 @@
               -1212
             ],
             "angle": 10660604,
+            "frame": 54,
             "age": 21,
             "remove": false
           }
@@ -27798,6 +28408,7 @@
               -1212
             ],
             "angle": 10660604,
+            "frame": 55,
             "age": 22,
             "remove": false
           }
@@ -27833,6 +28444,7 @@
               -1212
             ],
             "angle": 10660604,
+            "frame": 56,
             "age": 23,
             "remove": false
           }
@@ -27899,6 +28511,7 @@
               0
             ],
             "angle": 3317230,
+            "frame": 55,
             "age": 22,
             "remove": false
           }
@@ -27934,6 +28547,7 @@
               0
             ],
             "angle": 3317230,
+            "frame": 55,
             "age": 23,
             "remove": false
           }
@@ -27969,6 +28583,7 @@
               0
             ],
             "angle": 3317230,
+            "frame": 55,
             "age": 24,
             "remove": false
           }
@@ -28035,6 +28650,7 @@
               -1212
             ],
             "angle": 12283348,
+            "frame": 56,
             "age": 23,
             "remove": false
           }
@@ -28070,6 +28686,7 @@
               -1212
             ],
             "angle": 12283348,
+            "frame": 54,
             "age": 24,
             "remove": false
           }
@@ -28105,6 +28722,7 @@
               -1212
             ],
             "angle": 12283348,
+            "frame": 55,
             "age": 25,
             "remove": false
           }
@@ -28171,6 +28789,7 @@
               0
             ],
             "angle": 5393393,
+            "frame": 55,
             "age": 24,
             "remove": false
           }
@@ -28206,6 +28825,7 @@
               0
             ],
             "angle": 5393393,
+            "frame": 55,
             "age": 25,
             "remove": false
           }
@@ -28241,6 +28861,7 @@
               0
             ],
             "angle": 5393393,
+            "frame": 55,
             "age": 26,
             "remove": false
           }
@@ -28307,6 +28928,7 @@
               -1212
             ],
             "angle": 6533919,
+            "frame": 55,
             "age": 25,
             "remove": false
           }
@@ -28342,6 +28964,7 @@
               -1212
             ],
             "angle": 6533919,
+            "frame": 56,
             "age": 26,
             "remove": false
           }
@@ -28377,6 +29000,7 @@
               -1212
             ],
             "angle": 6533919,
+            "frame": 54,
             "age": 27,
             "remove": false
           }
@@ -28443,6 +29067,7 @@
               0
             ],
             "angle": 12999755,
+            "frame": 55,
             "age": 26,
             "remove": false
           }
@@ -28478,6 +29103,7 @@
               0
             ],
             "angle": 12999755,
+            "frame": 55,
             "age": 27,
             "remove": false
           }
@@ -28513,6 +29139,7 @@
               0
             ],
             "angle": 12999755,
+            "frame": 55,
             "age": 28,
             "remove": false
           }
@@ -28579,6 +29206,7 @@
               -1212
             ],
             "angle": 11527885,
+            "frame": 54,
             "age": 27,
             "remove": false
           }
@@ -28614,6 +29242,7 @@
               -1212
             ],
             "angle": 11527885,
+            "frame": 55,
             "age": 28,
             "remove": false
           }
@@ -28649,6 +29278,7 @@
               -1212
             ],
             "angle": 11527885,
+            "frame": 56,
             "age": 29,
             "remove": false
           }
@@ -28715,6 +29345,7 @@
               0
             ],
             "angle": 12139884,
+            "frame": 55,
             "age": 28,
             "remove": false
           }
@@ -28750,6 +29381,7 @@
               0
             ],
             "angle": 12139884,
+            "frame": 55,
             "age": 29,
             "remove": false
           }
@@ -28785,6 +29417,7 @@
               0
             ],
             "angle": 12139884,
+            "frame": 55,
             "age": 30,
             "remove": false
           }
@@ -28851,6 +29484,7 @@
               -1212
             ],
             "angle": 4755144,
+            "frame": 56,
             "age": 29,
             "remove": false
           }
@@ -28886,6 +29520,7 @@
               -1212
             ],
             "angle": 4755144,
+            "frame": 54,
             "age": 30,
             "remove": false
           }
@@ -28921,6 +29556,7 @@
               -1212
             ],
             "angle": 4755144,
+            "frame": 55,
             "age": 31,
             "remove": false
           }
@@ -28987,6 +29623,7 @@
               0
             ],
             "angle": 9621914,
+            "frame": 55,
             "age": 30,
             "remove": false
           }
@@ -29022,6 +29659,7 @@
               0
             ],
             "angle": 9621914,
+            "frame": 55,
             "age": 31,
             "remove": false
           }
@@ -29057,6 +29695,7 @@
               0
             ],
             "angle": 9621914,
+            "frame": 55,
             "age": 32,
             "remove": false
           }
@@ -29123,6 +29762,7 @@
               -1212
             ],
             "angle": 14080905,
+            "frame": 55,
             "age": 31,
             "remove": false
           }
@@ -29158,6 +29798,7 @@
               -1212
             ],
             "angle": 14080905,
+            "frame": 56,
             "age": 32,
             "remove": false
           }
@@ -29193,6 +29834,7 @@
               -1212
             ],
             "angle": 14080905,
+            "frame": 54,
             "age": 33,
             "remove": false
           }
@@ -29259,6 +29901,7 @@
               0
             ],
             "angle": 461094,
+            "frame": 55,
             "age": 32,
             "remove": false
           }
@@ -29294,6 +29937,7 @@
               0
             ],
             "angle": 461094,
+            "frame": 55,
             "age": 33,
             "remove": false
           }
@@ -29329,6 +29973,7 @@
               0
             ],
             "angle": 461094,
+            "frame": 55,
             "age": 34,
             "remove": false
           }
@@ -29395,6 +30040,7 @@
               -1212
             ],
             "angle": 3511693,
+            "frame": 54,
             "age": 33,
             "remove": false
           }
@@ -29430,6 +30076,7 @@
               -1212
             ],
             "angle": 3511693,
+            "frame": 55,
             "age": 34,
             "remove": false
           }
@@ -29465,6 +30112,7 @@
               -1212
             ],
             "angle": 3511693,
+            "frame": 56,
             "age": 35,
             "remove": false
           }
@@ -29531,6 +30179,7 @@
               0
             ],
             "angle": 1234051,
+            "frame": 55,
             "age": 34,
             "remove": false
           }
@@ -29566,6 +30215,7 @@
               0
             ],
             "angle": 1234051,
+            "frame": 55,
             "age": 35,
             "remove": false
           }
@@ -29601,6 +30251,7 @@
               0
             ],
             "angle": 1234051,
+            "frame": 55,
             "age": 36,
             "remove": false
           }
@@ -29667,6 +30318,7 @@
               -1212
             ],
             "angle": 599096,
+            "frame": 56,
             "age": 35,
             "remove": false
           }
@@ -29702,6 +30354,7 @@
               -1212
             ],
             "angle": 599096,
+            "frame": 54,
             "age": 36,
             "remove": false
           }
@@ -29737,6 +30390,7 @@
               -1212
             ],
             "angle": 599096,
+            "frame": 55,
             "age": 37,
             "remove": false
           }
@@ -29803,6 +30457,7 @@
               0
             ],
             "angle": 13648741,
+            "frame": 55,
             "age": 36,
             "remove": false
           }
@@ -29838,6 +30493,7 @@
               0
             ],
             "angle": 13648741,
+            "frame": 55,
             "age": 37,
             "remove": false
           }
@@ -29873,6 +30529,7 @@
               0
             ],
             "angle": 13648741,
+            "frame": 55,
             "age": 38,
             "remove": false
           }
@@ -29939,6 +30596,7 @@
               -1212
             ],
             "angle": 14840210,
+            "frame": 55,
             "age": 37,
             "remove": false
           }
@@ -29974,6 +30632,7 @@
               -1212
             ],
             "angle": 14840210,
+            "frame": 56,
             "age": 38,
             "remove": false
           }
@@ -30009,6 +30668,7 @@
               -1212
             ],
             "angle": 14840210,
+            "frame": 54,
             "age": 39,
             "remove": false
           }
@@ -30075,6 +30735,7 @@
               0
             ],
             "angle": 7351795,
+            "frame": 55,
             "age": 38,
             "remove": false
           }
@@ -30110,6 +30771,7 @@
               0
             ],
             "angle": 7351795,
+            "frame": 55,
             "age": 39,
             "remove": false
           }
@@ -30145,6 +30807,7 @@
               0
             ],
             "angle": 7351795,
+            "frame": 55,
             "age": 40,
             "remove": false
           }
@@ -30211,6 +30874,7 @@
               -1212
             ],
             "angle": 4945975,
+            "frame": 54,
             "age": 39,
             "remove": false
           }
@@ -30246,6 +30910,7 @@
               -1212
             ],
             "angle": 4945975,
+            "frame": 55,
             "age": 40,
             "remove": false
           }
@@ -30281,6 +30946,7 @@
               -1212
             ],
             "angle": 4945975,
+            "frame": 56,
             "age": 41,
             "remove": false
           }
@@ -30347,6 +31013,7 @@
               0
             ],
             "angle": 11526060,
+            "frame": 55,
             "age": 40,
             "remove": false
           }
@@ -30382,6 +31049,7 @@
               0
             ],
             "angle": 11526060,
+            "frame": 55,
             "age": 41,
             "remove": false
           }
@@ -30417,6 +31085,7 @@
               0
             ],
             "angle": 11526060,
+            "frame": 55,
             "age": 42,
             "remove": false
           }
@@ -30483,6 +31152,7 @@
               -1212
             ],
             "angle": 12416416,
+            "frame": 56,
             "age": 41,
             "remove": false
           }
@@ -30518,6 +31188,7 @@
               -1212
             ],
             "angle": 12416416,
+            "frame": 54,
             "age": 42,
             "remove": false
           }
@@ -30553,6 +31224,7 @@
               -1212
             ],
             "angle": 12416416,
+            "frame": 55,
             "age": 43,
             "remove": false
           }
@@ -30619,6 +31291,7 @@
               0
             ],
             "angle": 5571765,
+            "frame": 55,
             "age": 42,
             "remove": false
           }
@@ -30654,6 +31327,7 @@
               0
             ],
             "angle": 5571765,
+            "frame": 55,
             "age": 43,
             "remove": false
           }
@@ -30689,6 +31363,7 @@
               0
             ],
             "angle": 5571765,
+            "frame": 55,
             "age": 44,
             "remove": false
           }
@@ -30755,6 +31430,7 @@
               -1212
             ],
             "angle": 6744365,
+            "frame": 55,
             "age": 43,
             "remove": false
           }
@@ -30790,6 +31466,7 @@
               -1212
             ],
             "angle": 6744365,
+            "frame": 56,
             "age": 44,
             "remove": false
           }
@@ -30825,6 +31502,7 @@
               -1212
             ],
             "angle": 6744365,
+            "frame": 54,
             "age": 45,
             "remove": false
           }
@@ -30891,6 +31569,7 @@
               0
             ],
             "angle": 6663756,
+            "frame": 55,
             "age": 44,
             "remove": false
           }
@@ -30926,6 +31605,7 @@
               0
             ],
             "angle": 6663756,
+            "frame": 55,
             "age": 45,
             "remove": false
           }
@@ -30961,6 +31641,7 @@
               0
             ],
             "angle": 6663756,
+            "frame": 55,
             "age": 46,
             "remove": false
           }
@@ -31027,6 +31708,7 @@
               -1212
             ],
             "angle": 3819605,
+            "frame": 54,
             "age": 45,
             "remove": false
           }
@@ -31062,6 +31744,7 @@
               -1212
             ],
             "angle": 3819605,
+            "frame": 55,
             "age": 46,
             "remove": false
           }
@@ -31097,6 +31780,7 @@
               -1212
             ],
             "angle": 3819605,
+            "frame": 56,
             "age": 47,
             "remove": false
           }
@@ -31163,6 +31847,7 @@
               0
             ],
             "angle": 4488895,
+            "frame": 55,
             "age": 46,
             "remove": false
           }
@@ -31198,6 +31883,7 @@
               0
             ],
             "angle": 4488895,
+            "frame": 55,
             "age": 47,
             "remove": false
           }
@@ -31233,6 +31919,7 @@
               0
             ],
             "angle": 4488895,
+            "frame": 55,
             "age": 48,
             "remove": false
           }
@@ -31299,6 +31986,7 @@
               -1212
             ],
             "angle": 2893676,
+            "frame": 56,
             "age": 47,
             "remove": false
           }
@@ -31334,6 +32022,7 @@
               -1212
             ],
             "angle": 2893676,
+            "frame": 54,
             "age": 48,
             "remove": false
           }
@@ -31369,6 +32058,7 @@
               -1212
             ],
             "angle": 2893676,
+            "frame": 55,
             "age": 49,
             "remove": false
           }
@@ -31435,6 +32125,7 @@
               0
             ],
             "angle": 2102266,
+            "frame": 55,
             "age": 48,
             "remove": false
           }
@@ -31470,6 +32161,7 @@
               0
             ],
             "angle": 2102266,
+            "frame": 55,
             "age": 49,
             "remove": false
           }
@@ -31505,6 +32197,7 @@
               0
             ],
             "angle": 2102266,
+            "frame": 55,
             "age": 50,
             "remove": false
           }
@@ -31571,6 +32264,7 @@
               -1212
             ],
             "angle": 11243272,
+            "frame": 55,
             "age": 49,
             "remove": false
           }
@@ -31606,6 +32300,7 @@
               -1212
             ],
             "angle": 11243272,
+            "frame": 56,
             "age": 50,
             "remove": false
           }
@@ -31641,6 +32336,7 @@
               -1212
             ],
             "angle": 11243272,
+            "frame": 54,
             "age": 51,
             "remove": false
           }
@@ -31707,6 +32403,7 @@
               0
             ],
             "angle": 2100136,
+            "frame": 55,
             "age": 50,
             "remove": false
           }
@@ -31742,6 +32439,7 @@
               0
             ],
             "angle": 2100136,
+            "frame": 55,
             "age": 51,
             "remove": false
           }
@@ -31777,6 +32475,7 @@
               0
             ],
             "angle": 2100136,
+            "frame": 55,
             "age": 52,
             "remove": false
           }
@@ -31843,6 +32542,7 @@
               -1212
             ],
             "angle": 15597357,
+            "frame": 54,
             "age": 51,
             "remove": false
           }
@@ -31878,6 +32578,7 @@
               -1212
             ],
             "angle": 15597357,
+            "frame": 55,
             "age": 52,
             "remove": false
           }
@@ -31913,6 +32614,7 @@
               -1212
             ],
             "angle": 15597357,
+            "frame": 56,
             "age": 53,
             "remove": false
           }
@@ -31979,6 +32681,7 @@
               0
             ],
             "angle": 5482291,
+            "frame": 55,
             "age": 52,
             "remove": false
           }
@@ -32014,6 +32717,7 @@
               0
             ],
             "angle": 5482291,
+            "frame": 55,
             "age": 53,
             "remove": false
           }
@@ -32049,6 +32753,7 @@
               0
             ],
             "angle": 5482291,
+            "frame": 55,
             "age": 54,
             "remove": false
           }
@@ -32115,6 +32820,7 @@
               -1212
             ],
             "angle": 13763715,
+            "frame": 56,
             "age": 53,
             "remove": false
           }
@@ -32150,6 +32856,7 @@
               -1212
             ],
             "angle": 13763715,
+            "frame": 54,
             "age": 54,
             "remove": false
           }
@@ -32185,6 +32892,7 @@
               -1212
             ],
             "angle": 13763715,
+            "frame": 55,
             "age": 55,
             "remove": false
           }
@@ -32251,6 +32959,7 @@
               0
             ],
             "angle": 6592382,
+            "frame": 55,
             "age": 54,
             "remove": false
           }
@@ -32286,6 +32995,7 @@
               0
             ],
             "angle": 8598975,
+            "frame": 55,
             "age": 55,
             "remove": false
           }
@@ -32321,6 +33031,7 @@
               0
             ],
             "angle": 8598975,
+            "frame": 55,
             "age": 56,
             "remove": false
           }
@@ -32387,6 +33098,7 @@
               -1212
             ],
             "angle": 556581,
+            "frame": 55,
             "age": 55,
             "remove": false
           }
@@ -32422,6 +33134,7 @@
               -1212
             ],
             "angle": 556581,
+            "frame": 56,
             "age": 56,
             "remove": false
           }
@@ -32457,6 +33170,7 @@
               -1212
             ],
             "angle": 556581,
+            "frame": 54,
             "age": 57,
             "remove": false
           }
@@ -32523,6 +33237,7 @@
               0
             ],
             "angle": 10047291,
+            "frame": 55,
             "age": 56,
             "remove": false
           }
@@ -32558,6 +33273,7 @@
               0
             ],
             "angle": 10047291,
+            "frame": 55,
             "age": 57,
             "remove": false
           }
@@ -32593,6 +33309,7 @@
               0
             ],
             "angle": 10047291,
+            "frame": 55,
             "age": 58,
             "remove": false
           }
@@ -32659,6 +33376,7 @@
               -1212
             ],
             "angle": 13229661,
+            "frame": 54,
             "age": 57,
             "remove": false
           }
@@ -32694,6 +33412,7 @@
               -1212
             ],
             "angle": 13229661,
+            "frame": 55,
             "age": 58,
             "remove": false
           }
@@ -32729,6 +33448,7 @@
               -1212
             ],
             "angle": 13229661,
+            "frame": 56,
             "age": 59,
             "remove": false
           }
@@ -32795,6 +33515,7 @@
               0
             ],
             "angle": 6308645,
+            "frame": 55,
             "age": 58,
             "remove": false
           }
@@ -32830,6 +33551,7 @@
               0
             ],
             "angle": 6308645,
+            "frame": 55,
             "age": 59,
             "remove": false
           }
@@ -32865,6 +33587,7 @@
               0
             ],
             "angle": 6308645,
+            "frame": 55,
             "age": 60,
             "remove": false
           }
@@ -32931,6 +33654,7 @@
               -1212
             ],
             "angle": 8367892,
+            "frame": 56,
             "age": 59,
             "remove": false
           }
@@ -32966,6 +33690,7 @@
               -1212
             ],
             "angle": 8367892,
+            "frame": 54,
             "age": 60,
             "remove": false
           }
@@ -33001,6 +33726,7 @@
               -1212
             ],
             "angle": 8367892,
+            "frame": 55,
             "age": 61,
             "remove": false
           }
@@ -33067,6 +33793,7 @@
               0
             ],
             "angle": 824744,
+            "frame": 55,
             "age": 60,
             "remove": false
           }
@@ -33102,6 +33829,7 @@
               0
             ],
             "angle": 824744,
+            "frame": 55,
             "age": 61,
             "remove": true
           }
@@ -33168,6 +33896,7 @@
               -1212
             ],
             "angle": 7464701,
+            "frame": 55,
             "age": 61,
             "remove": false
           }
@@ -33203,6 +33932,7 @@
               -1212
             ],
             "angle": 7464701,
+            "frame": 56,
             "age": 62,
             "remove": false
           }
@@ -33238,6 +33968,7 @@
               -1212
             ],
             "angle": 7464701,
+            "frame": 54,
             "age": 63,
             "remove": false
           }
@@ -33304,6 +34035,7 @@
               0
             ],
             "angle": 9410643,
+            "frame": 55,
             "age": 62,
             "remove": true
           }
@@ -33370,6 +34102,7 @@
               -1212
             ],
             "angle": 7696977,
+            "frame": 55,
             "age": 1,
             "remove": false
           }
@@ -33405,6 +34138,7 @@
               -1212
             ],
             "angle": 7696977,
+            "frame": 56,
             "age": 2,
             "remove": false
           }
@@ -33440,6 +34174,7 @@
               -1212
             ],
             "angle": 7696977,
+            "frame": 54,
             "age": 3,
             "remove": false
           }
@@ -33506,6 +34241,7 @@
               0
             ],
             "angle": 4034031,
+            "frame": 55,
             "age": 2,
             "remove": false
           }
@@ -33541,6 +34277,7 @@
               0
             ],
             "angle": 4034031,
+            "frame": 55,
             "age": 3,
             "remove": false
           }
@@ -33576,6 +34313,7 @@
               0
             ],
             "angle": 4034031,
+            "frame": 55,
             "age": 4,
             "remove": false
           }
@@ -33642,6 +34380,7 @@
               -1212
             ],
             "angle": 959513,
+            "frame": 54,
             "age": 3,
             "remove": false
           }
@@ -33677,6 +34416,7 @@
               -1212
             ],
             "angle": 959513,
+            "frame": 55,
             "age": 4,
             "remove": false
           }
@@ -33712,6 +34452,7 @@
               -1212
             ],
             "angle": 959513,
+            "frame": 56,
             "age": 5,
             "remove": false
           }
@@ -33778,6 +34519,7 @@
               0
             ],
             "angle": 6747144,
+            "frame": 55,
             "age": 4,
             "remove": false
           }
@@ -33813,6 +34555,7 @@
               0
             ],
             "angle": 6747144,
+            "frame": 55,
             "age": 5,
             "remove": false
           }
@@ -33848,6 +34591,7 @@
               0
             ],
             "angle": 6747144,
+            "frame": 55,
             "age": 6,
             "remove": false
           }
@@ -33914,6 +34658,7 @@
               -1212
             ],
             "angle": 9886956,
+            "frame": 56,
             "age": 5,
             "remove": false
           }
@@ -33949,6 +34694,7 @@
               -1212
             ],
             "angle": 9886956,
+            "frame": 54,
             "age": 6,
             "remove": false
           }
@@ -33984,6 +34730,7 @@
               -1212
             ],
             "angle": 9886956,
+            "frame": 55,
             "age": 7,
             "remove": false
           }
@@ -34050,6 +34797,7 @@
               0
             ],
             "angle": 11100237,
+            "frame": 55,
             "age": 6,
             "remove": false
           }
@@ -34085,6 +34833,7 @@
               0
             ],
             "angle": 11100237,
+            "frame": 55,
             "age": 7,
             "remove": false
           }
@@ -34120,6 +34869,7 @@
               0
             ],
             "angle": 11100237,
+            "frame": 55,
             "age": 8,
             "remove": false
           }
@@ -34186,6 +34936,7 @@
               -1212
             ],
             "angle": 3926348,
+            "frame": 55,
             "age": 7,
             "remove": false
           }
@@ -34221,6 +34972,7 @@
               -1212
             ],
             "angle": 3926348,
+            "frame": 56,
             "age": 8,
             "remove": false
           }
@@ -34256,6 +35008,7 @@
               -1212
             ],
             "angle": 3926348,
+            "frame": 54,
             "age": 9,
             "remove": false
           }
@@ -34322,6 +35075,7 @@
               0
             ],
             "angle": 7003897,
+            "frame": 55,
             "age": 8,
             "remove": false
           }
@@ -34357,6 +35111,7 @@
               0
             ],
             "angle": 7003897,
+            "frame": 55,
             "age": 9,
             "remove": false
           }
@@ -34392,6 +35147,7 @@
               0
             ],
             "angle": 7003897,
+            "frame": 55,
             "age": 10,
             "remove": false
           }
@@ -34458,6 +35214,7 @@
               -1212
             ],
             "angle": 9434670,
+            "frame": 54,
             "age": 9,
             "remove": false
           }
@@ -34493,6 +35250,7 @@
               -1212
             ],
             "angle": 9434670,
+            "frame": 55,
             "age": 10,
             "remove": false
           }
@@ -34528,6 +35286,7 @@
               -1212
             ],
             "angle": 9434670,
+            "frame": 56,
             "age": 11,
             "remove": false
           }
@@ -34594,6 +35353,7 @@
               0
             ],
             "angle": 5688359,
+            "frame": 55,
             "age": 10,
             "remove": false
           }
@@ -34629,6 +35389,7 @@
               0
             ],
             "angle": 5688359,
+            "frame": 55,
             "age": 11,
             "remove": false
           }
@@ -34664,6 +35425,7 @@
               0
             ],
             "angle": 5688359,
+            "frame": 55,
             "age": 12,
             "remove": false
           }
@@ -34730,6 +35492,7 @@
               -1212
             ],
             "angle": 461850,
+            "frame": 56,
             "age": 11,
             "remove": false
           }
@@ -34765,6 +35528,7 @@
               -1212
             ],
             "angle": 461850,
+            "frame": 54,
             "age": 12,
             "remove": false
           }
@@ -34800,6 +35564,7 @@
               -1212
             ],
             "angle": 461850,
+            "frame": 55,
             "age": 13,
             "remove": false
           }
@@ -34866,6 +35631,7 @@
               0
             ],
             "angle": 11031269,
+            "frame": 55,
             "age": 12,
             "remove": false
           }
@@ -34901,6 +35667,7 @@
               0
             ],
             "angle": 11031269,
+            "frame": 55,
             "age": 13,
             "remove": false
           }
@@ -34936,6 +35703,7 @@
               0
             ],
             "angle": 11031269,
+            "frame": 55,
             "age": 14,
             "remove": false
           }
@@ -35002,6 +35770,7 @@
               -1212
             ],
             "angle": 3600187,
+            "frame": 55,
             "age": 13,
             "remove": false
           }
@@ -35037,6 +35806,7 @@
               -1212
             ],
             "angle": 3600187,
+            "frame": 56,
             "age": 14,
             "remove": false
           }
@@ -35072,6 +35842,7 @@
               -1212
             ],
             "angle": 3600187,
+            "frame": 54,
             "age": 15,
             "remove": false
           }
@@ -35138,6 +35909,7 @@
               0
             ],
             "angle": 13809913,
+            "frame": 55,
             "age": 14,
             "remove": false
           }
@@ -35173,6 +35945,7 @@
               0
             ],
             "angle": 13809913,
+            "frame": 55,
             "age": 15,
             "remove": false
           }
@@ -35208,6 +35981,7 @@
               0
             ],
             "angle": 13809913,
+            "frame": 55,
             "age": 16,
             "remove": false
           }
@@ -35274,6 +36048,7 @@
               -1212
             ],
             "angle": 462664,
+            "frame": 54,
             "age": 15,
             "remove": false
           }
@@ -35309,6 +36084,7 @@
               -1212
             ],
             "angle": 462664,
+            "frame": 55,
             "age": 16,
             "remove": false
           }
@@ -35344,6 +36120,7 @@
               -1212
             ],
             "angle": 462664,
+            "frame": 56,
             "age": 17,
             "remove": false
           }
@@ -35410,6 +36187,7 @@
               0
             ],
             "angle": 4642710,
+            "frame": 55,
             "age": 16,
             "remove": false
           }
@@ -35445,6 +36223,7 @@
               0
             ],
             "angle": 4642710,
+            "frame": 55,
             "age": 17,
             "remove": false
           }
@@ -35480,6 +36259,7 @@
               0
             ],
             "angle": 4642710,
+            "frame": 55,
             "age": 18,
             "remove": false
           }
@@ -35546,6 +36326,7 @@
               -1212
             ],
             "angle": 10116490,
+            "frame": 56,
             "age": 17,
             "remove": false
           }
@@ -35581,6 +36362,7 @@
               -1212
             ],
             "angle": 10116490,
+            "frame": 54,
             "age": 18,
             "remove": false
           }
@@ -35616,6 +36398,7 @@
               -1212
             ],
             "angle": 10116490,
+            "frame": 55,
             "age": 19,
             "remove": false
           }
@@ -35682,6 +36465,7 @@
               0
             ],
             "angle": 3249170,
+            "frame": 55,
             "age": 18,
             "remove": false
           }
@@ -35717,6 +36501,7 @@
               0
             ],
             "angle": 3249170,
+            "frame": 55,
             "age": 19,
             "remove": false
           }
@@ -35752,6 +36537,7 @@
               0
             ],
             "angle": 3249170,
+            "frame": 55,
             "age": 20,
             "remove": false
           }
@@ -35818,6 +36604,7 @@
               -1212
             ],
             "angle": 15516978,
+            "frame": 55,
             "age": 19,
             "remove": false
           }
@@ -35853,6 +36640,7 @@
               -1212
             ],
             "angle": 15516978,
+            "frame": 56,
             "age": 20,
             "remove": false
           }
@@ -35888,6 +36676,7 @@
               -1212
             ],
             "angle": 15516978,
+            "frame": 54,
             "age": 21,
             "remove": false
           }
@@ -35954,6 +36743,7 @@
               0
             ],
             "angle": 7379004,
+            "frame": 55,
             "age": 20,
             "remove": false
           }
@@ -35989,6 +36779,7 @@
               0
             ],
             "angle": 7379004,
+            "frame": 55,
             "age": 21,
             "remove": false
           }
@@ -36024,6 +36815,7 @@
               0
             ],
             "angle": 7379004,
+            "frame": 55,
             "age": 22,
             "remove": false
           }
@@ -36090,6 +36882,7 @@
               -1212
             ],
             "angle": 15757920,
+            "frame": 54,
             "age": 21,
             "remove": false
           }
@@ -36125,6 +36918,7 @@
               -1212
             ],
             "angle": 15757920,
+            "frame": 55,
             "age": 22,
             "remove": false
           }
@@ -36160,6 +36954,7 @@
               -1212
             ],
             "angle": 15757920,
+            "frame": 56,
             "age": 23,
             "remove": false
           }
@@ -36226,6 +37021,7 @@
               0
             ],
             "angle": 3309453,
+            "frame": 55,
             "age": 22,
             "remove": false
           }
@@ -36261,6 +37057,7 @@
               0
             ],
             "angle": 3309453,
+            "frame": 55,
             "age": 23,
             "remove": false
           }
@@ -36296,6 +37093,7 @@
               0
             ],
             "angle": 3309453,
+            "frame": 55,
             "age": 24,
             "remove": false
           }
@@ -36362,6 +37160,7 @@
               -1212
             ],
             "angle": 8407196,
+            "frame": 56,
             "age": 23,
             "remove": false
           }
@@ -36397,6 +37196,7 @@
               -1212
             ],
             "angle": 8407196,
+            "frame": 54,
             "age": 24,
             "remove": false
           }
@@ -36432,6 +37232,7 @@
               -1212
             ],
             "angle": 8407196,
+            "frame": 55,
             "age": 25,
             "remove": false
           }
@@ -36498,6 +37299,7 @@
               0
             ],
             "angle": 10761064,
+            "frame": 55,
             "age": 24,
             "remove": false
           }
@@ -36533,6 +37335,7 @@
               0
             ],
             "angle": 9119326,
+            "frame": 55,
             "age": 25,
             "remove": false
           }
@@ -36568,6 +37371,7 @@
               0
             ],
             "angle": 9119326,
+            "frame": 55,
             "age": 26,
             "remove": false
           }
@@ -36634,6 +37438,7 @@
               -1212
             ],
             "angle": 12732838,
+            "frame": 55,
             "age": 25,
             "remove": false
           }
@@ -36669,6 +37474,7 @@
               -1212
             ],
             "angle": 12732838,
+            "frame": 56,
             "age": 26,
             "remove": false
           }
@@ -36704,6 +37510,7 @@
               -1212
             ],
             "angle": 12732838,
+            "frame": 54,
             "age": 27,
             "remove": false
           }
@@ -36770,6 +37577,7 @@
               0
             ],
             "angle": 16761864,
+            "frame": 55,
             "age": 26,
             "remove": false
           }
@@ -36805,6 +37613,7 @@
               0
             ],
             "angle": 16761864,
+            "frame": 55,
             "age": 27,
             "remove": false
           }
@@ -36840,6 +37649,7 @@
               0
             ],
             "angle": 16761864,
+            "frame": 55,
             "age": 28,
             "remove": false
           }
@@ -36906,6 +37716,7 @@
               -1212
             ],
             "angle": 6043248,
+            "frame": 54,
             "age": 27,
             "remove": false
           }
@@ -36941,6 +37752,7 @@
               -1212
             ],
             "angle": 6043248,
+            "frame": 55,
             "age": 28,
             "remove": false
           }
@@ -36976,6 +37788,7 @@
               -1212
             ],
             "angle": 6043248,
+            "frame": 56,
             "age": 29,
             "remove": false
           }
@@ -37042,6 +37855,7 @@
               0
             ],
             "angle": 7023610,
+            "frame": 55,
             "age": 28,
             "remove": false
           }
@@ -37077,6 +37891,7 @@
               0
             ],
             "angle": 7023610,
+            "frame": 55,
             "age": 29,
             "remove": false
           }
@@ -37112,6 +37927,7 @@
               0
             ],
             "angle": 7023610,
+            "frame": 55,
             "age": 30,
             "remove": false
           }
@@ -37178,6 +37994,7 @@
               -1212
             ],
             "angle": 12240527,
+            "frame": 56,
             "age": 29,
             "remove": false
           }
@@ -37213,6 +38030,7 @@
               -1212
             ],
             "angle": 12240527,
+            "frame": 54,
             "age": 30,
             "remove": false
           }
@@ -37248,6 +38066,7 @@
               -1212
             ],
             "angle": 12240527,
+            "frame": 55,
             "age": 31,
             "remove": false
           }
@@ -37314,6 +38133,7 @@
               0
             ],
             "angle": 16696651,
+            "frame": 55,
             "age": 30,
             "remove": false
           }
@@ -37349,6 +38169,7 @@
               0
             ],
             "angle": 16696651,
+            "frame": 55,
             "age": 31,
             "remove": false
           }
@@ -37384,6 +38205,7 @@
               0
             ],
             "angle": 16696651,
+            "frame": 55,
             "age": 32,
             "remove": false
           }
@@ -37450,6 +38272,7 @@
               -1212
             ],
             "angle": 11242185,
+            "frame": 55,
             "age": 31,
             "remove": false
           }
@@ -37485,6 +38308,7 @@
               -1212
             ],
             "angle": 11242185,
+            "frame": 56,
             "age": 32,
             "remove": false
           }
@@ -37520,6 +38344,7 @@
               -1212
             ],
             "angle": 11242185,
+            "frame": 54,
             "age": 33,
             "remove": false
           }
@@ -37586,6 +38411,7 @@
               0
             ],
             "angle": 11693640,
+            "frame": 55,
             "age": 32,
             "remove": false
           }
@@ -37621,6 +38447,7 @@
               0
             ],
             "angle": 11693640,
+            "frame": 55,
             "age": 33,
             "remove": false
           }
@@ -37656,6 +38483,7 @@
               0
             ],
             "angle": 11693640,
+            "frame": 55,
             "age": 34,
             "remove": false
           }
@@ -37722,6 +38550,7 @@
               -1212
             ],
             "angle": 14115254,
+            "frame": 54,
             "age": 33,
             "remove": false
           }
@@ -37757,6 +38586,7 @@
               -1212
             ],
             "angle": 14115254,
+            "frame": 55,
             "age": 34,
             "remove": false
           }
@@ -37792,6 +38622,7 @@
               -1212
             ],
             "angle": 14115254,
+            "frame": 56,
             "age": 35,
             "remove": true
           }
@@ -37858,6 +38689,7 @@
               0
             ],
             "angle": 1078327,
+            "frame": 55,
             "age": 34,
             "remove": false
           }
@@ -37893,6 +38725,7 @@
               0
             ],
             "angle": 1078327,
+            "frame": 55,
             "age": 35,
             "remove": false
           }
@@ -37928,6 +38761,7 @@
               0
             ],
             "angle": 1078327,
+            "frame": 55,
             "age": 36,
             "remove": false
           }
@@ -37994,6 +38828,7 @@
               -1212
             ],
             "angle": 14807819,
+            "frame": 56,
             "age": 35,
             "remove": false
           }
@@ -38029,6 +38864,7 @@
               -1212
             ],
             "angle": 14807819,
+            "frame": 54,
             "age": 36,
             "remove": false
           }
@@ -38064,6 +38900,7 @@
               -1212
             ],
             "angle": 14807819,
+            "frame": 55,
             "age": 37,
             "remove": false
           }
@@ -38130,6 +38967,7 @@
               0
             ],
             "angle": 1684848,
+            "frame": 55,
             "age": 36,
             "remove": false
           }
@@ -38165,6 +39003,7 @@
               0
             ],
             "angle": 1684848,
+            "frame": 55,
             "age": 37,
             "remove": false
           }
@@ -38200,6 +39039,7 @@
               0
             ],
             "angle": 1684848,
+            "frame": 55,
             "age": 38,
             "remove": false
           }
@@ -38266,6 +39106,7 @@
               -1212
             ],
             "angle": 16457907,
+            "frame": 55,
             "age": 37,
             "remove": false
           }
@@ -38301,6 +39142,7 @@
               -1212
             ],
             "angle": 16457907,
+            "frame": 56,
             "age": 38,
             "remove": false
           }
@@ -38336,6 +39178,7 @@
               -1212
             ],
             "angle": 16457907,
+            "frame": 54,
             "age": 39,
             "remove": false
           }
@@ -38402,6 +39245,7 @@
               0
             ],
             "angle": 7022660,
+            "frame": 55,
             "age": 38,
             "remove": false
           }
@@ -38437,6 +39281,7 @@
               0
             ],
             "angle": 7022660,
+            "frame": 55,
             "age": 39,
             "remove": false
           }
@@ -38472,6 +39317,7 @@
               0
             ],
             "angle": 7022660,
+            "frame": 55,
             "age": 40,
             "remove": false
           }
@@ -38538,6 +39384,7 @@
               -1212
             ],
             "angle": 8308266,
+            "frame": 54,
             "age": 39,
             "remove": false
           }
@@ -38573,6 +39420,7 @@
               -1212
             ],
             "angle": 8308266,
+            "frame": 55,
             "age": 40,
             "remove": false
           }
@@ -38608,6 +39456,7 @@
               -1212
             ],
             "angle": 8308266,
+            "frame": 56,
             "age": 41,
             "remove": false
           }
@@ -38674,6 +39523,7 @@
               0
             ],
             "angle": 13957053,
+            "frame": 55,
             "age": 40,
             "remove": false
           }
@@ -38709,6 +39559,7 @@
               0
             ],
             "angle": 13957053,
+            "frame": 55,
             "age": 41,
             "remove": false
           }
@@ -38744,6 +39595,7 @@
               0
             ],
             "angle": 13957053,
+            "frame": 55,
             "age": 42,
             "remove": false
           }
@@ -38810,6 +39662,7 @@
               -1212
             ],
             "angle": 12293209,
+            "frame": 56,
             "age": 41,
             "remove": false
           }
@@ -38845,6 +39698,7 @@
               -1212
             ],
             "angle": 12293209,
+            "frame": 54,
             "age": 42,
             "remove": false
           }
@@ -38880,6 +39734,7 @@
               -1212
             ],
             "angle": 12293209,
+            "frame": 55,
             "age": 43,
             "remove": false
           }
@@ -38946,6 +39801,7 @@
               0
             ],
             "angle": 16312059,
+            "frame": 55,
             "age": 42,
             "remove": false
           }
@@ -38981,6 +39837,7 @@
               0
             ],
             "angle": 16312059,
+            "frame": 55,
             "age": 43,
             "remove": false
           }
@@ -39016,6 +39873,7 @@
               0
             ],
             "angle": 16312059,
+            "frame": 55,
             "age": 44,
             "remove": false
           }
@@ -39082,6 +39940,7 @@
               -1212
             ],
             "angle": 11227109,
+            "frame": 55,
             "age": 43,
             "remove": false
           }
@@ -39117,6 +39976,7 @@
               -1212
             ],
             "angle": 11227109,
+            "frame": 56,
             "age": 44,
             "remove": false
           }
@@ -39152,6 +40012,7 @@
               -1212
             ],
             "angle": 11227109,
+            "frame": 54,
             "age": 45,
             "remove": false
           }
@@ -39218,6 +40079,7 @@
               0
             ],
             "angle": 16535430,
+            "frame": 55,
             "age": 44,
             "remove": false
           }
@@ -39253,6 +40115,7 @@
               0
             ],
             "angle": 16535430,
+            "frame": 55,
             "age": 45,
             "remove": false
           }
@@ -39288,6 +40151,7 @@
               0
             ],
             "angle": 16535430,
+            "frame": 55,
             "age": 46,
             "remove": false
           }
@@ -39354,6 +40218,7 @@
               -1212
             ],
             "angle": 6731152,
+            "frame": 54,
             "age": 45,
             "remove": false
           }
@@ -39389,6 +40254,7 @@
               -1212
             ],
             "angle": 6731152,
+            "frame": 55,
             "age": 46,
             "remove": false
           }
@@ -39424,6 +40290,7 @@
               -1212
             ],
             "angle": 6731152,
+            "frame": 56,
             "age": 47,
             "remove": false
           }
@@ -39490,6 +40357,7 @@
               0
             ],
             "angle": 3851240,
+            "frame": 55,
             "age": 46,
             "remove": false
           }
@@ -39525,6 +40393,7 @@
               0
             ],
             "angle": 3851240,
+            "frame": 55,
             "age": 47,
             "remove": false
           }
@@ -39560,6 +40429,7 @@
               0
             ],
             "angle": 3851240,
+            "frame": 55,
             "age": 48,
             "remove": false
           }
@@ -39626,6 +40496,7 @@
               -1212
             ],
             "angle": 13551057,
+            "frame": 56,
             "age": 47,
             "remove": false
           }
@@ -39661,6 +40532,7 @@
               -1212
             ],
             "angle": 13551057,
+            "frame": 54,
             "age": 48,
             "remove": false
           }
@@ -39696,6 +40568,7 @@
               -1212
             ],
             "angle": 13551057,
+            "frame": 55,
             "age": 49,
             "remove": false
           }
@@ -39762,6 +40635,7 @@
               0
             ],
             "angle": 16379814,
+            "frame": 55,
             "age": 48,
             "remove": false
           }
@@ -39797,6 +40671,7 @@
               0
             ],
             "angle": 13684121,
+            "frame": 55,
             "age": 49,
             "remove": false
           }
@@ -39832,6 +40707,7 @@
               0
             ],
             "angle": 13684121,
+            "frame": 55,
             "age": 50,
             "remove": false
           }
@@ -39898,6 +40774,7 @@
               -1212
             ],
             "angle": 13182030,
+            "frame": 55,
             "age": 49,
             "remove": false
           }
@@ -39933,6 +40810,7 @@
               -1212
             ],
             "angle": 13182030,
+            "frame": 56,
             "age": 50,
             "remove": false
           }
@@ -39968,6 +40846,7 @@
               -1212
             ],
             "angle": 13182030,
+            "frame": 54,
             "age": 51,
             "remove": false
           }
@@ -40034,6 +40913,7 @@
               0
             ],
             "angle": 4159197,
+            "frame": 55,
             "age": 50,
             "remove": false
           }
@@ -40069,6 +40949,7 @@
               0
             ],
             "angle": 4159197,
+            "frame": 55,
             "age": 51,
             "remove": false
           }
@@ -40104,6 +40985,7 @@
               0
             ],
             "angle": 4159197,
+            "frame": 55,
             "age": 52,
             "remove": false
           }
@@ -40170,6 +41052,7 @@
               -1212
             ],
             "angle": 14191538,
+            "frame": 54,
             "age": 51,
             "remove": false
           }
@@ -40205,6 +41088,7 @@
               -1212
             ],
             "angle": 14191538,
+            "frame": 55,
             "age": 52,
             "remove": false
           }
@@ -40240,6 +41124,7 @@
               -1212
             ],
             "angle": 14191538,
+            "frame": 56,
             "age": 53,
             "remove": false
           }
@@ -40306,6 +41191,7 @@
               0
             ],
             "angle": 6593375,
+            "frame": 55,
             "age": 52,
             "remove": false
           }
@@ -40341,6 +41227,7 @@
               0
             ],
             "angle": 6593375,
+            "frame": 55,
             "age": 53,
             "remove": false
           }
@@ -40376,6 +41263,7 @@
               0
             ],
             "angle": 6593375,
+            "frame": 55,
             "age": 54,
             "remove": false
           }
@@ -40442,6 +41330,7 @@
               -1212
             ],
             "angle": 15704220,
+            "frame": 56,
             "age": 53,
             "remove": false
           }
@@ -40477,6 +41366,7 @@
               -1212
             ],
             "angle": 15704220,
+            "frame": 54,
             "age": 54,
             "remove": false
           }
@@ -40512,6 +41402,7 @@
               -1212
             ],
             "angle": 15704220,
+            "frame": 55,
             "age": 55,
             "remove": false
           }
@@ -40578,6 +41469,7 @@
               0
             ],
             "angle": 6941627,
+            "frame": 55,
             "age": 54,
             "remove": false
           }
@@ -40613,6 +41505,7 @@
               0
             ],
             "angle": 6941627,
+            "frame": 55,
             "age": 55,
             "remove": false
           }
@@ -40648,6 +41541,7 @@
               0
             ],
             "angle": 6941627,
+            "frame": 55,
             "age": 56,
             "remove": false
           }
@@ -40714,6 +41608,7 @@
               -1212
             ],
             "angle": 10401499,
+            "frame": 55,
             "age": 55,
             "remove": false
           }
@@ -40749,6 +41644,7 @@
               -1212
             ],
             "angle": 10401499,
+            "frame": 56,
             "age": 56,
             "remove": false
           }
@@ -40784,6 +41680,7 @@
               -1212
             ],
             "angle": 10401499,
+            "frame": 54,
             "age": 57,
             "remove": false
           }
@@ -40850,6 +41747,7 @@
               0
             ],
             "angle": 7883314,
+            "frame": 55,
             "age": 56,
             "remove": false
           }
@@ -40885,6 +41783,7 @@
               0
             ],
             "angle": 7883314,
+            "frame": 55,
             "age": 57,
             "remove": false
           }
@@ -40920,6 +41819,7 @@
               0
             ],
             "angle": 7883314,
+            "frame": 55,
             "age": 58,
             "remove": false
           }
@@ -40986,6 +41886,7 @@
               -1212
             ],
             "angle": 8663534,
+            "frame": 54,
             "age": 57,
             "remove": false
           }
@@ -41021,6 +41922,7 @@
               -1212
             ],
             "angle": 8663534,
+            "frame": 55,
             "age": 58,
             "remove": false
           }
@@ -41056,6 +41958,7 @@
               -1212
             ],
             "angle": 8663534,
+            "frame": 56,
             "age": 59,
             "remove": false
           }
@@ -41122,6 +42025,7 @@
               0
             ],
             "angle": 11550949,
+            "frame": 55,
             "age": 58,
             "remove": false
           }
@@ -41157,6 +42061,7 @@
               0
             ],
             "angle": 11550949,
+            "frame": 55,
             "age": 59,
             "remove": false
           }
@@ -41192,6 +42097,7 @@
               0
             ],
             "angle": 11550949,
+            "frame": 55,
             "age": 60,
             "remove": false
           }
@@ -41258,6 +42164,7 @@
               -1212
             ],
             "angle": 8778446,
+            "frame": 56,
             "age": 59,
             "remove": false
           }
@@ -41293,6 +42200,7 @@
               -1212
             ],
             "angle": 8778446,
+            "frame": 54,
             "age": 60,
             "remove": false
           }
@@ -41328,6 +42236,7 @@
               -1212
             ],
             "angle": 8778446,
+            "frame": 55,
             "age": 61,
             "remove": false
           }
@@ -41394,6 +42303,7 @@
               0
             ],
             "angle": 1097958,
+            "frame": 55,
             "age": 60,
             "remove": false
           }
@@ -41429,6 +42339,7 @@
               0
             ],
             "angle": 1097958,
+            "frame": 55,
             "age": 61,
             "remove": true
           }
@@ -41495,6 +42406,7 @@
               -1212
             ],
             "angle": 6020014,
+            "frame": 55,
             "age": 61,
             "remove": false
           }
@@ -41530,6 +42442,7 @@
               -1212
             ],
             "angle": 6020014,
+            "frame": 56,
             "age": 62,
             "remove": false
           }
@@ -41565,6 +42478,7 @@
               -1212
             ],
             "angle": 6020014,
+            "frame": 54,
             "age": 63,
             "remove": false
           }
@@ -41631,6 +42545,7 @@
               0
             ],
             "angle": 2311641,
+            "frame": 55,
             "age": 62,
             "remove": true
           }
@@ -41697,6 +42612,7 @@
               -1212
             ],
             "angle": 8252702,
+            "frame": 55,
             "age": 1,
             "remove": false
           }
@@ -41732,6 +42648,7 @@
               -1212
             ],
             "angle": 8252702,
+            "frame": 56,
             "age": 2,
             "remove": false
           }
@@ -41767,6 +42684,7 @@
               -1212
             ],
             "angle": 8252702,
+            "frame": 54,
             "age": 3,
             "remove": false
           }
@@ -41833,6 +42751,7 @@
               0
             ],
             "angle": 3333382,
+            "frame": 55,
             "age": 2,
             "remove": false
           }
@@ -41868,6 +42787,7 @@
               0
             ],
             "angle": 3333382,
+            "frame": 55,
             "age": 3,
             "remove": false
           }
@@ -41903,6 +42823,7 @@
               0
             ],
             "angle": 3333382,
+            "frame": 55,
             "age": 4,
             "remove": false
           }
@@ -41969,6 +42890,7 @@
               -1212
             ],
             "angle": 2380976,
+            "frame": 54,
             "age": 3,
             "remove": false
           }
@@ -42004,6 +42926,7 @@
               -1212
             ],
             "angle": 2380976,
+            "frame": 55,
             "age": 4,
             "remove": false
           }
@@ -42039,6 +42962,7 @@
               -1212
             ],
             "angle": 2380976,
+            "frame": 56,
             "age": 5,
             "remove": false
           }
@@ -42105,6 +43029,7 @@
               0
             ],
             "angle": 11690714,
+            "frame": 55,
             "age": 4,
             "remove": false
           }
@@ -42140,6 +43065,7 @@
               0
             ],
             "angle": 11690714,
+            "frame": 55,
             "age": 5,
             "remove": false
           }
@@ -42175,6 +43101,7 @@
               0
             ],
             "angle": 11690714,
+            "frame": 55,
             "age": 6,
             "remove": false
           }
@@ -42241,6 +43168,7 @@
               -1212
             ],
             "angle": 8485674,
+            "frame": 56,
             "age": 5,
             "remove": false
           }
@@ -42276,6 +43204,7 @@
               -1212
             ],
             "angle": 8485674,
+            "frame": 54,
             "age": 6,
             "remove": false
           }
@@ -42311,6 +43240,7 @@
               -1212
             ],
             "angle": 8485674,
+            "frame": 55,
             "age": 7,
             "remove": false
           }
@@ -42377,6 +43307,7 @@
               0
             ],
             "angle": 8125760,
+            "frame": 55,
             "age": 6,
             "remove": false
           }
@@ -42412,6 +43343,7 @@
               0
             ],
             "angle": 8125760,
+            "frame": 55,
             "age": 7,
             "remove": false
           }
@@ -42447,6 +43379,7 @@
               0
             ],
             "angle": 8125760,
+            "frame": 55,
             "age": 8,
             "remove": false
           }
@@ -42513,6 +43446,7 @@
               -1212
             ],
             "angle": 7182135,
+            "frame": 55,
             "age": 7,
             "remove": false
           }
@@ -42548,6 +43482,7 @@
               -1212
             ],
             "angle": 7182135,
+            "frame": 56,
             "age": 8,
             "remove": false
           }
@@ -42583,6 +43518,7 @@
               -1212
             ],
             "angle": 7182135,
+            "frame": 54,
             "age": 9,
             "remove": false
           }
@@ -42649,6 +43585,7 @@
               0
             ],
             "angle": 1348495,
+            "frame": 55,
             "age": 8,
             "remove": false
           }
@@ -42684,6 +43621,7 @@
               0
             ],
             "angle": 1348495,
+            "frame": 55,
             "age": 9,
             "remove": false
           }
@@ -42719,6 +43657,7 @@
               0
             ],
             "angle": 1348495,
+            "frame": 55,
             "age": 10,
             "remove": false
           }
@@ -42785,6 +43724,7 @@
               -1212
             ],
             "angle": 10478869,
+            "frame": 54,
             "age": 9,
             "remove": false
           }
@@ -42820,6 +43760,7 @@
               -1212
             ],
             "angle": 10478869,
+            "frame": 55,
             "age": 10,
             "remove": false
           }
@@ -42855,6 +43796,7 @@
               -1212
             ],
             "angle": 10478869,
+            "frame": 56,
             "age": 11,
             "remove": false
           }
@@ -42921,6 +43863,7 @@
               0
             ],
             "angle": 8900185,
+            "frame": 55,
             "age": 10,
             "remove": false
           }
@@ -42956,6 +43899,7 @@
               0
             ],
             "angle": 8900185,
+            "frame": 55,
             "age": 11,
             "remove": false
           }
@@ -42991,6 +43935,7 @@
               0
             ],
             "angle": 8900185,
+            "frame": 55,
             "age": 12,
             "remove": false
           }
@@ -43057,6 +44002,7 @@
               -1212
             ],
             "angle": 0,
+            "frame": 55,
             "age": 1,
             "remove": false
           }
@@ -43092,6 +44038,7 @@
               -1212
             ],
             "angle": 0,
+            "frame": 56,
             "age": 2,
             "remove": false
           }
@@ -43127,6 +44074,7 @@
               -1212
             ],
             "angle": 0,
+            "frame": 54,
             "age": 3,
             "remove": false
           }
@@ -43193,6 +44141,7 @@
               0
             ],
             "angle": 0,
+            "frame": 55,
             "age": 1,
             "remove": false
           }
@@ -43228,6 +44177,7 @@
               0
             ],
             "angle": 0,
+            "frame": 55,
             "age": 2,
             "remove": false
           }
@@ -43263,6 +44213,7 @@
               0
             ],
             "angle": 0,
+            "frame": 55,
             "age": 3,
             "remove": false
           }

@@ -6,7 +6,7 @@ import json, shutil, struct, pefile
 root=Path(__file__).resolve().parents[1];out=root/'outputs/browser/assets';out.mkdir(parents=True,exist_ok=True)
 pe=pefile.PE(str(root/'original/Mmarbles/App/marbles.mmb'))
 chars=[c for c in json.loads((root/'analysis/character_tables.json').read_text()) if c['trial_playable']]
-manifest=json.loads((root/'analysis/asset_manifest.json').read_text());frames=json.loads((root/'analysis/frame_manifest.json').read_text())
+manifest=json.loads((root/'analysis/asset_manifest.json').read_text());frames=json.loads((root/'analysis/frame_manifest.json').read_text())+json.loads((root/'analysis/action_frame_manifest.json').read_text())
 for level in [1,5,8]:
  folder=out/f'level{level}';folder.mkdir(exist_ok=True)
  src=root/f'assets/palette_previews/level{level:02}'
@@ -15,7 +15,7 @@ for level in [1,5,8]:
   im=Image.open(src/Path(c['sprite']).with_suffix('.png').name).convert('RGBA')
   # Transparent key is exact remapped palette zero, which is black in mask293.
   im.putdata([(r,g,b,0 if (r,g,b)==(0,0,0) else 255) for r,g,b,a in im.get_flattened_data()])
-  strip=Image.new('RGBA',(56*12,56*4))
+  strip=Image.new('RGBA',(56*12,56*6))
   for f in [f for f in frames if f['character_id']==c['id']]:
    x,y,w,h=f['top_origin_rect'];k=f['frame_index'];strip.paste(im.crop((x,y,x+w,y+h)),((k%12)*56,(k//12)*56))
   strip.save(folder/f'char{c["id"]}.png')

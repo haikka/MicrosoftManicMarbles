@@ -1,0 +1,874 @@
+{
+  "executable_sha256": "e737e7ab7b004b58de60f226edd562d47c71157c7850cf88d943f3903ae89f46",
+  "scope": "Actual Wiggly sprite callback0x4181e0, no hooks or renderer API.",
+  "cases": [
+    {
+      "phase": 0,
+      "closing": false,
+      "active": false,
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          12345,
+          -23456,
+          0
+        ],
+        "speed": 1234
+      },
+      "result": {
+        "phase": 3211264,
+        "solid": false,
+        "active": false,
+        "closing": false,
+        "direction": [
+          12345,
+          -23456,
+          0
+        ],
+        "speed": 1234,
+        "meshDiameter": 72089,
+        "diameter": 53084,
+        "spriteOffset": 143584,
+        "hiddenAuxiliary": true
+      }
+    },
+    {
+      "phase": 0,
+      "closing": false,
+      "active": true,
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          12345,
+          -23456,
+          0
+        ],
+        "speed": 1234
+      },
+      "result": {
+        "phase": 3211264,
+        "solid": false,
+        "active": true,
+        "closing": false,
+        "direction": [
+          12345,
+          -23456,
+          0
+        ],
+        "speed": 1234,
+        "meshDiameter": 72089,
+        "diameter": 53084,
+        "spriteOffset": 143584,
+        "hiddenAuxiliary": true
+      }
+    },
+    {
+      "phase": 0,
+      "closing": true,
+      "active": false,
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          12345,
+          -23456,
+          0
+        ],
+        "speed": 1234
+      },
+      "result": {
+        "phase": 0,
+        "solid": true,
+        "active": false,
+        "closing": false,
+        "direction": [
+          0,
+          0,
+          65536
+        ],
+        "speed": 6553,
+        "meshDiameter": 58982,
+        "diameter": 53084,
+        "spriteOffset": 0,
+        "hiddenAuxiliary": false
+      }
+    },
+    {
+      "phase": 0,
+      "closing": true,
+      "active": true,
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          12345,
+          -23456,
+          0
+        ],
+        "speed": 1234
+      },
+      "result": {
+        "phase": 0,
+        "solid": true,
+        "active": false,
+        "closing": false,
+        "direction": [
+          0,
+          0,
+          65536
+        ],
+        "speed": 6553,
+        "meshDiameter": 58982,
+        "diameter": 53084,
+        "spriteOffset": 0,
+        "hiddenAuxiliary": false
+      }
+    },
+    {
+      "phase": 3145728,
+      "closing": false,
+      "active": false,
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          12345,
+          -23456,
+          0
+        ],
+        "speed": 1234
+      },
+      "result": {
+        "phase": 3211264,
+        "solid": false,
+        "active": false,
+        "closing": false,
+        "direction": [
+          12345,
+          -23456,
+          0
+        ],
+        "speed": 1234,
+        "meshDiameter": 72089,
+        "diameter": 53084,
+        "spriteOffset": 143584,
+        "hiddenAuxiliary": true
+      }
+    },
+    {
+      "phase": 3145728,
+      "closing": false,
+      "active": true,
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          12345,
+          -23456,
+          0
+        ],
+        "speed": 1234
+      },
+      "result": {
+        "phase": 3211264,
+        "solid": false,
+        "active": true,
+        "closing": false,
+        "direction": [
+          12345,
+          -23456,
+          0
+        ],
+        "speed": 1234,
+        "meshDiameter": 72089,
+        "diameter": 53084,
+        "spriteOffset": 143584,
+        "hiddenAuxiliary": true
+      }
+    },
+    {
+      "phase": 3145728,
+      "closing": true,
+      "active": false,
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          12345,
+          -23456,
+          0
+        ],
+        "speed": 1234
+      },
+      "result": {
+        "phase": 0,
+        "solid": true,
+        "active": false,
+        "closing": false,
+        "direction": [
+          0,
+          0,
+          65536
+        ],
+        "speed": 6553,
+        "meshDiameter": 58982,
+        "diameter": 53084,
+        "spriteOffset": 0,
+        "hiddenAuxiliary": false
+      }
+    },
+    {
+      "phase": 3145728,
+      "closing": true,
+      "active": true,
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          12345,
+          -23456,
+          0
+        ],
+        "speed": 1234
+      },
+      "result": {
+        "phase": 0,
+        "solid": true,
+        "active": false,
+        "closing": false,
+        "direction": [
+          0,
+          0,
+          65536
+        ],
+        "speed": 6553,
+        "meshDiameter": 58982,
+        "diameter": 53084,
+        "spriteOffset": 0,
+        "hiddenAuxiliary": false
+      }
+    },
+    {
+      "phase": 3211264,
+      "closing": false,
+      "active": false,
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          12345,
+          -23456,
+          0
+        ],
+        "speed": 1234
+      },
+      "result": {
+        "phase": 3244032,
+        "solid": false,
+        "active": false,
+        "closing": false,
+        "direction": [
+          12345,
+          -23456,
+          0
+        ],
+        "speed": 1234,
+        "meshDiameter": 72089,
+        "diameter": 53084,
+        "spriteOffset": 143584,
+        "hiddenAuxiliary": true
+      }
+    },
+    {
+      "phase": 3211264,
+      "closing": false,
+      "active": true,
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          12345,
+          -23456,
+          0
+        ],
+        "speed": 1234
+      },
+      "result": {
+        "phase": 3244032,
+        "solid": false,
+        "active": true,
+        "closing": false,
+        "direction": [
+          12345,
+          -23456,
+          0
+        ],
+        "speed": 1234,
+        "meshDiameter": 72089,
+        "diameter": 53084,
+        "spriteOffset": 143584,
+        "hiddenAuxiliary": true
+      }
+    },
+    {
+      "phase": 3211264,
+      "closing": true,
+      "active": false,
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          12345,
+          -23456,
+          0
+        ],
+        "speed": 1234
+      },
+      "result": {
+        "phase": 0,
+        "solid": true,
+        "active": false,
+        "closing": false,
+        "direction": [
+          0,
+          0,
+          65536
+        ],
+        "speed": 6553,
+        "meshDiameter": 58982,
+        "diameter": 53084,
+        "spriteOffset": 0,
+        "hiddenAuxiliary": false
+      }
+    },
+    {
+      "phase": 3211264,
+      "closing": true,
+      "active": true,
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          12345,
+          -23456,
+          0
+        ],
+        "speed": 1234
+      },
+      "result": {
+        "phase": 0,
+        "solid": true,
+        "active": false,
+        "closing": false,
+        "direction": [
+          0,
+          0,
+          65536
+        ],
+        "speed": 6553,
+        "meshDiameter": 58982,
+        "diameter": 53084,
+        "spriteOffset": 0,
+        "hiddenAuxiliary": false
+      }
+    },
+    {
+      "phase": 3244032,
+      "closing": false,
+      "active": false,
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          12345,
+          -23456,
+          0
+        ],
+        "speed": 1234
+      },
+      "result": {
+        "phase": 3276800,
+        "solid": false,
+        "active": false,
+        "closing": false,
+        "direction": [
+          12345,
+          -23456,
+          0
+        ],
+        "speed": 1234,
+        "meshDiameter": 72089,
+        "diameter": 53084,
+        "spriteOffset": 143640,
+        "hiddenAuxiliary": true
+      }
+    },
+    {
+      "phase": 3244032,
+      "closing": false,
+      "active": true,
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          12345,
+          -23456,
+          0
+        ],
+        "speed": 1234
+      },
+      "result": {
+        "phase": 3276800,
+        "solid": false,
+        "active": true,
+        "closing": false,
+        "direction": [
+          12345,
+          -23456,
+          0
+        ],
+        "speed": 1234,
+        "meshDiameter": 72089,
+        "diameter": 53084,
+        "spriteOffset": 143640,
+        "hiddenAuxiliary": true
+      }
+    },
+    {
+      "phase": 3244032,
+      "closing": true,
+      "active": false,
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          12345,
+          -23456,
+          0
+        ],
+        "speed": 1234
+      },
+      "result": {
+        "phase": 3211264,
+        "solid": true,
+        "active": false,
+        "closing": true,
+        "direction": [
+          12345,
+          -23456,
+          0
+        ],
+        "speed": 1234,
+        "meshDiameter": 72089,
+        "diameter": 53084,
+        "spriteOffset": 143584,
+        "hiddenAuxiliary": true
+      }
+    },
+    {
+      "phase": 3244032,
+      "closing": true,
+      "active": true,
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          12345,
+          -23456,
+          0
+        ],
+        "speed": 1234
+      },
+      "result": {
+        "phase": 3211264,
+        "solid": true,
+        "active": true,
+        "closing": true,
+        "direction": [
+          12345,
+          -23456,
+          0
+        ],
+        "speed": 1234,
+        "meshDiameter": 72089,
+        "diameter": 53084,
+        "spriteOffset": 143584,
+        "hiddenAuxiliary": true
+      }
+    },
+    {
+      "phase": 3276800,
+      "closing": false,
+      "active": false,
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          12345,
+          -23456,
+          0
+        ],
+        "speed": 1234
+      },
+      "result": {
+        "phase": 3309568,
+        "solid": false,
+        "active": false,
+        "closing": false,
+        "direction": [
+          12345,
+          -23456,
+          0
+        ],
+        "speed": 1234,
+        "meshDiameter": 72089,
+        "diameter": 53084,
+        "spriteOffset": 143640,
+        "hiddenAuxiliary": true
+      }
+    },
+    {
+      "phase": 3276800,
+      "closing": false,
+      "active": true,
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          12345,
+          -23456,
+          0
+        ],
+        "speed": 1234
+      },
+      "result": {
+        "phase": 3309568,
+        "solid": false,
+        "active": true,
+        "closing": false,
+        "direction": [
+          12345,
+          -23456,
+          0
+        ],
+        "speed": 1234,
+        "meshDiameter": 72089,
+        "diameter": 53084,
+        "spriteOffset": 143640,
+        "hiddenAuxiliary": true
+      }
+    },
+    {
+      "phase": 3276800,
+      "closing": true,
+      "active": false,
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          12345,
+          -23456,
+          0
+        ],
+        "speed": 1234
+      },
+      "result": {
+        "phase": 3244032,
+        "solid": true,
+        "active": false,
+        "closing": true,
+        "direction": [
+          12345,
+          -23456,
+          0
+        ],
+        "speed": 1234,
+        "meshDiameter": 72089,
+        "diameter": 53084,
+        "spriteOffset": 143584,
+        "hiddenAuxiliary": true
+      }
+    },
+    {
+      "phase": 3276800,
+      "closing": true,
+      "active": true,
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          12345,
+          -23456,
+          0
+        ],
+        "speed": 1234
+      },
+      "result": {
+        "phase": 3244032,
+        "solid": true,
+        "active": true,
+        "closing": true,
+        "direction": [
+          12345,
+          -23456,
+          0
+        ],
+        "speed": 1234,
+        "meshDiameter": 72089,
+        "diameter": 53084,
+        "spriteOffset": 143584,
+        "hiddenAuxiliary": true
+      }
+    },
+    {
+      "phase": 3473408,
+      "closing": false,
+      "active": false,
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          12345,
+          -23456,
+          0
+        ],
+        "speed": 1234
+      },
+      "result": {
+        "phase": 3473408,
+        "solid": false,
+        "active": false,
+        "closing": false,
+        "direction": [
+          12345,
+          -23456,
+          0
+        ],
+        "speed": 1234,
+        "meshDiameter": 72089,
+        "diameter": 53084,
+        "spriteOffset": 143808,
+        "hiddenAuxiliary": true
+      }
+    },
+    {
+      "phase": 3473408,
+      "closing": false,
+      "active": true,
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          12345,
+          -23456,
+          0
+        ],
+        "speed": 1234
+      },
+      "result": {
+        "phase": 3473408,
+        "solid": false,
+        "active": true,
+        "closing": false,
+        "direction": [
+          12345,
+          -23456,
+          0
+        ],
+        "speed": 1234,
+        "meshDiameter": 72089,
+        "diameter": 53084,
+        "spriteOffset": 143808,
+        "hiddenAuxiliary": true
+      }
+    },
+    {
+      "phase": 3473408,
+      "closing": true,
+      "active": false,
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          12345,
+          -23456,
+          0
+        ],
+        "speed": 1234
+      },
+      "result": {
+        "phase": 3440640,
+        "solid": true,
+        "active": false,
+        "closing": true,
+        "direction": [
+          12345,
+          -23456,
+          0
+        ],
+        "speed": 1234,
+        "meshDiameter": 72089,
+        "diameter": 53084,
+        "spriteOffset": 143752,
+        "hiddenAuxiliary": true
+      }
+    },
+    {
+      "phase": 3473408,
+      "closing": true,
+      "active": true,
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          12345,
+          -23456,
+          0
+        ],
+        "speed": 1234
+      },
+      "result": {
+        "phase": 3440640,
+        "solid": true,
+        "active": true,
+        "closing": true,
+        "direction": [
+          12345,
+          -23456,
+          0
+        ],
+        "speed": 1234,
+        "meshDiameter": 72089,
+        "diameter": 53084,
+        "spriteOffset": 143752,
+        "hiddenAuxiliary": true
+      }
+    },
+    {
+      "phase": 3538944,
+      "closing": false,
+      "active": false,
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          12345,
+          -23456,
+          0
+        ],
+        "speed": 1234
+      },
+      "result": {
+        "phase": 3211264,
+        "solid": false,
+        "active": false,
+        "closing": false,
+        "direction": [
+          12345,
+          -23456,
+          0
+        ],
+        "speed": 1234,
+        "meshDiameter": 72089,
+        "diameter": 53084,
+        "spriteOffset": 143584,
+        "hiddenAuxiliary": true
+      }
+    },
+    {
+      "phase": 3538944,
+      "closing": false,
+      "active": true,
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          12345,
+          -23456,
+          0
+        ],
+        "speed": 1234
+      },
+      "result": {
+        "phase": 3211264,
+        "solid": false,
+        "active": true,
+        "closing": false,
+        "direction": [
+          12345,
+          -23456,
+          0
+        ],
+        "speed": 1234,
+        "meshDiameter": 72089,
+        "diameter": 53084,
+        "spriteOffset": 143584,
+        "hiddenAuxiliary": true
+      }
+    },
+    {
+      "phase": 3538944,
+      "closing": true,
+      "active": false,
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          12345,
+          -23456,
+          0
+        ],
+        "speed": 1234
+      },
+      "result": {
+        "phase": 3506176,
+        "solid": true,
+        "active": false,
+        "closing": true,
+        "direction": [
+          12345,
+          -23456,
+          0
+        ],
+        "speed": 1234,
+        "meshDiameter": 72089,
+        "diameter": 53084,
+        "spriteOffset": 143808,
+        "hiddenAuxiliary": true
+      }
+    },
+    {
+      "phase": 3538944,
+      "closing": true,
+      "active": true,
+      "actor": {
+        "species": 0,
+        "diameter": 53084,
+        "direction": [
+          12345,
+          -23456,
+          0
+        ],
+        "speed": 1234
+      },
+      "result": {
+        "phase": 3506176,
+        "solid": true,
+        "active": true,
+        "closing": true,
+        "direction": [
+          12345,
+          -23456,
+          0
+        ],
+        "speed": 1234,
+        "meshDiameter": 72089,
+        "diameter": 53084,
+        "spriteOffset": 143808,
+        "hiddenAuxiliary": true
+      }
+    }
+  ]
+}
