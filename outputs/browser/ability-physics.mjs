@@ -55,3 +55,9 @@ export function nativeRollingAnimation(state){
  let nextPhase=(phase+step)|0;if(nextPhase>=0xc0000)nextPhase-=0xc0000;else if(nextPhase<0)nextPhase+=0xc0000;
  return {base,step:step|0,phase:nextPhase,drift,lastMask:mask,heading};
 }
+
+//0x4392b0/0x4235f0/0x423690: spit stays1000 (new equal nodes first),
+// milk/bubble/controllers move down to200 after its existing equal nodes.
+export function nativeEffectOrder(objects){
+ return [...objects].sort((a,b)=>((a.kind==='spit')-(b.kind==='spit'))||((a.kind==='spit')?b.objectId-a.objectId:a.objectId-b.objectId));
+}

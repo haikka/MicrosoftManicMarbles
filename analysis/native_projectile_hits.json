@@ -23,6 +23,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           3861,
@@ -52,6 +54,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           3618,
@@ -81,6 +85,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           8793,
@@ -110,6 +116,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           7118,
@@ -139,6 +147,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           482,
@@ -168,6 +178,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": false,
+        "remove": false,
         "hit": true,
         "pending": [
           -1929,
@@ -197,6 +209,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -3784,
@@ -226,6 +240,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           392,
@@ -255,6 +271,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           340,
@@ -284,6 +302,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           1245,
@@ -313,6 +333,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           3985,
@@ -342,6 +364,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -6876,
@@ -371,6 +395,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           8757,
@@ -400,6 +426,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           246,
@@ -429,6 +457,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           2240,
@@ -458,6 +488,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           4965,
@@ -487,6 +519,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -1004,
@@ -516,6 +550,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           1778,
@@ -545,6 +581,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -3282,
@@ -574,6 +612,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           4375,
@@ -603,6 +643,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           5621,
@@ -632,6 +674,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -3404,
@@ -661,6 +705,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           7465,
@@ -690,6 +736,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           1329,
@@ -719,6 +767,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           8102,
@@ -748,6 +798,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           7628,
@@ -777,6 +829,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": false,
+        "remove": false,
         "hit": true,
         "pending": [
           -1383,
@@ -806,6 +860,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -2656,
@@ -835,6 +891,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           1018,
@@ -864,6 +922,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -349,
@@ -893,6 +953,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           3204,
@@ -922,6 +984,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -1508,
@@ -951,6 +1015,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           8802,
@@ -980,6 +1046,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           1640,
@@ -1009,6 +1077,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           1877,
@@ -1038,6 +1108,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": false,
+        "remove": false,
         "hit": true,
         "pending": [
           6013,
@@ -1067,6 +1139,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           4287,
@@ -1096,6 +1170,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -4048,
@@ -1125,6 +1201,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -3252,
@@ -1154,6 +1232,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -2355,
@@ -1183,6 +1263,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -6612,
@@ -1212,6 +1294,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -1470,
@@ -1241,6 +1325,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -7253,
@@ -1270,6 +1356,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           5563,
@@ -1299,6 +1387,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           1223,
@@ -1328,6 +1418,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -1784,
@@ -1357,6 +1449,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": false,
+        "remove": false,
         "hit": true,
         "pending": [
           -3079,
@@ -1386,6 +1480,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -1364,
@@ -1415,6 +1511,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           4691,
@@ -1444,6 +1542,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           2739,
@@ -1473,6 +1573,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           2611,
@@ -1502,6 +1604,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -3551,
@@ -1531,6 +1635,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -9834,
@@ -1560,6 +1666,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -6809,
@@ -1589,6 +1697,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -3655,
@@ -1618,6 +1728,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -7059,
@@ -1647,6 +1759,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -6312,
@@ -1676,6 +1790,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           607,
@@ -1705,6 +1821,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -9174,
@@ -1734,6 +1852,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": false,
+        "remove": false,
         "hit": true,
         "pending": [
           -6726,
@@ -1763,6 +1883,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -4399,
@@ -1792,6 +1914,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           1674,
@@ -1821,6 +1945,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": false,
+        "remove": false,
         "hit": true,
         "pending": [
           4453,
@@ -1850,6 +1976,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": true,
         "hit": true,
         "pending": [
           2211,
@@ -1879,6 +2007,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           455,
@@ -1908,6 +2038,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": false,
+        "remove": false,
         "hit": true,
         "pending": [
           1757,
@@ -1937,6 +2069,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           9148,
@@ -1966,6 +2100,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -6036,
@@ -1995,6 +2131,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": false,
+        "remove": false,
         "hit": true,
         "pending": [
           -2474,
@@ -2024,6 +2162,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -2458,
@@ -2053,6 +2193,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           2897,
@@ -2082,6 +2224,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": false,
+        "remove": false,
         "hit": true,
         "pending": [
           4152,
@@ -2111,6 +2255,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           6616,
@@ -2140,6 +2286,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -5549,
@@ -2169,6 +2317,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": false,
+        "remove": false,
         "hit": true,
         "pending": [
           -6875,
@@ -2198,6 +2348,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           9059,
@@ -2227,6 +2379,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -568,
@@ -2256,6 +2410,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": false,
+        "remove": false,
         "hit": true,
         "pending": [
           8267,
@@ -2285,6 +2441,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -9349,
@@ -2314,6 +2472,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -5684,
@@ -2343,6 +2503,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -3835,
@@ -2372,6 +2534,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -3036,
@@ -2401,6 +2565,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -3933,
@@ -2430,6 +2596,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": false,
+        "remove": false,
         "hit": true,
         "pending": [
           -3419,
@@ -2459,6 +2627,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -1143,
@@ -2488,6 +2658,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -9225,
@@ -2517,6 +2689,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           2659,
@@ -2546,6 +2720,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": true,
         "hit": true,
         "pending": [
           12135,
@@ -2575,6 +2751,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           6150,
@@ -2604,6 +2782,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           9925,
@@ -2633,6 +2813,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -5052,
@@ -2662,6 +2844,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           8863,
@@ -2691,6 +2875,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           1315,
@@ -2720,6 +2906,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           9926,
@@ -2749,6 +2937,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           6863,
@@ -2778,6 +2968,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           8654,
@@ -2807,6 +2999,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -5230,
@@ -2836,6 +3030,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -9017,
@@ -2865,6 +3061,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -6920,
@@ -2894,6 +3092,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -802,
@@ -2923,6 +3123,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -4433,
@@ -2952,6 +3154,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": false,
+        "remove": false,
         "hit": true,
         "pending": [
           9572,
@@ -2981,6 +3185,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           8967,
@@ -3010,6 +3216,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -84,
@@ -3039,6 +3247,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           6826,
@@ -3068,6 +3278,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           1649,
@@ -3097,6 +3309,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -6036,
@@ -3126,6 +3340,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": false,
+        "remove": false,
         "hit": true,
         "pending": [
           5654,
@@ -3155,6 +3371,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           5186,
@@ -3184,6 +3402,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           3225,
@@ -3213,6 +3433,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": false,
+        "remove": false,
         "hit": true,
         "pending": [
           -2768,
@@ -3242,6 +3464,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           3987,
@@ -3271,6 +3495,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": false,
+        "remove": false,
         "hit": true,
         "pending": [
           -15608,
@@ -3300,6 +3526,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": false,
+        "remove": false,
         "hit": true,
         "pending": [
           3887,
@@ -3329,6 +3557,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           3711,
@@ -3358,6 +3588,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           2472,
@@ -3387,6 +3619,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -5904,
@@ -3416,6 +3650,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           559,
@@ -3445,6 +3681,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": false,
+        "remove": false,
         "hit": true,
         "pending": [
           4717,
@@ -3474,6 +3712,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": false,
+        "remove": false,
         "hit": true,
         "pending": [
           3734,
@@ -3503,6 +3743,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -650,
@@ -3532,6 +3774,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -674,
@@ -3561,6 +3805,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": false,
+        "remove": false,
         "hit": true,
         "pending": [
           -5031,
@@ -3590,6 +3836,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           1721,
@@ -3619,6 +3867,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -6744,
@@ -3648,6 +3898,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           1642,
@@ -3677,6 +3929,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": true,
         "hit": true,
         "pending": [
           -31397,
@@ -3706,6 +3960,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": false,
+        "remove": false,
         "hit": true,
         "pending": [
           -20133,
@@ -3735,6 +3991,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -3995,
@@ -3764,6 +4022,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": true,
         "hit": true,
         "pending": [
           -31439,
@@ -3793,6 +4053,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": false,
+        "remove": false,
         "hit": true,
         "pending": [
           -10175,
@@ -3822,6 +4084,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -7021,
@@ -3851,6 +4115,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -4088,
@@ -3880,6 +4146,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           1493,
@@ -3909,6 +4177,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           6328,
@@ -3938,6 +4208,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           9124,
@@ -3967,6 +4239,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": false,
+        "remove": false,
         "hit": true,
         "pending": [
           9978,
@@ -3996,6 +4270,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": false,
+        "remove": false,
         "hit": true,
         "pending": [
           -6912,
@@ -4025,6 +4301,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -6710,
@@ -4054,6 +4332,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -4462,
@@ -4083,6 +4363,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": false,
+        "remove": false,
         "hit": true,
         "pending": [
           2888,
@@ -4112,6 +4394,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           4142,
@@ -4141,6 +4425,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -2647,
@@ -4170,6 +4456,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -8241,
@@ -4199,6 +4487,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -3143,
@@ -4228,6 +4518,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -2131,
@@ -4257,6 +4549,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": false,
+        "remove": false,
         "hit": true,
         "pending": [
           -7837,
@@ -4286,6 +4580,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": true,
         "hit": true,
         "pending": [
           -27117,
@@ -4315,6 +4611,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           8654,
@@ -4344,6 +4642,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": false,
+        "remove": false,
         "hit": true,
         "pending": [
           2024,
@@ -4373,6 +4673,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -7085,
@@ -4402,6 +4704,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -861,
@@ -4431,6 +4735,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": false,
+        "remove": false,
         "hit": true,
         "pending": [
           -9684,
@@ -4460,6 +4766,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           3410,
@@ -4489,6 +4797,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -1111,
@@ -4518,6 +4828,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": false,
+        "remove": false,
         "hit": true,
         "pending": [
           8031,
@@ -4547,6 +4859,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": true,
         "hit": true,
         "pending": [
           -33416,
@@ -4576,6 +4890,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           9437,
@@ -4605,6 +4921,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           6809,
@@ -4634,6 +4952,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -9657,
@@ -4663,6 +4983,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           3767,
@@ -4692,6 +5014,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -2223,
@@ -4721,6 +5045,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -7788,
@@ -4750,6 +5076,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           2315,
@@ -4779,6 +5107,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -9831,
@@ -4808,6 +5138,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": true,
         "hit": true,
         "pending": [
           4154,
@@ -4837,6 +5169,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           50,
@@ -4866,6 +5200,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -3758,
@@ -4895,6 +5231,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -7092,
@@ -4924,6 +5262,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           6511,
@@ -4953,6 +5293,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           483,
@@ -4982,6 +5324,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -9068,
@@ -5011,6 +5355,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -6349,
@@ -5040,6 +5386,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           1845,
@@ -5069,6 +5417,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": true,
         "hit": true,
         "pending": [
           10978,
@@ -5098,6 +5448,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -9104,
@@ -5127,6 +5479,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": false,
+        "remove": false,
         "hit": true,
         "pending": [
           -4968,
@@ -5156,6 +5510,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": true,
         "hit": true,
         "pending": [
           -3417,
@@ -5185,6 +5541,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           6141,
@@ -5214,6 +5572,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           7136,
@@ -5243,6 +5603,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           9284,
@@ -5272,6 +5634,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": false,
+        "remove": false,
         "hit": true,
         "pending": [
           -34587,
@@ -5301,6 +5665,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -7928,
@@ -5330,6 +5696,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -3777,
@@ -5359,6 +5727,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -6514,
@@ -5388,6 +5758,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": false,
+        "remove": false,
         "hit": true,
         "pending": [
           -300,
@@ -5417,6 +5789,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -3075,
@@ -5446,6 +5820,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           7202,
@@ -5475,6 +5851,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -9933,
@@ -5504,6 +5882,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": true,
         "hit": true,
         "pending": [
           3199,
@@ -5533,6 +5913,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           5505,
@@ -5562,6 +5944,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": false,
+        "remove": false,
         "hit": true,
         "pending": [
           9981,
@@ -5591,6 +5975,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           2925,
@@ -5620,6 +6006,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           6727,
@@ -5649,6 +6037,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": false,
+        "remove": false,
         "hit": true,
         "pending": [
           -1509,
@@ -5678,6 +6068,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -7200,
@@ -5707,6 +6099,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -925,
@@ -5736,6 +6130,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -5392,
@@ -5765,6 +6161,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           3579,
@@ -5794,6 +6192,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -3493,
@@ -5823,6 +6223,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": false,
+        "remove": false,
         "hit": true,
         "pending": [
           -7457,
@@ -5852,6 +6254,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": true,
         "hit": true,
         "pending": [
           20060,
@@ -5881,6 +6285,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -5963,
@@ -5910,6 +6316,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -219,
@@ -5939,6 +6347,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           4090,
@@ -5968,6 +6378,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -1779,
@@ -5997,6 +6409,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -907,
@@ -6026,6 +6440,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -3773,
@@ -6055,6 +6471,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -5100,
@@ -6084,6 +6502,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -8278,
@@ -6113,6 +6533,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": true,
         "hit": true,
         "pending": [
           13871,
@@ -6142,6 +6564,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           7793,
@@ -6171,6 +6595,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -472,
@@ -6200,6 +6626,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -9632,
@@ -6229,6 +6657,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -4588,
@@ -6258,6 +6688,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -9331,
@@ -6287,6 +6719,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -2570,
@@ -6316,6 +6750,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -4426,
@@ -6345,6 +6781,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -8795,
@@ -6374,6 +6812,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           1488,
@@ -6403,6 +6843,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -7226,
@@ -6432,6 +6874,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": false,
+        "remove": false,
         "hit": true,
         "pending": [
           2926,
@@ -6461,6 +6905,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -1071,
@@ -6490,6 +6936,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           9114,
@@ -6519,6 +6967,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           3616,
@@ -6548,6 +6998,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           5681,
@@ -6577,6 +7029,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           528,
@@ -6606,6 +7060,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": false,
+        "remove": false,
         "hit": true,
         "pending": [
           3251,
@@ -6635,6 +7091,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           1692,
@@ -6664,6 +7122,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -1157,
@@ -6693,6 +7153,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -939,
@@ -6722,6 +7184,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           5093,
@@ -6751,6 +7215,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -5967,
@@ -6780,6 +7246,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": false,
+        "remove": false,
         "hit": true,
         "pending": [
           -2236,
@@ -6809,6 +7277,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -6631,
@@ -6838,6 +7308,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -6736,
@@ -6867,6 +7339,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           9899,
@@ -6896,6 +7370,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": true,
         "hit": true,
         "pending": [
           -21441,
@@ -6925,6 +7401,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           5169,
@@ -6954,6 +7432,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -4075,
@@ -6983,6 +7463,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": true,
         "hit": true,
         "pending": [
           -17493,
@@ -7012,6 +7494,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -1002,
@@ -7041,6 +7525,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           638,
@@ -7070,6 +7556,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           6658,
@@ -7099,6 +7587,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           259,
@@ -7128,6 +7618,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": false,
+        "remove": false,
         "hit": true,
         "pending": [
           5088,
@@ -7157,6 +7649,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -7712,
@@ -7186,6 +7680,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -3577,
@@ -7215,6 +7711,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": false,
+        "remove": false,
         "hit": true,
         "pending": [
           -2560,
@@ -7244,6 +7742,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           9945,
@@ -7273,6 +7773,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           4744,
@@ -7302,6 +7804,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           8925,
@@ -7331,6 +7835,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           8473,
@@ -7360,6 +7866,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           6817,
@@ -7389,6 +7897,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": false,
+        "remove": false,
         "hit": true,
         "pending": [
           -8468,
@@ -7418,6 +7928,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -3137,
@@ -7447,6 +7959,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           4554,
@@ -7476,6 +7990,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -3343,
@@ -7505,6 +8021,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           5583,
@@ -7534,6 +8052,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           5965,
@@ -7563,6 +8083,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -1714,
@@ -7592,6 +8114,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           2682,
@@ -7621,6 +8145,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           5122,
@@ -7650,6 +8176,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           7392,
@@ -7679,6 +8207,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": true,
         "hit": true,
         "pending": [
           -17165,
@@ -7708,6 +8238,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           9836,
@@ -7737,6 +8269,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           9488,
@@ -7766,6 +8300,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           9024,
@@ -7795,6 +8331,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -3646,
@@ -7824,6 +8362,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -2221,
@@ -7853,6 +8393,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": true,
         "hit": true,
         "pending": [
           1984,
@@ -7882,6 +8424,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           9966,
@@ -7911,6 +8455,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": false,
+        "remove": false,
         "hit": true,
         "pending": [
           3701,
@@ -7940,6 +8486,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -6444,
@@ -7969,6 +8517,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           2701,
@@ -7998,6 +8548,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": false,
+        "remove": false,
         "hit": true,
         "pending": [
           -9245,
@@ -8027,6 +8579,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": true,
         "hit": true,
         "pending": [
           -21393,
@@ -8056,6 +8610,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": false,
+        "remove": false,
         "hit": true,
         "pending": [
           -33583,
@@ -8085,6 +8641,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": false,
+        "remove": false,
         "hit": true,
         "pending": [
           -3275,
@@ -8114,6 +8672,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": true,
         "hit": true,
         "pending": [
           34217,
@@ -8143,6 +8703,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": false,
+        "remove": false,
         "hit": true,
         "pending": [
           -3396,
@@ -8172,6 +8734,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": false,
+        "remove": false,
         "hit": true,
         "pending": [
           5170,
@@ -8201,6 +8765,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": true,
         "hit": true,
         "pending": [
           -15323,
@@ -8230,6 +8796,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -4863,
@@ -8259,6 +8827,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           698,
@@ -8288,6 +8858,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -5796,
@@ -8317,6 +8889,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           3148,
@@ -8346,6 +8920,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           8839,
@@ -8375,6 +8951,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           5149,
@@ -8404,6 +8982,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           6036,
@@ -8433,6 +9013,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -4790,
@@ -8462,6 +9044,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           776,
@@ -8491,6 +9075,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           11,
@@ -8520,6 +9106,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           2844,
@@ -8549,6 +9137,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -4037,
@@ -8578,6 +9168,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -292,
@@ -8607,6 +9199,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -7163,
@@ -8636,6 +9230,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -6866,
@@ -8665,6 +9261,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -1458,
@@ -8694,6 +9292,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           9839,
@@ -8723,6 +9323,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -711,
@@ -8752,6 +9354,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -1046,
@@ -8781,6 +9385,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -7379,
@@ -8810,6 +9416,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           6846,
@@ -8839,6 +9447,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           7693,
@@ -8868,6 +9478,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": false,
+        "remove": false,
         "hit": true,
         "pending": [
           -3992,
@@ -8897,6 +9509,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": true,
         "hit": true,
         "pending": [
           -10097,
@@ -8926,6 +9540,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -297,
@@ -8955,6 +9571,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           8957,
@@ -8984,6 +9602,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           2131,
@@ -9013,6 +9633,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           8409,
@@ -9042,6 +9664,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           3741,
@@ -9071,6 +9695,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           4078,
@@ -9100,6 +9726,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           6362,
@@ -9129,6 +9757,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           4932,
@@ -9158,6 +9788,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           7214,
@@ -9187,6 +9819,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           6333,
@@ -9216,6 +9850,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -5399,
@@ -9245,6 +9881,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           8978,
@@ -9274,6 +9912,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -9856,
@@ -9303,6 +9943,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -7275,
@@ -9332,6 +9974,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -6625,
@@ -9361,6 +10005,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -495,
@@ -9390,6 +10036,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           9809,
@@ -9419,6 +10067,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": true,
         "hit": true,
         "pending": [
           7471,
@@ -9448,6 +10098,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           578,
@@ -9477,6 +10129,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -3912,
@@ -9506,6 +10160,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -5897,
@@ -9535,6 +10191,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -2675,
@@ -9564,6 +10222,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           7427,
@@ -9593,6 +10253,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": true,
         "hit": true,
         "pending": [
           -3048,
@@ -9622,6 +10284,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           882,
@@ -9651,6 +10315,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           7087,
@@ -9680,6 +10346,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           3449,
@@ -9709,6 +10377,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -203,
@@ -9738,6 +10408,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           3625,
@@ -9767,6 +10439,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           4086,
@@ -9796,6 +10470,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           7291,
@@ -9825,6 +10501,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           5563,
@@ -9854,6 +10532,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -1350,
@@ -9883,6 +10563,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -1449,
@@ -9912,6 +10594,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": false,
+        "remove": false,
         "hit": true,
         "pending": [
           1300,
@@ -9941,6 +10625,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -4473,
@@ -9970,6 +10656,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           1780,
@@ -9999,6 +10687,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -3147,
@@ -10028,6 +10718,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           3486,
@@ -10057,6 +10749,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           8545,
@@ -10086,6 +10780,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -7997,
@@ -10115,6 +10811,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           4821,
@@ -10144,6 +10842,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -909,
@@ -10173,6 +10873,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": false,
+        "remove": false,
         "hit": true,
         "pending": [
           -2105,
@@ -10202,6 +10904,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -1993,
@@ -10231,6 +10935,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           9896,
@@ -10260,6 +10966,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": false,
+        "remove": false,
         "hit": true,
         "pending": [
           -5142,
@@ -10289,6 +10997,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": true,
         "hit": true,
         "pending": [
           5489,
@@ -10318,6 +11028,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           4668,
@@ -10347,6 +11059,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -7751,
@@ -10376,6 +11090,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": true,
         "hit": true,
         "pending": [
           499,
@@ -10405,6 +11121,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           7434,
@@ -10434,6 +11152,8 @@
       ],
       "result": {
         "soundIds": [],
+        "solid": true,
+        "remove": false,
         "hit": false,
         "pending": [
           -4187,

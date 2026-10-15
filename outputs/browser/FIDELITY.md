@@ -235,3 +235,7 @@ Actual constructor/list walks show that the shield sensor never receives the con
 ## Build0.32.0: native ordinary rolling animation
 
 Replaced post-movement atan2 selection with original pre-contact normalized heading, held-input visual history, arena scale, phase tables and jump-start step.640 selector/step cases and576 complete player updates verify the recovered state. Projection, secondary effects and canonicalized nuke animation remain approximate. See ROLLING_ANIMATION_FIDELITY.md.
+
+## Build0.33.0: player/projectile contact order
+
+54 actual manager/player/projectile updates establish hits during the player contact walk before movement, queued force consumption on the next update and no post-hit flight. Removed the browser-only post-flight player hit pass.80 original list traversals verify priority200 FIFO effects versus default1000 LIFO spit. Original hit fixtures also verify retained/cleared contact flags. Cached-next spawn/deletion scheduling remains incomplete; see PLAYER_PROJECTILE_ORDER_FIDELITY.md.

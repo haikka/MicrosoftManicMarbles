@@ -3,7 +3,7 @@
    are native-backed translations. The whole x86 engine is not ported. */
 import tables from './tables.mjs';
 import {nativeNukeEntry,nativeNukeActor,nativeNukeFlight,nativeNukeEnd} from './nuke-physics.mjs';
-import {nativeEnlarge,nativeFlattenAnimation,nativeScreamPulse,nativeRollingAnimation} from './ability-physics.mjs';
+import {nativeEnlarge,nativeFlattenAnimation,nativeScreamPulse,nativeRollingAnimation,nativeEffectOrder} from './ability-physics.mjs';
 import {nativeSecondChanceBindings,nativeBumperControl,nativePlatformControl} from './second-chance.mjs';
 import {nativeTargetAcquisition} from './target-acquisition.mjs';
 import {nativeProjectileMotion,nativeMilkTracking,nativePlatformProjectile} from './projectile-physics.mjs';
@@ -198,6 +198,7 @@ export class World {
   }else{if(!platform)p.motion.speed=Math.max(0,p.motion.speed-s[4]);if(ground===null||p.z>ground)p.pending.z+=GRAVITY;}
   // 0x421d10 walks only later list nodes and calls their callback(other, current).
   for(const other of this.players)if(other.slot>p.slot)this.collide(other,p);
+  this.projectileContacts(p);
   if(this.arena===5&&!p.falling)for(const e of [...this.elevators].reverse())if(e.kind!==0x5002&&e.kind!==-1){const result=nativePlatformSide(this.nativeActor(p),e,this.tick);if(!result.hit)continue;[p.x,p.y,p.z]=result.position;p.motion.dir={x:result.direction[0],y:result.direction[1],z:result.direction[2]};if(result.lower){e.mode='lowering';this.event('ELEVDOWN');}}
   if(this.arena===1&&!p.falling)for(let n=7;n>=0;n--)this.glassContact(p,n);
   if(this.arena===1&&!p.falling)for(const bumper of this.bumpers){
@@ -294,7 +295,22 @@ export class World {
   shot.angle=Math.abs(old-next)>0x2a0000?old:next;
   shot.dx=nativeCos(shot.angle);shot.dy=nativeSin(shot.angle);
  }
- updateEffects(){const controllers=this.players.filter(p=>!p.alive&&p.second>=0&&p.secondObjectId!==null).map(p=>({objectId:p.secondObjectId,controller:p}));for(const object of [...this.projectiles,...this.captures,...controllers].sort((a,b)=>a.objectId-b.objectId)){if(object.controller)this.secondChance(object.controller);else if(object.kind)this.updateProjectiles([object]);else this.updateCaptures([object]);}}
+ projectileContact(shot,p){
+  if(shot.contactSolid===false||(shot.life<=0&&!shot.hit)||!this.contactSolid(p))return false;
+  //0x421d10 may dispatch a deletion-marked spit again before its manager turn.
+  // Shield sensor0x433a40 is non-solid; body geometry remains ordinary.
+  const radius=shot.kind==='milk'?Math.trunc(p.radius):Math.trunc(p.radius+shot.radius),dx=p.x-shot.x,dy=p.y-shot.y,dz=shot.z-p.z;
+  const vertical=shot.kind==='milk'?dz>=0&&dz<=radius:Math.abs(dz)<=radius;
+  const planar=Math.abs(dx)<=radius&&Math.abs(dy)<=radius&&(shot.kind==='milk'||nativeDistance(dx,dy).distance<=radius);
+  if(!p.alive||p.slot===shot.creator||!vertical||!planar)return false;
+  if(shot.kind==='bubble'){this.capturePlayer(p,shot.creator,shot.age??0,shot.objectId);shot.contactSolid=false;}
+  else{p.pending.x=nativeMul(nativeCos(shot.angle??nativeHeading(shot.dx,shot.dy)),shot.force);p.pending.y=nativeMul(nativeSin(shot.angle??nativeHeading(shot.dx,shot.dy)),shot.force);if(shot.kind==='milk'){shot.target=p.slot;shot.contactSolid=false;}}
+  shot.hit=true;shot.hitTarget=p.slot;shot.life=0;p.lastImpact={tick:this.tick,kind:shot.kind,source:shot.owner};this.effects.push({type:'hit',x:p.x,y:p.y,life:12});return true;
+ }
+ projectileContacts(p){
+  for(const shot of nativeEffectOrder(this.projectiles))this.projectileContact(shot,p);
+ }
+ updateEffects(){const controllers=this.players.filter(p=>!p.alive&&p.second>=0&&p.secondObjectId!==null).map(p=>({objectId:p.secondObjectId,controller:p}));for(const object of nativeEffectOrder([...this.projectiles,...this.captures,...controllers])){if(object.controller)this.secondChance(object.controller);else if(object.kind)this.updateProjectiles([object]);else this.updateCaptures([object]);}}
  updateProjectiles(shots=this.projectiles){
   shots:for(const shot of shots){
    const creator=this.players[shot.creator??shot.owner];
@@ -305,17 +321,7 @@ export class World {
    const motion=nativeProjectileMotion({position:[shot.x,shot.y,shot.z],direction:[shot.dx,shot.dy,shot.dz??0],speed:shot.speed,pending:shot.pending});[shot.x,shot.y,shot.z]=motion.position;[shot.dx,shot.dy,shot.dz]=motion.direction;shot.speed=motion.speed;shot.pending=motion.pending;shot.vz=motion.velocity[2];
    const floor=this.floor(shot.x,shot.y);
    if(this.arena===5)for(const e of this.elevators){const result=nativePlatformProjectile({species:{spit:0x102,bubble:0x1be,milk:0x1bc}[shot.kind],position:[shot.x,shot.y,shot.z],direction:[shot.dx,shot.dy,shot.dz??0],diameter:Math.round(shot.radius*2)},e,this.tick,shot.angle,shot.target);[shot.x,shot.y,shot.z]=result.position;[shot.dx,shot.dy,shot.dz]=result.direction;shot.angle=result.angle;shot.target=result.target;if(result.lower){e.mode='lowering';this.event('ELEVDOWN');}if(result.remove){shot.life=0;continue shots;}}
-   for(const p of this.players){
-    // The original shield sensor (0x433a40) has no solid flag, so 0x421d10
-    // skips its latent reflection callback. Active Bertha keeps her body volume.
-    const contactRadius=shot.kind==='milk'?Math.trunc(p.radius):Math.trunc(p.radius+shot.radius);
-    const dz=shot.z-p.z,vertical=shot.kind==='milk'?(dz>=0&&dz<=contactRadius):Math.abs(dz)<=contactRadius;
-    const planar=shot.kind==='milk'?(Math.abs(p.x-shot.x)<=contactRadius&&Math.abs(p.y-shot.y)<=contactRadius):(Math.abs(p.x-shot.x)<=contactRadius&&Math.abs(p.y-shot.y)<=contactRadius&&nativeDistance(p.x-shot.x,p.y-shot.y).distance<=contactRadius);
-    if(!p.alive||p.slot===shot.creator||!vertical||!planar||!this.contactSolid(p))continue;
-    if(shot.kind==='bubble'){this.capturePlayer(p,shot.creator,shot.age,shot.objectId);}
-    else {p.pending.x=nativeMul(nativeCos(shot.angle??nativeHeading(shot.dx,shot.dy)),shot.force);p.pending.y=nativeMul(nativeSin(shot.angle??nativeHeading(shot.dx,shot.dy)),shot.force);if(shot.kind==='milk')shot.target=p.slot;}
-    p.lastImpact={tick:this.tick,kind:shot.kind,source:shot.owner};shot.life=0;this.effects.push({type:'hit',x:p.x,y:p.y,life:12});break;
-   }
+
    if(nativeBoundaryMask(this.arena,shot.x,shot.y,Math.round(shot.radius*2))&255)shot.life=0;
    if(shot.kind==='spit'){shot.pending[2]+=GRAVITY/2;if(floor!==null&&shot.z<floor)shot.life=0;}
    if(shot.kind==='milk'){const target=this.players[shot.target],tracking=nativeMilkTracking({position:[shot.x,shot.y,shot.z],direction:[shot.dx,shot.dy,shot.dz??0]},shot.angle,target?.alive?{position:[target.x,target.y,target.z],pending:[target.pending.x,target.pending.y,target.pending.z]}:null,this.tick);shot.angle=tracking.angle;[shot.dx,shot.dy,shot.dz]=tracking.direction;if(target?.alive)[target.pending.x,target.pending.y,target.pending.z]=tracking.targetPending;if(milkReleased)shot.life=0;}

@@ -2,7 +2,7 @@
 
 Goal: exhaust meaningful evidence-backed improvements recoverable from available files. A Git checkpoint is an intermediate result, not a reason to stop the investigation.
 
-Initial baseline: v0.18.0 / 42a629f. Current working checkpoint: v0.32.0 (native ordinary rolling animation). Original files remain unchanged. Automated x86 helper comparisons are sampled proofs; no complete Windows runtime trace exists yet.
+Initial baseline: v0.18.0 / 42a629f. Current working checkpoint: v0.33.0 (player/projectile contact phase). Original files remain unchanged. Automated x86 helper comparisons are sampled proofs; no complete Windows runtime trace exists yet.
 
 | Area | Current evidence / integration | Next defensible investigation | Status |
 |---|---|---|---|
@@ -52,3 +52,5 @@ Live shield/contact/audio:32 actual constructor/contact walks establish non-soli
 Scream recovery:640 native pulse cases and320 live browser directional comparisons. Strict sector/slot choice, shield after selection, quantized distance, airborne/falling eligibility and distant minimum force replace browser cone/range approximations. Neutral keyboard auto-aim remains explicit adaptation. Next: ordinary animation and manager ordering, rare rules and renderer assessment. Goal remains active.
 
 Ordinary rolling recovery:640 native selector/phase pairs;576 full player updates now additionally compare base, step, phase, drift history/mask and heading with initialized scene tables. Pre-contact selection and jump-start cadence translated. Rendering projection/secondary layers and object scheduling remain open. Goal remains active.
+
+Player/projectile phase recovery:54 full native manager updates and80 original effect-list traversals. Hits now occur before victim integration with pre-flight projectile position; forces are consumed on the next player callback. Newer spit traverses first at1000; reprioritized200 effects remain FIFO.360 hit fixtures additionally verify contact/deletion flags. Cached-next spawn, deferred removal and arena/node combinations remain meaningful next work. Goal remains active.
