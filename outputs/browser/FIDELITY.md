@@ -231,3 +231,7 @@ Actual constructor/list walks show that the shield sensor never receives the con
 ## Build0.31.0: scream targeting and force
 
 640 native pulses recover strict sector/slot priority, airborne/falling eligibility, shield rejection after selection, quantized distance and the655 minimum force beyond17 units.320 directional cases also match live World integration. Neutral keyboard auto-aim and visual wave drawing remain adaptations. See SCREAM_FIDELITY.md.
+
+## Build0.32.0: native ordinary rolling animation
+
+Replaced post-movement atan2 selection with original pre-contact normalized heading, held-input visual history, arena scale, phase tables and jump-start step.640 selector/step cases and576 complete player updates verify the recovered state. Projection, secondary effects and canonicalized nuke animation remain approximate. See ROLLING_ANIMATION_FIDELITY.md.

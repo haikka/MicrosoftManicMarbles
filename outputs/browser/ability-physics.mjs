@@ -1,7 +1,7 @@
 import tables from './tables.mjs';
 import {nativeTargetAcquisition} from './target-acquisition.mjs';
 import {nativeDistance} from './contact-surfaces.mjs';
-import {nativeMul,nativeCos,nativeSin} from './fixed-math.mjs';
+import {nativeMul,nativeCos,nativeSin,nativeHeading,nativeNormalize} from './fixed-math.mjs';
 /* Original0x419830 enlarge branch. Diameter stays an integer; radius may be .5. */
 export function nativeEnlarge(diameter,counter,reset,window,active){
  if(!active)return {diameter,active,meshDiameter:diameter};
@@ -36,4 +36,22 @@ export function nativeScreamPulse(slot,mask,actors,flags=0,tick=0){
   }
  }
  return {flags:aim.flags,pending,waves,target};
+}
+
+//0x415290/0x42abe0; input tables0x44c458/0x44c488 scaled by0x4151a0.
+export function nativeRollingAnimation(state){
+ const {direction,speed,mask,phase,jumpStarted,inputScale=0x20}=state;
+ let drift=[...state.drift],heading=nativeDistance(direction[0],direction[1]).angle,bearing=heading,visualSpeed=speed;
+ if(mask===0||state.lastMask!==mask)drift=[0,0];
+ else{
+  const index=({0x400:1,0x800:2,0x100:4,0x500:5,0x900:6,0x200:8,0x600:9,0xa00:10})[mask]??0;
+  const dx=[0,-65536,65536,0,0,-46333,46333,0,0,-46333,46333][index],dy=[0,0,0,0,-65536,-46333,-46333,0,65536,46333,46333][index];
+  drift=[(drift[0]+nativeMul(dx,inputScale))|0,(drift[1]+nativeMul(dy,inputScale))|0];
+  const x=(drift[0]+nativeMul(direction[0],speed))|0,y=(drift[1]+nativeMul(direction[1],speed))|0;
+  bearing=nativeHeading(x,y);visualSpeed=nativeNormalize(x,y,0).speed;
+ }
+ const sector=(((bearing>>16)+15)&0xe0)>>5,base=tables.directionFrames[sector*2],sign=tables.directionFrames[sector*2+1];
+ let step=tables.phaseRates[Math.min(15,visualSpeed>>>11)]*(sign<0?-1:1);if(jumpStarted)step=step<0?-0x18000:0x18000;
+ let nextPhase=(phase+step)|0;if(nextPhase>=0xc0000)nextPhase-=0xc0000;else if(nextPhase<0)nextPhase+=0xc0000;
+ return {base,step:step|0,phase:nextPhase,drift,lastMask:mask,heading};
 }
