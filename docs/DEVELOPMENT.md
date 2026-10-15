@@ -110,3 +110,7 @@ Original constructors and AI initialization establish the center-point Trap Door
 ## Projectile integration (v0.24.0)
 
 Spit and bubble callbacks now retain native3D normalization/scalar quantization and queued half-gravity.322 initial states/951 native flight updates verify motion, steering, bounds, lifetime and flat-floor response. Source/portable suites have192 tests. Spawn/list ordering and splash particles remain incomplete. See PROJECTILE_FLIGHT_FIDELITY.md.
+
+## Exact enlargement lifecycle (v0.26.0)
+
+Schreck enlargement preserves odd fixed-point diameters, holds size at the exact cooldown threshold and resizes after player contacts/integration.60 actual0x419830 cases verify the branch;195 tests and216 stability scenarios pass. See ENLARGE_FIDELITY.md. Other animation-driven ability transitions remain under investigation.

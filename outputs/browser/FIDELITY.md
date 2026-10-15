@@ -207,3 +207,7 @@ Spit and bubble callbacks now retain native3D normalization/scalar quantization 
 ## Launcher and rear-frame correction (v0.25.0)
 
 Windows now has a double-click batch launcher; Mac/Windows share a Python-standard-library loopback launcher. Rear rails draw before the raised elevators, fixing the visible frame-over-pillar error. This corrects browser draw order; it does not claim recovery of the original full rasterizer.
+
+## Exact enlargement lifecycle (v0.26.0)
+
+Schreck enlargement preserves odd fixed-point diameters, holds size at the exact cooldown threshold and resizes after player contacts/integration.60 actual0x419830 cases verify the branch;195 tests and216 stability scenarios pass. See ENLARGE_FIDELITY.md. Other animation-driven ability transitions remain under investigation.

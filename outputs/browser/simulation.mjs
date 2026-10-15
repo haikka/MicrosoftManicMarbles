@@ -3,6 +3,7 @@
    are native-backed translations. The whole x86 engine is not ported. */
 import tables from './tables.mjs';
 import {nativeNukeEntry,nativeNukeActor,nativeNukeFlight,nativeNukeEnd} from './nuke-physics.mjs';
+import {nativeEnlarge} from './ability-physics.mjs';
 import {nativeSecondChanceBindings,nativeBumperControl,nativePlatformControl} from './second-chance.mjs';
 import {nativeTargetAcquisition} from './target-acquisition.mjs';
 import {nativeProjectileMotion,nativeMilkTracking,nativePlatformProjectile} from './projectile-physics.mjs';
@@ -168,7 +169,6 @@ export class World {
   if(i.jump&&!p.prev.jump&&p.cool[1]===0&&grounded){impulse.z+=s[9];p.cool[1]=s[10];this.event('JUMP');}
   if(i.offense&&!p.prev.offense&&p.cool[2]===0){this.aimAt(p,i);this.offense(p);p.cool[2]=s[14];}
   if(i.defense&&!p.prev.defense&&p.cool[3]===0){p.cool[3]=s[18];p.defTime=s[19];if(p.id===2){p.enlarging=true;p.motion.speed-=Math.trunc(p.motion.speed/4);}this.event({0:'FLATTEN',2:'BIG',5:'SHIELD',8:'BRAKES'}[p.id]);}
-  this.resizePlayer(p);
   if(p.id===2&&p.offTime>0&&i.offense){this.aimAt(p,i);this.scream(p);}
   const flatten=p.id===0&&p.defTime>0;
   const platform=this.arena===5?this.elevators.find(e=>p.x>=e.x-Q&&p.x<e.x+Q&&p.y>=e.y-Q&&p.y<e.y+Q):null;
@@ -210,16 +210,16 @@ export class World {
   // 0x4155b0 clamps downward displacement to the current floor before movement.
   if(ground!==null&&p.vz<ground-p.z)p.vz=ground-p.z;
   p.x+=p.vx;p.y+=p.vy;p.z+=p.vz;
-  this.normalizeMotion(p);this.animate(p,p.motion.speed);p.prev={...i};if(p.falling)this.beginFall(p);
+  this.resizePlayer(p);this.normalizeMotion(p);this.animate(p,p.motion.speed);p.prev={...i};if(p.falling)this.beginFall(p);
  }
- resizePlayer(p){if(p.id!==2||!p.enlarging)return;const diameter=p.radius*2,target=p.defTime>0?0x15999:0xe666;p.radius=Math.round((p.defTime>0?Math.min(target,diameter+0x5a1):Math.max(target,diameter-0x5a1))/2);if(!p.defTime&&p.radius*2<=0xe666+1)p.enlarging=false;}
+ resizePlayer(p){if(p.id!==2)return;const s=stat(p),result=nativeEnlarge(Math.round(p.radius*2),p.cool[3],s[18],s[19],p.enlarging);p.radius=result.diameter/2;p.enlarging=result.active;}
  glassContact(p,n){const g=this.glassPanels[n];if(!g.active)return;this.syncMotion(p);const result=nativeGlassImpact(this.nativeActor(p),g);if(!result.hit)return;[p.x,p.y,p.z]=result.position;p.motion.dir={x:result.direction[0],y:result.direction[1],z:result.direction[2]};[p.pending.x,p.pending.y,p.pending.z]=result.pending;g.damage=result.damage;this.glass[n]=g.damage;p.lastImpact={tick:this.tick,kind:'glass'};}
  normalizeMotion(p,cap=true){p.motion=nativeNormalize(p.vx,p.vy,p.vz,p.motion.dir);p.motionCapped=cap;if(cap)p.motion.speed=Math.min(MAX_SPEED,p.motion.speed);p.motionVelocity={x:p.vx,y:p.vy,z:p.vz};}
  syncMotion(p){if(p.vx!==p.motionVelocity.x||p.vy!==p.motionVelocity.y||p.vz!==p.motionVelocity.z)this.normalizeMotion(p,false);}
  limitSpeed(p){this.syncMotion(p);p.motion.speed=Math.min(MAX_SPEED,p.motion.speed);}
  applyBoundary(p){const result=nativeBoundary(this.nativeActor(p),this.arena);[p.x,p.y,p.z]=result.position;p.motion.dir={x:result.direction[0],y:result.direction[1],z:result.direction[2]};return result.mask;}
  animate(p,speed){const sector=(Math.floor((Math.atan2(p.vy,p.vx)*128/Math.PI+256+15)/32))&7,base=tables.directionFrames[sector*2],sign=tables.directionFrames[sector*2+1];p.phase=(p.phase+tables.phaseRates[Math.min(15,speed>>11)]*sign+12*Q)%(12*Q);p.frame=base+Math.floor(p.phase/Q);}
- nativeActor(p){return {flags:stat(p)[0],active:p.defTime>0?0x800:0,heading:p.heading,pending:[p.pending.x,p.pending.y,p.pending.z],species:p.id,diameter:Math.round(p.radius*2),direction:[p.motion.dir.x,p.motion.dir.y,p.motion.dir.z],speed:p.motion.speed,velocity:[p.vx,p.vy,p.vz],position:[p.x,p.y,p.z],floor:p.forcedFloor??this.floor(p.x,p.y,p.radius)??-3*Q};}
+ nativeActor(p){return {flags:stat(p)[0],active:p.defTime>0||(p.id===2&&p.enlarging)?0x800:0,heading:p.heading,pending:[p.pending.x,p.pending.y,p.pending.z],species:p.id,diameter:Math.round(p.radius*2),direction:[p.motion.dir.x,p.motion.dir.y,p.motion.dir.z],speed:p.motion.speed,velocity:[p.vx,p.vy,p.vz],position:[p.x,p.y,p.z],floor:p.forcedFloor??this.floor(p.x,p.y,p.radius)??-3*Q};}
  surfaceCoefficients(p){
   let angle=null;
   if(this.arena===1&&(p.x>=4*Q||p.x< -4*Q))angle=p.x>=4*Q?0x200000:-0x200000;
@@ -232,7 +232,7 @@ export class World {
  collide(a,b){
   if(!a.alive||!b.alive||Math.abs(a.z-b.z)>a.radius+b.radius)return;
   if((a.id===0&&a.defTime)||(b.id===0&&b.defTime))return;
-  this.syncMotion(a);this.syncMotion(b);const dx=a.x-b.x,dy=a.y-b.y,{distance:d,angle}=nativeDistance(dx,dy),sum=a.radius+b.radius;if(d>sum)return;
+  this.syncMotion(a);this.syncMotion(b);const dx=a.x-b.x,dy=a.y-b.y,{distance:d,angle}=nativeDistance(dx,dy),sum=Math.trunc(a.radius+b.radius);if(d>sum)return;
   const floorA=a.forcedFloor??this.floor(a.x,a.y,a.radius),floorB=b.forcedFloor??this.floor(b.x,b.y,b.radius);
   if((a.motion.dir.z<0&&(floorA===null||a.z>floorA))||(b.motion.dir.z<0&&(floorB===null||b.z>floorB))){
    const higher=a.z>b.z?a:b,lower=higher===a?b:a,angle=nativeHeading(higher.x-lower.x,higher.y-lower.y),planar=(d+1)>>3,vertical=(0xffff-d)>>3;
@@ -241,7 +241,7 @@ export class World {
    a.lastImpact={tick:this.tick,kind:'marble',source:b.slot};b.lastImpact={tick:this.tick,kind:'marble',source:a.slot};this.events.push({type:'collision',a:a.slot,b:b.slot,descending:true});this.event('CLACK');return;
   }
   // 0x421e40 separates callback argument 2, even for an active shield.
-  b.x=a.x-nativeMul(nativeCos(angle),Math.round(sum)+131);b.y=a.y-nativeMul(nativeSin(angle),Math.round(sum)+131);
+  b.x=a.x-nativeMul(nativeCos(angle),sum+131);b.y=a.y-nativeMul(nativeSin(angle),sum+131);
   const response=nativeBodyResponse(this.nativeActor(b),this.nativeActor(a),angle);this.applyContactMotion(b,response.a);this.applyContactMotion(a,response.b);
   if(a.chargeActive)this.endCharge(a);else if(b.chargeActive)this.endCharge(b);
   a.lastImpact={tick:this.tick,kind:'marble',source:b.slot};b.lastImpact={tick:this.tick,kind:'marble',source:a.slot};this.events.push({type:'collision',a:a.slot,b:b.slot});this.event('CLACK');

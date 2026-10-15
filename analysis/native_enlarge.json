@@ -1,0 +1,726 @@
+{
+  "executable_sha256": "e737e7ab7b004b58de60f226edd562d47c71157c7850cf88d943f3903ae89f46",
+  "scope": "Actual0x419830 enlargement branch: no hooks, complete collision diameter.",
+  "cases": [
+    {
+      "diameter": 53084,
+      "counter": 0,
+      "reset": 90,
+      "window": 30,
+      "active": false,
+      "result": {
+        "diameter": 53084,
+        "active": false,
+        "meshDiameter": 53084
+      }
+    },
+    {
+      "diameter": 53084,
+      "counter": 0,
+      "reset": 90,
+      "window": 30,
+      "active": true,
+      "result": {
+        "diameter": 58982,
+        "active": false,
+        "meshDiameter": 58982
+      }
+    },
+    {
+      "diameter": 53084,
+      "counter": 59,
+      "reset": 90,
+      "window": 30,
+      "active": false,
+      "result": {
+        "diameter": 53084,
+        "active": false,
+        "meshDiameter": 53084
+      }
+    },
+    {
+      "diameter": 53084,
+      "counter": 59,
+      "reset": 90,
+      "window": 30,
+      "active": true,
+      "result": {
+        "diameter": 58982,
+        "active": false,
+        "meshDiameter": 58982
+      }
+    },
+    {
+      "diameter": 53084,
+      "counter": 60,
+      "reset": 90,
+      "window": 30,
+      "active": false,
+      "result": {
+        "diameter": 53084,
+        "active": false,
+        "meshDiameter": 53084
+      }
+    },
+    {
+      "diameter": 53084,
+      "counter": 60,
+      "reset": 90,
+      "window": 30,
+      "active": true,
+      "result": {
+        "diameter": 53084,
+        "active": true,
+        "meshDiameter": 53084
+      }
+    },
+    {
+      "diameter": 53084,
+      "counter": 61,
+      "reset": 90,
+      "window": 30,
+      "active": false,
+      "result": {
+        "diameter": 53084,
+        "active": false,
+        "meshDiameter": 53084
+      }
+    },
+    {
+      "diameter": 53084,
+      "counter": 61,
+      "reset": 90,
+      "window": 30,
+      "active": true,
+      "result": {
+        "diameter": 54525,
+        "active": true,
+        "meshDiameter": 54525
+      }
+    },
+    {
+      "diameter": 53084,
+      "counter": 90,
+      "reset": 90,
+      "window": 30,
+      "active": false,
+      "result": {
+        "diameter": 53084,
+        "active": false,
+        "meshDiameter": 53084
+      }
+    },
+    {
+      "diameter": 53084,
+      "counter": 90,
+      "reset": 90,
+      "window": 30,
+      "active": true,
+      "result": {
+        "diameter": 54525,
+        "active": true,
+        "meshDiameter": 54525
+      }
+    },
+    {
+      "diameter": 58982,
+      "counter": 0,
+      "reset": 90,
+      "window": 30,
+      "active": false,
+      "result": {
+        "diameter": 58982,
+        "active": false,
+        "meshDiameter": 58982
+      }
+    },
+    {
+      "diameter": 58982,
+      "counter": 0,
+      "reset": 90,
+      "window": 30,
+      "active": true,
+      "result": {
+        "diameter": 58982,
+        "active": false,
+        "meshDiameter": 58982
+      }
+    },
+    {
+      "diameter": 58982,
+      "counter": 59,
+      "reset": 90,
+      "window": 30,
+      "active": false,
+      "result": {
+        "diameter": 58982,
+        "active": false,
+        "meshDiameter": 58982
+      }
+    },
+    {
+      "diameter": 58982,
+      "counter": 59,
+      "reset": 90,
+      "window": 30,
+      "active": true,
+      "result": {
+        "diameter": 58982,
+        "active": false,
+        "meshDiameter": 58982
+      }
+    },
+    {
+      "diameter": 58982,
+      "counter": 60,
+      "reset": 90,
+      "window": 30,
+      "active": false,
+      "result": {
+        "diameter": 58982,
+        "active": false,
+        "meshDiameter": 58982
+      }
+    },
+    {
+      "diameter": 58982,
+      "counter": 60,
+      "reset": 90,
+      "window": 30,
+      "active": true,
+      "result": {
+        "diameter": 58982,
+        "active": true,
+        "meshDiameter": 58982
+      }
+    },
+    {
+      "diameter": 58982,
+      "counter": 61,
+      "reset": 90,
+      "window": 30,
+      "active": false,
+      "result": {
+        "diameter": 58982,
+        "active": false,
+        "meshDiameter": 58982
+      }
+    },
+    {
+      "diameter": 58982,
+      "counter": 61,
+      "reset": 90,
+      "window": 30,
+      "active": true,
+      "result": {
+        "diameter": 60423,
+        "active": true,
+        "meshDiameter": 60423
+      }
+    },
+    {
+      "diameter": 58982,
+      "counter": 90,
+      "reset": 90,
+      "window": 30,
+      "active": false,
+      "result": {
+        "diameter": 58982,
+        "active": false,
+        "meshDiameter": 58982
+      }
+    },
+    {
+      "diameter": 58982,
+      "counter": 90,
+      "reset": 90,
+      "window": 30,
+      "active": true,
+      "result": {
+        "diameter": 60423,
+        "active": true,
+        "meshDiameter": 60423
+      }
+    },
+    {
+      "diameter": 58983,
+      "counter": 0,
+      "reset": 90,
+      "window": 30,
+      "active": false,
+      "result": {
+        "diameter": 58983,
+        "active": false,
+        "meshDiameter": 58983
+      }
+    },
+    {
+      "diameter": 58983,
+      "counter": 0,
+      "reset": 90,
+      "window": 30,
+      "active": true,
+      "result": {
+        "diameter": 58982,
+        "active": false,
+        "meshDiameter": 58982
+      }
+    },
+    {
+      "diameter": 58983,
+      "counter": 59,
+      "reset": 90,
+      "window": 30,
+      "active": false,
+      "result": {
+        "diameter": 58983,
+        "active": false,
+        "meshDiameter": 58983
+      }
+    },
+    {
+      "diameter": 58983,
+      "counter": 59,
+      "reset": 90,
+      "window": 30,
+      "active": true,
+      "result": {
+        "diameter": 58982,
+        "active": false,
+        "meshDiameter": 58982
+      }
+    },
+    {
+      "diameter": 58983,
+      "counter": 60,
+      "reset": 90,
+      "window": 30,
+      "active": false,
+      "result": {
+        "diameter": 58983,
+        "active": false,
+        "meshDiameter": 58983
+      }
+    },
+    {
+      "diameter": 58983,
+      "counter": 60,
+      "reset": 90,
+      "window": 30,
+      "active": true,
+      "result": {
+        "diameter": 58983,
+        "active": true,
+        "meshDiameter": 58983
+      }
+    },
+    {
+      "diameter": 58983,
+      "counter": 61,
+      "reset": 90,
+      "window": 30,
+      "active": false,
+      "result": {
+        "diameter": 58983,
+        "active": false,
+        "meshDiameter": 58983
+      }
+    },
+    {
+      "diameter": 58983,
+      "counter": 61,
+      "reset": 90,
+      "window": 30,
+      "active": true,
+      "result": {
+        "diameter": 60424,
+        "active": true,
+        "meshDiameter": 60424
+      }
+    },
+    {
+      "diameter": 58983,
+      "counter": 90,
+      "reset": 90,
+      "window": 30,
+      "active": false,
+      "result": {
+        "diameter": 58983,
+        "active": false,
+        "meshDiameter": 58983
+      }
+    },
+    {
+      "diameter": 58983,
+      "counter": 90,
+      "reset": 90,
+      "window": 30,
+      "active": true,
+      "result": {
+        "diameter": 60424,
+        "active": true,
+        "meshDiameter": 60424
+      }
+    },
+    {
+      "diameter": 65536,
+      "counter": 0,
+      "reset": 90,
+      "window": 30,
+      "active": false,
+      "result": {
+        "diameter": 65536,
+        "active": false,
+        "meshDiameter": 65536
+      }
+    },
+    {
+      "diameter": 65536,
+      "counter": 0,
+      "reset": 90,
+      "window": 30,
+      "active": true,
+      "result": {
+        "diameter": 64095,
+        "active": true,
+        "meshDiameter": 64095
+      }
+    },
+    {
+      "diameter": 65536,
+      "counter": 59,
+      "reset": 90,
+      "window": 30,
+      "active": false,
+      "result": {
+        "diameter": 65536,
+        "active": false,
+        "meshDiameter": 65536
+      }
+    },
+    {
+      "diameter": 65536,
+      "counter": 59,
+      "reset": 90,
+      "window": 30,
+      "active": true,
+      "result": {
+        "diameter": 64095,
+        "active": true,
+        "meshDiameter": 64095
+      }
+    },
+    {
+      "diameter": 65536,
+      "counter": 60,
+      "reset": 90,
+      "window": 30,
+      "active": false,
+      "result": {
+        "diameter": 65536,
+        "active": false,
+        "meshDiameter": 65536
+      }
+    },
+    {
+      "diameter": 65536,
+      "counter": 60,
+      "reset": 90,
+      "window": 30,
+      "active": true,
+      "result": {
+        "diameter": 65536,
+        "active": true,
+        "meshDiameter": 65536
+      }
+    },
+    {
+      "diameter": 65536,
+      "counter": 61,
+      "reset": 90,
+      "window": 30,
+      "active": false,
+      "result": {
+        "diameter": 65536,
+        "active": false,
+        "meshDiameter": 65536
+      }
+    },
+    {
+      "diameter": 65536,
+      "counter": 61,
+      "reset": 90,
+      "window": 30,
+      "active": true,
+      "result": {
+        "diameter": 66977,
+        "active": true,
+        "meshDiameter": 66977
+      }
+    },
+    {
+      "diameter": 65536,
+      "counter": 90,
+      "reset": 90,
+      "window": 30,
+      "active": false,
+      "result": {
+        "diameter": 65536,
+        "active": false,
+        "meshDiameter": 65536
+      }
+    },
+    {
+      "diameter": 65536,
+      "counter": 90,
+      "reset": 90,
+      "window": 30,
+      "active": true,
+      "result": {
+        "diameter": 66977,
+        "active": true,
+        "meshDiameter": 66977
+      }
+    },
+    {
+      "diameter": 88472,
+      "counter": 0,
+      "reset": 90,
+      "window": 30,
+      "active": false,
+      "result": {
+        "diameter": 88472,
+        "active": false,
+        "meshDiameter": 88472
+      }
+    },
+    {
+      "diameter": 88472,
+      "counter": 0,
+      "reset": 90,
+      "window": 30,
+      "active": true,
+      "result": {
+        "diameter": 87031,
+        "active": true,
+        "meshDiameter": 87031
+      }
+    },
+    {
+      "diameter": 88472,
+      "counter": 59,
+      "reset": 90,
+      "window": 30,
+      "active": false,
+      "result": {
+        "diameter": 88472,
+        "active": false,
+        "meshDiameter": 88472
+      }
+    },
+    {
+      "diameter": 88472,
+      "counter": 59,
+      "reset": 90,
+      "window": 30,
+      "active": true,
+      "result": {
+        "diameter": 87031,
+        "active": true,
+        "meshDiameter": 87031
+      }
+    },
+    {
+      "diameter": 88472,
+      "counter": 60,
+      "reset": 90,
+      "window": 30,
+      "active": false,
+      "result": {
+        "diameter": 88472,
+        "active": false,
+        "meshDiameter": 88472
+      }
+    },
+    {
+      "diameter": 88472,
+      "counter": 60,
+      "reset": 90,
+      "window": 30,
+      "active": true,
+      "result": {
+        "diameter": 88472,
+        "active": true,
+        "meshDiameter": 88472
+      }
+    },
+    {
+      "diameter": 88472,
+      "counter": 61,
+      "reset": 90,
+      "window": 30,
+      "active": false,
+      "result": {
+        "diameter": 88472,
+        "active": false,
+        "meshDiameter": 88472
+      }
+    },
+    {
+      "diameter": 88472,
+      "counter": 61,
+      "reset": 90,
+      "window": 30,
+      "active": true,
+      "result": {
+        "diameter": 88473,
+        "active": true,
+        "meshDiameter": 88473
+      }
+    },
+    {
+      "diameter": 88472,
+      "counter": 90,
+      "reset": 90,
+      "window": 30,
+      "active": false,
+      "result": {
+        "diameter": 88472,
+        "active": false,
+        "meshDiameter": 88472
+      }
+    },
+    {
+      "diameter": 88472,
+      "counter": 90,
+      "reset": 90,
+      "window": 30,
+      "active": true,
+      "result": {
+        "diameter": 88473,
+        "active": true,
+        "meshDiameter": 88473
+      }
+    },
+    {
+      "diameter": 88473,
+      "counter": 0,
+      "reset": 90,
+      "window": 30,
+      "active": false,
+      "result": {
+        "diameter": 88473,
+        "active": false,
+        "meshDiameter": 88473
+      }
+    },
+    {
+      "diameter": 88473,
+      "counter": 0,
+      "reset": 90,
+      "window": 30,
+      "active": true,
+      "result": {
+        "diameter": 87032,
+        "active": true,
+        "meshDiameter": 87032
+      }
+    },
+    {
+      "diameter": 88473,
+      "counter": 59,
+      "reset": 90,
+      "window": 30,
+      "active": false,
+      "result": {
+        "diameter": 88473,
+        "active": false,
+        "meshDiameter": 88473
+      }
+    },
+    {
+      "diameter": 88473,
+      "counter": 59,
+      "reset": 90,
+      "window": 30,
+      "active": true,
+      "result": {
+        "diameter": 87032,
+        "active": true,
+        "meshDiameter": 87032
+      }
+    },
+    {
+      "diameter": 88473,
+      "counter": 60,
+      "reset": 90,
+      "window": 30,
+      "active": false,
+      "result": {
+        "diameter": 88473,
+        "active": false,
+        "meshDiameter": 88473
+      }
+    },
+    {
+      "diameter": 88473,
+      "counter": 60,
+      "reset": 90,
+      "window": 30,
+      "active": true,
+      "result": {
+        "diameter": 88473,
+        "active": true,
+        "meshDiameter": 88473
+      }
+    },
+    {
+      "diameter": 88473,
+      "counter": 61,
+      "reset": 90,
+      "window": 30,
+      "active": false,
+      "result": {
+        "diameter": 88473,
+        "active": false,
+        "meshDiameter": 88473
+      }
+    },
+    {
+      "diameter": 88473,
+      "counter": 61,
+      "reset": 90,
+      "window": 30,
+      "active": true,
+      "result": {
+        "diameter": 88473,
+        "active": true,
+        "meshDiameter": 88473
+      }
+    },
+    {
+      "diameter": 88473,
+      "counter": 90,
+      "reset": 90,
+      "window": 30,
+      "active": false,
+      "result": {
+        "diameter": 88473,
+        "active": false,
+        "meshDiameter": 88473
+      }
+    },
+    {
+      "diameter": 88473,
+      "counter": 90,
+      "reset": 90,
+      "window": 30,
+      "active": true,
+      "result": {
+        "diameter": 88473,
+        "active": true,
+        "meshDiameter": 88473
+      }
+    }
+  ]
+}

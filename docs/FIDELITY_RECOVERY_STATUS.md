@@ -2,7 +2,7 @@
 
 Goal: exhaust meaningful evidence-backed improvements recoverable from available files. A Git checkpoint is an intermediate result, not a reason to stop the investigation.
 
-Initial baseline: v0.18.0 / 42a629f. Current working checkpoint: v0.25.0 (cross-platform launch/rear-frame correction). Original files remain unchanged. Automated x86 helper comparisons are sampled proofs; no complete Windows runtime trace exists yet.
+Initial baseline: v0.18.0 / 42a629f. Current working checkpoint: v0.26.0 (exact enlargement size lifecycle). Original files remain unchanged. Automated x86 helper comparisons are sampled proofs; no complete Windows runtime trace exists yet.
 
 | Area | Current evidence / integration | Next defensible investigation | Status |
 |---|---|---|---|
@@ -36,3 +36,5 @@ Cadence investigation:0x405410 polls input, updates through0x41d980→arena adap
 Projectile integration recovery:322 initial states/951 native spit/bubble callbacks. Full XYZ integration/normalization and queued half-gravity now replace the simplified flight path.192 tests and216 stability scenarios pass. User additionally requested Windows double-click launch, shorter README and rear-frame/elevator occlusion fix; these are the next immediate tasks before continuing the fidelity ledger.
 
 Additional user requests completed: Windows Start Marbles.bat added at repository/portable-source roots; shared launch.py serves a free loopback port, opens the browser and pins module MIME type. README shortened. Rear rails now draw before elevators; side-by-side browser comparison saved as outputs/PILLAR_OCCLUSION_COMPARISON.png. Windows batch execution remains untested on this Mac; shared-server HTTP checks pass. Persistent fidelity goal remains active.
+
+Enlargement recovery:60 actual0x419830 callbacks prove odd integer diameters, equality hold and end-of-shrink active flag. Resizing moved after contacts/integration to match0x415e20, and contact separation floors summed half-diameters.195 tests and216 scenarios pass. Next ability gap: Wiggly flatten animation-driven unfolding/hop and missing action-frame crops; native0x4181e0 is available.
