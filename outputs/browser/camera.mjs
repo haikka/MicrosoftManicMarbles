@@ -20,3 +20,11 @@ export function nativeProject(point,matrix,focal=0x1e00000){
 // Up is the persistent vector produced by0x420ba0 at scene construction.
 export const NORMAL_CAMERA={eye:[0,0x140000,0x130000],target:[0,0,0],up:[0,-47514,45138]};
 export const NORMAL_CAMERA_MATRIX=nativeCameraMatrix(NORMAL_CAMERA.eye,NORMAL_CAMERA.target,NORMAL_CAMERA.up);
+
+// Primary player quad0x419220 (also0x419e90): width is projected mesh
+// vertex1 minus vertex0, not the physical collision diameter.
+export function nativePlayerQuad(position,meshDiameter=0xe666,matrix=NORMAL_CAMERA_MATRIX){
+ const translated=matrix.slice();for(let k=0;k<4;k++)translated[12+k]=(matrix[12+k]+nativeMul(position[0],matrix[k])+nativeMul(position[1],matrix[4+k])+nativeMul(position[2],matrix[8+k]))|0;
+ const a=nativeProject([0,0,0],translated),b=nativeProject([meshDiameter,0,0],translated),width=(b[0]-a[0])|0,half=Math.trunc(width/2),left=(a[0]-half)>>16,right=(a[0]+half)>>16,top=(a[1]+width)>>16,bottom=a[1]>>16;
+ return [[left,top],[right,top],[right,bottom],[left,bottom]];
+}

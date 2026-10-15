@@ -70,3 +70,7 @@ Mixed input/held-defense recovery:64 sequences/2,041 complete original player ca
 ## v0.40.0 camera projection
 
 Native look-at matrices and quantized projection match24 poses /2,736 vertices plus20 depth-boundary cases. Final framebuffer row reversal is executed directly. Browser geometry uses the recovered normal opening camera pose; physics is unchanged. Dynamic camera control and sprite sizing remain partial. See CAMERA_PROJECTION_FIDELITY.md. Goal remains active.
+
+## v0.41.0 player sprite rectangles
+
+512 full native0x419220 callbacks match the translated integer rectangle. Visual width is independent of collision size; flatten and enlarge use their recovered mesh widths. No physics retuning. Remaining camera tracking/deformation/layer work is still meaningful and the goal remains active. See SPRITE_BOUNDS_FIDELITY.md.

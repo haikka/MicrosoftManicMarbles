@@ -139,3 +139,7 @@ Forced fall/nuke movement now honors the original solid bit: non-solid flattened
 ## Camera projection checkpoint
 
 v0.40.0 executes and matches24 original camera poses,2,736 ordinary projected vertices,20 LUT/slow-path boundary vertices and the final framebuffer row reversal. Browser geometry uses the native normal opening pose. Tracking/intro/nuke camera callbacks and sprite bounds remain open; projection itself is no longer hand tuned. See CAMERA_PROJECTION_FIDELITY.md.
+
+## Player sprite rectangle checkpoint
+
+v0.41.0 matches512 original player projection/rectangle callbacks and separates visual mesh diameter from physical collision size. Ordinary sizing, flatten width and enlargement width now use the recovered rectangle. Final stretch/squash, secondary layers, clipping and sorting remain partial. See SPRITE_BOUNDS_FIDELITY.md.

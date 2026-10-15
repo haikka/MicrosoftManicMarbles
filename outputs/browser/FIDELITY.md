@@ -267,3 +267,7 @@ Replaced post-movement atan2 selection with original pre-contact normalized head
 ## Build0.40.0: original camera projection
 
 Arena geometry now uses the original fixed-point look-at and quantized perspective calculation at the normal opening pose.24 matrices and2,736 projected vertices plus20 depth boundary cases match isolated x86 execution; the final row-copy reversal was also verified. The field appears larger and height affects both position and perspective scale. Camera tracking, introductions, screen shake, sprite sizing and the Canvas rasterizer remain partial. Physics is unchanged. See CAMERA_PROJECTION_FIDELITY.md in the project reports.
+
+## Build0.41.0: original player sprite bounds
+
+Player sprite rectangles now come from the original two projected mesh vertices and integer corner rounding, matching512 complete native callback executions. Normal visual width stays separate from collision diameter; flatten/enlarge widths follow their recovered state. Physics and ability strength are unchanged. Final sprite deformation, shadows/secondary effects, clipping/sorting and dynamic camera motion remain partial. See SPRITE_BOUNDS_FIDELITY.md.
