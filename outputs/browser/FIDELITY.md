@@ -203,3 +203,7 @@ Original constructors and AI initialization establish the center-point Trap Door
 ## Projectile integration (v0.24.0)
 
 Spit and bubble callbacks now retain native3D normalization/scalar quantization and queued half-gravity.322 initial states/951 native flight updates verify motion, steering, bounds, lifetime and flat-floor response. Source/portable suites have192 tests. Spawn/list ordering and splash particles remain incomplete. See PROJECTILE_FLIGHT_FIDELITY.md.
+
+## Launcher and rear-frame correction (v0.25.0)
+
+Windows now has a double-click batch launcher; Mac/Windows share a Python-standard-library loopback launcher. Rear rails draw before the raised elevators, fixing the visible frame-over-pillar error. This corrects browser draw order; it does not claim recovery of the original full rasterizer.

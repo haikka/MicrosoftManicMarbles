@@ -2,6 +2,10 @@
 
 See the root README for launching the game. The included browser source and media work without the original distribution, Python analysis packages or Ghidra.
 
+## Launchers
+
+The root launchers forward to their counterparts in outputs/browser/. Both platforms use the shared Python-standard-library launch.py, which serves that folder on a free loopback port and opens the default browser. Windows tries py -3, python, then python3 and reports a missing interpreter. The portable source ZIP includes both launchers and the shared script. Linux can run the same script directly. No fixed port or manual URL entry is needed.
+
 ## Routine changes
 
 Inspect `git status` before editing. Editable source is `outputs/browser/`; do not edit generated `outputs/PLAY_MARBLES.html`. Run checks appropriate to the change, verify affected UI in a browser when needed, then rebuild:

@@ -17,16 +17,19 @@ export class Renderer {
    const coords=[[x,y],[x+2,y],[x+2,y+2],[x,y+2]],points=coords.map(([a,b])=>this.project(a,b,this.height(w,a,b))),uv=coords.map(([a,b])=>({x:(a+8)*16,y:(8-b)*16}));this.quad(tex,points,uv);
   }
   if(w.arena===8){const a=w.door.rawAngle/0x1000000*2*Math.PI;for(const sign of [-1,1]){const hinge=sign*2,inner=hinge-sign*2*Math.cos(a),z=-2*Math.sin(a);const coords=[[hinge,-2,0],[inner,-2,z],[inner,2,z],[hinge,2,0]];this.quad(tex,coords.map(([x,y,z])=>this.project(x,y,z+x*w.tilt)),[{x:(hinge+8)*16,y:160},{x:128,y:160},{x:128,y:96},{x:(hinge+8)*16,y:96}]);}}
+  const wall=(a,b,safe=true)=>{const za=this.height(w,...a),zb=this.height(w,...b);this.poly([this.project(...a,za),this.project(...b,zb),this.project(...b,zb+.32),this.project(...a,za+.32)],safe?'#467347':'#9b8122','#a9bd7a');};
+  // Rear rails sit behind rising platforms; foreground rails follow them.
+  if(!w.nuke){if(w.arena===1)for(let x=-8;x<8;x+=2)wall([x,-8],[x+2,-8]);
+   if(w.arena===5)wall([-6,-8],[6,-8]);
+   if(w.arena===8)wall([-8,-8],[8,-8]);}
   // Elevator dimensions and 64x64 face textures recovered from 0x40d730 / 0x44ac90.
   if(w.arena===5){for(const e of w.elevators){const x=e.x/Q,y=e.y/Q,z=e.height/Q;
    for(const pair of [[[x-1,y-1],[x-1,y+1]],[[x-1,y+1],[x+1,y+1]],[[x+1,y+1],[x+1,y-1]]]){const [a,b]=pair;this.quad(this.images.elevatorSide,[this.project(...a,0),this.project(...b,0),this.project(...b,z),this.project(...a,z)],[{x:0,y:63},{x:63,y:63},{x:63,y:0},{x:0,y:0}]);}
    const coords=[[x-1,y-1],[x+1,y-1],[x+1,y+1],[x-1,y+1]];this.quad((e.x===0&&e.y===0)?this.images.elevatorCenter:this.images.elevatorTop,coords.map(([a,b])=>this.project(a,b,z)),[{x:0,y:63},{x:63,y:63},{x:63,y:0},{x:0,y:0}]);
   }}
-  // Border rail colors communicate the same safe/danger categories as the readme.
-  const wall=(a,b,safe=true)=>{const za=this.height(w,...a),zb=this.height(w,...b);this.poly([this.project(...a,za),this.project(...b,zb),this.project(...b,zb+.32),this.project(...a,za+.32)],safe?'#467347':'#9b8122','#a9bd7a');};
-  if(!w.nuke){if(w.arena===1){for(let x=-8;x<8;x+=2)wall([x,-8],[x+2,-8]);for(let x=-8;x<-4;x+=2)wall([x,8],[x+2,8]);for(let x=4;x<8;x+=2)wall([x,8],[x+2,8]);}
-   if(w.arena===5){wall([-6,-8],[6,-8]);wall([-6,8],[6,8]);wall([-8,-6],[-8,6]);wall([8,-6],[8,6]);}
-   if(w.arena===8){wall([-8,-8],[8,-8]);wall([-8,-8],[-8,8]);wall([8,-8],[8,8]);}}
+  if(!w.nuke){if(w.arena===1){for(let x=-8;x<-4;x+=2)wall([x,8],[x+2,8]);for(let x=4;x<8;x+=2)wall([x,8],[x+2,8]);}
+   if(w.arena===5){wall([-6,8],[6,8]);wall([-8,-6],[-8,6]);wall([8,-6],[8,6]);}
+   if(w.arena===8){wall([-8,-8],[-8,8]);wall([8,-8],[8,8]);}}
   const items=[];
   for(const p of w.players)if(p.alive){items.push({y:p.y/Q,draw:()=>this.player(p,w)});}
   if(w.arena===1){for(const b of w.bumpers)items.push({y:b.y/Q,draw:()=>{
