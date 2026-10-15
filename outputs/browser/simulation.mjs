@@ -105,7 +105,6 @@ export class World {
  }
  step(human=blank()){
   if(this.finished)return;this.tick++;this.frameRandom=this.rand();this.events=[];
-  this.updateFlattenAnimations();
   this.effects=this.effects.filter(e=>--e.life>0);
   this.updateAIHazards();
   for(const p of this.players){if(p.slot===0)p.input={...blank(),...human};else if(p.alive)p.input=this.aiInput(p);else{const result=nativeDeadCPUInput(p.deadCPU,this.tick,this.frameRandom,()=>this.rand());p.deadCPU=result.context;p.input=nativeMaskInput(result.mask);}}
@@ -152,7 +151,7 @@ export class World {
   if(this.arena===8){if(p.second===0){if(i.x)this.pendingTilt=i.x;}else{const control=nativeDoorControl(p.doorCounter,i.charge);p.doorCounter=control.counter;this.door.rawAngle+=control.increment;if(i.charge&&!p.prev.charge)this.event('DOOR');}}
   p.prev={...i};
  }
- updateFlattenAnimations(){for(const p of this.players)if(p.alive&&p.flatten){this.syncMotion(p);const r=nativeFlattenAnimation({phase:p.flatten.phase,closing:p.flatten.closing,active:p.defTime>0,direction:[p.motion.dir.x,p.motion.dir.y,p.motion.dir.z],speed:p.motion.speed,diameter:Math.round(p.radius*2)});p.motion.dir={x:r.direction[0],y:r.direction[1],z:r.direction[2]};p.motion.speed=r.speed;p.frame=r.phase>>16;if(r.hiddenAuxiliary)Object.assign(p.flatten,{phase:r.phase,solid:r.solid,meshDiameter:r.meshDiameter});else{p.flatten=null;p.phase=0;p.defTime=0;}}}
+ updateFlattenAnimation(p){if(p.flatten){this.syncMotion(p);const r=nativeFlattenAnimation({phase:p.flatten.phase,closing:p.flatten.closing,active:p.defTime>0,direction:[p.motion.dir.x,p.motion.dir.y,p.motion.dir.z],speed:p.motion.speed,diameter:Math.round(p.radius*2)});p.motion.dir={x:r.direction[0],y:r.direction[1],z:r.direction[2]};p.motion.speed=r.speed;p.frame=r.phase>>16;if(r.hiddenAuxiliary)Object.assign(p.flatten,{phase:r.phase,solid:r.solid,meshDiameter:r.meshDiameter});else{p.flatten=null;p.phase=0;p.defTime=0;}}}
  closeFlatten(p){if(p.flatten){p.flatten.closing=true;p.flatten.solid=true;}}
  beginFall(p){p.fallMotion={position:[p.x,p.y,p.z],speed:p.motion.speed,direction:[p.motion.dir.x,p.motion.dir.y,p.motion.dir.z],temporary:[p.lastTemporary?.x??0,p.lastTemporary?.y??0,p.lastTemporary?.z??0],pending:[p.pending.x,p.pending.y,p.pending.z],remove:false};}
  updatePlayer(p){
@@ -166,13 +165,14 @@ export class World {
   if(p.prev.defense&&!i.defense){p.defTime=0;if(p.id===0)this.closeFlatten(p);if(p.id===5)p.radius=0xe666/2;if(p.id===5)p.cool[2]=Math.min(p.cool[2],s[14]-s[15]);if(p.id===0||p.id===2)p.cool[3]=Math.min(p.cool[3],s[18]-s[19]);}
   let ground=this.floor(p.x,p.y,p.radius);let grounded=ground!==null&&p.z<=ground+0x3333;
   if(i.charge&&!p.prev.charge&&p.cool[0]===0){this.aimAt(p,i);p.chargeHeld=true;}
-  if(p.chargeHeld)this.aimAt(p,i);
+  if(p.chargeHeld&&i.charge)this.aimAt(p,i);
   if(!i.charge&&p.chargeHeld){p.chargeHeld=false;p.motion.speed=s[5];p.motion.dir.x=nativeCos(radiansToTurn(p.aim));p.motion.dir.y=nativeSin(radiansToTurn(p.aim));p.cool[0]=s[6];p.chargeActive=true;this.event('CHARGE');}
   else if(p.chargeActive){const target=this.players[p.aimTarget],bearing=target?.alive?nativeHeading(target.x-p.x,target.y-p.y):null,current=(p.motion.dir.x||p.motion.dir.y)?nativeHeading(p.motion.dir.x,p.motion.dir.y):0,tracking=nativeChargeTracking(current,bearing,p.cool[0],s[6],s[7]);p.chargeActive=tracking.active;p.cool[0]=tracking.remaining;if(bearing!==null&&tracking.active){p.motion.speed=s[5];if(tracking.angle!==null){p.motion.dir.x=nativeCos(tracking.angle);p.motion.dir.y=nativeSin(tracking.angle);}}}
   if(i.jump&&!p.prev.jump&&p.cool[1]===0&&grounded){impulse.z+=s[9];p.cool[1]=s[10];this.event('JUMP');}
   if(i.offense&&!p.prev.offense&&p.cool[2]===0){this.aimAt(p,i);this.offense(p);p.cool[2]=s[14];}
   if(i.defense&&!p.prev.defense&&p.cool[3]===0){p.cool[3]=s[18];p.defTime=s[19];if(p.id===0){p.flatten={phase:0,closing:false,solid:true,meshDiameter:0xe666};impulse.x=impulse.y=0;p.motion.dir.x=p.motion.dir.y=0;}if(p.id===2){p.enlarging=true;p.motion.speed-=Math.trunc(p.motion.speed/4);}this.event({0:'FLATTEN',2:'BIG',5:'SHIELD',8:'BRAKES'}[p.id]);}
   if(p.id===2&&p.offTime>0&&i.offense){this.aimAt(p,i);this.scream(p);}
+  this.updateFlattenAnimation(p);
   const flatten=p.id===0&&p.defTime>0;
   const platform=this.arena===5?this.elevators.find(e=>p.x>=e.x-Q&&p.x<e.x+Q&&p.y>=e.y-Q&&p.y<e.y+Q):null;
   if(flatten){p.motion.dir.x=p.motion.dir.y=0;}

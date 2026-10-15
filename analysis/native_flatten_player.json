@@ -1,0 +1,7538 @@
+{
+  "executable_sha256": "e737e7ab7b004b58de60f226edd562d47c71157c7850cf88d943f3903ae89f46",
+  "scope": "Complete0x415e20 Wiggly control/animation/surface/integration on flat floor.\n\nOnly projection/depth list helpers are bypassed. Actual input/ability callbacks,\n0x42ab30 animation dispatch, surface, empty contact list, integrator and native\nnormalization execute. No Windows input, startup or full-engine trace.\n",
+  "stats": [
+    131085,
+    65536,
+    983,
+    16318,
+    137,
+    28180,
+    30,
+    14,
+    0,
+    19005,
+    60,
+    20,
+    0,
+    23592,
+    42,
+    40,
+    0,
+    0,
+    70,
+    40,
+    0
+  ],
+  "cases": [
+    {
+      "held": 1,
+      "rows": [
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3211264,
+          "cooldown": 70,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            6416
+          ],
+          "speed": 6416,
+          "direction": [
+            0,
+            0,
+            65532
+          ],
+          "velocity": [
+            0,
+            0,
+            6416
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 0,
+          "cooldown": 30,
+          "solid": true,
+          "active": false,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 58982
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            12694
+          ],
+          "speed": 6276,
+          "direction": [
+            0,
+            0,
+            65551
+          ],
+          "velocity": [
+            0,
+            0,
+            6278
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            -2424
+          ],
+          "phase": 753664,
+          "cooldown": 29,
+          "solid": true,
+          "active": false,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 58982
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            16410
+          ],
+          "speed": 3716,
+          "direction": [
+            0,
+            0,
+            65534
+          ],
+          "velocity": [
+            0,
+            0,
+            3716
+          ],
+          "temporary": [
+            0,
+            0,
+            -2424
+          ],
+          "pending": [
+            0,
+            0,
+            -2424
+          ],
+          "phase": 720896,
+          "cooldown": 28,
+          "solid": true,
+          "active": false,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 58982
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            17564
+          ],
+          "speed": 1152,
+          "direction": [
+            0,
+            0,
+            65649
+          ],
+          "velocity": [
+            0,
+            0,
+            1154
+          ],
+          "temporary": [
+            0,
+            0,
+            -2424
+          ],
+          "pending": [
+            0,
+            0,
+            -2424
+          ],
+          "phase": 712377,
+          "cooldown": 27,
+          "solid": true,
+          "active": false,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 58982
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            16156
+          ],
+          "speed": 1408,
+          "direction": [
+            0,
+            0,
+            -65536
+          ],
+          "velocity": [
+            0,
+            0,
+            -1408
+          ],
+          "temporary": [
+            0,
+            0,
+            -2424
+          ],
+          "pending": [
+            0,
+            0,
+            -2424
+          ],
+          "phase": 712377,
+          "cooldown": 26,
+          "solid": true,
+          "active": false,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 58982
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            12461
+          ],
+          "speed": 3692,
+          "direction": [
+            0,
+            0,
+            -65587
+          ],
+          "velocity": [
+            0,
+            0,
+            -3695
+          ],
+          "temporary": [
+            0,
+            0,
+            -2424
+          ],
+          "pending": [
+            0,
+            0,
+            -2424
+          ],
+          "phase": 712377,
+          "cooldown": 25,
+          "solid": true,
+          "active": false,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 58982
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            6479
+          ],
+          "speed": 5980,
+          "direction": [
+            0,
+            0,
+            -65557
+          ],
+          "velocity": [
+            0,
+            0,
+            -5982
+          ],
+          "temporary": [
+            0,
+            0,
+            -2424
+          ],
+          "pending": [
+            0,
+            0,
+            -2424
+          ],
+          "phase": 703858,
+          "cooldown": 24,
+          "solid": true,
+          "active": false,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 58982
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 6476,
+          "direction": [
+            0,
+            0,
+            -65562
+          ],
+          "velocity": [
+            0,
+            0,
+            -6479
+          ],
+          "temporary": [
+            0,
+            0,
+            -2424
+          ],
+          "pending": [
+            0,
+            0,
+            -2424
+          ],
+          "phase": 684198,
+          "cooldown": 23,
+          "solid": true,
+          "active": false,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 58982
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            -65562
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            -2424
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 651430,
+          "cooldown": 22,
+          "solid": true,
+          "active": false,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 58982
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            -65562
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 651430,
+          "cooldown": 21,
+          "solid": true,
+          "active": false,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 58982
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            -65562
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 651430,
+          "cooldown": 20,
+          "solid": true,
+          "active": false,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 58982
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            -65562
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 651430,
+          "cooldown": 19,
+          "solid": true,
+          "active": false,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 58982
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            -65562
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 651430,
+          "cooldown": 18,
+          "solid": true,
+          "active": false,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 58982
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            -65562
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 651430,
+          "cooldown": 17,
+          "solid": true,
+          "active": false,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 58982
+        }
+      ]
+    },
+    {
+      "held": 4,
+      "rows": [
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3211264,
+          "cooldown": 70,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3244032,
+          "cooldown": 69,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3276800,
+          "cooldown": 68,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3309568,
+          "cooldown": 67,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3276800,
+          "cooldown": 30,
+          "solid": true,
+          "active": false,
+          "closing": true,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3244032,
+          "cooldown": 29,
+          "solid": true,
+          "active": false,
+          "closing": true,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3211264,
+          "cooldown": 28,
+          "solid": true,
+          "active": false,
+          "closing": true,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            6416
+          ],
+          "speed": 6416,
+          "direction": [
+            0,
+            0,
+            65532
+          ],
+          "velocity": [
+            0,
+            0,
+            6416
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 0,
+          "cooldown": 27,
+          "solid": true,
+          "active": false,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 58982
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            12694
+          ],
+          "speed": 6276,
+          "direction": [
+            0,
+            0,
+            65551
+          ],
+          "velocity": [
+            0,
+            0,
+            6278
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            -2424
+          ],
+          "phase": 753664,
+          "cooldown": 26,
+          "solid": true,
+          "active": false,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 58982
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            16410
+          ],
+          "speed": 3716,
+          "direction": [
+            0,
+            0,
+            65534
+          ],
+          "velocity": [
+            0,
+            0,
+            3716
+          ],
+          "temporary": [
+            0,
+            0,
+            -2424
+          ],
+          "pending": [
+            0,
+            0,
+            -2424
+          ],
+          "phase": 720896,
+          "cooldown": 25,
+          "solid": true,
+          "active": false,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 58982
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            17564
+          ],
+          "speed": 1152,
+          "direction": [
+            0,
+            0,
+            65649
+          ],
+          "velocity": [
+            0,
+            0,
+            1154
+          ],
+          "temporary": [
+            0,
+            0,
+            -2424
+          ],
+          "pending": [
+            0,
+            0,
+            -2424
+          ],
+          "phase": 712377,
+          "cooldown": 24,
+          "solid": true,
+          "active": false,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 58982
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            16156
+          ],
+          "speed": 1408,
+          "direction": [
+            0,
+            0,
+            -65536
+          ],
+          "velocity": [
+            0,
+            0,
+            -1408
+          ],
+          "temporary": [
+            0,
+            0,
+            -2424
+          ],
+          "pending": [
+            0,
+            0,
+            -2424
+          ],
+          "phase": 712377,
+          "cooldown": 23,
+          "solid": true,
+          "active": false,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 58982
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            12461
+          ],
+          "speed": 3692,
+          "direction": [
+            0,
+            0,
+            -65587
+          ],
+          "velocity": [
+            0,
+            0,
+            -3695
+          ],
+          "temporary": [
+            0,
+            0,
+            -2424
+          ],
+          "pending": [
+            0,
+            0,
+            -2424
+          ],
+          "phase": 712377,
+          "cooldown": 22,
+          "solid": true,
+          "active": false,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 58982
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            6479
+          ],
+          "speed": 5980,
+          "direction": [
+            0,
+            0,
+            -65557
+          ],
+          "velocity": [
+            0,
+            0,
+            -5982
+          ],
+          "temporary": [
+            0,
+            0,
+            -2424
+          ],
+          "pending": [
+            0,
+            0,
+            -2424
+          ],
+          "phase": 703858,
+          "cooldown": 21,
+          "solid": true,
+          "active": false,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 58982
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 6476,
+          "direction": [
+            0,
+            0,
+            -65562
+          ],
+          "velocity": [
+            0,
+            0,
+            -6479
+          ],
+          "temporary": [
+            0,
+            0,
+            -2424
+          ],
+          "pending": [
+            0,
+            0,
+            -2424
+          ],
+          "phase": 684198,
+          "cooldown": 20,
+          "solid": true,
+          "active": false,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 58982
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            -65562
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            -2424
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 651430,
+          "cooldown": 19,
+          "solid": true,
+          "active": false,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 58982
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            -65562
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 651430,
+          "cooldown": 18,
+          "solid": true,
+          "active": false,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 58982
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            -65562
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 651430,
+          "cooldown": 17,
+          "solid": true,
+          "active": false,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 58982
+        }
+      ]
+    },
+    {
+      "held": 14,
+      "rows": [
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3211264,
+          "cooldown": 70,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3244032,
+          "cooldown": 69,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3276800,
+          "cooldown": 68,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3309568,
+          "cooldown": 67,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3342336,
+          "cooldown": 66,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3375104,
+          "cooldown": 65,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3407872,
+          "cooldown": 64,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3440640,
+          "cooldown": 63,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 62,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 61,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 60,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 59,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 58,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 57,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3440640,
+          "cooldown": 30,
+          "solid": true,
+          "active": false,
+          "closing": true,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3407872,
+          "cooldown": 29,
+          "solid": true,
+          "active": false,
+          "closing": true,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3375104,
+          "cooldown": 28,
+          "solid": true,
+          "active": false,
+          "closing": true,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3342336,
+          "cooldown": 27,
+          "solid": true,
+          "active": false,
+          "closing": true,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3309568,
+          "cooldown": 26,
+          "solid": true,
+          "active": false,
+          "closing": true,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3276800,
+          "cooldown": 25,
+          "solid": true,
+          "active": false,
+          "closing": true,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3244032,
+          "cooldown": 24,
+          "solid": true,
+          "active": false,
+          "closing": true,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3211264,
+          "cooldown": 23,
+          "solid": true,
+          "active": false,
+          "closing": true,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            6416
+          ],
+          "speed": 6416,
+          "direction": [
+            0,
+            0,
+            65532
+          ],
+          "velocity": [
+            0,
+            0,
+            6416
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 0,
+          "cooldown": 22,
+          "solid": true,
+          "active": false,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 58982
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            12694
+          ],
+          "speed": 6276,
+          "direction": [
+            0,
+            0,
+            65551
+          ],
+          "velocity": [
+            0,
+            0,
+            6278
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            -2424
+          ],
+          "phase": 753664,
+          "cooldown": 21,
+          "solid": true,
+          "active": false,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 58982
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            16410
+          ],
+          "speed": 3716,
+          "direction": [
+            0,
+            0,
+            65534
+          ],
+          "velocity": [
+            0,
+            0,
+            3716
+          ],
+          "temporary": [
+            0,
+            0,
+            -2424
+          ],
+          "pending": [
+            0,
+            0,
+            -2424
+          ],
+          "phase": 720896,
+          "cooldown": 20,
+          "solid": true,
+          "active": false,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 58982
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            17564
+          ],
+          "speed": 1152,
+          "direction": [
+            0,
+            0,
+            65649
+          ],
+          "velocity": [
+            0,
+            0,
+            1154
+          ],
+          "temporary": [
+            0,
+            0,
+            -2424
+          ],
+          "pending": [
+            0,
+            0,
+            -2424
+          ],
+          "phase": 712377,
+          "cooldown": 19,
+          "solid": true,
+          "active": false,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 58982
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            16156
+          ],
+          "speed": 1408,
+          "direction": [
+            0,
+            0,
+            -65536
+          ],
+          "velocity": [
+            0,
+            0,
+            -1408
+          ],
+          "temporary": [
+            0,
+            0,
+            -2424
+          ],
+          "pending": [
+            0,
+            0,
+            -2424
+          ],
+          "phase": 712377,
+          "cooldown": 18,
+          "solid": true,
+          "active": false,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 58982
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            12461
+          ],
+          "speed": 3692,
+          "direction": [
+            0,
+            0,
+            -65587
+          ],
+          "velocity": [
+            0,
+            0,
+            -3695
+          ],
+          "temporary": [
+            0,
+            0,
+            -2424
+          ],
+          "pending": [
+            0,
+            0,
+            -2424
+          ],
+          "phase": 712377,
+          "cooldown": 17,
+          "solid": true,
+          "active": false,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 58982
+        }
+      ]
+    },
+    {
+      "held": 40,
+      "rows": [
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3211264,
+          "cooldown": 70,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3244032,
+          "cooldown": 69,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3276800,
+          "cooldown": 68,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3309568,
+          "cooldown": 67,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3342336,
+          "cooldown": 66,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3375104,
+          "cooldown": 65,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3407872,
+          "cooldown": 64,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3440640,
+          "cooldown": 63,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 62,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 61,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 60,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 59,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 58,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 57,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 56,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 55,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 54,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 53,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 52,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 51,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 50,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 49,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 48,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 47,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 46,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 45,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 44,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 43,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 42,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 41,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 40,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 39,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 38,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 37,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 36,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 35,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 34,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 33,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 32,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 31,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3440640,
+          "cooldown": 30,
+          "solid": true,
+          "active": false,
+          "closing": true,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3407872,
+          "cooldown": 29,
+          "solid": true,
+          "active": false,
+          "closing": true,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3375104,
+          "cooldown": 28,
+          "solid": true,
+          "active": false,
+          "closing": true,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3342336,
+          "cooldown": 27,
+          "solid": true,
+          "active": false,
+          "closing": true,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3309568,
+          "cooldown": 26,
+          "solid": true,
+          "active": false,
+          "closing": true,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3276800,
+          "cooldown": 25,
+          "solid": true,
+          "active": false,
+          "closing": true,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3244032,
+          "cooldown": 24,
+          "solid": true,
+          "active": false,
+          "closing": true,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3211264,
+          "cooldown": 23,
+          "solid": true,
+          "active": false,
+          "closing": true,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            6416
+          ],
+          "speed": 6416,
+          "direction": [
+            0,
+            0,
+            65532
+          ],
+          "velocity": [
+            0,
+            0,
+            6416
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 0,
+          "cooldown": 22,
+          "solid": true,
+          "active": false,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 58982
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            12694
+          ],
+          "speed": 6276,
+          "direction": [
+            0,
+            0,
+            65551
+          ],
+          "velocity": [
+            0,
+            0,
+            6278
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            -2424
+          ],
+          "phase": 753664,
+          "cooldown": 21,
+          "solid": true,
+          "active": false,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 58982
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            16410
+          ],
+          "speed": 3716,
+          "direction": [
+            0,
+            0,
+            65534
+          ],
+          "velocity": [
+            0,
+            0,
+            3716
+          ],
+          "temporary": [
+            0,
+            0,
+            -2424
+          ],
+          "pending": [
+            0,
+            0,
+            -2424
+          ],
+          "phase": 720896,
+          "cooldown": 20,
+          "solid": true,
+          "active": false,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 58982
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            17564
+          ],
+          "speed": 1152,
+          "direction": [
+            0,
+            0,
+            65649
+          ],
+          "velocity": [
+            0,
+            0,
+            1154
+          ],
+          "temporary": [
+            0,
+            0,
+            -2424
+          ],
+          "pending": [
+            0,
+            0,
+            -2424
+          ],
+          "phase": 712377,
+          "cooldown": 19,
+          "solid": true,
+          "active": false,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 58982
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            16156
+          ],
+          "speed": 1408,
+          "direction": [
+            0,
+            0,
+            -65536
+          ],
+          "velocity": [
+            0,
+            0,
+            -1408
+          ],
+          "temporary": [
+            0,
+            0,
+            -2424
+          ],
+          "pending": [
+            0,
+            0,
+            -2424
+          ],
+          "phase": 712377,
+          "cooldown": 18,
+          "solid": true,
+          "active": false,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 58982
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            12461
+          ],
+          "speed": 3692,
+          "direction": [
+            0,
+            0,
+            -65587
+          ],
+          "velocity": [
+            0,
+            0,
+            -3695
+          ],
+          "temporary": [
+            0,
+            0,
+            -2424
+          ],
+          "pending": [
+            0,
+            0,
+            -2424
+          ],
+          "phase": 712377,
+          "cooldown": 17,
+          "solid": true,
+          "active": false,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 58982
+        }
+      ]
+    },
+    {
+      "held": 42,
+      "rows": [
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3211264,
+          "cooldown": 70,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3244032,
+          "cooldown": 69,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3276800,
+          "cooldown": 68,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3309568,
+          "cooldown": 67,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3342336,
+          "cooldown": 66,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3375104,
+          "cooldown": 65,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3407872,
+          "cooldown": 64,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3440640,
+          "cooldown": 63,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 62,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 61,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 60,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 59,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 58,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 57,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 56,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 55,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 54,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 53,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 52,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 51,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 50,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 49,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 48,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 47,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 46,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 45,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 44,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 43,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 42,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 41,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 40,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 39,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 38,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 37,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 36,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 35,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 34,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 33,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 32,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3473408,
+          "cooldown": 31,
+          "solid": false,
+          "active": true,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3440640,
+          "cooldown": 30,
+          "solid": true,
+          "active": false,
+          "closing": true,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 32,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3407872,
+          "cooldown": 29,
+          "solid": true,
+          "active": false,
+          "closing": true,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3375104,
+          "cooldown": 28,
+          "solid": true,
+          "active": false,
+          "closing": true,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3342336,
+          "cooldown": 27,
+          "solid": true,
+          "active": false,
+          "closing": true,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3309568,
+          "cooldown": 26,
+          "solid": true,
+          "active": false,
+          "closing": true,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3276800,
+          "cooldown": 25,
+          "solid": true,
+          "active": false,
+          "closing": true,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3244032,
+          "cooldown": 24,
+          "solid": true,
+          "active": false,
+          "closing": true,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 0,
+          "direction": [
+            0,
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 3211264,
+          "cooldown": 23,
+          "solid": true,
+          "active": false,
+          "closing": true,
+          "diameter": 53084,
+          "meshDiameter": 72089
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x4181e0",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            6416
+          ],
+          "speed": 6416,
+          "direction": [
+            0,
+            0,
+            65532
+          ],
+          "velocity": [
+            0,
+            0,
+            6416
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            0
+          ],
+          "phase": 0,
+          "cooldown": 22,
+          "solid": true,
+          "active": false,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 58982
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            12694
+          ],
+          "speed": 6276,
+          "direction": [
+            0,
+            0,
+            65551
+          ],
+          "velocity": [
+            0,
+            0,
+            6278
+          ],
+          "temporary": [
+            0,
+            0,
+            0
+          ],
+          "pending": [
+            0,
+            0,
+            -2424
+          ],
+          "phase": 753664,
+          "cooldown": 21,
+          "solid": true,
+          "active": false,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 58982
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            16410
+          ],
+          "speed": 3716,
+          "direction": [
+            0,
+            0,
+            65534
+          ],
+          "velocity": [
+            0,
+            0,
+            3716
+          ],
+          "temporary": [
+            0,
+            0,
+            -2424
+          ],
+          "pending": [
+            0,
+            0,
+            -2424
+          ],
+          "phase": 720896,
+          "cooldown": 20,
+          "solid": true,
+          "active": false,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 58982
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            17564
+          ],
+          "speed": 1152,
+          "direction": [
+            0,
+            0,
+            65649
+          ],
+          "velocity": [
+            0,
+            0,
+            1154
+          ],
+          "temporary": [
+            0,
+            0,
+            -2424
+          ],
+          "pending": [
+            0,
+            0,
+            -2424
+          ],
+          "phase": 712377,
+          "cooldown": 19,
+          "solid": true,
+          "active": false,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 58982
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            16156
+          ],
+          "speed": 1408,
+          "direction": [
+            0,
+            0,
+            -65536
+          ],
+          "velocity": [
+            0,
+            0,
+            -1408
+          ],
+          "temporary": [
+            0,
+            0,
+            -2424
+          ],
+          "pending": [
+            0,
+            0,
+            -2424
+          ],
+          "phase": 712377,
+          "cooldown": 18,
+          "solid": true,
+          "active": false,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 58982
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            12461
+          ],
+          "speed": 3692,
+          "direction": [
+            0,
+            0,
+            -65587
+          ],
+          "velocity": [
+            0,
+            0,
+            -3695
+          ],
+          "temporary": [
+            0,
+            0,
+            -2424
+          ],
+          "pending": [
+            0,
+            0,
+            -2424
+          ],
+          "phase": 712377,
+          "cooldown": 17,
+          "solid": true,
+          "active": false,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 58982
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            6479
+          ],
+          "speed": 5980,
+          "direction": [
+            0,
+            0,
+            -65557
+          ],
+          "velocity": [
+            0,
+            0,
+            -5982
+          ],
+          "temporary": [
+            0,
+            0,
+            -2424
+          ],
+          "pending": [
+            0,
+            0,
+            -2424
+          ],
+          "phase": 703858,
+          "cooldown": 16,
+          "solid": true,
+          "active": false,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 58982
+        },
+        {
+          "mask": 0,
+          "trace": [
+            "0x415a60",
+            "0x42ab30",
+            "0x427b40",
+            "0x421d10",
+            "0x4155b0"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "speed": 6476,
+          "direction": [
+            0,
+            0,
+            -65562
+          ],
+          "velocity": [
+            0,
+            0,
+            -6479
+          ],
+          "temporary": [
+            0,
+            0,
+            -2424
+          ],
+          "pending": [
+            0,
+            0,
+            -2424
+          ],
+          "phase": 684198,
+          "cooldown": 15,
+          "solid": true,
+          "active": false,
+          "closing": false,
+          "diameter": 53084,
+          "meshDiameter": 58982
+        }
+      ]
+    }
+  ]
+}

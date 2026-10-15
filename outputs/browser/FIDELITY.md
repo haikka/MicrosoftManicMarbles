@@ -215,3 +215,7 @@ Schreck enlargement preserves odd fixed-point diameters, holds size at the exact
 ## Flatten and original ability artwork (v0.27.0)
 
 Recovered Wiggly flatten/unfold animation frames and callback-driven exit hop. Collision membership restores on release, and flatten no longer changes body diameter. Original spit, milk, bubble and shield artwork now replaces generic flight dots/shield outline.42 additional frame crops are cataloged;28 native flatten callbacks and existing native flight fixtures support this pass. Animation cadence/projected drawing, captured outline and combined nuke/scheduler cases remain partly approximate. See FLATTEN_ACTION_FIDELITY.md.
+
+## Combined original player updates (v0.28.0)
+
+171 complete Wiggly callbacks and576 four-character control updates verify sampled motion/counters/defense/contact state. Charges now retain the last held aim when J is released; changing direction on that release update no longer redirects them. Flatten animation runs after input and before contact, correcting the previous timing interpretation.200 tests pass. See PLAYER_CONTROL_FIDELITY.md.

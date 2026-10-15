@@ -58,7 +58,7 @@ export class Renderer {
   this.quad(image,points,[{x:fx,y:fy+55},{x:fx+55,y:fy+55},{x:fx+55,y:fy},{x:fx,y:fy}]);
  }
  player(p,w){const c=this.c,floor=w.floor(p.x,p.y)??-1,ground=this.project(p.x/Q,p.y/Q,floor/Q),s=this.project(p.x/Q,p.y/Q,p.z/Q),size=20*s.s*(p.radius/(.4*Q))*((p.flatten?.meshDiameter??0xe666)/0xe666);
-  if(!p.falling){c.fillStyle='#0007';c.beginPath();c.ellipse(ground.x,ground.y,Math.max(2,size*.44),Math.max(1,size*.18),0,0,Math.PI*2);c.fill();}
+  if(!p.falling&&!p.flatten){c.fillStyle='#0007';c.beginPath();c.ellipse(ground.x,ground.y,Math.max(2,size*.44),Math.max(1,size*.18),0,0,Math.PI*2);c.fill();}
   const h=size;
   const frame=p.id===5&&p.defTime>0?55:p.frame;
   c.drawImage(this.images[`char${w.arena}_${p.id}`],(frame%12)*56,Math.floor(frame/12)*56,56,56,Math.round(s.x-size/2),Math.round(s.y-h),Math.round(size),Math.round(h));
