@@ -96,3 +96,7 @@ Not implemented or still approximate:
 All 16 automated tests pass: 11 existing simulation tests and 5 new audio lifecycle tests. Audio tests cover one-loop ownership, menu/game/result transitions, mute across transitions, delayed/cancelled voices, in-flight load deduplication, and resume after pause. These use a mock AudioContext and do not measure speaker output or DirectSound equivalence.
 
 Browser checks verify that A advances from the focused character to the field screen, the updated hints are visible, arena navigation and the global mute toggle work, and A initiates match loading. No audio-decode warnings or JavaScript errors were captured in that check. Actual sound balance still merits human listening using the supplied catalog or an original-runtime reference.
+
+## v0.30.0 per-event verification
+
+360 native spit/milk/bubble impact callbacks request no sound. Removed reconstruction-only impact CLACK and repeated capture BUBBLE.576 complete player-control updates match native activation sound requests.32 actual shield constructor/contact walks expose a non-solid sensor, so the browser-only reflection SHIELD cue is also removed. Activation SHIELD remains. See LIVE_SHIELD_AUDIO_FIDELITY.md; this does not establish mixer equivalence.

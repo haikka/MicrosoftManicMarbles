@@ -295,17 +295,14 @@ export class World {
    const floor=this.floor(shot.x,shot.y);
    if(this.arena===5)for(const e of this.elevators){const result=nativePlatformProjectile({species:{spit:0x102,bubble:0x1be,milk:0x1bc}[shot.kind],position:[shot.x,shot.y,shot.z],direction:[shot.dx,shot.dy,shot.dz??0],diameter:Math.round(shot.radius*2)},e,this.tick,shot.angle,shot.target);[shot.x,shot.y,shot.z]=result.position;[shot.dx,shot.dy,shot.dz]=result.direction;shot.angle=result.angle;shot.target=result.target;if(result.lower){e.mode='lowering';this.event('ELEVDOWN');}if(result.remove){shot.life=0;continue shots;}}
    for(const p of this.players){
-    const shield=p.id===5&&p.defTime>0,bodyRadius=shield?0x1cccc/2:p.radius;
-    const contactRadius=shot.kind==='milk'&&!shield?p.radius:bodyRadius+shot.radius;
-    const dz=shot.z-p.z,vertical=shot.kind==='milk'&&!shield?(dz>=0&&dz<=p.radius):Math.abs(dz)<=contactRadius;
-    const planar=shot.kind==='milk'&&!shield?(Math.abs(p.x-shot.x)<=p.radius&&Math.abs(p.y-shot.y)<=p.radius):hypot(p.x-shot.x,p.y-shot.y)<=contactRadius;
-    if(shot.ignoreShield===p.slot&&(!vertical||!planar))shot.ignoreShield=null;
-    if(!p.alive||p.slot===shot.creator||!vertical||!planar)continue;
-    if(shot.ignoreShield===p.slot)continue;
-    if(!this.contactSolid(p)){continue;}
-    if(shield){shot.dx=-shot.dx;shot.dy=-shot.dy;shot.vz=-shot.vz;if(shot.dz!==undefined)shot.dz=-shot.dz;shot.ignoreShield=p.slot;shot.target=shot.creator;this.event('SHIELD');break;}
-    if(shot.kind==='bubble'){this.capturePlayer(p,shot.creator,shot.age,shot.objectId);this.event('BUBBLE');}
-    else {p.pending.x=nativeMul(nativeCos(shot.angle??nativeHeading(shot.dx,shot.dy)),shot.force);p.pending.y=nativeMul(nativeSin(shot.angle??nativeHeading(shot.dx,shot.dy)),shot.force);if(shot.kind==='milk')shot.target=p.slot;this.event('CLACK');}
+    // The original shield sensor (0x433a40) has no solid flag, so 0x421d10
+    // skips its latent reflection callback. Active Bertha keeps her body volume.
+    const contactRadius=shot.kind==='milk'?Math.trunc(p.radius):Math.trunc(p.radius+shot.radius);
+    const dz=shot.z-p.z,vertical=shot.kind==='milk'?(dz>=0&&dz<=contactRadius):Math.abs(dz)<=contactRadius;
+    const planar=shot.kind==='milk'?(Math.abs(p.x-shot.x)<=contactRadius&&Math.abs(p.y-shot.y)<=contactRadius):(Math.abs(p.x-shot.x)<=contactRadius&&Math.abs(p.y-shot.y)<=contactRadius&&nativeDistance(p.x-shot.x,p.y-shot.y).distance<=contactRadius);
+    if(!p.alive||p.slot===shot.creator||!vertical||!planar||!this.contactSolid(p))continue;
+    if(shot.kind==='bubble'){this.capturePlayer(p,shot.creator,shot.age,shot.objectId);}
+    else {p.pending.x=nativeMul(nativeCos(shot.angle??nativeHeading(shot.dx,shot.dy)),shot.force);p.pending.y=nativeMul(nativeSin(shot.angle??nativeHeading(shot.dx,shot.dy)),shot.force);if(shot.kind==='milk')shot.target=p.slot;}
     p.lastImpact={tick:this.tick,kind:shot.kind,source:shot.owner};shot.life=0;this.effects.push({type:'hit',x:p.x,y:p.y,life:12});break;
    }
    if(nativeBoundaryMask(this.arena,shot.x,shot.y,Math.round(shot.radius*2))&255)shot.life=0;
