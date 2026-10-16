@@ -373,3 +373,7 @@ Native clipping/quad binding, sampled arena meshes and binding-time projected po
 ## Bumper pulses and falling-contact handoff (v0.62.0)
 
 Bumpers now draw the original mesh top/side faces and contact-triggered width/height pulses, preserving original priority-update behavior. A verified collision-order correction lets the current solid collision pass finish after selecting a future falling handler; this restores missed glass hits/shards/RNG calls near an edge. No forces, strengths, cooldowns or frame rate were retuned. Floor/glass/debris and complete object composition still have gaps.
+
+## Original Bumpers floor and glass (v0.63.0)
+
+Bumpers now uses the native floor mesh/UVs and impact-driven glass deformation, damage masks and palette effects, including executable-backed strong-flash lookup behavior.45 controlled live arena frames match original indexed and RGBA output; this excludes other overlays in both comparisons. Full shadows/effects/debris composition and the RGB-to-index boundary remain limitations. Physics, strengths, cooldowns and pacing are unchanged.

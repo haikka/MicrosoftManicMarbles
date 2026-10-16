@@ -85,3 +85,7 @@ v0.44.0 adds12 native-derived winner sheets under `outputs/browser/assets/winner
 ## v0.52.0 native-layout runtime atlases
 
 Added four full-atlas zero/nonzero masks, twelve arena-conditioned RGBA color atlases, executable frame-offset data, and the three65×256 native shade tables. Provenance and native decoded-data hashes are recorded in analysis/afterimage_browser_assets.json and runtime assets/afterimage-manifest.json. Canonical slot/load order0/2/5/8 is verified; reordered-roster cache-color variants remain separate work. See PRIMARY_SPRITE_RASTER_FIDELITY.md and AFTERIMAGE_RENDER_FIDELITY.md.
+
+## v0.63.0 recovery follow-up
+
+The live Bumpers renderer now uses the full256×352 native-index playfield atlas (assets/native-playfield1.png), original floor UVs and four glass-mask source offsets beginning at0x14020. Glass shade-tail bytes are recovered startup data rather than added artwork; see BUMPERS_FLOOR_GLASS_FIDELITY.md.

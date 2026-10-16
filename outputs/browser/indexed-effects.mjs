@@ -40,3 +40,22 @@ export function nativeRgbaSprite(rgba,source,geometry){nativeMaskPixels(geometry
 //0x41a790 flag0x80: sine-displaced source copy, shared by capture victims/bubbles.
 export function nativeIndexedWarp(buffer,source,geometry,tick){nativeMaskPixels(geometry,(destination,index)=>{if(source[index])buffer[destination]=source[index];},tick);return buffer;}
 export function nativeRgbaWarp(rgba,source,geometry,tick){nativeMaskPixels(geometry,(destination,index)=>{const s=index*4;if(source[s+3]){const d=destination*4;rgba[d]=source[s];rgba[d+1]=source[s+1];rgba[d+2]=source[s+2];}},tick);return rgba;}
+
+// RGB canvas boundary adaptation. Duplicate RGB palette entries cannot be
+// distinguished here; retain this indexed result across consecutive mask draws.
+export function nativeRgbaIndices(rgba,palette,cache=new Map()){
+ const indices=new Uint8Array(rgba.length/4);
+ for(let i=0;i<indices.length;i++){
+  const d=i*4,key=(rgba[d]<<16)|(rgba[d+1]<<8)|rgba[d+2];let index=cache.get(key);
+  if(index===undefined){
+   let best=Infinity;index=0;
+   for(let j=0;j<256;j++){
+    const color=palette[j],distance=(color[0]-rgba[d])**2+(color[1]-rgba[d+1])**2+(color[2]-rgba[d+2])**2;
+    if(distance<best){best=distance;index=j;if(!distance)break;}
+   }
+   if(cache.size>=65536)cache.clear();cache.set(key,index);
+  }
+  indices[i]=index;
+ }
+ return indices;
+}

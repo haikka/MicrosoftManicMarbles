@@ -61,6 +61,8 @@ for arena,entry in [(1,0x439820),(5,0x40c5a0),(8,0x420df0)]:
   trace_stages={0x415e20,0x415a60,0x416a70,0x415290,0x427b40,0x421d10,0x4155b0,0x419220,0x419830,0x432eb0,0x417310,0x417270,0x416f60,0x4353b0,0x4330c0}
   def hook(u,a,size,data):
    global heap
+   if args.draw_list and a==0x419fa0:
+    sp=u.reg_read(UC_X86_REG_ESP);transform=h.r(sp+4);poly=h.r(sp+8);projected=h.r(transform+8);geometry_bindings[poly-12]={'kind':'gridQuad','entry':'0x419fa0','projectedAddress':projected,'indices':[0,1,2,3],'projectedPoints':[[h.r(projected+i*16+j*4) for j in range(4)] for i in range(4)]};return
    if args.draw_list and a in [0x41a0a0,0x41a2a0,0x419e90,0x419f20]:
     sp=u.reg_read(UC_X86_REG_ESP);poly=h.r(sp+4);geometry_bindings[poly-12]={'kind':'gridQuad' if a==0x419f20 else 'indexedQuad' if a==0x41a0a0 else 'directQuad' if a==0x41a2a0 else 'billboard','projectedAddress':h.r(sp+8),'indices':[(h.r(sp+8+j*4)-h.r(sp+8))//16 for j in range(4)] if a==0x419f20 else [h.r(h.r(sp+12)+j*4) for j in range(4)] if a==0x41a0a0 else [0,1,2,3] if a==0x41a2a0 else [0,1]}
     binding=geometry_bindings[poly-12];binding['projectedPoints']=[[h.r(binding['projectedAddress']+index*16+j*4) for j in range(4)] for index in binding['indices']]
@@ -94,7 +96,7 @@ for arena,entry in [(1,0x439820),(5,0x40c5a0),(8,0x420df0)]:
    else:finish(u,sp,skip[a],100 if a==0x423b00 else 0)
   for address in [0x43bbe9,0x43be10,0x438170,0x41eca0,0x43bbf0,0x42ab30,0x100100,*skip]:h.u.hook_add(UC_HOOK_CODE,hook,begin=address,end=address)
   if args.draw_list:
-   for address in [0x41a0a0,0x419e90,0x419f20]:h.u.hook_add(UC_HOOK_CODE,hook,begin=address,end=address)
+   for address in [0x41a0a0,0x419e90,0x419f20,0x419fa0]:h.u.hook_add(UC_HOOK_CODE,hook,begin=address,end=address)
    h.u.hook_add(UC_HOOK_CODE,hook,begin=0x41a2a0,end=0x41a2a0)
   if args.trace_tick is not None:
    for address in trace_stages:h.u.hook_add(UC_HOOK_CODE,hook,begin=address,end=address)
@@ -144,6 +146,12 @@ for arena,entry in [(1,0x439820),(5,0x40c5a0),(8,0x420df0)]:
      if obj['type']!=4097:continue
      ptr=obj['address'];transform=h.r(ptr+0x24);raw_mesh=h.r(transform+4);callback=h.r(ptr+0x1c);code=bytes(h.u.mem_read(callback,5));target=callback+5+int.from_bytes(code[1:],'little',signed=True) if code[0]==0xe9 else callback
      rows[-1]['bumperVisuals'].append({'position':[h.r(transform+12+j*4) for j in range(3)],'flags':h.r(ptr+0x10)&0xffffffff,'counter':h.r(ptr+0x4b0),'width':h.r(raw_mesh+32),'height':h.r(raw_mesh+8),'callback':hex(target),'facePriorities':[h.r(ptr+0xf0+i*0x78+8)&0xffffffff for i in range(8)]})
+   if args.trace_effects and arena==1:
+    rows[-1]['glassVisuals']=[]
+    for obj in objects:
+     if obj['type']!=4098:continue
+     ptr=obj['address'];transform=h.r(ptr+0x24);raw_mesh=h.r(transform+4);normal=h.r(ptr+0xfc);axis=1 if normal in [0x400000,0xc00000] else 0
+     rows[-1]['glassVisuals'].append({'position':[h.r(transform+12+j*4) for j in range(3)],'normal':normal,'amplitude':h.r(ptr+0xf4),'wobbleStep':h.r(ptr+0xf8),'offsets':[h.r(raw_mesh+axis*4),h.r(raw_mesh+16+axis*4)],'brightness':h.r(ptr+0xc4),'damage':h.r(ptr+0xf0),'phase':h.r(ptr+0xcc),'active':bool(h.r(ptr+0xc)&0x20000000)})
    if tick in render_ticks:
     rows[-1]['objectMeshes']=[]
     live_addresses=set();current=h.r(0x4bdc38)

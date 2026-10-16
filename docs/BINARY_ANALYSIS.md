@@ -156,3 +156,7 @@ Executed1,396 coupled winner player/camera updates through0x416640 (rise),0x4165
 ## Winner translation and framebuffer checks (v0.44.0)
 
 The single-winner player/camera helper now matches12 sequences /4,125 native update pairs, including ordinary-controller handoff, retained phase, visual mesh size and an elevated edge position. The app uses it for ordinary wins. Original0x41dad0 clears76,800 bytes to zero, and active roster293 palette entry0 is black; original0x41a2a0 rejects textured quads with any depth below65536. Browser drawing now follows these scoped rules. Tests/renders do not establish full rasterizer or manager/palette equivalence. See WINNER_ENDING_FIDELITY.md.
+
+## v0.63.0 recovery follow-up
+
+Original43aa90 glass vertices/brightness,43a970 damage frames,419fa0 raw quad copy and408e10 palette masks now have direct callback/raster comparisons and a live browser port. The strong-flash path reads beyond the65 nominal shade rows into initialized reciprocal-table bytes; see BUMPERS_FLOOR_GLASS_FIDELITY.md for addresses, scope and tests.

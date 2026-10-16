@@ -1,0 +1,7 @@
+{
+  "executableSha256": "e737e7ab7b004b58de60f226edd562d47c71157c7850cf88d943f3903ae89f46",
+  "scope": "Actual original arena-only draw-list traversal with native bitmaps, shade tables and startup lookup bytes. Characters/effects omitted only for controlled raster sample, restored before next update. Glass state sampled from complete scene callbacks.",
+  "updates": 1800,
+  "rasterSamples": 45,
+  "maximumBrightness": 74
+}

@@ -1,8 +1,10 @@
+import {nativeBumpersArenaNodes} from './bumpers-arena.mjs';
+import {GLASS_SHADE_TAIL} from './glass-shade-data.mjs';
 import {nativeBumperNodes} from './bumper-geometry.mjs';
 import {nativeCornersNodes} from './corners-geometry.mjs';
 import {nativeQuadPixels} from './quad-raster.mjs';
 import {SHADE_PALETTES,AFTERIMAGE_FRAME_OFFSETS} from './shade-data.mjs';
-import {nativeRgbaMask,nativeRgbaSprite,nativeRgbaWarp} from './indexed-effects.mjs';
+import {nativeRgbaMask,nativeRgbaSprite,nativeRgbaWarp,nativeRgbaIndices} from './indexed-effects.mjs';
 import {nativeSpritePriority} from './afterimages.mjs';
 import {Q} from './simulation.mjs';
 import {nativeRosterAtlases} from './roster-palettes.mjs';
@@ -10,7 +12,7 @@ import {nativeProjectileFrame} from './ability-physics.mjs';
 import {nativeCos,nativeSin} from './fixed-math.mjs';
 import {nativeProject,nativePerspectiveFactor,nativePlayerQuad,nativeSpriteDisplayRect,NORMAL_CAMERA_MATRIX} from './camera.mjs';
 export class Renderer {
- constructor(canvas,images){this.canvas=canvas;this.c=canvas.getContext('2d',{alpha:false});this.images=images;this.cameraMatrix=NORMAL_CAMERA_MATRIX;this.masks=new Map();this.atlases=new Map();this.indexSources=new Map();this.paletteCaches=new Map();this.arenaSources=new Map();this.c.imageSmoothingEnabled=false;}
+ constructor(canvas,images){this.canvas=canvas;this.c=canvas.getContext('2d',{alpha:false});this.images=images;this.cameraMatrix=NORMAL_CAMERA_MATRIX;this.masks=new Map();this.atlases=new Map();this.indexSources=new Map();this.paletteCaches=new Map();this.arenaSources=new Map();this.glassShadeTables=new Map();this.c.imageSmoothingEnabled=false;}
  project(x,y,z=0){const p=nativeProject([Math.round(x*Q),Math.round(y*Q),Math.round(z*Q)],this.cameraMatrix);return {x:p[0]/Q,y:239-p[1]/Q,depth:p[2],s:nativePerspectiveFactor(p[2])/nativePerspectiveFactor(NORMAL_CAMERA_MATRIX[14])};}
  poly(points,fill,stroke){const c=this.c;c.beginPath();points.forEach((p,i)=>i?c.lineTo(p.x,p.y):c.moveTo(p.x,p.y));c.closePath();if(fill){c.fillStyle=fill;c.fill();}if(stroke){c.strokeStyle=stroke;c.lineWidth=.6;c.stroke();}}
  tri(image,p,uv){const c=this.c;const [a,b,d]=p,[u,v,w]=uv,den=u.x*(v.y-w.y)+v.x*(w.y-u.y)+w.x*(u.y-v.y);if(Math.abs(den)<.0001)return;
@@ -22,8 +24,9 @@ export class Renderer {
  render(w){this.cameraMatrix=w.camera?.matrix??NORMAL_CAMERA_MATRIX;const c=this.c;c.setTransform(1,0,0,1,0,0);c.imageSmoothingEnabled=false;c.fillStyle='#000';c.fillRect(0,0,320,240);
   const ending=w.winnerPresentation;if(ending?.bitmapVisible){const index=ending.animationFrame;if(index>=0)c.drawImage(this.images[`winner${w.arena}_${ending.species}`],(index%8)*112,Math.floor(index/8)*112,112,112,ending.screenPosition[0]/Q,ending.screenPosition[1]/Q-1,112,112);return;}
   const nativeCorners=w.arena===5&&(this.images.nativePlayfield5||this.arenaSources.has(5));
+  const nativeBumpers=w.arena===1&&(this.images.nativePlayfield1||this.arenaSources.has(1));
   let wall;
-  if(!nativeCorners){
+  if(!nativeCorners&&!nativeBumpers){
   const tex=this.images[`floor${w.arena}`];
   for(let y=-8;y<8;y+=2)for(let x=-8;x<8;x+=2){if(w.arena===8&&x>=-2&&x<2&&y>=-2&&y<2)continue;
    const coords=[[x,y],[x+2,y],[x+2,y+2],[x,y+2]],points=coords.map(([a,b])=>this.project(a,b,this.height(w,a,b))),uv=coords.map(([a,b])=>({x:(a+8)*16,y:(8-b)*16}));this.quad(tex,points,uv);
@@ -43,7 +46,8 @@ export class Renderer {
    if(w.arena===5){wall([-6,8],[6,8]);wall([-8,-6],[-8,6]);wall([8,-6],[8,6]);}
    if(w.arena===8){wall([-8,-8],[-8,8]);wall([8,-8],[8,8]);}}
   }
-  const items=nativeCorners?nativeCornersNodes(w).map(node=>({priority:node.priority,arenaQuad:node})):[];
+  const arenaNodes=nativeCorners?nativeCornersNodes(w):nativeBumpers?nativeBumpersArenaNodes(w):[];
+  const items=arenaNodes.map(node=>({priority:node.priority,arenaQuad:node}));
   for(const p of w.players)if(p.alive){items.push({priority:p.drawPriority??nativeSpritePriority(p.y,p.z),draw:()=>this.player(p,w)});}
   if(w.arena===1&&(this.images.nativePlayfield1||this.arenaSources.has(1))){for(const b of w.bumpers)for(const node of nativeBumperNodes(b,this.cameraMatrix))items.push({priority:node.priority,arenaQuad:node});}
   else if(w.arena===1){for(const b of w.bumpers)items.push({priority:nativeSpritePriority(b.y,0),draw:()=>{
@@ -59,7 +63,7 @@ export class Renderer {
   for(const item of items){if(item.arenaQuad){flushGhosts();arenaQuads.push(item.arenaQuad);}else if(item.image){flushArena();ghosts.push(item.image);}else{flushGhosts();flushArena();item.draw();}}flushGhosts();flushArena();
   if(w.nukeObject&&!w.nuke){const n=w.nukeObject,s=this.project(n.x/Q,n.y/Q,n.z/Q);c.strokeStyle='#ffe88a';c.lineWidth=2;c.beginPath();c.arc(s.x,s.y,Math.max(2,6*s.s),0,Math.PI*2);c.stroke();}
   for(const shot of w.projectiles)this.projectile(shot,w);
-  if(w.arena===1){for(let i=0;i<8;i++)if(w.glassPanels[i].active){const x=i-4,points=[[x,8,0],[x+1,8,0],[x+1,8,1],[x,8,1]].map(v=>this.project(...v));this.poly(points,'#a7e0e333','#b2e6e6');if((w.glassPanels[i].phase>>16)>0){c.strokeStyle='#e6ffff';c.beginPath();c.moveTo(points[0].x,points[0].y);c.lineTo(points[2].x,points[2].y);c.stroke();}}}
+  if(w.arena===1&&!nativeBumpers){for(let i=0;i<8;i++)if(w.glassPanels[i].active){const x=i-4,points=[[x,8,0],[x+1,8,0],[x+1,8,1],[x,8,1]].map(v=>this.project(...v));this.poly(points,'#a7e0e333','#b2e6e6');if((w.glassPanels[i].phase>>16)>0){c.strokeStyle='#e6ffff';c.beginPath();c.moveTo(points[0].x,points[0].y);c.lineTo(points[2].x,points[2].y);c.stroke();}}}
   for(const e of w.effects){const s=this.project(e.x/Q,e.y/Q,.5);c.strokeStyle=e.type==='nuke'?'#fff4b0':e.type==='scream'?'#e6c7ff':'#fafad5';c.lineWidth=1;
    if(e.type==='scream'){const age=16-e.life,r=age*2;const center=this.project(e.x/Q+Math.cos(e.angle)*age*.12,e.y/Q+Math.sin(e.angle)*age*.12,.5);c.beginPath();c.ellipse(center.x,center.y,Math.max(1,r/2),Math.max(1,r/3),0,0,Math.PI*2);c.stroke();}
    else {c.beginPath();c.arc(s.x,s.y,e.type==='nuke'?(80-e.life)*3:Math.max(1,12-e.life),0,Math.PI*2);c.stroke();}}
@@ -71,7 +75,15 @@ export class Renderer {
  arenaQuads(nodes,w){
   let source=this.arenaSources.get(w.arena);if(!source){const image=this.images[`nativePlayfield${w.arena}`],canvas=document.createElement('canvas');canvas.width=image.width;canvas.height=image.height;const context=canvas.getContext('2d');context.drawImage(image,0,0);const rgba=context.getImageData(0,0,image.width,image.height).data;source=Uint8Array.from({length:image.width*image.height},(_,i)=>rgba[i*4]);this.arenaSources.set(w.arena,source);}
   const pixels=this.c.getImageData(0,0,320,240),palette=SHADE_PALETTES[w.arena].palette;
-  for(const node of nodes){if(node.flags&0x80000000)continue;nativeQuadPixels({quad:node.quad,uv:node.uv,strideLog2:node.strideLog2,offset:node.sourceOffset},(destination,index)=>{const color=palette[source[index]??0],d=destination*4;pixels.data[d]=color[0];pixels.data[d+1]=color[1];pixels.data[d+2]=color[2];});}
+  let indexed=null;const write=(destination,value)=>{const color=palette[value],d=destination*4;pixels.data[d]=color[0];pixels.data[d+1]=color[1];pixels.data[d+2]=color[2];};
+  for(const node of nodes){
+   if(node.flags&0x80000000)continue;const geometry={quad:node.quad,uv:node.uv,strideLog2:node.strideLog2,offset:node.sourceOffset};
+   if(node.callback==='0x41a530'){
+    if(!indexed){let cache=this.paletteCaches.get(w.arena);if(!cache){cache=new Map();this.paletteCaches.set(w.arena,cache);}indexed=nativeRgbaIndices(pixels.data,palette,cache);}
+    let table=this.glassShadeTables.get(w.arena);if(!table){table=Uint8Array.from([...SHADE_PALETTES[w.arena].table,...GLASS_SHADE_TAIL]);this.glassShadeTables.set(w.arena,table);}
+    nativeQuadPixels(geometry,(destination,index)=>{if(source[index]){const value=table[node.brightness*256+indexed[destination]];indexed[destination]=value;write(destination,value);}});
+   }else nativeQuadPixels(geometry,(destination,index)=>{const value=source[index]??0;if(indexed)indexed[destination]=value;write(destination,value);});
+  }
   this.c.putImageData(pixels,0,0);
  }
  afterimages(images,w){

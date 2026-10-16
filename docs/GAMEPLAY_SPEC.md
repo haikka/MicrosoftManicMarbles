@@ -122,3 +122,7 @@ The winner rises through20 and25 world-unit thresholds while the camera follows;
 ## v0.44.0 winner ending integration
 
 The recovered single-winner rise/camera/placement/transformation/final-hold now replaces the win hold/fade.4,125 native update pairs verify12 sequences and retained phase/mesh/camera variants;116 frames are packaged with arena-dependent high palette entries. Black framebuffer clear and textured-quad near-depth eligibility are also native-backed. Draw/nuke endings, secondary effects, non-winner scheduling and full raster composition remain incomplete. Goal remains active. See WINNER_ENDING_FIDELITY.md.
+
+## v0.63.0 recovery follow-up
+
+Confirmed cosmetic glass behavior: impact-dependent leaning/oscillation, separately accumulated upper-vertex offsets, persistent last brightness, damage-selected masks and native crack/deletion cues are restored. These are presentation effects; contact strengths and damage thresholds are unchanged. See BUMPERS_FLOOR_GLASS_FIDELITY.md.
