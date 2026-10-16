@@ -2,7 +2,7 @@
 
 Goal: exhaust meaningful evidence-backed improvements recoverable from available files. A Git checkpoint is an intermediate result, not a reason to stop the investigation.
 
-Initial baseline: v0.18.0 / 42a629f. Current working checkpoint: v0.65.0 (all three native live arena meshes and glass debris integrated; remaining effects/composition work below). Original files remain unchanged. Automated x86 helper comparisons are sampled proofs; no complete Windows runtime trace exists yet.
+Initial baseline: v0.18.0 / 42a629f. Current working checkpoint: v0.65.1 (all three native live arena meshes and glass debris integrated; remaining effects/composition work below). Original files remain unchanged. Automated x86 helper comparisons are sampled proofs; no complete Windows runtime trace exists yet.
 
 | Area | Current evidence / integration | Remaining defensible work | Assessment |
 |---|---|---|---|
@@ -194,3 +194,5 @@ Glass debris now draws with native meshes, inherited birth rectangles/flash brig
 Next: player shadows, planar projectiles, full inter-object/auxiliary composition and ending scheduling. Chip-specific ordering and arena/effect subsets do not establish complete-game pixel equivalence. Gameplay strength/cooldowns and36Hz pacing are unchanged; the persistent goal remains active.
 
 Queue update after v0.65.0: glass debris integration is complete within the documented comparison scope. Continue with shadows and planar projectile presentation, then broader ordering/auxiliary and ending work. The earlier8–16-hour estimate was a planning range for the remaining investigation, not a countdown or completion guarantee.
+
+v0.65.1 follow-up: recovered per-chip tie history is merged after the mixed-object sort to avoid a non-transitive comparator around interleaved afterimages. Other object slots remain the documented approximation until global history recovery. Regression coverage includes the concrete cyclic-order case.

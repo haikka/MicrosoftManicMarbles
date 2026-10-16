@@ -1,4 +1,4 @@
-import {nativeGlassShardNode} from './glass-shard-render.mjs';
+import {nativeGlassShardNode,mergeGlassShardTies} from './glass-shard-render.mjs';
 import {nativeTrapArenaNodes} from './trap-arena.mjs';
 import {nativeBumpersArenaNodes} from './bumpers-arena.mjs';
 import {GLASS_SHADE_TAIL} from './glass-shade-data.mjs';
@@ -61,7 +61,7 @@ export class Renderer {
   }});}
 
   if(!ending)for(const image of w.afterimages??[])if(image.quad&&!image.removePending)items.push({priority:image.drawPriority,objectId:image.objectId,image});
-  items.sort((a,b)=>a.priority-b.priority||(a.chipRank!==undefined&&b.chipRank!==undefined?a.chipRank-b.chipRank:(b.objectId??-1)-(a.objectId??-1)));let ghosts=[];
+  items.sort((a,b)=>a.priority-b.priority||(b.objectId??-1)-(a.objectId??-1));mergeGlassShardTies(items);let ghosts=[];
   const flushGhosts=()=>{if(ghosts.length){this.afterimages(ghosts,w);ghosts=[];}};
   let arenaQuads=[];const flushArena=()=>{if(arenaQuads.length){this.arenaQuads(arenaQuads,w);arenaQuads=[];}};
   for(const item of items){if(item.arenaQuad){flushGhosts();arenaQuads.push(item.arenaQuad);}else if(item.image){flushArena();ghosts.push(item.image);}else{flushGhosts();flushArena();item.draw();}}flushGhosts();flushArena();

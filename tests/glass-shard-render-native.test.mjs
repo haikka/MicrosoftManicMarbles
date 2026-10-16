@@ -1,9 +1,13 @@
 import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import crypto from 'node:crypto';import {inflateSync} from 'node:zlib';
 import {nativeGlassShardBirth,nativeGlassShardStep} from '../outputs/browser/glass-shards.mjs';
-import {nativeGlassShardVisualBirth,nativeGlassShardVisualStep,nativeGlassShardNode} from '../outputs/browser/glass-shard-render.mjs';
+import {nativeGlassShardVisualBirth,nativeGlassShardVisualStep,nativeGlassShardNode,mergeGlassShardTies} from '../outputs/browser/glass-shard-render.mjs';
 import {nativeIndexedQuad} from '../outputs/browser/quad-raster.mjs';import {SHADE_PALETTES} from '../outputs/browser/shade-data.mjs';import {GLASS_SHADE_TAIL} from '../outputs/browser/glass-shade-data.mjs';import {Renderer} from '../outputs/browser/render.mjs';
 import {World} from '../outputs/browser/simulation.mjs';
 const fixture=JSON.parse(fs.readFileSync(new URL('./fixtures/native-glass-shard-render.json',import.meta.url))),bank=JSON.parse(fs.readFileSync(new URL('./fixtures/native-scene-render-bitmaps.json',import.meta.url))),source=inflateSync(Buffer.from(bank.bitmaps['1/playfield01.bmp'].indicesZlibBase64,'base64')),shade=SHADE_PALETTES[1],table=Uint8Array.from([...shade.table,...GLASS_SHADE_TAIL]),hash=a=>crypto.createHash('sha256').update(a).digest('hex');
+test('equal-depth chips retain recovered history without cycling around an interleaved afterimage or changing its slot',()=>{
+ const items=[{priority:99,objectId:120},{priority:100,objectId:111,chipRank:1},{priority:100,objectId:110},{priority:100,objectId:109,chipRank:0},{priority:101,objectId:108}];
+ assert.deepEqual(mergeGlassShardTies(items).map(i=>i.objectId),[120,109,110,111,108]);assert.deepEqual(items.map(i=>i.priority),[99,100,100,100,101]);
+});
 test('32 original glass-chip births and544 flight callbacks retain inherited quad/source/brightness and depth',()=>{
  let updates=0;assert.equal(fixture.cases.length,32);for(const c of fixture.cases){let seed=c.seed;const random=Array.from({length:3},()=>{seed=(Math.imul(seed,214013)+2531011)>>>0;return(seed>>>16)&32767;});assert.equal(seed,c.afterSeed);let s=nativeGlassShardBirth(c.parent,c.normal,c.frameRandom,random);s.visual=nativeGlassShardVisualBirth(s.position,c.parentQuad,c.brightness);
  const core=({position,velocity,rotation,spin,removePending,visual})=>({position,velocity,rotation,spin,removePending,visual});assert.deepEqual(core(s),c.birth);

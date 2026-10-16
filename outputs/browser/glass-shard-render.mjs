@@ -14,3 +14,12 @@ export function nativeGlassShardVisualStep(shard,cameraMatrix){
 export function nativeGlassShardNode(shard){return {...shard.visual,callback:'0x41a530',strideLog2:8,uv:[[0,0],[31<<16,0],[31<<16,31<<16],[0,31<<16]]};}
 export function nativeGlassShardDepthInsert(state,shard){const id=shard.objectId,priority=shard.visual.priority;state.priorities.set(id,priority);const index=state.order.findIndex(other=>state.priorities.get(other)>=priority);state.order.splice(index<0?state.order.length:index,0,id);}
 export function nativeGlassShardDepthStep(state,shard){nativePriorityChange(state,shard.objectId,shard.visual.priority);}
+// Merge the recovered chip history into an already depth-sorted mixed list.
+// Preserve other objects' existing slots until their global history is ported;
+// mixing chip-rank and creation-ID comparisons in one comparator creates cycles.
+export function mergeGlassShardTies(items){
+ for(let start=0;start<items.length;){let end=start+1;while(end<items.length&&items[end].priority===items[start].priority)end++;
+  const slots=[];for(let i=start;i<end;i++)if(items[i].chipRank!==undefined)slots.push(i);
+  const chips=slots.map(i=>items[i]).sort((a,b)=>a.chipRank-b.chipRank);slots.forEach((slot,i)=>{items[slot]=chips[i];});start=end;
+ }return items;
+}

@@ -389,3 +389,5 @@ All three arena meshes are now recovered. Shadows, planar projectile/debris draw
 Glass chips now display the original meshes, inherited parent flash brightness and frame1 mask, including the retained panel-sized birth rectangle before the first flight callback. Per-chip insertion/reprioritization history fixes equal-depth ordering.32 births/544 callbacks,256 isolated rasters and657 observations from1800 complete original scene updates support the integration.63 arena-plus-chip RGBA frames match original raster replay of recorded native nodes.
 
 Motion, spawn counts, RNG, strengths and cooldowns are unchanged. Full player/shadow/projectile/auxiliary composition, ending scheduling and runtime pacing remain separate gaps; these scoped comparisons do not establish arbitrary full-game pixel equivalence.
+
+Follow-up v0.65.1: chip history is merged into equal-depth chip slots after the existing mixed-object sort. This avoids a comparator cycle when an afterimage has a creation ID between two chips whose native order differs from creation order. Other objects retain their existing slots; their original global tie history remains unproven.

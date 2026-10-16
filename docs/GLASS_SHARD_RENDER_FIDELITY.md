@@ -29,3 +29,7 @@ Run `work/venv/bin/python scripts/emulate_glass_shard_render.py` for the control
 `python3 scripts/build_glass_shard_proof.py` creates `outputs/GLASS_SHARD_CHECK.html` for browser verification and same-state before/after views. Neither saved-node replay nor these views claim complete original runtime equivalence.
 
 Release verification:307 source tests and307 portable-package tests pass; the216-scenario stability matrix is unchanged at17723812 checks. The standalone module passes syntax validation and its startup/title, Space character confirmation, Enter field confirmation, movement, attack and pause were exercised with no console warnings/errors. See outputs/GLASS_SHARD_PLAYABLE_PROOF.png. Original executable/archival hashes remain unchanged.
+
+Follow-up v0.65.1: chip history is merged into equal-depth chip slots after the existing mixed-object sort. This avoids a comparator cycle when an afterimage has a creation ID between two chips whose native order differs from creation order. Other objects retain their existing slots; their original global tie history remains unproven.
+
+Final v0.65.1 validation:308 source tests and308 portable-package tests pass, standalone syntax passes, and all63 real-browser arena/chip RGBA references still match with no console warnings/errors. Concurrent-test browser samples measured4.5/6.0ms; these timings are local observations, not performance guarantees. The saved browser proof reflects this final merge.
