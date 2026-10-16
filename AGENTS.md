@@ -9,3 +9,9 @@ These instructions are for coding agents changing the repository. The root READM
 - Baseline tag v0.5.0 preserves the version before original main-menu restoration. Use release tags for subsequent reviewed playable checkpoints.
 - Do not upload or push without user authorization. The private `origin` remote is https://github.com/haikka/MicrosoftManicMarbles.git.
 - Keep work/, original distributions, extracted/decompiled bulk output and generated release bundles out of ordinary commits. Runtime assets needed to run the game are tracked in outputs/browser/assets/.
+
+## v0.64.0 native Trap Door floor and panels
+
+Trap Door now uses the original81-vertex floor and8-vertex hinged door with native rotation, UVs, clipping, texture rasterization and equal-priority insertion order.144 original callback cases and36 helper rasters match;1800 complete-scene door/tilt updates and34 live arena rasters also agree.87818 complete-scene physics/AI/RNG/camera checks found no new mechanical divergence. See TRAP_ARENA_FIDELITY.md.
+
+All three playable arenas now use native live arena geometry. Remaining meaningful work is glass debris, shadows/planar projectiles, full inter-object/auxiliary composition and ending scheduling. Runtime pacing and mixing still lack a complete Windows reference. Mechanics are near diminishing returns; rendering/effect recovery remains productive. The persistent goal remains active.

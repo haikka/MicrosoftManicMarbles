@@ -377,3 +377,9 @@ Bumpers now draw the original mesh top/side faces and contact-triggered width/he
 ## Original Bumpers floor and glass (v0.63.0)
 
 Bumpers now uses the native floor mesh/UVs and impact-driven glass deformation, damage masks and palette effects, including executable-backed strong-flash lookup behavior.45 controlled live arena frames match original indexed and RGBA output; this excludes other overlays in both comparisons. Full shadows/effects/debris composition and the RGB-to-index boundary remain limitations. Physics, strengths, cooldowns and pacing are unchanged.
+
+## Original Trap Door floor and door panels (v0.64.0)
+
+The original floor rotates as a mesh; the previous browser approximation only added height while keeping its width fixed. The browser now uses the native floor, hinged-panel vertices, texture sources/UVs, clipping, opaque quad rasterizer and arena draw order.144 original callback cases,36 helper rasters and34 live arena frames support this change.1800 complete-scene door/tilt updates and sampled physics/AI/RNG/camera also agree. No ability strengths, cooldowns or door timings were retuned.
+
+All three arena meshes are now recovered. Shadows, planar projectile/debris drawing, complete inter-object ordering and ending-time effects remain partial;36Hz pacing remains provisional. Exact arena-only frames do not establish arbitrary full-game pixel equivalence.

@@ -126,3 +126,9 @@ The recovered single-winner rise/camera/placement/transformation/final-hold now 
 ## v0.63.0 recovery follow-up
 
 Confirmed cosmetic glass behavior: impact-dependent leaning/oscillation, separately accumulated upper-vertex offsets, persistent last brightness, damage-selected masks and native crack/deletion cues are restored. These are presentation effects; contact strengths and damage thresholds are unchanged. See BUMPERS_FLOOR_GLASS_FIDELITY.md.
+
+## v0.64.0 native Trap Door floor and panels
+
+Trap Door now uses the original81-vertex floor and8-vertex hinged door with native rotation, UVs, clipping, texture rasterization and equal-priority insertion order.144 original callback cases and36 helper rasters match;1800 complete-scene door/tilt updates and34 live arena rasters also agree.87818 complete-scene physics/AI/RNG/camera checks found no new mechanical divergence. See TRAP_ARENA_FIDELITY.md.
+
+All three playable arenas now use native live arena geometry. Remaining meaningful work is glass debris, shadows/planar projectiles, full inter-object/auxiliary composition and ending scheduling. Runtime pacing and mixing still lack a complete Windows reference. Mechanics are near diminishing returns; rendering/effect recovery remains productive. The persistent goal remains active.

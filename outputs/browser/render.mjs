@@ -1,3 +1,4 @@
+import {nativeTrapArenaNodes} from './trap-arena.mjs';
 import {nativeBumpersArenaNodes} from './bumpers-arena.mjs';
 import {GLASS_SHADE_TAIL} from './glass-shade-data.mjs';
 import {nativeBumperNodes} from './bumper-geometry.mjs';
@@ -25,8 +26,9 @@ export class Renderer {
   const ending=w.winnerPresentation;if(ending?.bitmapVisible){const index=ending.animationFrame;if(index>=0)c.drawImage(this.images[`winner${w.arena}_${ending.species}`],(index%8)*112,Math.floor(index/8)*112,112,112,ending.screenPosition[0]/Q,ending.screenPosition[1]/Q-1,112,112);return;}
   const nativeCorners=w.arena===5&&(this.images.nativePlayfield5||this.arenaSources.has(5));
   const nativeBumpers=w.arena===1&&(this.images.nativePlayfield1||this.arenaSources.has(1));
+  const nativeTrap=w.arena===8&&(this.images.nativePlayfield8||this.arenaSources.has(8));
   let wall;
-  if(!nativeCorners&&!nativeBumpers){
+  if(!nativeCorners&&!nativeBumpers&&!nativeTrap){
   const tex=this.images[`floor${w.arena}`];
   for(let y=-8;y<8;y+=2)for(let x=-8;x<8;x+=2){if(w.arena===8&&x>=-2&&x<2&&y>=-2&&y<2)continue;
    const coords=[[x,y],[x+2,y],[x+2,y+2],[x,y+2]],points=coords.map(([a,b])=>this.project(a,b,this.height(w,a,b))),uv=coords.map(([a,b])=>({x:(a+8)*16,y:(8-b)*16}));this.quad(tex,points,uv);
@@ -46,7 +48,7 @@ export class Renderer {
    if(w.arena===5){wall([-6,8],[6,8]);wall([-8,-6],[-8,6]);wall([8,-6],[8,6]);}
    if(w.arena===8){wall([-8,-8],[-8,8]);wall([8,-8],[8,8]);}}
   }
-  const arenaNodes=nativeCorners?nativeCornersNodes(w):nativeBumpers?nativeBumpersArenaNodes(w):[];
+  const arenaNodes=nativeCorners?nativeCornersNodes(w):nativeBumpers?nativeBumpersArenaNodes(w):nativeTrap?nativeTrapArenaNodes(w):[];
   const items=arenaNodes.map(node=>({priority:node.priority,arenaQuad:node}));
   for(const p of w.players)if(p.alive){items.push({priority:p.drawPriority??nativeSpritePriority(p.y,p.z),draw:()=>this.player(p,w)});}
   if(w.arena===1&&(this.images.nativePlayfield1||this.arenaSources.has(1))){for(const b of w.bumpers)for(const node of nativeBumperNodes(b,this.cameraMatrix))items.push({priority:node.priority,arenaQuad:node});}
@@ -67,7 +69,7 @@ export class Renderer {
   for(const e of w.effects){const s=this.project(e.x/Q,e.y/Q,.5);c.strokeStyle=e.type==='nuke'?'#fff4b0':e.type==='scream'?'#e6c7ff':'#fafad5';c.lineWidth=1;
    if(e.type==='scream'){const age=16-e.life,r=age*2;const center=this.project(e.x/Q+Math.cos(e.angle)*age*.12,e.y/Q+Math.sin(e.angle)*age*.12,.5);c.beginPath();c.ellipse(center.x,center.y,Math.max(1,r/2),Math.max(1,r/3),0,0,Math.PI*2);c.stroke();}
    else {c.beginPath();c.arc(s.x,s.y,e.type==='nuke'?(80-e.life)*3:Math.max(1,12-e.life),0,Math.PI*2);c.stroke();}}
-  if(w.arena===8&&!w.nuke)wall([-8,8],[8,8]);
+  if(w.arena===8&&!nativeTrap&&!w.nuke)wall([-8,8],[8,8]);
   if(ending)return;
   c.fillStyle='#000a';c.fillRect(0,0,320,18);c.font='bold 9px monospace';c.textBaseline='middle';c.fillStyle='#dfd7b5';c.textAlign='left';c.fillText({1:'BUMPERS',5:'4 CORNERS',8:'TRAP DOOR'}[w.arena],7,9);c.textAlign='right';c.fillText(`${w.players.filter(p=>p.alive).length} MARBLES LEFT`,313,9);
   if(w.tick<180){c.textAlign='center';c.fillStyle='#f5e6a8';c.font='8px monospace';c.fillText('HAZARDS WAKING UP',160,227);}

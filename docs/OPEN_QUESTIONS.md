@@ -227,3 +227,9 @@ Next: Bumpers floor/glass wobble and pixels, Trap Door live geometry, then full 
 Bumpers now uses the original81-vertex/64-quad floor and glass deformation, damage-frame masks and destination-palette rendering.768 native callbacks,300 mask cases (including overlapping passes), and45 live arena frames across1800 updates verify the scoped result. Strong glass flashes preserve the original adjacent-lookup behavior rather than clamping to a new effect. The complete sampled physics/AI/RNG/camera traces and stability matrix remain unchanged; no mechanics were retuned. See BUMPERS_FLOOR_GLASS_FIDELITY.md.
 
 Next: Trap Door live meshes, glass debris pixels, full inter-object/shadow/projectile/auxiliary depth composition and winner scheduling. The RGB-to-index boundary remains an explicit adaptation; native arena-only comparisons do not establish full-game pixel equivalence. Goal remains active.
+
+## v0.64.0 native Trap Door floor and panels
+
+Trap Door now uses the original81-vertex floor and8-vertex hinged door with native rotation, UVs, clipping, texture rasterization and equal-priority insertion order.144 original callback cases and36 helper rasters match;1800 complete-scene door/tilt updates and34 live arena rasters also agree.87818 complete-scene physics/AI/RNG/camera checks found no new mechanical divergence. See TRAP_ARENA_FIDELITY.md.
+
+All three playable arenas now use native live arena geometry. Remaining meaningful work is glass debris, shadows/planar projectiles, full inter-object/auxiliary composition and ending scheduling. Runtime pacing and mixing still lack a complete Windows reference. Mechanics are near diminishing returns; rendering/effect recovery remains productive. The persistent goal remains active.

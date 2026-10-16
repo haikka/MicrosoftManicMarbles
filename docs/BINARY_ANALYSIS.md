@@ -160,3 +160,9 @@ The single-winner player/camera helper now matches12 sequences /4,125 native upd
 ## v0.63.0 recovery follow-up
 
 Original43aa90 glass vertices/brightness,43a970 damage frames,419fa0 raw quad copy and408e10 palette masks now have direct callback/raster comparisons and a live browser port. The strong-flash path reads beyond the65 nominal shade rows into initialized reciprocal-table bytes; see BUMPERS_FLOOR_GLASS_FIDELITY.md for addresses, scope and tests.
+
+## v0.64.0 native Trap Door floor and panels
+
+Trap Door now uses the original81-vertex floor and8-vertex hinged door with native rotation, UVs, clipping, texture rasterization and equal-priority insertion order.144 original callback cases and36 helper rasters match;1800 complete-scene door/tilt updates and34 live arena rasters also agree.87818 complete-scene physics/AI/RNG/camera checks found no new mechanical divergence. See TRAP_ARENA_FIDELITY.md.
+
+All three playable arenas now use native live arena geometry. Remaining meaningful work is glass debris, shadows/planar projectiles, full inter-object/auxiliary composition and ending scheduling. Runtime pacing and mixing still lack a complete Windows reference. Mechanics are near diminishing returns; rendering/effect recovery remains productive. The persistent goal remains active.

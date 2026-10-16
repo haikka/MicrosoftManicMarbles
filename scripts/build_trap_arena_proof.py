@@ -1,0 +1,26 @@
+#!/usr/bin/env python3
+"""Build a browser Canvas/native helper comparison and before/after Trap Door view."""
+from pathlib import Path
+import ast,re,subprocess
+root=Path(__file__).resolve().parents[1];app=root/'outputs/browser'
+line=next(line for line in (root/'scripts/package_browser.py').read_text().splitlines() if line.startswith('for name in ['));names=ast.literal_eval(line.split('in ',1)[1][:-1]);js='const tables='+(app/'assets/tables.json').read_text()+';\n'
+def inline(code):
+ code=re.sub(r'^import .*?;\n','',code,flags=re.M);code=re.sub(r'\bexport (?=(const|class|function)\b)','',code);return code.replace('export default ','const lookups=')+'\n'
+for name in names:
+ if name not in ['app.mjs','ui.mjs','audio.mjs']:js+=inline((app/name).read_text())
+js+=inline(subprocess.check_output(['git','show','v0.63.0:outputs/browser/render.mjs'],text=True).replace('export class Renderer','export class LegacyRenderer'))
+js+='const fixture='+(root/'tests/fixtures/native-trap-arena.json').read_text()+';\n'
+html='''<!doctype html><meta charset="utf-8"><title>Recovered Trap Door geometry</title><style>body{font:16px system-ui;background:#111;color:#ddd;margin:24px}p{max-width:960px}button{padding:12px}section{display:flex;gap:18px;flex-wrap:wrap;margin:24px 0}h2{width:100%;margin:4px 0}figure{margin:0}canvas{width:480px;height:360px;image-rendering:pixelated}figcaption{margin:8px 0}</style><h1>Recovered Trap Door geometry</h1><p>Controlled original-code cases: rotated floor grid, hinged door vertices, original atlas UVs and opaque quads. Comparisons omit actors/effects/HUD. Displayed gameplay views use synthetic poses to expose the geometry change; they are not original runtime screenshots.</p><button id="verify">Verify native rasters and show comparisons</button><p id="result">Waiting.</p><main id="views"></main><script type="module">'''+js+'''
+const unzip=async text=>new Uint8Array(await new Response(new Blob([Uint8Array.from(atob(text),c=>c.charCodeAt(0))]).stream().pipeThrough(new DecompressionStream('deflate'))).arrayBuffer()),hash=async a=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',a)),v=>v.toString(16).padStart(2,'0')).join('');
+document.querySelector('#verify').onclick=async()=>{try{
+const images={},requests={nativePlayfield8:'native-playfield8.png',floor8:'level8/floor.png'};for(const id of [0,2,5,8]){requests[`indices${id}`]=`indices${id}.png`;requests[`mask${id}`]=`mask${id}.png`;requests[`char8_${id}`]=`level8/char${id}.png`;}
+await Promise.all(Object.entries(requests).map(([key,path])=>new Promise((resolve,reject)=>{const image=new Image();image.onload=()=>{images[key]=image;resolve();};image.onerror=reject;image.src=`browser/assets/${path}`;})));
+document.querySelector('#views').replaceChildren();let count=0;const medians=[];
+for(const c of fixture.cases){if(!c.raster)continue;const w=new World({arena:8}),canvas=document.createElement('canvas');canvas.width=320;canvas.height=240;w.tiltAngle=c.tilt;w.tilt=nativeSin(c.tilt)/nativeCos(c.tilt);w.door.rawAngle=c.after.angle;w.camera.matrix=fixture.cameraMatrices[c.cameraIndex];const renderer=new Renderer(canvas,images),before={players:w.players,projectiles:w.projectiles,effects:w.effects,afterimages:w.afterimages,winnerPresentation:w.winnerPresentation};Object.assign(w,{players:[],projectiles:[],effects:[],afterimages:[],winnerPresentation:{stage:'rise'}});renderer.render(w);Object.assign(w,before);
+const rgba=renderer.c.getImageData(0,0,320,240).data,raw=await unzip(c.raster.outputZlibBase64),expected=new Uint8Array(76800*4),palette=SHADE_PALETTES[8].palette;for(let y=0;y<240;y++)for(let x=0;x<320;x++){const i=y*320+x,j=((239-y)*320+x)*4;expected.set(palette[raw[i]],j);expected[j+3]=255;}if(await hash(rgba)!==await hash(expected))throw Error(`Raster mismatch camera${c.cameraIndex}/tilt${c.tilt}/angle${c.after.angle}`);count++;
+if(c.cameraIndex===0&&((c.tilt===0&&c.before.angle===0)||(c.tilt===0xa0000&&c.before.angle===0x230000))){const section=document.createElement('section'),title=document.createElement('h2');title.textContent=`Tilt${c.tilt} / door angle${c.after.angle}`;section.append(title);for(const [View,label] of [[LegacyRenderer,'Previous height-only floor / door approximation'],[Renderer,'Recovered rotated mesh / native texture bindings']]){const figure=document.createElement('figure'),view=document.createElement('canvas'),caption=document.createElement('figcaption');view.width=320;view.height=240;caption.textContent=label;figure.append(view,caption);section.append(figure);const actual=new View(view,images);actual.render(w);if(View===Renderer){const times=[];for(let n=0;n<20;n++){const start=performance.now();actual.render(w);times.push(performance.now()-start);}times.sort((a,b)=>a-b);medians.push(times[10].toFixed(1));}}document.querySelector('#views').append(section);}
+}
+document.querySelector('#result').textContent=`PASS: ${count} actual Canvas arena RGBA rasters match original instructions. Warm gameplay medians ${medians.join(', ')} ms. Full-game composition and runtime pacing remain separate gaps.`;
+}catch(e){document.querySelector('#result').textContent=`FAILED: ${e.message}`;console.error(e);}};
+</script>'''
+(root/'outputs/TRAP_ARENA_CHECK.html').write_text(html);print('Built outputs/TRAP_ARENA_CHECK.html')

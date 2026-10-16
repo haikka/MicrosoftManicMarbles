@@ -2,18 +2,18 @@
 
 Goal: exhaust meaningful evidence-backed improvements recoverable from available files. A Git checkpoint is an intermediate result, not a reason to stop the investigation.
 
-Initial baseline: v0.18.0 / 42a629f. Current working checkpoint: v0.63.0 (live Bumpers floor/glass and 4 Corners meshes; remaining arena/effect integration pending). Original files remain unchanged. Automated x86 helper comparisons are sampled proofs; no complete Windows runtime trace exists yet.
+Initial baseline: v0.18.0 / 42a629f. Current working checkpoint: v0.64.0 (native live arena meshes now integrated for all three arenas; remaining effects/composition work below). Original files remain unchanged. Automated x86 helper comparisons are sampled proofs; no complete Windows runtime trace exists yet.
 
-| Area | Current evidence / integration | Next defensible investigation | Status |
+| Area | Current evidence / integration | Remaining defensible work | Assessment |
 |---|---|---|---|
-| Physics/math/contact | Native tables, normalization, ordered/asymmetric contact and selected surfaces integrated | Remaining perimeter grid, fall callbacks, nuke physics and combined scheduling | Nuke and base perimeter/fall translated; next: combined scheduling |
-| Abilities/projectiles | Trial callbacks, impulses, holding, reflection and capture partly recovered | Milk vertical/contact branches, projectile/arena contacts, eligibility/animation transitions | Milk vertical/contact translated; next: remaining arena/projectile scheduling |
-| Controls/aim | Keyboard adaptation and native input masks; directional acquisition partial | Original 0x416c90 translated; action eligibility remains | Target acquisition integrated; eligibility pending |
-| AI | Both root skill branches, boundary hazards and CPU-duel switch sampled and integrated on Normal | Live hazard initialization and dead-CPU polling now recovered; remaining full scheduling/unused entries | Ongoing |
-| Timing/runtime | Fixed36Hz is provisional; isolated native execution available | Inspect original timing/Windows launch feasibility; collect actual trace if feasible | Pending feasibility check |
-| Arena/environment | Door/tilt/platform/bumper/glass callbacks sampled | Perimeter/fall and sampled Second Chance controls integrated; remaining glass/particles | Ongoing |
-| Rendering/animation | Original sprites/palettes with browser projection | Raster/lighting/eligibility and frame timing | Pending audit |
-| Audio/UI/rules | Original screens/media mostly integrated; keyboard/UI adaptations documented | Mixer/animation gates and rare round endings | Pending audit |
+| Physics / collisions | Original fixed-point math, surfaces, forced motion, ordered contacts and many complete mixed-input scene comparisons integrated | Target specific divergences and rare controller combinations; avoid arbitrary retuning | Near diminishing returns, still keep regression coverage |
+| Abilities / controls | Native cooldowns, action order, projectile motion, capture/flatten/enlargement and keyboard adaptation integrated | Remaining presentation bindings and rare lifecycle combinations; exact SideWinder feel cannot be asserted | Mechanics mostly confirmation work now |
+| AI | Normal decisions, live hazards, dead-player polling and RNG compared in complete scenes | Additional rare states only when there is a specific hypothesis; Easy/Hard remain adaptations | Near diminishing returns for baseline Normal |
+| Arenas | Native Bumpers floor/glass/bumper, 4 Corners platforms and Trap Door floor/panels integrated | Debris and whole-scene object ordering; ending-time arena scheduling | Arena geometry now substantially recovered |
+| Rendering / effects | Original quad/binding/palette algorithms with exact controlled references | Glass debris, shadows, planar projectiles, auxiliary effects and full inter-object draw-list history | Clearest remaining visible gains |
+| Endings | Single-winner primary rise/camera/transformation/hold recovered | Secondary layers/afterimages, continued object scheduling, draw/nuke presentation | Worth a bounded original-code audit |
+| Timing / audio / rules | Original cues/assets and update counts largely available; fixed36Hz provisional | Runtime pacing/mixer behavior, uncommon rule/UI paths; Windows runtime attempt remains unsuccessful | Some gaps likely need new runtime evidence |
+
 
 Each area must receive a concrete assessment before declaring the goal complete. A blocked sub-experiment does not block other work. Record failed recovery paths, residual approximations and what evidence would unlock them.
 
@@ -170,3 +170,19 @@ Next: Bumpers floor/glass wobble and pixels, Trap Door live geometry, then full 
 Bumpers now uses the original81-vertex/64-quad floor and glass deformation, damage-frame masks and destination-palette rendering.768 native callbacks,300 mask cases (including overlapping passes), and45 live arena frames across1800 updates verify the scoped result. Strong glass flashes preserve the original adjacent-lookup behavior rather than clamping to a new effect. The complete sampled physics/AI/RNG/camera traces and stability matrix remain unchanged; no mechanics were retuned. See BUMPERS_FLOOR_GLASS_FIDELITY.md.
 
 Next: Trap Door live meshes, glass debris pixels, full inter-object/shadow/projectile/auxiliary depth composition and winner scheduling. The RGB-to-index boundary remains an explicit adaptation; native arena-only comparisons do not establish full-game pixel equivalence. Goal remains active.
+
+## Remaining effort and diminishing returns — v0.64.0
+
+The game is already playable and its baseline mechanics have substantial original-code evidence. Remaining work is refinement and closing identifiable gaps, not a second physics rewrite. Recent complete-scene comparisons are mostly confirmations; speculative adjustments to force, cooldown or friction are now more likely to reduce fidelity.
+
+Planning estimate: roughly8–16 additional focused working hours for the clearest remaining effect/composition/ending investigations and integrations, followed by several hours for a systematic final gap assessment. This is an uncertain effort range, not a deadline or a claim that every difference can be eliminated. A rendering/lifecycle discovery may increase it; a documented inability to recover behavior may end a branch sooner. Do not spend that entire range running more arbitrary seeds without a concrete question.
+
+Priority queue: (1) glass debris pixels and depth, (2) player shadows and planar projectile bindings, (3) inter-object ordering and auxiliary effects, (4) winner secondary scheduling and draw/nuke endings, (5) final runtime/audio/UI assessment. For each branch: identify original routines, run a finite discriminating experiment, integrate only defensible results, and record the residual boundary.
+
+Stop investigating a branch once its remaining differences require runtime evidence unavailable here, have no defensible recovery path after documented attempts, or offer no meaningful fidelity improvement. The persistent goal remains active while the other productive branches remain. No promise of pixel-perfect arbitrary full-game output or exact original wall-clock pacing is justified yet.
+
+## v0.64.0 native Trap Door floor and panels
+
+Trap Door now uses the original81-vertex floor and8-vertex hinged door with native rotation, UVs, clipping, texture rasterization and equal-priority insertion order.144 original callback cases and36 helper rasters match;1800 complete-scene door/tilt updates and34 live arena rasters also agree.87818 complete-scene physics/AI/RNG/camera checks found no new mechanical divergence. See TRAP_ARENA_FIDELITY.md.
+
+All three playable arenas now use native live arena geometry. Remaining meaningful work is glass debris, shadows/planar projectiles, full inter-object/auxiliary composition and ending scheduling. Runtime pacing and mixing still lack a complete Windows reference. Mechanics are near diminishing returns; rendering/effect recovery remains productive. The persistent goal remains active.
