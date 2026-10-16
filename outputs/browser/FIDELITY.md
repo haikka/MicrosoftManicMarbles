@@ -369,3 +369,7 @@ Native clipping/quad binding, sampled arena meshes and binding-time projected po
 ## Live 4 Corners geometry (v0.61.0)
 
 4 Corners now uses the original floor/platform meshes, full native-index atlas, fixed-point quads and arena draw-list priority history.49 sampled live arena frames match original-code rasters, including rising/lowering pillars and moving cameras. Full player/effect/shadow composition still has gaps, and Bumpers/Trap Door live arena paths remain to be replaced. No physics, cooldown or strength tuning changed.
+
+## Bumper pulses and falling-contact handoff (v0.62.0)
+
+Bumpers now draw the original mesh top/side faces and contact-triggered width/height pulses, preserving original priority-update behavior. A verified collision-order correction lets the current solid collision pass finish after selecting a future falling handler; this restores missed glass hits/shards/RNG calls near an edge. No forces, strengths, cooldowns or frame rate were retuned. Floor/glass/debris and complete object composition still have gaps.

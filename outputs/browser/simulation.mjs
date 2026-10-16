@@ -1,3 +1,5 @@
+import {nativeBumperDepthStart,nativeBumperDepthStep} from './bumper-depth.mjs';
+import {nativeBumperVisualStart,nativeBumperVisualStep} from './bumper-visuals.mjs';
 import {nativeCornersDepthStart,nativeCornersDepthStep} from './corners-depth.mjs';
 /* Browser behavioral reconstruction. See FIDELITY.md for provenance and departures.
    Spatial state uses signed 16.16 integers; selected math/contact/AI helpers
@@ -36,6 +38,7 @@ function norm(x,y){const d=hypot(x,y);return d?[Math.round(x*Q/d),Math.round(y*Q
 export class World {
  constructor({arena=1,character=0,seed=1996,difficulty='normal',intro=false,roundCount=0,keyboardAssistance=true}={}){
   this.keyboardAssistance=keyboardAssistance;this.arena=Number(arena);this.aiHazardObjects=nativeInitialHazards(this.arena);this.seed=seed>>>0;this.difficulty=difficulty;this.tick=0;this.frameRandom=0;this.aiDuel={deadline:0,marked:false};this.nextObjectId=0;this.events=[];this.projectiles=[];this.glassShards=[];this.afterimages=[];this.captures=[];this.passiveEffects=[];this.effects=[];this.winner=null;this.finished=false;this.nuke=false;this.cameraShake={remaining:0,amplitude:0};this.nukeObject=null;this.tilt=0;this.tiltAngle=0;this.pendingTilt=0;this.deaths=[];this.door={angle:0,rawAngle:0,state:'opening',hold:0};this.glass=Array(8).fill(0);this.glassPanels=Array.from({length:8},(_,n)=>({x:(n-4)*Q,y:8*Q,normal:0x400000,damage:0,phase:0,step:0x4000,frameCount:4,active:true}));this.bumpers=[{x:0,y:fixed(-4)},{x:0,y:fixed(4)}];
+  for(const b of this.bumpers){b.visual=nativeBumperVisualStart();b.depth=nativeBumperDepthStart(b.y);}
   this.elevators=[[0,0],[5,5],[-5,5],[-5,-5],[5,-5]].map(([x,y])=>({x:fixed(x),y:fixed(y),height:0,target:0x24000,kind:-1,mode:'rising'}));
   if(this.arena===5)this.cornersDepth=nativeCornersDepthStart();
   const ids=[character,...CHARACTER_IDS.filter(id=>id!==character)],spawn=ARENA_SPAWNS[this.arena];
@@ -134,7 +137,7 @@ export class World {
   this.updateGlassShards();
   if(this.arena===8)this.updateDoor();
   if(this.arena===5){this.updateElevators();nativeCornersDepthStep(this.cornersDepth,this.elevators);}
-  if(this.arena===1)this.updateGlass();
+  if(this.arena===1){this.updateGlass();for(const b of this.bumpers){b.visual??=nativeBumperVisualStart();b.depth??=nativeBumperDepthStart(b.y);if(b.visual.stage==='idle')nativeBumperDepthStep(b.depth,b.y);b.visual=nativeBumperVisualStep(b.visual,this.tick);}}
   if(this.tick===3900){this.nukeObject={x:0,y:this.arena===8?4*Q:0,z:10*Q,amplitude:0x11a9};this.events.push({type:'soundLoop',name:'TICK',on:true});}
   this.updateNuke();
   this.cacheCameraVertices(true);this.updateAfterimages();
@@ -226,15 +229,17 @@ export class World {
    const result=nativeSlope({...this.nativeActor(p),floor:ground},[impulse.x,impulse.y,impulse.z],coefficients);
    p.motion.dir={x:result.direction[0],y:result.direction[1],z:result.direction[2]};[impulse.x,impulse.y,impulse.z]=result.temporary;p.pending.z+=result.pending[2];p.z=result.z;
   }else{if(!platform)p.motion.speed-=s[4];if(ground===null||p.z>ground)p.pending.z+=GRAVITY;else p.z=ground;}
+  // A floor callback can select next update's fall handler; the current normal
+  // callback still runs421d10 contacts while its solid flag remains set.
   // Retain+0x1ac across movement; opponents/AI read the preceding dispatched floor.
   p.surfaceFloor=ground;
   // 0x421d10 walks only later list nodes and calls their callback(other, current).
   for(const other of this.players)if(other.slot>p.slot)this.collide(other,p);
   this.projectileContacts(p);
-  if(this.arena===5&&!p.falling&&this.contactSolid(p))for(const e of [...this.elevators].reverse())if(e.kind!==0x5002&&e.kind!==-1){const result=nativePlatformSide(this.nativeActor(p),e,this.tick);if(!result.hit)continue;[p.x,p.y,p.z]=result.position;p.motion.dir={x:result.direction[0],y:result.direction[1],z:result.direction[2]};if(result.lower){e.mode='lowering';this.event('ELEVDOWN');}}
-  if(this.arena===1&&!p.falling)for(let n=7;n>=0;n--)this.glassContact(p,n);
-  if(this.arena===1&&!p.falling&&this.contactSolid(p))for(const bumper of this.bumpers){
-   const result=nativeBumperContact(this.nativeActor(p),{...bumper,diameter:2*Q,force:-13107});if(!result.hit)continue;
+  if(this.arena===5&&this.contactSolid(p))for(const e of [...this.elevators].reverse())if(e.kind!==0x5002&&e.kind!==-1){const result=nativePlatformSide(this.nativeActor(p),e,this.tick);if(!result.hit)continue;[p.x,p.y,p.z]=result.position;p.motion.dir={x:result.direction[0],y:result.direction[1],z:result.direction[2]};if(result.lower){e.mode='lowering';this.event('ELEVDOWN');}}
+  if(this.arena===1)for(let n=7;n>=0;n--)this.glassContact(p,n);
+  if(this.arena===1&&this.contactSolid(p))for(const bumper of this.bumpers){
+   const result=nativeBumperContact(this.nativeActor(p),{...bumper,diameter:2*Q,force:-13107});if(!result.hit)continue;bumper.visual??=nativeBumperVisualStart();bumper.visual.flags|=result.bumperFlags;
    p.x=result.position[0];p.y=result.position[1];ground=result.floor;p.motion.dir={x:result.direction[0],y:result.direction[1],z:result.direction[2]};[p.pending.x,p.pending.y,p.pending.z]=result.pending;if(result.bumperFlags===1)this.event((this.frameRandom&1)?'BUMPER1':'BUMPER2');p.lastImpact={tick:this.tick,kind:'bumper'};
   }
 

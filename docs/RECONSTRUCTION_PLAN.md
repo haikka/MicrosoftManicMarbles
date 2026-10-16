@@ -110,3 +110,9 @@ Effort estimate, not a deadline: targeted isolated fixes take hours; the live re
 The playable 4 Corners arena now uses the original meshes, full indexed texture atlas, fixed-point quad rasterizer and arena priority-update history.49 live arena raster samples across1191 native updates match, including lowering pillars and camera motion; the actual Canvas renderer matches all49 RGBA results.1024 independent native draw-list updates verify directional tie handling. Seeds42/1996 additionally match1101 complete sampled physics/AI/RNG/camera updates; all216 stability scenarios are unchanged. See LIVE_CORNERS_RENDER_FIDELITY.md.
 
 Next: live Bumpers/Trap Door meshes, moving glass/door geometry and full inter-object depth composition, then shadows/projectile/auxiliary and winner secondary scheduling.4 Corners arena-only agreement does not establish exact complete-game frame composition. The goal remains active.
+
+## v0.62.0 bumper pulses and same-update falling contacts
+
+Bumpers now use the original16-vertex/eight-face meshes, top caps, native-index textures, per-face depth history and side/top impact pulses.384 original callbacks,160 RGBA rasters and1800 full-scene updates support the integration. A newly proven same-update fall/contact bug is corrected: selecting a future falling handler no longer prematurely skips the remaining solid hazard contacts. The seed1996 glass/RNG divergence at889 is resolved, and both900-update scenes now match sampled physics/AI/RNG/camera. See BUMPER_PULSES_AND_FALL_CONTACT_FIDELITY.md.
+
+Next: Bumpers floor/glass wobble and pixels, Trap Door live geometry, then full inter-object depth/shadow/projectile/auxiliary and winner scheduling. Full-game pixel equivalence and runtime pacing remain unproven. Goal remains active.

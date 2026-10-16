@@ -1,0 +1,10 @@
+{
+  "scope": "Actual full native scene callbacks; sampled bumper geometry/flags/priority state only.",
+  "executableSha256": "e737e7ab7b004b58de60f226edd562d47c71157c7850cf88d943f3903ae89f46",
+  "updates": 1800,
+  "bumperObservations": 3600,
+  "callbacks": {
+    "0x43a360": 3267,
+    "0x43a1c0": 333
+  }
+}

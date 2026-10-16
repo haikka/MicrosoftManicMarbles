@@ -1,3 +1,4 @@
+import {nativeBumperNodes} from './bumper-geometry.mjs';
 import {nativeCornersNodes} from './corners-geometry.mjs';
 import {nativeQuadPixels} from './quad-raster.mjs';
 import {SHADE_PALETTES,AFTERIMAGE_FRAME_OFFSETS} from './shade-data.mjs';
@@ -44,7 +45,8 @@ export class Renderer {
   }
   const items=nativeCorners?nativeCornersNodes(w).map(node=>({priority:node.priority,arenaQuad:node})):[];
   for(const p of w.players)if(p.alive){items.push({priority:p.drawPriority??nativeSpritePriority(p.y,p.z),draw:()=>this.player(p,w)});}
-  if(w.arena===1){for(const b of w.bumpers)items.push({priority:nativeSpritePriority(b.y,0),draw:()=>{
+  if(w.arena===1&&(this.images.nativePlayfield1||this.arenaSources.has(1))){for(const b of w.bumpers)for(const node of nativeBumperNodes(b,this.cameraMatrix))items.push({priority:node.priority,arenaQuad:node});}
+  else if(w.arena===1){for(const b of w.bumpers)items.push({priority:nativeSpritePriority(b.y,0),draw:()=>{
    const ring=[[-.5,-1],[.5,-1],[1,-.5],[1,.5],[.5,1],[-.5,1],[-1,.5],[-1,-.5]];
    const faces=ring.map((v,i)=>({a:v,b:ring[(i+1)%8]})).sort((a,b)=>(a.a[1]+a.b[1])-(b.a[1]+b.b[1]));
    for(const {a,b:other} of faces){const x=b.x/Q,y=b.y/Q;this.quad(this.images.bumperTexture,[this.project(x+a[0],y+a[1],0),this.project(x+other[0],y+other[1],0),this.project(x+other[0]*.75,y+other[1]*.75,1.2),this.project(x+a[0]*.75,y+a[1]*.75,1.2)],[{x:0,y:31},{x:31,y:31},{x:31,y:0},{x:0,y:0}]);}

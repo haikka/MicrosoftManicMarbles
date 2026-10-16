@@ -1,0 +1,132 @@
+{
+  "scope": "Deterministic stress outcomes after recovered same-update fall/contact dispatch correction; not native outcome comparison.",
+  "changes": [
+    {
+      "scenario": {
+        "arena": 1,
+        "character": 0,
+        "difficulty": "normal",
+        "seed": 213,
+        "mode": "CPU"
+      },
+      "fields": {
+        "ticks": {
+          "before": 498,
+          "after": 527
+        },
+        "checks": {
+          "before": 26094,
+          "after": 27817
+        },
+        "contacts": {
+          "before": 11,
+          "after": 13
+        },
+        "capturedPlayerTicks": {
+          "before": 0,
+          "after": 52
+        }
+      }
+    },
+    {
+      "scenario": {
+        "arena": 1,
+        "character": 2,
+        "difficulty": "hard",
+        "seed": 1996,
+        "mode": "scripted"
+      },
+      "fields": {
+        "checks": {
+          "before": 233593,
+          "after": 231379
+        },
+        "contacts": {
+          "before": 568,
+          "after": 820
+        },
+        "capturedPlayerTicks": {
+          "before": 1511,
+          "after": 1517
+        }
+      }
+    },
+    {
+      "scenario": {
+        "arena": 1,
+        "character": 5,
+        "difficulty": "normal",
+        "seed": 1996,
+        "mode": "CPU"
+      },
+      "fields": {
+        "ticks": {
+          "before": 2144,
+          "after": 1447
+        },
+        "winner": {
+          "before": 3,
+          "after": 1
+        },
+        "checks": {
+          "before": 112342,
+          "after": 77201
+        },
+        "contacts": {
+          "before": 98,
+          "after": 41
+        },
+        "capturedPlayerTicks": {
+          "before": 88,
+          "after": 58
+        }
+      }
+    },
+    {
+      "scenario": {
+        "arena": 1,
+        "character": 5,
+        "difficulty": "hard",
+        "seed": 213,
+        "mode": "scripted"
+      },
+      "fields": {
+        "ticks": {
+          "before": 1231,
+          "after": 867
+        },
+        "checks": {
+          "before": 67797,
+          "after": 48025
+        },
+        "contacts": {
+          "before": 40,
+          "after": 31
+        }
+      }
+    },
+    {
+      "scenario": {
+        "arena": 1,
+        "character": 8,
+        "difficulty": "normal",
+        "seed": 1996,
+        "mode": "CPU"
+      },
+      "fields": {
+        "ticks": {
+          "before": 805,
+          "after": 1738
+        },
+        "checks": {
+          "before": 42819,
+          "after": 92559
+        },
+        "contacts": {
+          "before": 44,
+          "after": 86
+        }
+      }
+    }
+  ]
+}

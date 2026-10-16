@@ -138,6 +138,12 @@ for arena,entry in [(1,0x439820),(5,0x40c5a0),(8,0x420df0)]:
      callback=h.r(node+0x6c)&0xffffffff;code=h.u.mem_read(callback,5) if callback else b'';target=callback+5+int.from_bytes(code[1:],'little',signed=True) if code and code[0]==0xe9 else callback
      nodes.append({'address':node,'binding':geometry_bindings.get(node),'priority':h.r(node+8)&0xffffffff,'callback':hex(target),'flags':h.r(node+0x70)&0xffffffff,'source':h.r(node+0x14)&0xffffffff,'strideLog2':h.r(node+0x68),'scale':[h.r(node+0xc),h.r(node+0x10)],'brightness':h.r(node+0x74),'vertexBrightness':[h.r(node+0x58+j*4) for j in range(4)],'uv':[[h.r(node+0x18+j*8),h.r(node+0x1c+j*8)] for j in range(4)],'quad':[[h.r(node+0x38+j*8),h.r(node+0x3c+j*8)] for j in range(4)]});node=h.r(node);assert len(nodes)<500
     assert all(a['priority']<=b['priority'] for a,b in zip(nodes,nodes[1:]));rows[-1]['drawList']=nodes
+   if args.trace_effects and arena==1:
+    rows[-1]['bumperVisuals']=[]
+    for obj in objects:
+     if obj['type']!=4097:continue
+     ptr=obj['address'];transform=h.r(ptr+0x24);raw_mesh=h.r(transform+4);callback=h.r(ptr+0x1c);code=bytes(h.u.mem_read(callback,5));target=callback+5+int.from_bytes(code[1:],'little',signed=True) if code[0]==0xe9 else callback
+     rows[-1]['bumperVisuals'].append({'position':[h.r(transform+12+j*4) for j in range(3)],'flags':h.r(ptr+0x10)&0xffffffff,'counter':h.r(ptr+0x4b0),'width':h.r(raw_mesh+32),'height':h.r(raw_mesh+8),'callback':hex(target),'facePriorities':[h.r(ptr+0xf0+i*0x78+8)&0xffffffff for i in range(8)]})
    if tick in render_ticks:
     rows[-1]['objectMeshes']=[]
     live_addresses=set();current=h.r(0x4bdc38)
