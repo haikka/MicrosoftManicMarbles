@@ -2,7 +2,7 @@
 
 Goal: exhaust meaningful evidence-backed improvements recoverable from available files. A Git checkpoint is an intermediate result, not a reason to stop the investigation.
 
-Initial baseline: v0.18.0 / 42a629f. Current working checkpoint: v0.58.0 (winner texture traversal; native arena raster references). Original files remain unchanged. Automated x86 helper comparisons are sampled proofs; no complete Windows runtime trace exists yet.
+Initial baseline: v0.18.0 / 42a629f. Current working checkpoint: v0.59.0 (exact controlled arena rasters; live integration pending). Original files remain unchanged. Automated x86 helper comparisons are sampled proofs; no complete Windows runtime trace exists yet.
 
 | Area | Current evidence / integration | Next defensible investigation | Status |
 |---|---|---|---|
@@ -144,3 +144,7 @@ Flying bubbles now draw the recovered sine-distorted source frame through their 
 ## v0.58.0 winner flags and native renderer references
 
 Winner rise/placement now honors the original cleared sprite flags, correcting vertical texture traversal. 72 UV raster cases, 72 real winner RGBA rasters and all 4,125 sequence updates support the change; timing is unchanged. See WINNER_UV_FIDELITY.md. Original arena draw-list traversal and raster callbacks now produce three hash-verified controlled reference frames with 27 native bitmap buffers and mesh/UV/binding data. The full renderer is not yet ported to the game. See NATIVE_SCENE_RENDER_RECOVERY.md. This provides new evidence for further geometry/layering recovery; the goal remains active.
+
+## v0.59.0 exact controlled arena rasters
+
+The browser quad primitives now match 345 original-code raster cases, and the complete composition module reproduces all three recovered native arena framebuffers exactly (230,400 indexed bytes). Browser hash checks also pass, with warm raster medians around0.5–1ms on this machine. These are saved controlled scenes; the live game still uses its existing arena geometry/composition. Next: live mesh/face visibility/depth updates and effect bindings. See QUAD_SCENE_RASTER_FIDELITY.md. Gameplay timings and strengths are unchanged; goal remains active.

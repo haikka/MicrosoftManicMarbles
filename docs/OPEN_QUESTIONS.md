@@ -1,6 +1,6 @@
 # Open questions and targeted experiments
 
-## Current unresolved work — v0.58.0
+## Current unresolved work — v0.59.0
 
 The historical queue below records the investigation over time. Use this current table for outstanding scope. Native callback agreement is finite evidence, not whole-program equivalence.
 
@@ -201,3 +201,7 @@ The previously identified bubble rectangle/shader gap is now integrated, with216
 ## v0.58.0 reference renderer breakthrough
 
 Original draw-list and arena raster callbacks now run in emulation with actual bitmap indices and shade tables. Three controlled frames, sorted nodes and geometry bindings are preserved. Porting the fixed-point quads and integrating original mesh/depth composition is now defensible remaining work; it is not yet implemented in the browser. Winner primary flags are corrected, while secondary scheduling and runtime pacing remain open.
+
+## v0.59.0 exact controlled arena rasters
+
+The browser quad primitives now match 345 original-code raster cases, and the complete composition module reproduces all three recovered native arena framebuffers exactly (230,400 indexed bytes). Browser hash checks also pass, with warm raster medians around0.5–1ms on this machine. These are saved controlled scenes; the live game still uses its existing arena geometry/composition. Next: live mesh/face visibility/depth updates and effect bindings. See QUAD_SCENE_RASTER_FIDELITY.md. Gameplay timings and strengths are unchanged; goal remains active.

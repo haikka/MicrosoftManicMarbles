@@ -357,3 +357,7 @@ Flying bubbles now draw the recovered sine-distorted source frame through their 
 ## Winner texture flags and renderer references (v0.58.0)
 
 The winner rise now uses the original cleared sprite flags and texture traversal, verified against native rasters. Its duration is unchanged. The original arena renderer also now produces controlled reference frames in emulation, with original bitmap indices and mesh data; the browser has not yet adopted that complete rendering path. Full arena composition, shadows and secondary winner effects remain approximations.
+
+## Controlled native scene rasters (v0.59.0)
+
+The recovered browser quad/composition routines reproduce three original-code arena reference frames exactly. This is tested rendering infrastructure: live gameplay still uses the existing approximate arena geometry, shadows and depth composition. Dynamic mesh/depth integration and broader scene comparisons remain. Physics, strengths, cooldowns and timing are unchanged.

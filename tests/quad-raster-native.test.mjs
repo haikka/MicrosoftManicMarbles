@@ -1,0 +1,9 @@
+import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import crypto from 'node:crypto';import {inflateSync} from 'node:zlib';import {nativeIndexedQuad} from '../outputs/browser/quad-raster.mjs';import {SHADE_PALETTES} from '../outputs/browser/shade-data.mjs';
+const f=JSON.parse(fs.readFileSync(new URL('./fixtures/native-quad-rasters.json',import.meta.url))),bank=JSON.parse(fs.readFileSync(new URL('./fixtures/native-scene-render-bitmaps.json',import.meta.url))),sources=new Map(),hash=a=>crypto.createHash('sha256').update(a).digest('hex'),synthetic=Uint8Array.from({length:4096},(_,i)=>{const x=i%64,y=i>>6;return(x*3+y*5)%7===0?0:1+(x+y)%254;});
+test('345 actual original quad rasters match browser edge walking, fixed-point UVs, clipping and all three write modes',()=>{
+ assert.equal(f.cases.length,345);for(const c of f.cases){let source=synthetic;if(c.sourceBitmap){if(!sources.has(c.sourceBitmap)){const entry=bank.bitmaps[c.sourceBitmap],data=inflateSync(Buffer.from(entry.indicesZlibBase64,'base64'));assert.equal(hash(data),entry.indexSha256);sources.set(c.sourceBitmap,data);}source=sources.get(c.sourceBitmap);}
+  const native=Uint8Array.from({length:76800},(_,i)=>(i*37+29)%256),buffer=new Uint8Array(76800);for(let y=0;y<240;y++)buffer.set(native.subarray(y*320,(y+1)*320),(239-y)*320);
+  nativeIndexedQuad(buffer,source,c,{mode:c.mode,brightness:c.brightness,table:SHADE_PALETTES[c.arena].table});const actual=new Uint8Array(76800);for(let y=0;y<240;y++)actual.set(buffer.subarray(y*320,(y+1)*320),(239-y)*320);
+  if(hash(actual)!==c.outputSha256){const expected=inflateSync(Buffer.from(c.outputZlibBase64,'base64')),diff=[];for(let i=0;i<76800;i++)if(expected[i]!==actual[i]&&diff.length<8)diff.push({x:i%320,y:Math.floor(i/320),want:expected[i],got:actual[i]});assert.fail(JSON.stringify({label:c.label,mode:c.mode,quad:c.quad,uv:c.uv,diff}));}
+ }
+});

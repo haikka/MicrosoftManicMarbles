@@ -1,0 +1,8 @@
+{
+  "scope": "Original fixed-point quad primitives on actual scene nodes and clipped synthetic geometry.\n\nCalls 407010/407ef0/408e10 directly, with original reciprocal/shade tables and\nnative-converted bitmap buffers. Full framebuffer outputs are retained.\n",
+  "executableSha256": "e737e7ab7b004b58de60f226edd562d47c71157c7850cf88d943f3903ae89f46",
+  "background": "(i*37+29)%256",
+  "syntheticSource": "zero when (x*3+y*5)%7==0 else 1+(x+y)%254",
+  "caseCount": 345,
+  "realNodeCount": 225
+}
