@@ -11,8 +11,9 @@ from PIL import Image
 from native_harness import NativeHarness
 from unicorn import UC_HOOK_CODE
 from unicorn.x86_const import UC_X86_REG_ESP,UC_X86_REG_EIP,UC_X86_REG_EAX
-root=Path(__file__).resolve().parents[1];exe=root/'original/Mmarbles/App/marbles.mmb';h=NativeHarness(exe);h.u.mem_map(0x1800000,0x10000);h.u.mem_map(0x2000000,0x4000000);cache=0x1800000;heap=0x2000000;data=b'';cursor=0;cases=[];primary_rasters=[];atlases={};frames=json.loads((root/'analysis/frame_manifest.json').read_text())+json.loads((root/'analysis/action_frame_manifest.json').read_text());chars=[(0,'wiggly.bmp'),(2,'shreck.bmp'),(5,'burp.bmp'),(8,'bessie.bmp')]
-parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--human-first',type=int,choices=[0,2,5,8],default=0);parser.add_argument('--output',type=Path);args=parser.parse_args()
+root=Path(__file__).resolve().parents[1];exe=root/'original/Mmarbles/App/marbles.mmb';h=NativeHarness(exe);h.u.mem_map(0x1800000,0x10000);h.u.mem_map(0x2000000,0x4000000);cache=0x1800000;heap=0x2000000;data=b'';cursor=0;cases=[];primary_rasters=[];atlases={};bitmaps={};frames=json.loads((root/'analysis/frame_manifest.json').read_text())+json.loads((root/'analysis/action_frame_manifest.json').read_text());chars=[(0,'wiggly.bmp'),(2,'shreck.bmp'),(5,'burp.bmp'),(8,'bessie.bmp')]
+parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--human-first',type=int,choices=[0,2,5,8],default=0);parser.add_argument('--output',type=Path);parser.add_argument('--dump-indices',action='store_true');args=parser.parse_args()
+if args.dump_indices and args.output is None:parser.error('--dump-indices requires --output')
 if args.human_first!=0 and args.output is None:parser.error('noncanonical load orders require --output to preserve canonical fixtures')
 chars=sorted(chars,key=lambda item:(item[0]!=args.human_first,item[0]))
 def finish(u,sp,pop,value=0):u.reg_write(UC_X86_REG_EIP,h.r(sp));u.reg_write(UC_X86_REG_ESP,sp+4+pop);u.reg_write(UC_X86_REG_EAX,value)
@@ -38,6 +39,7 @@ for arena in [1,5,8]:
  for species,path in files:
   data=path.read_bytes();width,height=struct.unpack_from('<ii',data,18);assert struct.unpack_from('<I',data,30)[0]==0;h.u.mem_write(0x20b000,str(path).encode()+b'\0');ptr=call_long(0x41e990,[0x20b000]);pixels=bytes(h.u.mem_read(ptr,width*height));source=Image.open(path).convert('RGB').transpose(Image.Transpose.FLIP_TOP_BOTTOM);mask=bytes(0 if color==(0,0,0) else 1 for color in source.get_flattened_data());assert bytes(bool(v) for v in pixels)==mask
   native=Image.frombytes('P',(width,height),pixels);native.putpalette([v for c in rgb for v in c]);preview=Image.open(root/f'assets/palette_previews/level{arena:02}'/path.with_suffix('.png').name).convert('RGB');converted=native.convert('RGB').transpose(Image.Transpose.FLIP_TOP_BOTTOM);same=converted.tobytes()==preview.tobytes();record={'arena':arena,'source':str(path.relative_to(root)),'species':species,'indexSha256':hashlib.sha256(pixels).hexdigest(),'maskSha256':hashlib.sha256(mask).hexdigest(),'previewRgbMatches':same,'differentRgbPixels':sum(a!=b for a,b in zip(converted.get_flattened_data(),preview.get_flattened_data()))}
+  if args.dump_indices:bitmaps[f'{arena}/{path.name.lower()}']={'width':width,'height':height,'indexSha256':record['indexSha256'],'indicesZlibBase64':base64.b64encode(zlib.compress(pixels)).decode()}
   if species is not None:
    out=root/f'work/native-atlases/human{args.human_first}/level{arena}';out.mkdir(parents=True,exist_ok=True);native.convert('RGB').save(out/f'char{species}.png');frame=next(f for f in frames if f['character_id']==species and f['frame_index']==0);poly=0x200000;h.u.mem_write(poly,b'\0'*128);h.w(poly+8,ptr+frame['source_byte_offset']);h.call(0x419d60,[poly,55*65536,55*65536]);h.w(poly+0x5c,9);h.w(poly+0x64,4)
    for i,point in enumerate([[32,104],[88,104],[88,48],[32,48]]):
@@ -52,6 +54,7 @@ for arena in [1,5,8]:
     h.u.mem_write(0x4606f0,b'\0'*76800);h.call(0x41a790,[poly]);screen=Image.frombytes('P',(320,240),bytes(h.u.mem_read(0x4606f0,76800)));screen.putpalette([v for color in rgb for v in color]);output=screen.transpose(Image.Transpose.FLIP_TOP_BOTTOM).convert('RGBA').tobytes();primary_rasters.append({'arena':arena,'species':species,'frame':frame_index,'geometry':{'quad':quad,'scale':scale,'scaled':True,'flags':4,'uvMax':55*65536,'offset':f['source_byte_offset'],'stride':512},'outputRgbaSha256':hashlib.sha256(output).hexdigest()})
   cases.append(record);print('loaded',arena,path.name,'preview matches',same,record.get('frame0Differences'),flush=True)
 report={'humanFirst':args.human_first,'roster':[item[0] for item in chars],'primaryRasters':primary_rasters,'scope':__doc__,'executable_sha256':hashlib.sha256(exe.read_bytes()).hexdigest(),'cases':cases}
+if args.dump_indices:report['bitmaps']=bitmaps
 if args.output:report['atlases']=atlases;args.output.write_text(json.dumps(report,separators=(',',':'))+'\n')
 else:
  (root/'analysis/native_sprite_asset_loading.json').write_text(json.dumps(report,indent=2)+'\n')

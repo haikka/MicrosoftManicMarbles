@@ -12,12 +12,12 @@ export function nativeWinnerCamera(camera,position){
 // Original single-winner callbacks. Clock is supplied in integer CRT units;
 // the browser adapter samples it at the selected game cadence.
 export class WinnerSequence {
- constructor({species,position,camera,meshDiameter=0xe666,phase=0,tick=0,handoff=false}){
-  this.species=species;this.position=[...position];this.camera=winnerCloneCamera(camera);this.meshDiameter=meshDiameter;this.phase=phase;this.tick=tick;this.handoff=handoff;this.stage='rise';this.quad=null;this.stepSize=0;this.visibleRollingFrame=0;this.animationFrame=-1;this.lastClock=0;this.screenPosition=[256,256];this.freezeRequested=false;this.cameraFrozen=false;this.bitmapVisible=false;this.finished=false;
+ constructor({species,position,camera,meshDiameter=0xe666,phase=0,tick=0,handoff=false,spriteFlags=4}){
+  this.spriteFlags=spriteFlags;this.species=species;this.position=[...position];this.camera=winnerCloneCamera(camera);this.meshDiameter=meshDiameter;this.phase=phase;this.tick=tick;this.handoff=handoff;this.stage='rise';this.quad=null;this.stepSize=0;this.visibleRollingFrame=0;this.animationFrame=-1;this.lastClock=0;this.screenPosition=[256,256];this.freezeRequested=false;this.cameraFrozen=false;this.bitmapVisible=false;this.finished=false;
  }
  roll(){this.phase+=this.stepSize;if(this.phase<0)this.phase+=0xc0000;else if(this.phase>=0xc0000)this.phase-=0xc0000;this.visibleRollingFrame=this.phase>>16;}
  step(clock){
-  if(this.finished)return false;clock=Math.trunc(clock);const stage=this.stage;
+  if(this.finished)return false;this.spriteFlags=0;clock=Math.trunc(clock);const stage=this.stage;
   if(this.handoff){const projected=nativeProject(this.position,this.camera.matrix);this.camera=nativeTrackCamera(this.camera,[{position:this.position,projected}],this.tick);this.handoff=false;}
   else if(!this.cameraFrozen){this.camera=nativeWinnerCamera(this.camera,this.position);if(this.freezeRequested)this.cameraFrozen=true;}
   if(stage==='rise'||stage==='depart'){

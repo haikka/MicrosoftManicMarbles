@@ -202,3 +202,7 @@ Flattened Wiggly now bypasses bumper/glass/platform-side contacts as original di
 ## v0.57.0 flying-bubble presentation
 
 Flying bubbles now draw the recovered sine-distorted source frame through their cached native rectangle, recorded before final terrain Z write. Births remain invisible until projected.216 native flight callbacks/168 projections and160 preceding mesh cases support the scoped correction. Physics and cooldowns are unchanged. See BUBBLE_FLIGHT_FIDELITY.md. Projectile/auxiliary depth, planar spit/milk rasterization, glass pixels and remaining special flags remain productive recovery work; goal is active.
+
+## v0.58.0 winner flags and native renderer references
+
+Winner rise/placement now honors the original cleared sprite flags, correcting vertical texture traversal. 72 UV raster cases, 72 real winner RGBA rasters and all 4,125 sequence updates support the change; timing is unchanged. See WINNER_UV_FIDELITY.md. Original arena draw-list traversal and raster callbacks now produce three hash-verified controlled reference frames with 27 native bitmap buffers and mesh/UV/binding data. The full renderer is not yet ported to the game. See NATIVE_SCENE_RENDER_RECOVERY.md. This provides new evidence for further geometry/layering recovery; the goal remains active.

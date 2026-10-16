@@ -11,7 +11,7 @@ export function nativeMaskPixels({quad,scale=[256,256],scaled=false,flags=4,uvMa
  // The original omits a quad whose raw lower anchor is below row0.
  if(bottom<0)return;
  if(top>239){if(bottom>239)return;height=240-bottom;}
- const firstU=flags&2?uvMax:0,firstV=uvMax;if(flags&2)du=-du;if(flags&4)dv=-dv;
+ const firstU=flags&2?uvMax:0,firstV=flags&4?uvMax:0;if(flags&2)du=-du;if(flags&4)dv=-dv;
  for(let y=0,v=firstV;y<height;y++,v=(v+dv)|0){
   const warpX=warpTick===null?0:nativeMul(nativeSin(((warpTick<<16)+v)<<2),(width<<16)>>3)>>16;
   for(let x=0,u=firstU;x<width;x++,u=(u+du)|0){

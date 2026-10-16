@@ -353,3 +353,7 @@ Flattened Wiggly now bypasses bumper/glass/platform-side contacts as original di
 ## v0.57.0 flying-bubble presentation
 
 Flying bubbles now draw the recovered sine-distorted source frame through their cached native rectangle, recorded before final terrain Z write. Births remain invisible until projected.216 native flight callbacks/168 projections and160 preceding mesh cases support the scoped correction. Physics and cooldowns are unchanged. See BUBBLE_FLIGHT_FIDELITY.md. Projectile/auxiliary depth, planar spit/milk rasterization, glass pixels and remaining special flags remain productive recovery work; goal is active.
+
+## Winner texture flags and renderer references (v0.58.0)
+
+The winner rise now uses the original cleared sprite flags and texture traversal, verified against native rasters. Its duration is unchanged. The original arena renderer also now produces controlled reference frames in emulation, with original bitmap indices and mesh data; the browser has not yet adopted that complete rendering path. Full arena composition, shadows and secondary winner effects remain approximations.

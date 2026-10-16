@@ -5,10 +5,11 @@ Executes actual player/camera/playfield/hazard constructors, list insertion and
 AI initialization and configurable global input/list updates per roster/arena.
 Default240-update neutral runs preserve the opening fixture; --input scripted
 polls the actual native keyboard branch through a GetAsyncKeyState shim. Real RNG
-and sprite/mesh projection execute; no Windows or pixel drawing.
+and sprite/mesh projection execute. Optional --render-tick runs actual raster
+callbacks with a supplied original-index bitmap bank; no Windows runtime.
 """
 from pathlib import Path
-import json,hashlib,argparse
+import json,hashlib,zlib,base64,argparse
 from native_harness import NativeHarness
 from unicorn import UC_HOOK_CODE
 from unicorn.x86_const import UC_X86_REG_EAX,UC_X86_REG_ESP,UC_X86_REG_EIP
@@ -21,12 +22,16 @@ parser.add_argument('--seed',type=int,default=1996)
 parser.add_argument('--input',choices=['neutral','scripted','mixed'],default='neutral')
 parser.add_argument('--output',type=Path)
 parser.add_argument('--trace-effects',action='store_true')
+parser.add_argument('--draw-list',action='store_true',help='Execute original draw-list insertion/reprioritization/removal and record its nodes')
+parser.add_argument('--render-tick',type=int,help='Render one original draw-list frame; requires --draw-list, --bitmap-bank, --arena and --character')
+parser.add_argument('--bitmap-bank',type=Path)
 parser.add_argument('--round-count',type=int,default=0)
 parser.add_argument('--stop-at-winner',action='store_true')
 parser.add_argument('--trace-tick',type=int)
 args=parser.parse_args()
+if args.render_tick is not None and (not args.draw_list or args.bitmap_bank is None or args.arena is None or args.character is None or not 1<=args.render_tick<=args.ticks):parser.error('--render-tick requires --draw-list, --bitmap-bank, --arena, --character and a tick within --ticks')
 if args.ticks<1 or args.round_count<0:parser.error('ticks must be positive and round count nonnegative')
-if (args.ticks!=240 or args.arena or args.character is not None or args.seed!=1996 or args.input!='neutral' or args.round_count or args.stop_at_winner or args.trace_effects or args.trace_tick is not None) and not args.output:parser.error('custom runs require --output to preserve baseline fixtures')
+if (args.ticks!=240 or args.arena or args.character is not None or args.seed!=1996 or args.input!='neutral' or args.round_count or args.stop_at_winner or args.trace_effects or args.draw_list or args.trace_tick is not None) and not args.output:parser.error('custom runs require --output to preserve baseline fixtures')
 def input_mask(tick):
  if args.input=='neutral' or tick<=56:return 0
  t=tick-57
@@ -43,10 +48,17 @@ for arena,entry in [(1,0x439820),(5,0x40c5a0),(8,0x420df0)]:
   h=NativeHarness(exe);h.trig();h.u.mem_map(0x2000000,0x4000000);heap=0x2000000;assets=0x3000000;trace=[];boundaries=[];draws=[];human_mask=0;stage_trace=[]
   virtual_keys=[0x26,0x28,0x25,0x27,0x4a,0x20,0x4b,0x4c];key_bits=[0x100,0x200,0x400,0x800,1,2,4,32]
   skip={0x423900:4,0x4058a0:4,0x43bb40:0,0x41d4f0:4,0x4238e0:8,0x4239a0:8,0x4239d0:8,0x41a2a0:8,0x405770:12,0x42d560:4,0x423b00:8,0x42d6b0:4,0x42d6f0:0,0x43be90:0,0x42d530:4,0x42d590:4}
+  if args.draw_list:
+   for address in [0x423900,0x4238e0,0x4239a0,0x4239d0,0x423b00,0x41a2a0]:skip.pop(address)
+  bitmap_files=[];geometry_bindings={}
+  def cstring(ptr):return bytes(h.u.mem_read(ptr,512)).split(b'\0',1)[0].decode('latin1')
   def finish(u,sp,pop,value=0):u.reg_write(UC_X86_REG_EIP,h.r(sp));u.reg_write(UC_X86_REG_ESP,sp+4+pop);u.reg_write(UC_X86_REG_EAX,value)
   trace_stages={0x415e20,0x415a60,0x416a70,0x415290,0x427b40,0x421d10,0x4155b0,0x419220,0x419830,0x432eb0,0x417310,0x417270,0x416f60,0x4353b0,0x4330c0}
   def hook(u,a,size,data):
    global heap
+   if args.draw_list and a in [0x41a0a0,0x41a2a0,0x419e90]:
+    sp=u.reg_read(UC_X86_REG_ESP);poly=h.r(sp+4);geometry_bindings[poly-12]={'kind':'indexedQuad' if a==0x41a0a0 else 'directQuad' if a==0x41a2a0 else 'billboard','projectedAddress':h.r(sp+8),'indices':[h.r(h.r(sp+12)+j*4) for j in range(4)] if a==0x41a0a0 else [0,1,2,3] if a==0x41a2a0 else [0,1]}
+    return
    if args.trace_tick is not None and a in trace_stages and h.r(0x44b5a0)==args.trace_tick:
     ptr=h.r(u.reg_read(UC_X86_REG_ESP)+4);transform=h.r(ptr+0x24);stage_trace.append({'entry':hex(a),'species':h.r(ptr+0x14),'actor':ptr,'position':[h.r(transform+12+j*4) for j in range(3)],'floor':h.r(ptr+0x1ac),'flags':h.r(ptr+0x10),**h.state(ptr)})
    trace.append(a)
@@ -59,7 +71,13 @@ for arena,entry in [(1,0x439820),(5,0x40c5a0),(8,0x420df0)]:
    if a==0x43be10:
     n=h.r(sp+4);p=heap;heap+=(n+15)&~15;assert heap<0x2f00000;u.mem_write(p,b'\0'*n);finish(u,sp,0,p)
    elif a==0x438170:finish(u,sp,12,0x2f00000+h.r(sp+4)*0x100)
+   elif a==0x43bb40 and args.draw_list and h.r(sp+8) in [0x44b11c,0x44ad70]:
+    fmt=cstring(h.r(sp+8));values=(cstring(h.r(sp+12)),h.r(sp+16),h.r(sp+20)) if h.r(sp+8)==0x44b11c else (cstring(h.r(sp+12)),cstring(h.r(sp+16)))
+    rendered=(fmt%values).encode('latin1');u.mem_write(h.r(sp+4),rendered+b'\0');finish(u,sp,0,len(rendered))
    elif a==0x41eca0:
+    if args.draw_list:
+     names=h.r(sp+4);index=0
+     while h.r(names+index*4):bitmap_files.append(cstring(h.r(names+index*4)));index+=1;assert index<32
     out=h.r(sp+8)
     for i in range(9):h.w(out+i*4,assets+i*0x40000)
     boundaries.append('supplied nine bitmap allocations');finish(u,sp,8,1)
@@ -69,6 +87,9 @@ for arena,entry in [(1,0x439820),(5,0x40c5a0),(8,0x420df0)]:
     finish(u,sp,8)
    else:finish(u,sp,skip[a],100 if a==0x423b00 else 0)
   for address in [0x43bbe9,0x43be10,0x438170,0x41eca0,0x43bbf0,0x42ab30,0x100100,*skip]:h.u.hook_add(UC_HOOK_CODE,hook,begin=address,end=address)
+  if args.draw_list:
+   for address in [0x41a0a0,0x419e90]:h.u.hook_add(UC_HOOK_CODE,hook,begin=address,end=address)
+   h.u.hook_add(UC_HOOK_CODE,hook,begin=0x41a2a0,end=0x41a2a0)
   if args.trace_tick is not None:
    for address in trace_stages:h.u.hook_add(UC_HOOK_CODE,hook,begin=address,end=address)
   h.u.mem_write(0x100100,b'\xc2\x04\x00');h.w(0x4f962c,0x100100);h.w(0x4db34c,0x20d000)
@@ -78,10 +99,18 @@ for arena,entry in [(1,0x439820),(5,0x40c5a0),(8,0x420df0)]:
   try:h.call(entry)
   except Exception:
    print('arena',arena,'last boundaries',*[hex(a) for a in trace]);raise
+  if args.render_tick is not None:
+   bank=json.loads(args.bitmap_bank.read_text());assert bank['roster']==[character]+[c for c in [0,2,5,8] if c!=character]
+   for index,name in enumerate(bitmap_files):
+    key=f'{arena}/'+name.replace('\\','/').split('/')[-1].lower();entry=bank['bitmaps'][key];pixels=zlib.decompress(base64.b64decode(entry['indicesZlibBase64']));assert len(pixels)<=0x40000 and hashlib.sha256(pixels).hexdigest()==entry['indexSha256'];h.u.mem_write(assets+index*0x40000,pixels)
+   shade=next(c for c in json.loads((root/'analysis/native_shade_palettes.json').read_text())['cases'] if c['arena']==arena);h.u.mem_write(0x4c31c0,bytes(shade['table']));h.u.mem_write(0x4e1058,b''.join(bytes((b,g,r,0)) for r,g,b in shade['palette']));h.raster_tables()
   objects=[];ptr=h.r(0x4bdc38)
   while ptr:
    objects.append({'address':ptr,'priority':h.r(ptr+8),'type':h.r(ptr+0x14),'callback':hex(h.r(ptr+0x1c)&0xffffffff),'position':[h.r(h.r(ptr+0x24)+12+j*4) for j in range(3)] if h.r(ptr+0x24) else None});ptr=h.r(ptr)
    assert len(objects)<100
+   if args.draw_list:
+    transform=h.r(objects[-1]['address']+0x24)
+    if transform and 0<h.r(transform)<=1024 and h.r(transform+4):objects[-1]['mesh']={'transformAddress':transform,'rawAddress':h.r(transform+4),'projectedAddress':h.r(transform+8),'position':[h.r(transform+12+j*4) for j in range(3)],'rotation':[h.r(transform+24+j*4) for j in range(3)],'vertices':[[h.r(h.r(transform+4)+n*16+j*4) for j in range(4)] for n in range(h.r(transform))]}
   rows=[];initial_draws=list(draws)
   for tick in range(1,args.ticks+1):
    draws.clear();h.w(0x44b5a0,tick);frame=h.call(0x43bbc0);h.w(0x4e146c,frame);human_mask=input_mask(tick);h.w(0x4f70d0,5 if args.input!='neutral' else 0)
@@ -93,6 +122,16 @@ for arena,entry in [(1,0x439820),(5,0x40c5a0),(8,0x420df0)]:
     ptr=h.r(0x4e0fe0+slot*4)
     actors.append(None if not ptr else {'position':[h.r(h.r(ptr+0x24)+12+j*4) for j in range(3)],**h.state(ptr),'spriteFlags':h.r(ptr+0xc0)&0xffffffff,'inputMask':h.r(h.r(ptr+0x440)+0x24),'floor':h.r(ptr+0x1ac),'cool':[h.r(ptr+0x564+j*16) for j in range(4)],'heading':h.r(ptr+0x4c8),'projected':[h.r(h.r(h.r(ptr+0x24)+8)+j*4) for j in range(4)],'callback':hex(h.r(ptr+0x1c)&0xffffffff),'active':h.r(ptr+0x10)&0x3fffffff,'navigation':{'state':h.r(ptr+0x514),'index':h.r(ptr+0x510),'target':h.r(ptr+0x520),'goal':[h.r(ptr+0x524),h.r(ptr+0x528)],'deadline':h.r(ptr+0x51c)}})
    camera=h.r(0x4e0b3c);rows.append({'tick':tick,'humanMask':human_mask,'frameRandom':frame,'seed':h.r(0x44fe3c)&0xffffffff,'randomCalls':list(draws),'actors':actors,'camera':{'eye':[h.r(camera+j*4) for j in range(3)],'target':[h.r(camera+12+j*4) for j in range(3)],'matrix':[h.r(camera+56+j*4) for j in range(16)]}})
+   if args.draw_list:
+    nodes=[];node=h.r(0x479f48)
+    while node:
+     callback=h.r(node+0x6c)&0xffffffff;code=h.u.mem_read(callback,5) if callback else b'';target=callback+5+int.from_bytes(code[1:],'little',signed=True) if code and code[0]==0xe9 else callback
+     nodes.append({'address':node,'binding':geometry_bindings.get(node),'priority':h.r(node+8)&0xffffffff,'callback':hex(target),'flags':h.r(node+0x70)&0xffffffff,'source':h.r(node+0x14)&0xffffffff,'strideLog2':h.r(node+0x68),'scale':[h.r(node+0xc),h.r(node+0x10)],'brightness':h.r(node+0x74),'vertexBrightness':[h.r(node+0x58+j*4) for j in range(4)],'uv':[[h.r(node+0x18+j*8),h.r(node+0x1c+j*8)] for j in range(4)],'quad':[[h.r(node+0x38+j*8),h.r(node+0x3c+j*8)] for j in range(4)]});node=h.r(node);assert len(nodes)<500
+    assert all(a['priority']<=b['priority'] for a,b in zip(nodes,nodes[1:]));rows[-1]['drawList']=nodes
+   if args.render_tick==tick:
+    from PIL import Image
+    h.u.mem_write(0x4606f0,b'\0'*76800);h.reset_fpu();h.w(0x21f000,0x100010);h.u.reg_write(UC_X86_REG_ESP,0x21f000);h.u.emu_start(0x423b90,0x100010,count=100000000);assert h.u.reg_read(UC_X86_REG_EIP)==0x100010
+    pixels=bytes(h.u.mem_read(0x4606f0,76800));image=Image.frombytes('P',(320,240),pixels);image.putpalette([v for color in shade['palette'] for v in color]);image=image.transpose(Image.Transpose.FLIP_TOP_BOTTOM).convert('RGB');destination=args.output.with_suffix(f'.arena{arena}.tick{tick}.png');image.save(destination);index_destination=destination.with_suffix('.indices.bin');index_destination.write_bytes(pixels);rows[-1]['render']={'path':str(destination),'indexPath':str(index_destination),'indexSha256':hashlib.sha256(pixels).hexdigest(),'rgbSha256':hashlib.sha256(image.tobytes()).hexdigest(),'nonzeroPixels':sum(bool(v) for v in pixels),'rasterIntegerTableSha256':hashlib.sha256(bytes(h.u.mem_read(0x4deb30,8192))).hexdigest(),'rasterFloatTableSha256':hashlib.sha256(bytes(h.u.mem_read(0x4c72d0,8192))).hexdigest(),'scope':'Original draw-list traversal and raster callbacks with original-index bitmap bank and native shade tables; existing resource/HUD/platform boundaries remain.'}
    if args.trace_effects:
     extra=[];ptr=h.r(0x4bdc38)
     while ptr:
@@ -102,7 +141,7 @@ for arena,entry in [(1,0x439820),(5,0x40c5a0),(8,0x420df0)]:
     rows[-1]['effects']=extra
    if args.stop_at_winner and sum(a is not None for a in actors)<=1:break
   print('completed',arena,character,len(rows),flush=True)
-  cases.append({'character':character,'initialSeed':args.seed,'roundCount':args.round_count,'stageTrace':stage_trace,'arena':arena,'objects':objects,'randomCalls':initial_draws,'seed':initial_draws[-1]['seed'],'boundaries':boundaries,'rows':rows})
-report={'scope':__doc__,'configuration':{'ticks':args.ticks,'seed':args.seed,'input':args.input,'roundCount':args.round_count,'stopAtWinner':args.stop_at_winner},'executable_sha256':hashlib.sha256(exe.read_bytes()).hexdigest(),'arenas':cases};targets=[args.output] if args.output else [root/'analysis/native_scene_startup.json',root/'tests/fixtures/native-scene-startup.json']
+  cases.append({'character':character,'initialSeed':args.seed,'roundCount':args.round_count,'stageTrace':stage_trace,'arena':arena,'objects':objects,**({'bitmapFiles':bitmap_files,'bitmapBankSha256':hashlib.sha256(args.bitmap_bank.read_bytes()).hexdigest() if args.bitmap_bank else None} if args.draw_list else {}),'randomCalls':initial_draws,'seed':initial_draws[-1]['seed'],'boundaries':boundaries,'rows':rows})
+report={'scope':__doc__,'configuration':{'ticks':args.ticks,'seed':args.seed,'input':args.input,'roundCount':args.round_count,'stopAtWinner':args.stop_at_winner,'drawList':args.draw_list},'executable_sha256':hashlib.sha256(exe.read_bytes()).hexdigest(),'arenas':cases};targets=[args.output] if args.output else [root/'analysis/native_scene_startup.json',root/'tests/fixtures/native-scene-startup.json']
 for target in targets:target.write_text(json.dumps(report,separators=(',',':'))+'\n')
 print([{'arena':c['arena'],'objects':len(c['objects']),'draws':len(c['randomCalls'])} for c in cases])

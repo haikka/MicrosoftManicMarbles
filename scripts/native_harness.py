@@ -19,6 +19,10 @@ class NativeHarness:
  def trig(self):
   self.call(0x43b610);self.reset_fpu();self.w(0x44fe2c,0);self.u.reg_write(UC_X86_REG_ESP,0x21f000);self.u.emu_start(0x41d6c9,0x41d735,count=2000000)
   return {'sine':list(struct.unpack('<1024i',self.u.mem_read(0x4f20a0,4096))),'angles':list(struct.unpack('<4096i',self.u.mem_read(0x4f30b0,16384)))}
+ def raster_tables(self):
+  # Isolated original startup range: integer/float reciprocals and screen row offsets.
+  self.reset_fpu();self.w(0x44fe2c,0);self.u.reg_write(UC_X86_REG_ESP,0x21f000);self.u.emu_start(0x41d629,0x41d6c9,count=2000000)
+  if self.u.reg_read(UC_X86_REG_EIP)!=0x41d6c9:raise RuntimeError('Native raster table initialization did not finish')
  def actor(self,address,actor):
   self.u.mem_write(address,b'\0'*0x600);transform=address+0x800;self.u.mem_write(transform,b'\0'*0x100);self.w(address+0x24,transform)
   self.w(address+0x14,actor.get('species',0));self.w(address+0x28,actor.get('diameter',0xe666-0x170a));self.w(address+0x544,actor.get('flags',0));self.w(address+0x10,actor.get('active',0))

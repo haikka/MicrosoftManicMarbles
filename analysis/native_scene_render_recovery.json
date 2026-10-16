@@ -1,0 +1,257 @@
+{
+  "executableSha256": "e737e7ab7b004b58de60f226edd562d47c71157c7850cf88d943f3903ae89f46",
+  "roster": [
+    5,
+    0,
+    2,
+    8
+  ],
+  "bitmapCount": 27,
+  "bitmapInputs": {
+    "1/playfield01.bmp": {
+      "width": 256,
+      "height": 352,
+      "indexSha256": "79dd4b81c63772257aed46b18a939c4c56b674a4b360e7483fea3dc0a88041b0"
+    },
+    "1/burp.bmp": {
+      "width": 512,
+      "height": 392,
+      "indexSha256": "b7817aa5538d901ebba7e035f014c805fea122e1834e15fc8a4771fa1ab48501"
+    },
+    "1/burpicon.bmp": {
+      "width": 648,
+      "height": 24,
+      "indexSha256": "9cbb6359fa52c0da1569c0bd859edf4a8091d8c83c29d1d3b95dab271feaa69f"
+    },
+    "1/wiggly.bmp": {
+      "width": 512,
+      "height": 392,
+      "indexSha256": "98894fe39157eb6ca31a47e7bc5cdfa80b1730c74b22607d2027d1966362e618"
+    },
+    "1/wigglyicon.bmp": {
+      "width": 720,
+      "height": 24,
+      "indexSha256": "ead9756f358a33209db9c7673d6ace0ceebf7ff389735ba8e43b8927a6b11613"
+    },
+    "1/shreck.bmp": {
+      "width": 512,
+      "height": 336,
+      "indexSha256": "1cfa74e1802f40aac9ef03f587ccb8a4e223cd12fd3826e9ef0c5b8ec4c4eadf"
+    },
+    "1/shreckicon.bmp": {
+      "width": 576,
+      "height": 24,
+      "indexSha256": "9682e908da004d6d241cc55a1ff4810d1ea8026f600474b702fbbaeb21d37c14"
+    },
+    "1/bessie.bmp": {
+      "width": 512,
+      "height": 337,
+      "indexSha256": "e4981ec650d2f02659c6f75eb541671674e57a19f110f9d6ea8c5322e3f852e1"
+    },
+    "1/bessieicon.bmp": {
+      "width": 696,
+      "height": 24,
+      "indexSha256": "71f5ca677915930e70e92d8d105fa4315575bb3bc6b7c7ee70fe3b99e9ce9b7d"
+    },
+    "5/playfield05.bmp": {
+      "width": 256,
+      "height": 384,
+      "indexSha256": "413bdf9cae6a67fde47b2f1dac021b3dd94e7787037cf671a7cc736c2c37c42d"
+    },
+    "5/burp.bmp": {
+      "width": 512,
+      "height": 392,
+      "indexSha256": "38e04d3011866a9f4c58fd0f0750973220a608077324371b03e3e3f97075cb3e"
+    },
+    "5/burpicon.bmp": {
+      "width": 648,
+      "height": 24,
+      "indexSha256": "2ede98a19384a9ec3556d275c4c6ca6584270821465eccf06fad82873b003c70"
+    },
+    "5/wiggly.bmp": {
+      "width": 512,
+      "height": 392,
+      "indexSha256": "a152d74d835035947d30201287278f8ac59ae3f6db5833662fd97ffd169d934d"
+    },
+    "5/wigglyicon.bmp": {
+      "width": 720,
+      "height": 24,
+      "indexSha256": "2bb3f83aff5c8cd1054f3d0005dd372630f9f6a20f76ce0987bcc63a32e364fe"
+    },
+    "5/shreck.bmp": {
+      "width": 512,
+      "height": 336,
+      "indexSha256": "85b40047c6ef2494832b702bb34241e6c643274b7f74c85fc8136f1a86546a4f"
+    },
+    "5/shreckicon.bmp": {
+      "width": 576,
+      "height": 24,
+      "indexSha256": "2467f118c5c07143aff0f8fa6bd6fe9dc85d6f8ac713bd2d4dc13284e72a1765"
+    },
+    "5/bessie.bmp": {
+      "width": 512,
+      "height": 337,
+      "indexSha256": "34f2c9b5d2d9724a212e63891f259f5fc1eb158c049c5ae40078235311d7750e"
+    },
+    "5/bessieicon.bmp": {
+      "width": 696,
+      "height": 24,
+      "indexSha256": "503cfbff6e9069bf12a9d02a94bc3778695ca97161eb9284288677bf7521589b"
+    },
+    "8/playfield08.bmp": {
+      "width": 256,
+      "height": 352,
+      "indexSha256": "2d79c692a327103abeb36a3322750cf8908d2282ad2df8baab1595d40bbe9e55"
+    },
+    "8/burp.bmp": {
+      "width": 512,
+      "height": 392,
+      "indexSha256": "338aac72f6c30f8fe70820be467e4bc3b3a9d88a28524d4281f8f747eaabcde9"
+    },
+    "8/burpicon.bmp": {
+      "width": 648,
+      "height": 24,
+      "indexSha256": "7b87625216c8bb0d9da503489455bebccde552699a6e20889f1f5adac2d614e4"
+    },
+    "8/wiggly.bmp": {
+      "width": 512,
+      "height": 392,
+      "indexSha256": "0c9b9a04e3e9cc35b1a68ce9c81bc329d8f569dabb030bd74d5666ded4e2ae55"
+    },
+    "8/wigglyicon.bmp": {
+      "width": 720,
+      "height": 24,
+      "indexSha256": "69561b041572439dba3504382115c718409136f8f31dc4b3a74a867767247d5c"
+    },
+    "8/shreck.bmp": {
+      "width": 512,
+      "height": 336,
+      "indexSha256": "621cb4950edc1195c1c28705f39f8aefcea5a4b5937c613a180034221f631580"
+    },
+    "8/shreckicon.bmp": {
+      "width": 576,
+      "height": 24,
+      "indexSha256": "3e04a3e44e0416d353adf2cb8ba02c50f40f84efaeb21eac482c836155e5ac76"
+    },
+    "8/bessie.bmp": {
+      "width": 512,
+      "height": 337,
+      "indexSha256": "89cd121010371547223a9991d8278348c34f84883784535af23cfddd412fd3f3"
+    },
+    "8/bessieicon.bmp": {
+      "width": 696,
+      "height": 24,
+      "indexSha256": "fb9a49af514c2269b4b7ce7aa1a590f8d9a1dccce4ee60e31185a4d83721231d"
+    }
+  },
+  "cases": [
+    {
+      "arena": 1,
+      "tick": 90,
+      "drawNodeCount": 118,
+      "visibleNodeCount": 103,
+      "callbackCounts": {
+        "0x41a500": 64,
+        "0x41a6c0": 26,
+        "0x41a440": 4,
+        "0x43a570": 16,
+        "0x41a530": 8
+      },
+      "meshVertexCounts": [
+        0,
+        81,
+        10,
+        10,
+        10,
+        10,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        16,
+        16
+      ],
+      "raster": {
+        "path": "work/native-render1.arena1.tick90.png",
+        "indexPath": "work/native-render1.arena1.tick90.indices.bin",
+        "indexSha256": "78f8b6a84c7bd0ae8dcb2e0074cbfed219b4948f2aa114c1de2244d0f5e6974a",
+        "rgbSha256": "59d4472c8cb019847dc44a67932326a21394f45b5cb3b0537520953cbf1b8574",
+        "nonzeroPixels": 65213,
+        "rasterIntegerTableSha256": "65a5fd63db94e07b189a1c7b0d55a17fa231924d528721926b4767157943a174",
+        "rasterFloatTableSha256": "0a1b13981226f63e29fd6d53835c6807f4fb6f54a657ef8a8084e08af9ccf3d8",
+        "scope": "Original draw-list traversal and raster callbacks with original-index bitmap bank and native shade tables; existing resource/HUD/platform boundaries remain."
+      },
+      "output": "outputs/NATIVE_RENDER_BUMPERS.png"
+    },
+    {
+      "arena": 5,
+      "tick": 90,
+      "drawNodeCount": 110,
+      "visibleNodeCount": 85,
+      "callbackCounts": {
+        "0x41a500": 84,
+        "0x41a6c0": 23,
+        "0x41a440": 3
+      },
+      "meshVertexCounts": [
+        0,
+        81,
+        10,
+        10,
+        10,
+        10,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "raster": {
+        "path": "work/native-render5.arena5.tick90.png",
+        "indexPath": "work/native-render5.arena5.tick90.indices.bin",
+        "indexSha256": "145cf5669155d998515697a5530cabcd54da068737d54e0bb9c3346b0515764e",
+        "rgbSha256": "7d097083f7c940558c40dfd22e9968d96d50a511a6c498e03f5dd6d8d22dd58c",
+        "nonzeroPixels": 55886,
+        "rasterIntegerTableSha256": "65a5fd63db94e07b189a1c7b0d55a17fa231924d528721926b4767157943a174",
+        "rasterFloatTableSha256": "0a1b13981226f63e29fd6d53835c6807f4fb6f54a657ef8a8084e08af9ccf3d8",
+        "scope": "Original draw-list traversal and raster callbacks with original-index bitmap bank and native shade tables; existing resource/HUD/platform boundaries remain."
+      },
+      "output": "outputs/NATIVE_RENDER_4_CORNERS.png"
+    },
+    {
+      "arena": 8,
+      "tick": 90,
+      "drawNodeCount": 96,
+      "visibleNodeCount": 77,
+      "callbackCounts": {
+        "0x41a500": 66,
+        "0x41a6c0": 27,
+        "0x41a440": 3
+      },
+      "meshVertexCounts": [
+        0,
+        81,
+        10,
+        10,
+        10,
+        10,
+        8
+      ],
+      "raster": {
+        "path": "work/native-render8.arena8.tick90.png",
+        "indexPath": "work/native-render8.arena8.tick90.indices.bin",
+        "indexSha256": "01dde190f1dda8581e8c8965c277e3a7e767b79b92c692303e2fe3e2ebdae42d",
+        "rgbSha256": "430eaeadb411eb670aa61af69dc2c6b9db9d4ac22392d758b0f9d15033d618dd",
+        "nonzeroPixels": 56294,
+        "rasterIntegerTableSha256": "65a5fd63db94e07b189a1c7b0d55a17fa231924d528721926b4767157943a174",
+        "rasterFloatTableSha256": "0a1b13981226f63e29fd6d53835c6807f4fb6f54a657ef8a8084e08af9ccf3d8",
+        "scope": "Original draw-list traversal and raster callbacks with original-index bitmap bank and native shade tables; existing resource/HUD/platform boundaries remain."
+      },
+      "output": "outputs/NATIVE_RENDER_TRAP_DOOR.png"
+    }
+  ]
+}

@@ -19,7 +19,7 @@ test('winner adapter adds no extra spinning delay to the native handoff fixtures
   const p={id:c.species,x:c.initialPosition[0],y:c.initialPosition[1],z:c.initialPosition[2],meshDiameter:c.meshDiameter,phase:c.initialPhase,cool:[0,0,0,0]};
   const world={players:[p],winner:0,camera:c.initialCamera,tick:c.initialTick-1},outro=new WinnerOutro(world,36);outro.clockBase=5000;
   let frame=0,spinningUpdates=0;
-  while(!outro.done&&frame++<1000){const old=outro.updates,stage=outro.sequence.stage;outro.advance(1000/60);if(['rise','depart','place'].includes(stage))spinningUpdates+=outro.updates-old;}
+  while(!outro.done&&frame++<1000){const old=outro.updates,stage=outro.sequence.stage;outro.advance(1000/60);if(['rise','depart','place'].includes(stage))spinningUpdates+=outro.updates-old;if(outro.updates>0)assert.equal(p.visual.flags,c.rows[outro.updates-1].spriteFlags);}
   assert.equal(outro.updates,c.rows.length,`${c.species}/${c.scenario} native completion update`);
   assert.equal(spinningUpdates,c.rows.filter(r=>['rise','depart','place'].includes(r.stage)).length,`${c.species}/${c.scenario} spinning updates`);
   assert.ok(outro.elapsed-c.rows.length*1000/36<1000/60+1e-6);
