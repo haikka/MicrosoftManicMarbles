@@ -1,7 +1,7 @@
 {
   "scope": "Finite original-execution trace comparison; does not establish arbitrary-game equivalence.",
   "executableSha256": "e737e7ab7b004b58de60f226edd562d47c71157c7850cf88d943f3903ae89f46",
-  "traceSha256": "730826ac24e54d19096ce4b5ec5e4c165d3e3a813071462030a723d634e84a67",
+  "traceSha256": "38a5e709461c06bfbba451546eb915d7793f69bb93990ebe64ed6cbf9b63c802",
   "configuration": {
     "ticks": 90,
     "seed": 213,

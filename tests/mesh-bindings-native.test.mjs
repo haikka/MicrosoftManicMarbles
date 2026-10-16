@@ -1,0 +1,3 @@
+import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import {nativeMeshBinding} from '../outputs/browser/mesh-bindings.mjs';
+const fixture=JSON.parse(fs.readFileSync(new URL('./fixtures/native-mesh-bindings.json',import.meta.url)));
+test('112 original mesh bindings match clipping thresholds, retained geometry, flag handling and billboard rounding',()=>{assert.equal(fixture.cases.length,112);for(const c of fixture.cases)assert.deepEqual(nativeMeshBinding(c.projected,c.indices,{kind:c.kind,...c.before}),c.expected,`${c.kind}/${c.label}/${c.before.flags}`);});

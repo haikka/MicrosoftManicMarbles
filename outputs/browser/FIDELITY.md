@@ -361,3 +361,7 @@ The winner rise now uses the original cleared sprite flags and texture traversal
 ## Controlled native scene rasters (v0.59.0)
 
 The recovered browser quad/composition routines reproduce three original-code arena reference frames exactly. This is tested rendering infrastructure: live gameplay still uses the existing approximate arena geometry, shadows and depth composition. Dynamic mesh/depth integration and broader scene comparisons remain. Physics, strengths, cooldowns and timing are unchanged.
+
+## Native mesh binding foundation (v0.60.0)
+
+Native clipping/quad binding, sampled arena meshes and binding-time projected points now have direct original-code comparisons. The live game renderer has not yet adopted the full native mesh/depth path. This checkpoint adds verified infrastructure, with no change to gameplay tuning.

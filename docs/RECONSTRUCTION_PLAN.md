@@ -91,3 +91,16 @@ The major risk is **timing**, followed by integer/assembly semantics, incomplete
 If a reference runtime proves inaccessible, static work can still recover more callbacks, geometry and tables, and individual x86 routines can be executed in a controlled CPU emulator with synthetic state. That validates arithmetic but cannot alone establish full-game timing, input latency or presentation. Any behavior filled without evidence must remain explicitly marked as an approximation.
 
 No recreation has been implemented in this assignment. The asset gallery, palette previews and frame crops are inspection artifacts only.
+
+## Current remaining-work assessment — v0.60.0
+
+Physics, contacts, controls, abilities and normal AI have extensive finite original-code comparisons. Further random scene coverage can still expose bugs, but speculative strength/timing tuning is increasingly likely to reduce fidelity. Preserve the recovered parameters unless a specific divergence appears.
+
+The largest remaining defensible improvement is live rendering integration. The original quad/composition routines now have 345 primitive comparisons and three exact complete-frame references; quad binding has112 original helper cases,243 actual scene bindings and355 projected arena vertices. Next work should:
+
+1. Trace additional rising platform heights, moving bumpers, damaged glass, open/rotating door and changing camera poses, retaining binding-time projected buffers and priority updates.
+2. Connect live simulation state to original mesh/UV/visibility data and native bitmap sources. Verify derived geometry against those traces before replacing the existing arena renderer.
+3. Recover full draw-list history, projectile/shadow/auxiliary bindings and winner secondary scheduling. Keep the current playable renderer available in Git while the replacement is validated.
+4. Reassess runtime-only pacing, sound mixing and uncommon UI/rule paths separately. A complete original Windows run remains the strongest missing source of evidence.
+
+Effort estimate, not a deadline: targeted isolated fixes take hours; the live renderer and effect-order integration likely require several focused workdays, with scope dependent on new divergences. Gameplay tuning is near diminishing returns; the renderer remains productive because original-code outputs now provide exact comparisons. Do not call the persistent goal complete while this defensible integration work remains.

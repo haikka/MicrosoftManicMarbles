@@ -1,6 +1,6 @@
 # Open questions and targeted experiments
 
-## Current unresolved work — v0.59.0
+## Current unresolved work — v0.60.0
 
 The historical queue below records the investigation over time. Use this current table for outstanding scope. Native callback agreement is finite evidence, not whole-program equivalence.
 
@@ -205,3 +205,7 @@ Original draw-list and arena raster callbacks now run in emulation with actual b
 ## v0.59.0 exact controlled arena rasters
 
 The browser quad primitives now match 345 original-code raster cases, and the complete composition module reproduces all three recovered native arena framebuffers exactly (230,400 indexed bytes). Browser hash checks also pass, with warm raster medians around0.5–1ms on this machine. These are saved controlled scenes; the live game still uses its existing arena geometry/composition. Next: live mesh/face visibility/depth updates and effect bindings. See QUAD_SCENE_RASTER_FIDELITY.md. Gameplay timings and strengths are unchanged; goal remains active.
+
+## v0.60.0 mesh bindings and live-integration foundation
+
+112 original quad-binding helper cases now match clipping, rounding, retained rectangles and flags. The complete-scene fixtures include all grid bindings, binding-time source points and current object meshes: all243 bindings and355 non-character arena vertices match. Complete reference framebuffer hashes remain unchanged. See MESH_BINDING_FIDELITY.md. Live dynamic mesh/depth composition is still pending and is the next substantial recovery task; gameplay tuning and timing are unchanged. Goal remains active.

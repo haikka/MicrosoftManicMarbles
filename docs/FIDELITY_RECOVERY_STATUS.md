@@ -2,7 +2,7 @@
 
 Goal: exhaust meaningful evidence-backed improvements recoverable from available files. A Git checkpoint is an intermediate result, not a reason to stop the investigation.
 
-Initial baseline: v0.18.0 / 42a629f. Current working checkpoint: v0.59.0 (exact controlled arena rasters; live integration pending). Original files remain unchanged. Automated x86 helper comparisons are sampled proofs; no complete Windows runtime trace exists yet.
+Initial baseline: v0.18.0 / 42a629f. Current working checkpoint: v0.60.0 (native mesh bindings; live integration pending). Original files remain unchanged. Automated x86 helper comparisons are sampled proofs; no complete Windows runtime trace exists yet.
 
 | Area | Current evidence / integration | Next defensible investigation | Status |
 |---|---|---|---|
@@ -148,3 +148,7 @@ Winner rise/placement now honors the original cleared sprite flags, correcting v
 ## v0.59.0 exact controlled arena rasters
 
 The browser quad primitives now match 345 original-code raster cases, and the complete composition module reproduces all three recovered native arena framebuffers exactly (230,400 indexed bytes). Browser hash checks also pass, with warm raster medians around0.5–1ms on this machine. These are saved controlled scenes; the live game still uses its existing arena geometry/composition. Next: live mesh/face visibility/depth updates and effect bindings. See QUAD_SCENE_RASTER_FIDELITY.md. Gameplay timings and strengths are unchanged; goal remains active.
+
+## v0.60.0 mesh bindings and live-integration foundation
+
+112 original quad-binding helper cases now match clipping, rounding, retained rectangles and flags. The complete-scene fixtures include all grid bindings, binding-time source points and current object meshes: all243 bindings and355 non-character arena vertices match. Complete reference framebuffer hashes remain unchanged. See MESH_BINDING_FIDELITY.md. Live dynamic mesh/depth composition is still pending and is the next substantial recovery task; gameplay tuning and timing are unchanged. Goal remains active.

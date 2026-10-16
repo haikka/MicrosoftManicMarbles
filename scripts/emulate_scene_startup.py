@@ -56,8 +56,9 @@ for arena,entry in [(1,0x439820),(5,0x40c5a0),(8,0x420df0)]:
   trace_stages={0x415e20,0x415a60,0x416a70,0x415290,0x427b40,0x421d10,0x4155b0,0x419220,0x419830,0x432eb0,0x417310,0x417270,0x416f60,0x4353b0,0x4330c0}
   def hook(u,a,size,data):
    global heap
-   if args.draw_list and a in [0x41a0a0,0x41a2a0,0x419e90]:
-    sp=u.reg_read(UC_X86_REG_ESP);poly=h.r(sp+4);geometry_bindings[poly-12]={'kind':'indexedQuad' if a==0x41a0a0 else 'directQuad' if a==0x41a2a0 else 'billboard','projectedAddress':h.r(sp+8),'indices':[h.r(h.r(sp+12)+j*4) for j in range(4)] if a==0x41a0a0 else [0,1,2,3] if a==0x41a2a0 else [0,1]}
+   if args.draw_list and a in [0x41a0a0,0x41a2a0,0x419e90,0x419f20]:
+    sp=u.reg_read(UC_X86_REG_ESP);poly=h.r(sp+4);geometry_bindings[poly-12]={'kind':'gridQuad' if a==0x419f20 else 'indexedQuad' if a==0x41a0a0 else 'directQuad' if a==0x41a2a0 else 'billboard','projectedAddress':h.r(sp+8),'indices':[(h.r(sp+8+j*4)-h.r(sp+8))//16 for j in range(4)] if a==0x419f20 else [h.r(h.r(sp+12)+j*4) for j in range(4)] if a==0x41a0a0 else [0,1,2,3] if a==0x41a2a0 else [0,1]}
+    binding=geometry_bindings[poly-12];binding['projectedPoints']=[[h.r(binding['projectedAddress']+index*16+j*4) for j in range(4)] for index in binding['indices']]
     return
    if args.trace_tick is not None and a in trace_stages and h.r(0x44b5a0)==args.trace_tick:
     ptr=h.r(u.reg_read(UC_X86_REG_ESP)+4);transform=h.r(ptr+0x24);stage_trace.append({'entry':hex(a),'species':h.r(ptr+0x14),'actor':ptr,'position':[h.r(transform+12+j*4) for j in range(3)],'floor':h.r(ptr+0x1ac),'flags':h.r(ptr+0x10),**h.state(ptr)})
@@ -88,7 +89,7 @@ for arena,entry in [(1,0x439820),(5,0x40c5a0),(8,0x420df0)]:
    else:finish(u,sp,skip[a],100 if a==0x423b00 else 0)
   for address in [0x43bbe9,0x43be10,0x438170,0x41eca0,0x43bbf0,0x42ab30,0x100100,*skip]:h.u.hook_add(UC_HOOK_CODE,hook,begin=address,end=address)
   if args.draw_list:
-   for address in [0x41a0a0,0x419e90]:h.u.hook_add(UC_HOOK_CODE,hook,begin=address,end=address)
+   for address in [0x41a0a0,0x419e90,0x419f20]:h.u.hook_add(UC_HOOK_CODE,hook,begin=address,end=address)
    h.u.hook_add(UC_HOOK_CODE,hook,begin=0x41a2a0,end=0x41a2a0)
   if args.trace_tick is not None:
    for address in trace_stages:h.u.hook_add(UC_HOOK_CODE,hook,begin=address,end=address)
@@ -129,6 +130,10 @@ for arena,entry in [(1,0x439820),(5,0x40c5a0),(8,0x420df0)]:
      nodes.append({'address':node,'binding':geometry_bindings.get(node),'priority':h.r(node+8)&0xffffffff,'callback':hex(target),'flags':h.r(node+0x70)&0xffffffff,'source':h.r(node+0x14)&0xffffffff,'strideLog2':h.r(node+0x68),'scale':[h.r(node+0xc),h.r(node+0x10)],'brightness':h.r(node+0x74),'vertexBrightness':[h.r(node+0x58+j*4) for j in range(4)],'uv':[[h.r(node+0x18+j*8),h.r(node+0x1c+j*8)] for j in range(4)],'quad':[[h.r(node+0x38+j*8),h.r(node+0x3c+j*8)] for j in range(4)]});node=h.r(node);assert len(nodes)<500
     assert all(a['priority']<=b['priority'] for a,b in zip(nodes,nodes[1:]));rows[-1]['drawList']=nodes
    if args.render_tick==tick:
+    rows[-1]['objectMeshes']=[]
+    for obj in objects:
+     ptr=obj['address'];transform=h.r(ptr+0x24)
+     if transform and 0<h.r(transform)<=1024 and h.r(transform+4) and h.r(transform+8):rows[-1]['objectMeshes'].append({'address':ptr,'type':obj['type'],'transformAddress':transform,'rawAddress':h.r(transform+4),'projectedAddress':h.r(transform+8),'position':[h.r(transform+12+j*4) for j in range(3)],'rotation':[h.r(transform+24+j*4) for j in range(3)],'vertices':[[h.r(h.r(transform+4)+n*16+j*4) for j in range(4)] for n in range(h.r(transform))],'projected':[[h.r(h.r(transform+8)+n*16+j*4) for j in range(4)] for n in range(h.r(transform))]})
     from PIL import Image
     h.u.mem_write(0x4606f0,b'\0'*76800);h.reset_fpu();h.w(0x21f000,0x100010);h.u.reg_write(UC_X86_REG_ESP,0x21f000);h.u.emu_start(0x423b90,0x100010,count=100000000);assert h.u.reg_read(UC_X86_REG_EIP)==0x100010
     pixels=bytes(h.u.mem_read(0x4606f0,76800));image=Image.frombytes('P',(320,240),pixels);image.putpalette([v for color in shade['palette'] for v in color]);image=image.transpose(Image.Transpose.FLIP_TOP_BOTTOM).convert('RGB');destination=args.output.with_suffix(f'.arena{arena}.tick{tick}.png');image.save(destination);index_destination=destination.with_suffix('.indices.bin');index_destination.write_bytes(pixels);rows[-1]['render']={'path':str(destination),'indexPath':str(index_destination),'indexSha256':hashlib.sha256(pixels).hexdigest(),'rgbSha256':hashlib.sha256(image.tobytes()).hexdigest(),'nonzeroPixels':sum(bool(v) for v in pixels),'rasterIntegerTableSha256':hashlib.sha256(bytes(h.u.mem_read(0x4deb30,8192))).hexdigest(),'rasterFloatTableSha256':hashlib.sha256(bytes(h.u.mem_read(0x4c72d0,8192))).hexdigest(),'scope':'Original draw-list traversal and raster callbacks with original-index bitmap bank and native shade tables; existing resource/HUD/platform boundaries remain.'}
