@@ -1,0 +1,882 @@
+{
+  "scope": "Execute unhooked421d10 with real bumper, glass and platform-side callbacks.\n\nCurrent actor and hazard solidity bits vary independently. Only presentation\nand cosmetic shard allocation helpers are bypassed; dispatcher/contact code runs.\n",
+  "executableSha256": "e737e7ab7b004b58de60f226edd562d47c71157c7850cf88d943f3903ae89f46",
+  "cases": [
+    {
+      "kind": "bumper",
+      "actorSolid": false,
+      "hazardSolid": false,
+      "z": 0,
+      "dispatchResult": 0,
+      "callbacks": [],
+      "position": [
+        32768,
+        262144,
+        0
+      ],
+      "state": {
+        "speed": 19000,
+        "direction": [
+          0,
+          65536,
+          0
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "kind": "bumper",
+      "actorSolid": false,
+      "hazardSolid": false,
+      "z": 100000,
+      "dispatchResult": 0,
+      "callbacks": [],
+      "position": [
+        32768,
+        262144,
+        100000
+      ],
+      "state": {
+        "speed": 19000,
+        "direction": [
+          0,
+          65536,
+          0
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "kind": "bumper",
+      "actorSolid": false,
+      "hazardSolid": true,
+      "z": 0,
+      "dispatchResult": 0,
+      "callbacks": [],
+      "position": [
+        32768,
+        262144,
+        0
+      ],
+      "state": {
+        "speed": 19000,
+        "direction": [
+          0,
+          65536,
+          0
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "kind": "bumper",
+      "actorSolid": false,
+      "hazardSolid": true,
+      "z": 100000,
+      "dispatchResult": 0,
+      "callbacks": [],
+      "position": [
+        32768,
+        262144,
+        100000
+      ],
+      "state": {
+        "speed": 19000,
+        "direction": [
+          0,
+          65536,
+          0
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "kind": "bumper",
+      "actorSolid": true,
+      "hazardSolid": false,
+      "z": 0,
+      "dispatchResult": 1,
+      "callbacks": [],
+      "position": [
+        32768,
+        262144,
+        0
+      ],
+      "state": {
+        "speed": 19000,
+        "direction": [
+          0,
+          65536,
+          0
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "kind": "bumper",
+      "actorSolid": true,
+      "hazardSolid": false,
+      "z": 100000,
+      "dispatchResult": 1,
+      "callbacks": [],
+      "position": [
+        32768,
+        262144,
+        100000
+      ],
+      "state": {
+        "speed": 19000,
+        "direction": [
+          0,
+          65536,
+          0
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "kind": "bumper",
+      "actorSolid": true,
+      "hazardSolid": true,
+      "z": 0,
+      "dispatchResult": 1,
+      "callbacks": [
+        "0x439d30"
+      ],
+      "position": [
+        92733,
+        262144,
+        0
+      ],
+      "state": {
+        "speed": 19000,
+        "direction": [
+          0,
+          65536,
+          0
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          13107,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "kind": "bumper",
+      "actorSolid": true,
+      "hazardSolid": true,
+      "z": 100000,
+      "dispatchResult": 1,
+      "callbacks": [
+        "0x439d30"
+      ],
+      "position": [
+        32768,
+        262144,
+        100000
+      ],
+      "state": {
+        "speed": 19000,
+        "direction": [
+          0,
+          65536,
+          0
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "kind": "glass",
+      "actorSolid": false,
+      "hazardSolid": false,
+      "z": 0,
+      "dispatchResult": 0,
+      "callbacks": [],
+      "position": [
+        32768,
+        524288,
+        0
+      ],
+      "state": {
+        "speed": 19000,
+        "direction": [
+          0,
+          65536,
+          0
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "kind": "glass",
+      "actorSolid": false,
+      "hazardSolid": false,
+      "z": 100000,
+      "dispatchResult": 0,
+      "callbacks": [],
+      "position": [
+        32768,
+        524288,
+        100000
+      ],
+      "state": {
+        "speed": 19000,
+        "direction": [
+          0,
+          65536,
+          0
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "kind": "glass",
+      "actorSolid": false,
+      "hazardSolid": true,
+      "z": 0,
+      "dispatchResult": 0,
+      "callbacks": [],
+      "position": [
+        32768,
+        524288,
+        0
+      ],
+      "state": {
+        "speed": 19000,
+        "direction": [
+          0,
+          65536,
+          0
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "kind": "glass",
+      "actorSolid": false,
+      "hazardSolid": true,
+      "z": 100000,
+      "dispatchResult": 0,
+      "callbacks": [],
+      "position": [
+        32768,
+        524288,
+        100000
+      ],
+      "state": {
+        "speed": 19000,
+        "direction": [
+          0,
+          65536,
+          0
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "kind": "glass",
+      "actorSolid": true,
+      "hazardSolid": false,
+      "z": 0,
+      "dispatchResult": 1,
+      "callbacks": [],
+      "position": [
+        32768,
+        524288,
+        0
+      ],
+      "state": {
+        "speed": 19000,
+        "direction": [
+          0,
+          65536,
+          0
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "kind": "glass",
+      "actorSolid": true,
+      "hazardSolid": false,
+      "z": 100000,
+      "dispatchResult": 1,
+      "callbacks": [],
+      "position": [
+        32768,
+        524288,
+        100000
+      ],
+      "state": {
+        "speed": 19000,
+        "direction": [
+          0,
+          65536,
+          0
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "kind": "glass",
+      "actorSolid": true,
+      "hazardSolid": true,
+      "z": 0,
+      "dispatchResult": 1,
+      "callbacks": [
+        "0x43ac10"
+      ],
+      "position": [
+        32768,
+        497746,
+        0
+      ],
+      "state": {
+        "speed": 19000,
+        "direction": [
+          0,
+          -65536,
+          0
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          3799,
+          0
+        ]
+      }
+    },
+    {
+      "kind": "glass",
+      "actorSolid": true,
+      "hazardSolid": true,
+      "z": 100000,
+      "dispatchResult": 1,
+      "callbacks": [
+        "0x43ac10"
+      ],
+      "position": [
+        32768,
+        524288,
+        100000
+      ],
+      "state": {
+        "speed": 19000,
+        "direction": [
+          0,
+          65536,
+          0
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "kind": "platformSide",
+      "actorSolid": false,
+      "hazardSolid": false,
+      "z": 0,
+      "dispatchResult": 0,
+      "callbacks": [],
+      "position": [
+        80000,
+        0,
+        0
+      ],
+      "state": {
+        "speed": 19000,
+        "direction": [
+          0,
+          65536,
+          0
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "kind": "platformSide",
+      "actorSolid": false,
+      "hazardSolid": false,
+      "z": 100000,
+      "dispatchResult": 0,
+      "callbacks": [],
+      "position": [
+        80000,
+        0,
+        100000
+      ],
+      "state": {
+        "speed": 19000,
+        "direction": [
+          0,
+          65536,
+          0
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "kind": "platformSide",
+      "actorSolid": false,
+      "hazardSolid": true,
+      "z": 0,
+      "dispatchResult": 0,
+      "callbacks": [],
+      "position": [
+        80000,
+        0,
+        0
+      ],
+      "state": {
+        "speed": 19000,
+        "direction": [
+          0,
+          65536,
+          0
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "kind": "platformSide",
+      "actorSolid": false,
+      "hazardSolid": true,
+      "z": 100000,
+      "dispatchResult": 0,
+      "callbacks": [],
+      "position": [
+        80000,
+        0,
+        100000
+      ],
+      "state": {
+        "speed": 19000,
+        "direction": [
+          0,
+          65536,
+          0
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "kind": "platformSide",
+      "actorSolid": true,
+      "hazardSolid": false,
+      "z": 0,
+      "dispatchResult": 1,
+      "callbacks": [],
+      "position": [
+        80000,
+        0,
+        0
+      ],
+      "state": {
+        "speed": 19000,
+        "direction": [
+          0,
+          65536,
+          0
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "kind": "platformSide",
+      "actorSolid": true,
+      "hazardSolid": false,
+      "z": 100000,
+      "dispatchResult": 1,
+      "callbacks": [],
+      "position": [
+        80000,
+        0,
+        100000
+      ],
+      "state": {
+        "speed": 19000,
+        "direction": [
+          0,
+          65536,
+          0
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "kind": "platformSide",
+      "actorSolid": true,
+      "hazardSolid": true,
+      "z": 0,
+      "dispatchResult": 1,
+      "callbacks": [
+        "0x40ccb0"
+      ],
+      "position": [
+        92078,
+        0,
+        0
+      ],
+      "state": {
+        "speed": 19000,
+        "direction": [
+          0,
+          65536,
+          0
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "kind": "platformSide",
+      "actorSolid": true,
+      "hazardSolid": true,
+      "z": 100000,
+      "dispatchResult": 1,
+      "callbacks": [
+        "0x40ccb0"
+      ],
+      "position": [
+        92078,
+        0,
+        100000
+      ],
+      "state": {
+        "speed": 19000,
+        "direction": [
+          0,
+          65536,
+          0
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "temporary": [
+          0,
+          0,
+          0
+        ],
+        "pending": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ]
+}

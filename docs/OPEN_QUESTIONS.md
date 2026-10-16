@@ -1,12 +1,12 @@
 # Open questions and targeted experiments
 
-## Current unresolved work — v0.55.0
+## Current unresolved work — v0.56.0
 
 The historical queue below records the investigation over time. Use this current table for outstanding scope. Native callback agreement is finite evidence, not whole-program equivalence.
 
 | Area | Remaining gap | Defensible next experiment |
 |---|---|---|
-| Physics, collisions and abilities | Twelve longer scripted scenes /11,935 updates and three mixed-input scenes /2,666 updates now match sampled physics, counters, temporary forces, AI, RNG and camera. Rare combinations and arbitrary input remain unproven. | Extend the independent mixed-input profile to Wiggly, Schreck and Pete, additional seeds, overlapping attachments and controller transitions. Retain original strengths/timings unless a specific divergence is proven. |
+| Physics, collisions and abilities | Twelve longer scripted scenes /11,935 updates and twelve mixed-input scenes /10,594 updates now match sampled physics, counters, temporary forces, AI, RNG and camera. Rare combinations and arbitrary input remain unproven. | Extend to additional seeds/input profiles, overlapping attachments and controller transitions; all four species now have the first mixed-input comparison. Retain original strengths/timings unless a specific divergence is proven. |
 | Object scheduling | Cached-next birth, shared effects, passive nodes and finite arena traces are verified; full decorative/winner scheduling and arbitrary deletion/reprioritization are incomplete. | Execute original manager loops with additional actual constructors and trace life, priority, copied projection and RNG consumption. |
 | AI | Original normal decisions match isolated polls and combined scenes. Easy/Hard and neutral human aiming assistance remain adaptations. Rare combined transitions remain unproven. | Compare additional finite native scene traces; record the assistance mode explicitly. Do not retune AI weights without evidence. |
 | Rendering | Primary raster, roster-dependent bitmap remapping, charge afterimages and captured-character sine warp are integrated. Flying bubble projection/warp, other special flags, glass-chip pixels, full mesh raster/depth sorting and winner secondary objects remain incomplete. | Recover actual projectile/auxiliary rectangles and flags, glass destination remaps and native draw-list composition using isolated rasters plus scene traces. See CAPTURE_WARP_FIDELITY.md. |
@@ -189,3 +189,7 @@ Simultaneous controls follow-up: native action order is charge → jump → offe
 ## v0.54.0 flattened slope input
 
 Directional temporary acceleration now precedes abilities as in0x415a60. Held flatten preserves those forces for slope-to-Z conversion, while start still cancels XY and the non-solid integrator prevents lateral movement. Native complete-player tests now check temporary XYZ on2,233 callbacks;12 extended scenes/11,935 updates also match temporary buffers, physics, AI, RNG and camera. See FLATTEN_SLOPE_INPUT_FIDELITY.md. Further input profiles and presentation recovery remain productive; goal remains active.
+
+## v0.56.0 non-solid hazards and spit target state
+
+Flattened Wiggly now bypasses bumper/glass/platform-side contacts as original dispatcher0x421d10 requires. Wiggly spit no longer incorrectly sets the charge target-lock flag or creates extra charge afterimages/shared-projection changes.24 native dispatcher cases and10,594 mixed-input scene updates across all four species support these corrections, with explicit checks of capture and target flags. See NONSOLID_HAZARD_FIDELITY.md. Flying-bubble rectangle recovery now has160 native cases but is not yet integrated. Goal remains active.

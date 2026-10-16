@@ -1,0 +1,39 @@
+{
+  "scope": "Finite original-execution trace comparison; does not establish arbitrary-game equivalence.",
+  "executableSha256": "e737e7ab7b004b58de60f226edd562d47c71157c7850cf88d943f3903ae89f46",
+  "traceSha256": "57ee6ad05d0a0f6ef05b06e849c314553715a26f9e1d01fedc1ca57a2fddaeb5",
+  "configuration": {
+    "ticks": 1400,
+    "seed": 213,
+    "input": "mixed",
+    "roundCount": 1,
+    "stopAtWinner": true
+  },
+  "keyboardAssistance": false,
+  "warpedSamples": 84,
+  "checks": 128079,
+  "updates": 2775,
+  "scenes": [
+    {
+      "arena": 1,
+      "character": 0,
+      "updates": 1400,
+      "roundCount": 1,
+      "initialSeed": 213
+    },
+    {
+      "arena": 5,
+      "character": 0,
+      "updates": 782,
+      "roundCount": 1,
+      "initialSeed": 213
+    },
+    {
+      "arena": 8,
+      "character": 0,
+      "updates": 593,
+      "roundCount": 1,
+      "initialSeed": 213
+    }
+  ]
+}

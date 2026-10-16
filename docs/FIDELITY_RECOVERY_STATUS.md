@@ -132,3 +132,7 @@ Directional temporary acceleration now precedes abilities as in0x415a60. Held fl
 ## v0.55.0 captured-character warp
 
 Original flag0x80 sine raster and independent bit lifetime replace the browser capture ellipse.96 native rasters,28 flag callbacks,432 existing manager updates and170 captured samples in2,666 mixed-input scene updates verify the scoped result. Original-control replay can explicitly disable the retained human neutral aiming adaptation; normal keyboard defaults are unchanged. See CAPTURE_WARP_FIDELITY.md. Flying-bubble projection/shader, glass pixels, other special flags, full mesh/depth composition and winner secondary scheduling remain recoverable work. Goal remains active.
+
+## v0.56.0 non-solid hazards and spit target state
+
+Flattened Wiggly now bypasses bumper/glass/platform-side contacts as original dispatcher0x421d10 requires. Wiggly spit no longer incorrectly sets the charge target-lock flag or creates extra charge afterimages/shared-projection changes.24 native dispatcher cases and10,594 mixed-input scene updates across all four species support these corrections, with explicit checks of capture and target flags. See NONSOLID_HAZARD_FIDELITY.md. Flying-bubble rectangle recovery now has160 native cases but is not yet integrated. Goal remains active.

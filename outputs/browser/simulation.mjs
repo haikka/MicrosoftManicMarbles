@@ -56,7 +56,7 @@ export class World {
  }
  // Native low target-handle bits survive independently of acquisition flag0x20000.
  aimAt(p,input,action='charge'){
-  if(input.x||input.y){const mask=(input.x>0?0x800:input.x<0?0x400:0)|(input.y>0?0x200:input.y<0?0x100:0),result=nativeTargetAcquisition(p.slot,mask,this.players.map(t=>t.alive?[t.x,t.y]:null),p.aimHandle??0);p.aimHandle=result.flags&3;p.aimFound=result.found;if(action==='charge')p.aimLocked=result.found;else if(p.id!==2&&result.found)p.aimLocked=true;p.aimTarget=result.found||action!=='charge'&&p.aimTarget>=0?p.aimHandle:-1;p.aimRaw=result.angle;p.aim=turnToRadians(result.angle);}
+  if(input.x||input.y){const mask=(input.x>0?0x800:input.x<0?0x400:0)|(input.y>0?0x200:input.y<0?0x100:0),result=nativeTargetAcquisition(p.slot,mask,this.players.map(t=>t.alive?[t.x,t.y]:null),p.aimHandle??0);p.aimHandle=result.flags&3;p.aimFound=result.found;if(action==='charge')p.aimLocked=result.found;else if((p.id===5||p.id===8)&&result.found)p.aimLocked=true;p.aimTarget=result.found||action!=='charge'&&p.aimTarget>=0?p.aimHandle:-1;p.aimRaw=result.angle;p.aim=turnToRadians(result.angle);}
   else if(p.slot!==0||!this.keyboardAssistance){p.aimFound=false;if(action==='charge'){p.aimTarget=-1;p.aimLocked=false;}p.aimRaw=action==='offense'&&p.id===8?0:-65536;p.aim=turnToRadians(p.aimRaw);}
   else if(!p.chargeHeld){p.aimFound=false;if(action==='charge')p.aimLocked=false;p.aimTarget=-1;const target=this.nearest(p);if(target){p.aimRaw=nativeHeading(target.x-p.x,target.y-p.y);p.aim=turnToRadians(p.aimRaw);}}
  }
@@ -229,9 +229,9 @@ export class World {
   // 0x421d10 walks only later list nodes and calls their callback(other, current).
   for(const other of this.players)if(other.slot>p.slot)this.collide(other,p);
   this.projectileContacts(p);
-  if(this.arena===5&&!p.falling)for(const e of [...this.elevators].reverse())if(e.kind!==0x5002&&e.kind!==-1){const result=nativePlatformSide(this.nativeActor(p),e,this.tick);if(!result.hit)continue;[p.x,p.y,p.z]=result.position;p.motion.dir={x:result.direction[0],y:result.direction[1],z:result.direction[2]};if(result.lower){e.mode='lowering';this.event('ELEVDOWN');}}
+  if(this.arena===5&&!p.falling&&this.contactSolid(p))for(const e of [...this.elevators].reverse())if(e.kind!==0x5002&&e.kind!==-1){const result=nativePlatformSide(this.nativeActor(p),e,this.tick);if(!result.hit)continue;[p.x,p.y,p.z]=result.position;p.motion.dir={x:result.direction[0],y:result.direction[1],z:result.direction[2]};if(result.lower){e.mode='lowering';this.event('ELEVDOWN');}}
   if(this.arena===1&&!p.falling)for(let n=7;n>=0;n--)this.glassContact(p,n);
-  if(this.arena===1&&!p.falling)for(const bumper of this.bumpers){
+  if(this.arena===1&&!p.falling&&this.contactSolid(p))for(const bumper of this.bumpers){
    const result=nativeBumperContact(this.nativeActor(p),{...bumper,diameter:2*Q,force:-13107});if(!result.hit)continue;
    p.x=result.position[0];p.y=result.position[1];ground=result.floor;p.motion.dir={x:result.direction[0],y:result.direction[1],z:result.direction[2]};[p.pending.x,p.pending.y,p.pending.z]=result.pending;if(result.bumperFlags===1)this.event((this.frameRandom&1)?'BUMPER1':'BUMPER2');p.lastImpact={tick:this.tick,kind:'bumper'};
   }
@@ -248,7 +248,7 @@ export class World {
  }
  updatePlayerPresentation(p,floor){p.displayFrame=p.id===5&&p.defTime>0?55:p.frame;p.cameraVertex=nativeProject([p.x,p.y,p.z],this.camera.matrix);p.visual={...nativePlayerDeformation({speciesFlags:stat(p)[0],z:p.z,floor,vz:p.vz,jumpStarted:p.animationJump,activeDefense:!!(this.nativeActor(p).active&0x800),speed:Math.max(0,p.motion.speed),offenseReset:stat(p)[14],offenseCounter:p.cool[2]},p.visual),quad:nativePlayerQuad([p.x,p.y,p.z],p.flatten?.meshDiameter??p.meshDiameter,this.camera.matrix)};}
  resizePlayer(p){if(p.id!==2)return;const s=stat(p),result=nativeEnlarge(Math.round(p.radius*2),p.cool[3],s[18],s[19],p.enlarging);if(p.enlarging)p.meshDiameter=result.meshDiameter;p.radius=result.diameter/2;p.enlarging=result.active;}
- glassContact(p,n){const g=this.glassPanels[n];if(!g.active)return;this.syncMotion(p);const result=nativeGlassImpact(this.nativeActor(p),g);if(!result.hit)return;[p.x,p.y,p.z]=result.position;p.motion.dir={x:result.direction[0],y:result.direction[1],z:result.direction[2]};[p.pending.x,p.pending.y,p.pending.z]=result.pending;g.damage=result.damage;this.glass[n]=g.damage;for(let count=0;count<result.shards;count++)this.glassShards.push({...nativeGlassShardBirth([g.x,g.y,0],g.normal,this.frameRandom,[this.rand(),this.rand(),this.rand()]),objectId:this.nextObjectId++,readyTick:this.tick+(this.spawnDeferred?1:0)});p.lastImpact={tick:this.tick,kind:'glass'};}
+ glassContact(p,n){if(!this.contactSolid(p))return;const g=this.glassPanels[n];if(!g.active)return;this.syncMotion(p);const result=nativeGlassImpact(this.nativeActor(p),g);if(!result.hit)return;[p.x,p.y,p.z]=result.position;p.motion.dir={x:result.direction[0],y:result.direction[1],z:result.direction[2]};[p.pending.x,p.pending.y,p.pending.z]=result.pending;g.damage=result.damage;this.glass[n]=g.damage;for(let count=0;count<result.shards;count++)this.glassShards.push({...nativeGlassShardBirth([g.x,g.y,0],g.normal,this.frameRandom,[this.rand(),this.rand(),this.rand()]),objectId:this.nextObjectId++,readyTick:this.tick+(this.spawnDeferred?1:0)});p.lastImpact={tick:this.tick,kind:'glass'};}
  normalizeMotion(p,cap=true){p.motion=nativeNormalize(p.vx,p.vy,p.vz,p.motion.dir);p.motionCapped=cap;if(cap)p.motion.speed=Math.min(MAX_SPEED,p.motion.speed);p.motionVelocity={x:p.vx,y:p.vy,z:p.vz};}
  syncMotion(p){if(p.vx!==p.motionVelocity.x||p.vy!==p.motionVelocity.y||p.vz!==p.motionVelocity.z)this.normalizeMotion(p,false);}
  limitSpeed(p){this.syncMotion(p);p.motion.speed=Math.min(MAX_SPEED,p.motion.speed);}

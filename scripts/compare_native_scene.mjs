@@ -9,6 +9,7 @@ for(const c of fixture.arenas){const world=new World({arena:c.arena,character:c.
   equal('seed',world.seed,r.seed,r.tick);for(const key of ['eye','target','matrix'])equal(`camera.${key}`,world.camera[key],r.camera[key],r.tick);
   for(const [slot,p] of world.players.entries()){const a=r.actors[slot];if(!a){equal(`slot${slot}.alive`,p.alive,false,r.tick);continue;}
    for(const [key,actual,expected] of [['position',[p.x,p.y,p.z],a.position],['direction',Object.values(p.motion.dir),a.direction],['speed',p.motion.speed,a.speed],['velocity',[p.vx,p.vy,p.vz],a.velocity],['pending',Object.values(p.pending),a.pending],['temporary',(p.fallKind==='nuke'?p.nukeMotion?.temporary:p.falling?p.fallMotion?.temporary:null)??Object.values(p.lastTemporary??{x:0,y:0,z:0}),a.temporary],['cool',p.cool,a.cool],['floor',p.forcedFloor??p.surfaceFloor??0,a.floor],['heading',p.heading,a.heading],['projected',p.cameraVertex,a.projected],['navigation',Object.fromEntries(Object.keys(a.navigation).map(k=>[k,p.ai.navigation[k]])),a.navigation]])equal(`slot${slot}.${key}`,actual,expected,r.tick);
+   if(a.active!==undefined)equal(`slot${slot}.targetLock`,!!p.aimLocked,!!(a.active&0x20000),r.tick);
    if(a.spriteFlags!==undefined){equal(`slot${slot}.captureWarp`,!!p.captureWarp,!!(a.spriteFlags&128),r.tick);if(a.spriteFlags&128)warpedSamples++;}
   }updates++;
  }scenes.push({arena:c.arena,character:c.character,updates,roundCount:c.roundCount??0,initialSeed:c.initialSeed});
