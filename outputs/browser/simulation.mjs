@@ -33,11 +33,11 @@ const blank=()=>({x:0,y:0,charge:false,jump:false,offense:false,defense:false});
 const stat=p=>p.spec.stats_raw;
 function norm(x,y){const d=hypot(x,y);return d?[Math.round(x*Q/d),Math.round(y*Q/d)]:[Q,0];}
 export class World {
- constructor({arena=1,character=0,seed=1996,difficulty='normal',intro=false,roundCount=0}={}){
-  this.arena=Number(arena);this.aiHazardObjects=nativeInitialHazards(this.arena);this.seed=seed>>>0;this.difficulty=difficulty;this.tick=0;this.frameRandom=0;this.aiDuel={deadline:0,marked:false};this.nextObjectId=0;this.events=[];this.projectiles=[];this.glassShards=[];this.afterimages=[];this.captures=[];this.passiveEffects=[];this.effects=[];this.winner=null;this.finished=false;this.nuke=false;this.cameraShake={remaining:0,amplitude:0};this.nukeObject=null;this.tilt=0;this.tiltAngle=0;this.pendingTilt=0;this.deaths=[];this.door={angle:0,rawAngle:0,state:'opening',hold:0};this.glass=Array(8).fill(0);this.glassPanels=Array.from({length:8},(_,n)=>({x:(n-4)*Q,y:8*Q,normal:0x400000,damage:0,phase:0,step:0x4000,frameCount:4,active:true}));this.bumpers=[{x:0,y:fixed(-4)},{x:0,y:fixed(4)}];
+ constructor({arena=1,character=0,seed=1996,difficulty='normal',intro=false,roundCount=0,keyboardAssistance=true}={}){
+  this.keyboardAssistance=keyboardAssistance;this.arena=Number(arena);this.aiHazardObjects=nativeInitialHazards(this.arena);this.seed=seed>>>0;this.difficulty=difficulty;this.tick=0;this.frameRandom=0;this.aiDuel={deadline:0,marked:false};this.nextObjectId=0;this.events=[];this.projectiles=[];this.glassShards=[];this.afterimages=[];this.captures=[];this.passiveEffects=[];this.effects=[];this.winner=null;this.finished=false;this.nuke=false;this.cameraShake={remaining:0,amplitude:0};this.nukeObject=null;this.tilt=0;this.tiltAngle=0;this.pendingTilt=0;this.deaths=[];this.door={angle:0,rawAngle:0,state:'opening',hold:0};this.glass=Array(8).fill(0);this.glassPanels=Array.from({length:8},(_,n)=>({x:(n-4)*Q,y:8*Q,normal:0x400000,damage:0,phase:0,step:0x4000,frameCount:4,active:true}));this.bumpers=[{x:0,y:fixed(-4)},{x:0,y:fixed(4)}];
   this.elevators=[[0,0],[5,5],[-5,5],[-5,-5],[5,-5]].map(([x,y])=>({x:fixed(x),y:fixed(y),height:0,target:0x24000,kind:-1,mode:'rising'}));
   const ids=[character,...CHARACTER_IDS.filter(id=>id!==character)],spawn=ARENA_SPAWNS[this.arena];
-  this.players=ids.map((id,slot)=>({slot,id,spec:CHARACTERS.find(c=>c.id===id),x:fixed(spawn[slot][0]),y:fixed(spawn[slot][1]),z:0,meshDiameter:0xe666,vx:0,vy:0,vz:0,alive:true,falling:false,radius:Math.round((0xe666-0x170a)/2),aim:slot%2?Math.PI:0,aimTarget:-1,heading:0,doorCounter:90,secondObjectId:null,chargeHeld:false,chargeActive:false,chargeAngle:0,motionCapped:true,cool:[0,0,0,0],defTime:0,offTime:0,enlarging:false,flattenActive:false,brakesActive:false,prev:blank(),input:blank(),phase:0,frame:0,deadCPU:{mask:0,deadline:30},ai:{state:'seek',until:0,target:-1,skill:4},captured:null,pending:{x:0,y:0,z:0},motion:{speed:0,dir:{x:0,y:0,z:0}},motionVelocity:{x:0,y:0,z:0},second:-1}));
+  this.players=ids.map((id,slot)=>({slot,id,spec:CHARACTERS.find(c=>c.id===id),x:fixed(spawn[slot][0]),y:fixed(spawn[slot][1]),z:0,meshDiameter:0xe666,vx:0,vy:0,vz:0,alive:true,falling:false,radius:Math.round((0xe666-0x170a)/2),aim:slot%2?Math.PI:0,aimTarget:-1,heading:0,doorCounter:90,secondObjectId:null,chargeHeld:false,chargeActive:false,chargeAngle:0,motionCapped:true,cool:[0,0,0,0],defTime:0,offTime:0,enlarging:false,flattenActive:false,brakesActive:false,prev:blank(),input:blank(),phase:0,frame:0,deadCPU:{mask:0,deadline:30},ai:{state:'seek',until:0,target:-1,skill:4},captured:null,captureWarp:false,pending:{x:0,y:0,z:0},motion:{speed:0,dir:{x:0,y:0,z:0}},motionVelocity:{x:0,y:0,z:0},second:-1}));
   for(const p of this.players)p.z=this.floor(p.x,p.y)??0;
   this.camera={eye:[...NORMAL_CAMERA.eye],target:[...NORMAL_CAMERA.target],up:[...NORMAL_CAMERA.up],matrix:[...NORMAL_CAMERA_MATRIX],dirty:false};this.intro=intro?nativeIntroStart(1,roundCount):null;if(this.intro)this.camera=this.intro.camera;this.controlsEnabled=this.intro?.stage!=='tour';this.cacheCameraVertices();
   if(this.difficulty==='normal'){const initialRandom=this.rand();
@@ -57,7 +57,7 @@ export class World {
  // Native low target-handle bits survive independently of acquisition flag0x20000.
  aimAt(p,input,action='charge'){
   if(input.x||input.y){const mask=(input.x>0?0x800:input.x<0?0x400:0)|(input.y>0?0x200:input.y<0?0x100:0),result=nativeTargetAcquisition(p.slot,mask,this.players.map(t=>t.alive?[t.x,t.y]:null),p.aimHandle??0);p.aimHandle=result.flags&3;p.aimFound=result.found;if(action==='charge')p.aimLocked=result.found;else if(p.id!==2&&result.found)p.aimLocked=true;p.aimTarget=result.found||action!=='charge'&&p.aimTarget>=0?p.aimHandle:-1;p.aimRaw=result.angle;p.aim=turnToRadians(result.angle);}
-  else if(p.slot!==0){p.aimFound=false;if(action==='charge'){p.aimTarget=-1;p.aimLocked=false;}p.aimRaw=action==='offense'&&p.id===8?0:-65536;p.aim=turnToRadians(p.aimRaw);}
+  else if(p.slot!==0||!this.keyboardAssistance){p.aimFound=false;if(action==='charge'){p.aimTarget=-1;p.aimLocked=false;}p.aimRaw=action==='offense'&&p.id===8?0:-65536;p.aim=turnToRadians(p.aimRaw);}
   else if(!p.chargeHeld){p.aimFound=false;if(action==='charge')p.aimLocked=false;p.aimTarget=-1;const target=this.nearest(p);if(target){p.aimRaw=nativeHeading(target.x-p.x,target.y-p.y);p.aim=turnToRadians(p.aimRaw);}}
  }
  nearest(p){return this.players.filter(t=>t!==p&&t.alive&&!t.falling).sort((a,b)=>hypot(a.x-p.x,a.y-p.y)-hypot(b.x-p.x,b.y-p.y))[0];}
@@ -293,7 +293,7 @@ export class World {
  }
  offense(p){
   //0x418c50 rejects a neutral acquisition; keyboard auto-aim is human-only.
-  if(p.slot!==0&&p.id===5&&!p.input.x&&!p.input.y)return false;
+  if((p.slot!==0||!this.keyboardAssistance)&&p.id===5&&!p.input.x&&!p.input.y)return false;
   if(p.id===2){p.offTime=stat(p)[15];this.event('SCREAM');return;}
   if(p.id===8)p.milkActive=true;
   const kind={0:'spit',5:'bubble',8:'milk'}[p.id],speed={spit:0x6147,bubble:0x4a3d,milk:0x570a}[kind];
@@ -304,7 +304,7 @@ export class World {
  scream(p){
   const i=p.input,mask=(i.x>0?0x800:i.x<0?0x400:0)|(i.y>0?0x200:i.y<0?0x100:0);
   // Neutral keyboard auto-aim is an adaptation; native pulses use held directions.
-  const effectiveMask=mask||(p.slot===0?[0x800,0xa00,0x200,0x600,0x400,0x500,0x100,0x900][Math.round((radiansToTurn(p.aim)&0xffffff)/0x200000)&7]:0);
+  const effectiveMask=mask||(p.slot===0&&this.keyboardAssistance?[0x800,0xa00,0x200,0x600,0x400,0x500,0x100,0x900][Math.round((radiansToTurn(p.aim)&0xffffff)/0x200000)&7]:0);
   const actors=this.players.map(t=>({position:[t.x,t.y,t.z],pending:[t.pending.x,t.pending.y,t.pending.z],present:t.alive,blocksScream:!!(stat(t)[0]&0x10),activeDefense:t.defTime>0}));
   const result=nativeScreamPulse(p.slot,effectiveMask,actors,p.aimHandle??p.screamFlags??0,this.tick);p.screamFlags=result.flags;p.aimHandle=result.flags&3;
   for(const [slot,force] of result.pending.entries())[this.players[slot].pending.x,this.players[slot].pending.y,this.players[slot].pending.z]=force;
@@ -313,15 +313,16 @@ export class World {
  }
 
  queueImpulse(p,x,y){p.pending.x=x;p.pending.y=y;}
- capturePlayer(p,owner,age=0,objectId=this.nextObjectId++){const capture={objectId,owner,target:p.slot,time:90-age,readyTick:this.tick};this.captures.push(capture);p.captured=capture;return capture;}
+ capturePlayer(p,owner,age=0,objectId=this.nextObjectId++){const capture={objectId,owner,target:p.slot,time:90-age,readyTick:this.tick,initializeWarp:true};this.captures.push(capture);p.captured=capture;return capture;}
  updateCaptures(attachments=this.captures){
   const expired=new Set();
   for(const c of attachments){
-   if(c.removePending){expired.add(c);continue;}
-   if(this.tick<=c.readyTick)continue;
    const owner=this.players[c.owner],p=this.players[c.target];
+   if(c.removePending){if(p)p.captureWarp=false;expired.add(c);continue;}
+   if(c.initializeWarp){if(p)p.captureWarp=true;c.initializeWarp=false;}
+   if(this.tick<=c.readyTick)continue;
    --c.time;
-   if(!owner?.alive||!p?.alive||c.time<0){c.removePending=true;continue;}
+   if(!owner?.alive||!p?.alive||c.time<0){if(p)p.captureWarp=false;c.removePending=true;continue;}
    p.pending.x+=(owner.input.x||0)*0x28f;p.pending.y+=(owner.input.y||0)*0x28f;
    const floor=p.forcedFloor??p.surfaceFloor??this.floor(p.x,p.y,p.radius);
    if(p.z-(p.falling?-99*Q:(floor??-3*Q))<2*Q)p.pending.z+=0xa3d;

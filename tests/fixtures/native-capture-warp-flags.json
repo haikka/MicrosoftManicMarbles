@@ -1,0 +1,166 @@
+{
+  "scope": "Original433060 attach,432eb0 expiry,4334a0 destroy: independent sprite bit0x80.\n\nProjection/list-unlink/free helpers are bypassed on destroy; flag code executes.\nTwo/three overlapping attachments prove that one expiry clears the shared bit\nwithout counting other live attachments.\n",
+  "executableSha256": "e737e7ab7b004b58de60f226edd562d47c71157c7850cf88d943f3903ae89f46",
+  "cases": [
+    {
+      "baseFlags": 0,
+      "steps": [
+        {
+          "action": "attach",
+          "index": 0,
+          "spriteFlags": 128
+        },
+        {
+          "action": "attach",
+          "index": 1,
+          "spriteFlags": 128
+        },
+        {
+          "action": "expire",
+          "index": 0,
+          "spriteFlags": 0
+        },
+        {
+          "action": "attach",
+          "index": 2,
+          "spriteFlags": 128
+        },
+        {
+          "action": "destroy",
+          "index": 1,
+          "spriteFlags": 0
+        },
+        {
+          "action": "destroy",
+          "index": 0,
+          "spriteFlags": 0
+        },
+        {
+          "action": "destroy",
+          "index": 2,
+          "spriteFlags": 0
+        }
+      ]
+    },
+    {
+      "baseFlags": 4,
+      "steps": [
+        {
+          "action": "attach",
+          "index": 0,
+          "spriteFlags": 132
+        },
+        {
+          "action": "attach",
+          "index": 1,
+          "spriteFlags": 132
+        },
+        {
+          "action": "expire",
+          "index": 0,
+          "spriteFlags": 4
+        },
+        {
+          "action": "attach",
+          "index": 2,
+          "spriteFlags": 132
+        },
+        {
+          "action": "destroy",
+          "index": 1,
+          "spriteFlags": 4
+        },
+        {
+          "action": "destroy",
+          "index": 0,
+          "spriteFlags": 4
+        },
+        {
+          "action": "destroy",
+          "index": 2,
+          "spriteFlags": 4
+        }
+      ]
+    },
+    {
+      "baseFlags": 68,
+      "steps": [
+        {
+          "action": "attach",
+          "index": 0,
+          "spriteFlags": 196
+        },
+        {
+          "action": "attach",
+          "index": 1,
+          "spriteFlags": 196
+        },
+        {
+          "action": "expire",
+          "index": 0,
+          "spriteFlags": 68
+        },
+        {
+          "action": "attach",
+          "index": 2,
+          "spriteFlags": 196
+        },
+        {
+          "action": "destroy",
+          "index": 1,
+          "spriteFlags": 68
+        },
+        {
+          "action": "destroy",
+          "index": 0,
+          "spriteFlags": 68
+        },
+        {
+          "action": "destroy",
+          "index": 2,
+          "spriteFlags": 68
+        }
+      ]
+    },
+    {
+      "baseFlags": 260,
+      "steps": [
+        {
+          "action": "attach",
+          "index": 0,
+          "spriteFlags": 388
+        },
+        {
+          "action": "attach",
+          "index": 1,
+          "spriteFlags": 388
+        },
+        {
+          "action": "expire",
+          "index": 0,
+          "spriteFlags": 260
+        },
+        {
+          "action": "attach",
+          "index": 2,
+          "spriteFlags": 388
+        },
+        {
+          "action": "destroy",
+          "index": 1,
+          "spriteFlags": 260
+        },
+        {
+          "action": "destroy",
+          "index": 0,
+          "spriteFlags": 260
+        },
+        {
+          "action": "destroy",
+          "index": 2,
+          "spriteFlags": 260
+        }
+      ]
+    }
+  ]
+}

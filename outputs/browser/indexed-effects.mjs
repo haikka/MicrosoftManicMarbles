@@ -1,6 +1,7 @@
+import {nativeSin,nativeMul} from './fixed-math.mjs';
 //0x41a790, sprite flag0x100. Coordinates remain in native bottom-up space
 // until a visible framebuffer offset is produced. RGB adaptation is separate.
-export function nativeMaskPixels({quad,scale=[256,256],scaled=false,flags=4,uvMax=55*65536,offset=0,stride=512},visit){
+export function nativeMaskPixels({quad,scale=[256,256],scaled=false,flags=4,uvMax=55*65536,offset=0,stride=512},visit,warpTick=null){
  let width=Math.abs(quad[1][0]-quad[0][0]),height=Math.abs(quad[2][1]-quad[1][1]);
  if(scaled){width=Math.imul(width,scale[0])>>8;height=Math.imul(height,scale[1])>>8;}
  if(width<=0||height<=0)return;
@@ -11,8 +12,12 @@ export function nativeMaskPixels({quad,scale=[256,256],scaled=false,flags=4,uvMa
  if(bottom<0)return;
  if(top>239){if(bottom>239)return;height=240-bottom;}
  const firstU=flags&2?uvMax:0,firstV=uvMax;if(flags&2)du=-du;if(flags&4)dv=-dv;
- for(let y=0,v=firstV;y<height;y++,v=(v+dv)|0){for(let x=0,u=firstU;x<width;x++,u=(u+du)|0){
-  const raw=(bottom+y)*320+left+x;if(raw<0||raw>=76800)continue;
+ for(let y=0,v=firstV;y<height;y++,v=(v+dv)|0){
+  const warpX=warpTick===null?0:nativeMul(nativeSin(((warpTick<<16)+v)<<2),(width<<16)>>3)>>16;
+  for(let x=0,u=firstU;x<width;x++,u=(u+du)|0){
+  const warpY=warpTick===null?0:nativeMul(nativeSin(Math.imul(warpTick+x+warpX,0x40000)),(height<<16)>>3)>>16;
+  if(warpTick!==null&&(x+warpX<=0||x+warpX>=320||y+warpY<=0||y+warpY>=240))continue;
+  const raw=(bottom+y+warpY)*320+left+x+warpX;if(raw<0||raw>=76800)continue;
   visit((239-Math.floor(raw/320))*320+raw%320,offset+(v>>16)*stride+(u>>16));
  }}
 }
@@ -31,3 +36,7 @@ export function nativeRgbaMask(rgba,mask,geometry,brightness,shade,cache=new Map
 //0x41a790 ordinary transparent indexed source copy, using the same UV sampler.
 export function nativeIndexedSprite(buffer,source,geometry){nativeMaskPixels(geometry,(destination,index)=>{if(source[index])buffer[destination]=source[index];});return buffer;}
 export function nativeRgbaSprite(rgba,source,geometry){nativeMaskPixels(geometry,(destination,index)=>{const s=index*4;if(source[s+3]){const d=destination*4;rgba[d]=source[s];rgba[d+1]=source[s+1];rgba[d+2]=source[s+2];}});return rgba;}
+
+//0x41a790 flag0x80: sine-displaced source copy, shared by capture victims/bubbles.
+export function nativeIndexedWarp(buffer,source,geometry,tick){nativeMaskPixels(geometry,(destination,index)=>{if(source[index])buffer[destination]=source[index];},tick);return buffer;}
+export function nativeRgbaWarp(rgba,source,geometry,tick){nativeMaskPixels(geometry,(destination,index)=>{const s=index*4;if(source[s+3]){const d=destination*4;rgba[d]=source[s];rgba[d+1]=source[s+1];rgba[d+2]=source[s+2];}},tick);return rgba;}

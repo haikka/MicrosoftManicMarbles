@@ -1,5 +1,5 @@
 import {SHADE_PALETTES,AFTERIMAGE_FRAME_OFFSETS} from './shade-data.mjs';
-import {nativeRgbaMask,nativeRgbaSprite} from './indexed-effects.mjs';
+import {nativeRgbaMask,nativeRgbaSprite,nativeRgbaWarp} from './indexed-effects.mjs';
 import {nativeSpritePriority} from './afterimages.mjs';
 import {Q} from './simulation.mjs';
 import {nativeRosterAtlases} from './roster-palettes.mjs';
@@ -83,14 +83,13 @@ export class Renderer {
    atlases=nativeRosterAtlases(w.arena,roster,SHADE_PALETTES[w.arena].palette,this.indexSources);this.atlases.set(rosterKey,atlases);
   }
   const source=atlases.get(p.id);
-  const pixels=this.c.getImageData(0,0,320,240);nativeRgbaSprite(pixels.data,source,{quad,...p.visual,stride:512,offset,flags:4});this.c.putImageData(pixels,0,0);
+  const pixels=this.c.getImageData(0,0,320,240),geometry={quad,...p.visual,stride:512,offset,flags:4};if(p.captureWarp&&!w.winnerPresentation)nativeRgbaWarp(pixels.data,source,geometry,w.tick);else nativeRgbaSprite(pixels.data,source,geometry);this.c.putImageData(pixels,0,0);
  }
  player(p,w){const c=this.c,floor=w.floor(p.x,p.y)??-1,ground=this.project(p.x/Q,p.y/Q,floor/Q),s=this.project(p.x/Q,p.y/Q,p.z/Q),quad=p.visual?.quad??nativePlayerQuad([p.x,p.y,p.z],p.flatten?.meshDiameter??p.meshDiameter??0xe666,this.cameraMatrix),rect=nativeSpriteDisplayRect(quad,p.visual),size=rect[2],spriteHeight=rect[3];
   if(!p.falling&&!p.flatten&&!w.winnerPresentation){c.fillStyle='#0007';c.beginPath();c.ellipse(ground.x,ground.y,Math.max(2,size*.44),Math.max(1,size*.18),0,0,Math.PI*2);c.fill();}
   const h=spriteHeight;
   const frame=w.winnerPresentation?p.frame:p.displayFrame??(p.id===5&&p.defTime>0?55:p.frame);
   this.primarySprite(p,w,frame,quad);
-  if(p.captured&&!w.winnerPresentation){c.strokeStyle='#aeebff';c.beginPath();c.ellipse(s.x,s.y-h/2,size*.68,size*.66,0,0,Math.PI*2);c.stroke();}
   if(p.chargeHeld){const end=this.project(p.x/Q+Math.cos(p.aim)*2,p.y/Q+Math.sin(p.aim)*2,p.z/Q+.4);c.strokeStyle='#fff6a5';c.beginPath();c.moveTo(s.x,s.y-h/2);c.lineTo(end.x,end.y);c.stroke();c.fillStyle='#fff6a5';c.fillRect(end.x-1,end.y-1,3,3);}
   if(p.slot===0&&!p.falling&&!w.winnerPresentation){c.fillStyle='#ffffad';this.poly([{x:s.x-3,y:s.y-h-7},{x:s.x+3,y:s.y-h-7},{x:s.x,y:s.y-h-3}],'#ffffad');}
  }

@@ -128,3 +128,7 @@ Simultaneous controls follow-up: native action order is charge → jump → offe
 ## v0.54.0 flattened slope input
 
 Directional temporary acceleration now precedes abilities as in0x415a60. Held flatten preserves those forces for slope-to-Z conversion, while start still cancels XY and the non-solid integrator prevents lateral movement. Native complete-player tests now check temporary XYZ on2,233 callbacks;12 extended scenes/11,935 updates also match temporary buffers, physics, AI, RNG and camera. See FLATTEN_SLOPE_INPUT_FIDELITY.md. Further input profiles and presentation recovery remain productive; goal remains active.
+
+## v0.55.0 captured-character warp
+
+Original flag0x80 sine raster and independent bit lifetime replace the browser capture ellipse.96 native rasters,28 flag callbacks,432 existing manager updates and170 captured samples in2,666 mixed-input scene updates verify the scoped result. Original-control replay can explicitly disable the retained human neutral aiming adaptation; normal keyboard defaults are unchanged. See CAPTURE_WARP_FIDELITY.md. Flying-bubble projection/shader, glass pixels, other special flags, full mesh/depth composition and winner secondary scheduling remain recoverable work. Goal remains active.

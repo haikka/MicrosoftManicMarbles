@@ -13,7 +13,7 @@ test('432 actual manager updates match captures across ordinary motion, forced f
   if(c.path==='nukePending'){w.nukeObject={x:0,y:0,z:0,amplitude:0x11a9};w.updateNuke();assert.equal(target.captured,capture);}
   for(const [tick,r] of c.steps.entries()){
    w.tick=tick;if(c.path==='fallNuke'&&tick===2){owner.nukeEntryPending=target.nukeEntryPending=true;}if(c.removeOwner&&tick===2)owner.alive=false;if(owner.alive)w.updatePlayer(owner);w.updatePlayer(target);w.updateEffects();
-   const actual={position:[target.x,target.y,target.z],speed:target.motion.speed,direction:Object.values(target.motion.dir),velocity:[target.vx,target.vy,target.vz],pending:Object.values(target.pending),captureAge:90-capture.time,capturePresent:w.captures.includes(capture),captureRemoving:!!capture.removePending,captureActive:!!target.captured};
+   const actual={position:[target.x,target.y,target.z],speed:target.motion.speed,direction:Object.values(target.motion.dir),velocity:[target.vx,target.vy,target.vz],pending:Object.values(target.pending),captureAge:90-capture.time,capturePresent:w.captures.includes(capture),captureRemoving:!!capture.removePending,captureActive:!!target.captureWarp};
    const {temporary,...expected}=r;assert.deepEqual(actual,expected,JSON.stringify({path:c.path,z:c.z,ownerX:c.ownerX,age:c.age,removeOwner:c.removeOwner,tick}));
   }
  }
