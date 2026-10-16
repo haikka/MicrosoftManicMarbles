@@ -104,3 +104,9 @@ The largest remaining defensible improvement is live rendering integration. The 
 4. Reassess runtime-only pacing, sound mixing and uncommon UI/rule paths separately. A complete original Windows run remains the strongest missing source of evidence.
 
 Effort estimate, not a deadline: targeted isolated fixes take hours; the live renderer and effect-order integration likely require several focused workdays, with scope dependent on new divergences. Gameplay tuning is near diminishing returns; the renderer remains productive because original-code outputs now provide exact comparisons. Do not call the persistent goal complete while this defensible integration work remains.
+
+## v0.61.0 live 4 Corners native geometry
+
+The playable 4 Corners arena now uses the original meshes, full indexed texture atlas, fixed-point quad rasterizer and arena priority-update history.49 live arena raster samples across1191 native updates match, including lowering pillars and camera motion; the actual Canvas renderer matches all49 RGBA results.1024 independent native draw-list updates verify directional tie handling. Seeds42/1996 additionally match1101 complete sampled physics/AI/RNG/camera updates; all216 stability scenarios are unchanged. See LIVE_CORNERS_RENDER_FIDELITY.md.
+
+Next: live Bumpers/Trap Door meshes, moving glass/door geometry and full inter-object depth composition, then shadows/projectile/auxiliary and winner secondary scheduling.4 Corners arena-only agreement does not establish exact complete-game frame composition. The goal remains active.

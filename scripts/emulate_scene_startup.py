@@ -25,11 +25,16 @@ parser.add_argument('--trace-effects',action='store_true')
 parser.add_argument('--draw-list',action='store_true',help='Execute original draw-list insertion/reprioritization/removal and record its nodes')
 parser.add_argument('--render-tick',type=int,help='Render one original draw-list frame; requires --draw-list, --bitmap-bank, --arena and --character')
 parser.add_argument('--bitmap-bank',type=Path)
+parser.add_argument('--render-ticks',help='Comma-separated original raster sample ticks')
+parser.add_argument('--arena-raster-only',action='store_true',help='Restrict the controlled raster sample to mesh-bound non-character arena nodes')
 parser.add_argument('--round-count',type=int,default=0)
 parser.add_argument('--stop-at-winner',action='store_true')
 parser.add_argument('--trace-tick',type=int)
 args=parser.parse_args()
-if args.render_tick is not None and (not args.draw_list or args.bitmap_bank is None or args.arena is None or args.character is None or not 1<=args.render_tick<=args.ticks):parser.error('--render-tick requires --draw-list, --bitmap-bank, --arena, --character and a tick within --ticks')
+render_ticks={int(t) for t in args.render_ticks.split(',')} if args.render_ticks else set()
+if args.render_tick is not None:render_ticks.add(args.render_tick)
+if render_ticks and (not args.draw_list or args.bitmap_bank is None or args.arena is None or args.character is None or any(not 1<=tick<=args.ticks for tick in render_ticks)):parser.error('--render-tick requires --draw-list, --bitmap-bank, --arena, --character and a tick within --ticks')
+if args.arena_raster_only and not render_ticks:parser.error('--arena-raster-only requires raster sample ticks')
 if args.ticks<1 or args.round_count<0:parser.error('ticks must be positive and round count nonnegative')
 if (args.ticks!=240 or args.arena or args.character is not None or args.seed!=1996 or args.input!='neutral' or args.round_count or args.stop_at_winner or args.trace_effects or args.draw_list or args.trace_tick is not None) and not args.output:parser.error('custom runs require --output to preserve baseline fixtures')
 def input_mask(tick):
@@ -100,7 +105,7 @@ for arena,entry in [(1,0x439820),(5,0x40c5a0),(8,0x420df0)]:
   try:h.call(entry)
   except Exception:
    print('arena',arena,'last boundaries',*[hex(a) for a in trace]);raise
-  if args.render_tick is not None:
+  if render_ticks:
    bank=json.loads(args.bitmap_bank.read_text());assert bank['roster']==[character]+[c for c in [0,2,5,8] if c!=character]
    for index,name in enumerate(bitmap_files):
     key=f'{arena}/'+name.replace('\\','/').split('/')[-1].lower();entry=bank['bitmaps'][key];pixels=zlib.decompress(base64.b64decode(entry['indicesZlibBase64']));assert len(pixels)<=0x40000 and hashlib.sha256(pixels).hexdigest()==entry['indexSha256'];h.u.mem_write(assets+index*0x40000,pixels)
@@ -112,6 +117,10 @@ for arena,entry in [(1,0x439820),(5,0x40c5a0),(8,0x420df0)]:
    if args.draw_list:
     transform=h.r(objects[-1]['address']+0x24)
     if transform and 0<h.r(transform)<=1024 and h.r(transform+4):objects[-1]['mesh']={'transformAddress':transform,'rawAddress':h.r(transform+4),'projectedAddress':h.r(transform+8),'position':[h.r(transform+12+j*4) for j in range(3)],'rotation':[h.r(transform+24+j*4) for j in range(3)],'vertices':[[h.r(h.r(transform+4)+n*16+j*4) for j in range(4)] for n in range(h.r(transform))]}
+  initial_draw_list=[]
+  if args.draw_list:
+   node=h.r(0x479f48)
+   while node:initial_draw_list.append({'address':node,'priority':h.r(node+8)&0xffffffff});node=h.r(node)
   rows=[];initial_draws=list(draws)
   for tick in range(1,args.ticks+1):
    draws.clear();h.w(0x44b5a0,tick);frame=h.call(0x43bbc0);h.w(0x4e146c,frame);human_mask=input_mask(tick);h.w(0x4f70d0,5 if args.input!='neutral' else 0)
@@ -129,13 +138,22 @@ for arena,entry in [(1,0x439820),(5,0x40c5a0),(8,0x420df0)]:
      callback=h.r(node+0x6c)&0xffffffff;code=h.u.mem_read(callback,5) if callback else b'';target=callback+5+int.from_bytes(code[1:],'little',signed=True) if code and code[0]==0xe9 else callback
      nodes.append({'address':node,'binding':geometry_bindings.get(node),'priority':h.r(node+8)&0xffffffff,'callback':hex(target),'flags':h.r(node+0x70)&0xffffffff,'source':h.r(node+0x14)&0xffffffff,'strideLog2':h.r(node+0x68),'scale':[h.r(node+0xc),h.r(node+0x10)],'brightness':h.r(node+0x74),'vertexBrightness':[h.r(node+0x58+j*4) for j in range(4)],'uv':[[h.r(node+0x18+j*8),h.r(node+0x1c+j*8)] for j in range(4)],'quad':[[h.r(node+0x38+j*8),h.r(node+0x3c+j*8)] for j in range(4)]});node=h.r(node);assert len(nodes)<500
     assert all(a['priority']<=b['priority'] for a,b in zip(nodes,nodes[1:]));rows[-1]['drawList']=nodes
-   if args.render_tick==tick:
+   if tick in render_ticks:
     rows[-1]['objectMeshes']=[]
+    live_addresses=set();current=h.r(0x4bdc38)
+    while current:live_addresses.add(current);current=h.r(current)
     for obj in objects:
+     if obj['address'] not in live_addresses or 'mesh' not in obj:continue
      ptr=obj['address'];transform=h.r(ptr+0x24)
      if transform and 0<h.r(transform)<=1024 and h.r(transform+4) and h.r(transform+8):rows[-1]['objectMeshes'].append({'address':ptr,'type':obj['type'],'transformAddress':transform,'rawAddress':h.r(transform+4),'projectedAddress':h.r(transform+8),'position':[h.r(transform+12+j*4) for j in range(3)],'rotation':[h.r(transform+24+j*4) for j in range(3)],'vertices':[[h.r(h.r(transform+4)+n*16+j*4) for j in range(4)] for n in range(h.r(transform))],'projected':[[h.r(h.r(transform+8)+n*16+j*4) for j in range(4)] for n in range(h.r(transform))]})
     from PIL import Image
+    original_links={};original_head=h.r(0x479f48)
+    if args.arena_raster_only:
+     arena_meshes=[m for m in rows[-1]['objectMeshes'] if m['type'] not in [0,2,5,8]];selected=[n for n in nodes if n['binding'] and any(m['projectedAddress']<=n['binding']['projectedAddress']<m['projectedAddress']+len(m['vertices'])*16 for m in arena_meshes)];rows[-1]['arenaDrawList']=[n['address'] for n in selected];h.w(0x479f48,selected[0]['address'] if selected else 0)
+     for i,n in enumerate(selected):original_links[n['address']]=h.r(n['address']);h.w(n['address'],selected[i+1]['address'] if i+1<len(selected) else 0)
     h.u.mem_write(0x4606f0,b'\0'*76800);h.reset_fpu();h.w(0x21f000,0x100010);h.u.reg_write(UC_X86_REG_ESP,0x21f000);h.u.emu_start(0x423b90,0x100010,count=100000000);assert h.u.reg_read(UC_X86_REG_EIP)==0x100010
+    for address,next_address in original_links.items():h.w(address,next_address)
+    h.w(0x479f48,original_head)
     pixels=bytes(h.u.mem_read(0x4606f0,76800));image=Image.frombytes('P',(320,240),pixels);image.putpalette([v for color in shade['palette'] for v in color]);image=image.transpose(Image.Transpose.FLIP_TOP_BOTTOM).convert('RGB');destination=args.output.with_suffix(f'.arena{arena}.tick{tick}.png');image.save(destination);index_destination=destination.with_suffix('.indices.bin');index_destination.write_bytes(pixels);rows[-1]['render']={'path':str(destination),'indexPath':str(index_destination),'indexSha256':hashlib.sha256(pixels).hexdigest(),'rgbSha256':hashlib.sha256(image.tobytes()).hexdigest(),'nonzeroPixels':sum(bool(v) for v in pixels),'rasterIntegerTableSha256':hashlib.sha256(bytes(h.u.mem_read(0x4deb30,8192))).hexdigest(),'rasterFloatTableSha256':hashlib.sha256(bytes(h.u.mem_read(0x4c72d0,8192))).hexdigest(),'scope':'Original draw-list traversal and raster callbacks with original-index bitmap bank and native shade tables; existing resource/HUD/platform boundaries remain.'}
    if args.trace_effects:
     extra=[];ptr=h.r(0x4bdc38)
@@ -146,7 +164,7 @@ for arena,entry in [(1,0x439820),(5,0x40c5a0),(8,0x420df0)]:
     rows[-1]['effects']=extra
    if args.stop_at_winner and sum(a is not None for a in actors)<=1:break
   print('completed',arena,character,len(rows),flush=True)
-  cases.append({'character':character,'initialSeed':args.seed,'roundCount':args.round_count,'stageTrace':stage_trace,'arena':arena,'objects':objects,**({'bitmapFiles':bitmap_files,'bitmapBankSha256':hashlib.sha256(args.bitmap_bank.read_bytes()).hexdigest() if args.bitmap_bank else None} if args.draw_list else {}),'randomCalls':initial_draws,'seed':initial_draws[-1]['seed'],'boundaries':boundaries,'rows':rows})
-report={'scope':__doc__,'configuration':{'ticks':args.ticks,'seed':args.seed,'input':args.input,'roundCount':args.round_count,'stopAtWinner':args.stop_at_winner,'drawList':args.draw_list},'executable_sha256':hashlib.sha256(exe.read_bytes()).hexdigest(),'arenas':cases};targets=[args.output] if args.output else [root/'analysis/native_scene_startup.json',root/'tests/fixtures/native-scene-startup.json']
+  cases.append({'character':character,'initialSeed':args.seed,'roundCount':args.round_count,'stageTrace':stage_trace,'arena':arena,'objects':objects,**({'initialDrawList':initial_draw_list,'bitmapFiles':bitmap_files,'bitmapBankSha256':hashlib.sha256(args.bitmap_bank.read_bytes()).hexdigest() if args.bitmap_bank else None} if args.draw_list else {}),'randomCalls':initial_draws,'seed':initial_draws[-1]['seed'],'boundaries':boundaries,'rows':rows})
+report={'scope':__doc__,'configuration':{'ticks':args.ticks,'seed':args.seed,'input':args.input,'roundCount':args.round_count,'stopAtWinner':args.stop_at_winner,'drawList':args.draw_list,**({'renderTicks':sorted(render_ticks),'arenaRasterOnly':args.arena_raster_only} if render_ticks else {})},'executable_sha256':hashlib.sha256(exe.read_bytes()).hexdigest(),'arenas':cases};targets=[args.output] if args.output else [root/'analysis/native_scene_startup.json',root/'tests/fixtures/native-scene-startup.json']
 for target in targets:target.write_text(json.dumps(report,separators=(',',':'))+'\n')
 print([{'arena':c['arena'],'objects':len(c['objects']),'draws':len(c['randomCalls'])} for c in cases])

@@ -365,3 +365,7 @@ The recovered browser quad/composition routines reproduce three original-code ar
 ## Native mesh binding foundation (v0.60.0)
 
 Native clipping/quad binding, sampled arena meshes and binding-time projected points now have direct original-code comparisons. The live game renderer has not yet adopted the full native mesh/depth path. This checkpoint adds verified infrastructure, with no change to gameplay tuning.
+
+## Live 4 Corners geometry (v0.61.0)
+
+4 Corners now uses the original floor/platform meshes, full native-index atlas, fixed-point quads and arena draw-list priority history.49 sampled live arena frames match original-code rasters, including rising/lowering pillars and moving cameras. Full player/effect/shadow composition still has gaps, and Bumpers/Trap Door live arena paths remain to be replaced. No physics, cooldown or strength tuning changed.

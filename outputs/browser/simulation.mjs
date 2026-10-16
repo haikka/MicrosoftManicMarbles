@@ -1,3 +1,4 @@
+import {nativeCornersDepthStart,nativeCornersDepthStep} from './corners-depth.mjs';
 /* Browser behavioral reconstruction. See FIDELITY.md for provenance and departures.
    Spatial state uses signed 16.16 integers; selected math/contact/AI helpers
    are native-backed translations. The whole x86 engine is not ported. */
@@ -36,6 +37,7 @@ export class World {
  constructor({arena=1,character=0,seed=1996,difficulty='normal',intro=false,roundCount=0,keyboardAssistance=true}={}){
   this.keyboardAssistance=keyboardAssistance;this.arena=Number(arena);this.aiHazardObjects=nativeInitialHazards(this.arena);this.seed=seed>>>0;this.difficulty=difficulty;this.tick=0;this.frameRandom=0;this.aiDuel={deadline:0,marked:false};this.nextObjectId=0;this.events=[];this.projectiles=[];this.glassShards=[];this.afterimages=[];this.captures=[];this.passiveEffects=[];this.effects=[];this.winner=null;this.finished=false;this.nuke=false;this.cameraShake={remaining:0,amplitude:0};this.nukeObject=null;this.tilt=0;this.tiltAngle=0;this.pendingTilt=0;this.deaths=[];this.door={angle:0,rawAngle:0,state:'opening',hold:0};this.glass=Array(8).fill(0);this.glassPanels=Array.from({length:8},(_,n)=>({x:(n-4)*Q,y:8*Q,normal:0x400000,damage:0,phase:0,step:0x4000,frameCount:4,active:true}));this.bumpers=[{x:0,y:fixed(-4)},{x:0,y:fixed(4)}];
   this.elevators=[[0,0],[5,5],[-5,5],[-5,-5],[5,-5]].map(([x,y])=>({x:fixed(x),y:fixed(y),height:0,target:0x24000,kind:-1,mode:'rising'}));
+  if(this.arena===5)this.cornersDepth=nativeCornersDepthStart();
   const ids=[character,...CHARACTER_IDS.filter(id=>id!==character)],spawn=ARENA_SPAWNS[this.arena];
   this.players=ids.map((id,slot)=>({slot,id,spec:CHARACTERS.find(c=>c.id===id),x:fixed(spawn[slot][0]),y:fixed(spawn[slot][1]),z:0,meshDiameter:0xe666,vx:0,vy:0,vz:0,alive:true,falling:false,radius:Math.round((0xe666-0x170a)/2),aim:slot%2?Math.PI:0,aimTarget:-1,heading:0,doorCounter:90,secondObjectId:null,chargeHeld:false,chargeActive:false,chargeAngle:0,motionCapped:true,cool:[0,0,0,0],defTime:0,offTime:0,enlarging:false,flattenActive:false,brakesActive:false,prev:blank(),input:blank(),phase:0,frame:0,deadCPU:{mask:0,deadline:30},ai:{state:'seek',until:0,target:-1,skill:4},captured:null,captureWarp:false,pending:{x:0,y:0,z:0},motion:{speed:0,dir:{x:0,y:0,z:0}},motionVelocity:{x:0,y:0,z:0},second:-1}));
   for(const p of this.players)p.z=this.floor(p.x,p.y)??0;
@@ -131,7 +133,7 @@ export class World {
   this.updateEffects();
   this.updateGlassShards();
   if(this.arena===8)this.updateDoor();
-  if(this.arena===5)this.updateElevators();
+  if(this.arena===5){this.updateElevators();nativeCornersDepthStep(this.cornersDepth,this.elevators);}
   if(this.arena===1)this.updateGlass();
   if(this.tick===3900){this.nukeObject={x:0,y:this.arena===8?4*Q:0,z:10*Q,amplitude:0x11a9};this.events.push({type:'soundLoop',name:'TICK',on:true});}
   this.updateNuke();

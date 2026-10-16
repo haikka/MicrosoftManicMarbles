@@ -1,0 +1,3 @@
+import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import {nativePriorityChange} from '../outputs/browser/draw-order.mjs';
+const fixture=JSON.parse(fs.readFileSync(new URL('./fixtures/native-draw-order.json',import.meta.url)));
+test('1024 original priority changes match unsigned order, retained neighbors and directional tie insertion',()=>{let count=0;for(const c of fixture.cases){const state={order:c.initialOrder.slice(),priorities:new Map(c.initialNodes.map(n=>[n.id,n.priority]))};for(const r of c.updates){nativePriorityChange(state,r.id,r.priority);assert.deepEqual(state.order,r.order,`case${count}`);count++;}}assert.equal(count,1024);});

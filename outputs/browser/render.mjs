@@ -1,3 +1,5 @@
+import {nativeCornersNodes} from './corners-geometry.mjs';
+import {nativeQuadPixels} from './quad-raster.mjs';
 import {SHADE_PALETTES,AFTERIMAGE_FRAME_OFFSETS} from './shade-data.mjs';
 import {nativeRgbaMask,nativeRgbaSprite,nativeRgbaWarp} from './indexed-effects.mjs';
 import {nativeSpritePriority} from './afterimages.mjs';
@@ -7,7 +9,7 @@ import {nativeProjectileFrame} from './ability-physics.mjs';
 import {nativeCos,nativeSin} from './fixed-math.mjs';
 import {nativeProject,nativePerspectiveFactor,nativePlayerQuad,nativeSpriteDisplayRect,NORMAL_CAMERA_MATRIX} from './camera.mjs';
 export class Renderer {
- constructor(canvas,images){this.canvas=canvas;this.c=canvas.getContext('2d',{alpha:false});this.images=images;this.cameraMatrix=NORMAL_CAMERA_MATRIX;this.masks=new Map();this.atlases=new Map();this.indexSources=new Map();this.paletteCaches=new Map();this.c.imageSmoothingEnabled=false;}
+ constructor(canvas,images){this.canvas=canvas;this.c=canvas.getContext('2d',{alpha:false});this.images=images;this.cameraMatrix=NORMAL_CAMERA_MATRIX;this.masks=new Map();this.atlases=new Map();this.indexSources=new Map();this.paletteCaches=new Map();this.arenaSources=new Map();this.c.imageSmoothingEnabled=false;}
  project(x,y,z=0){const p=nativeProject([Math.round(x*Q),Math.round(y*Q),Math.round(z*Q)],this.cameraMatrix);return {x:p[0]/Q,y:239-p[1]/Q,depth:p[2],s:nativePerspectiveFactor(p[2])/nativePerspectiveFactor(NORMAL_CAMERA_MATRIX[14])};}
  poly(points,fill,stroke){const c=this.c;c.beginPath();points.forEach((p,i)=>i?c.lineTo(p.x,p.y):c.moveTo(p.x,p.y));c.closePath();if(fill){c.fillStyle=fill;c.fill();}if(stroke){c.strokeStyle=stroke;c.lineWidth=.6;c.stroke();}}
  tri(image,p,uv){const c=this.c;const [a,b,d]=p,[u,v,w]=uv,den=u.x*(v.y-w.y)+v.x*(w.y-u.y)+w.x*(u.y-v.y);if(Math.abs(den)<.0001)return;
@@ -18,12 +20,15 @@ export class Renderer {
  height(world,x,y){if(world.arena===1)return Math.max(0,Math.abs(x)-4);if(world.arena===8)return x*world.tilt;return 0;}
  render(w){this.cameraMatrix=w.camera?.matrix??NORMAL_CAMERA_MATRIX;const c=this.c;c.setTransform(1,0,0,1,0,0);c.imageSmoothingEnabled=false;c.fillStyle='#000';c.fillRect(0,0,320,240);
   const ending=w.winnerPresentation;if(ending?.bitmapVisible){const index=ending.animationFrame;if(index>=0)c.drawImage(this.images[`winner${w.arena}_${ending.species}`],(index%8)*112,Math.floor(index/8)*112,112,112,ending.screenPosition[0]/Q,ending.screenPosition[1]/Q-1,112,112);return;}
+  const nativeCorners=w.arena===5&&(this.images.nativePlayfield5||this.arenaSources.has(5));
+  let wall;
+  if(!nativeCorners){
   const tex=this.images[`floor${w.arena}`];
   for(let y=-8;y<8;y+=2)for(let x=-8;x<8;x+=2){if(w.arena===8&&x>=-2&&x<2&&y>=-2&&y<2)continue;
    const coords=[[x,y],[x+2,y],[x+2,y+2],[x,y+2]],points=coords.map(([a,b])=>this.project(a,b,this.height(w,a,b))),uv=coords.map(([a,b])=>({x:(a+8)*16,y:(8-b)*16}));this.quad(tex,points,uv);
   }
   if(w.arena===8){const a=w.door.rawAngle/0x1000000*2*Math.PI;for(const sign of [-1,1]){const hinge=sign*2,inner=hinge-sign*2*Math.cos(a),z=-2*Math.sin(a);const coords=[[hinge,-2,0],[inner,-2,z],[inner,2,z],[hinge,2,0]];this.quad(tex,coords.map(([x,y,z])=>this.project(x,y,z+x*w.tilt)),[{x:(hinge+8)*16,y:160},{x:128,y:160},{x:128,y:96},{x:(hinge+8)*16,y:96}]);}}
-  const wall=(a,b,safe=true)=>{const za=this.height(w,...a),zb=this.height(w,...b);this.poly([this.project(...a,za),this.project(...b,zb),this.project(...b,zb+.32),this.project(...a,za+.32)],safe?'#467347':'#9b8122','#a9bd7a');};
+  wall=(a,b,safe=true)=>{const za=this.height(w,...a),zb=this.height(w,...b);this.poly([this.project(...a,za),this.project(...b,zb),this.project(...b,zb+.32),this.project(...a,za+.32)],safe?'#467347':'#9b8122','#a9bd7a');};
   // Rear rails sit behind rising platforms; foreground rails follow them.
   if(!w.nuke){if(w.arena===1)for(let x=-8;x<8;x+=2)wall([x,-8],[x+2,-8]);
    if(w.arena===5)wall([-6,-8],[6,-8]);
@@ -36,7 +41,8 @@ export class Renderer {
   if(!w.nuke){if(w.arena===1){for(let x=-8;x<-4;x+=2)wall([x,8],[x+2,8]);for(let x=4;x<8;x+=2)wall([x,8],[x+2,8]);}
    if(w.arena===5){wall([-6,8],[6,8]);wall([-8,-6],[-8,6]);wall([8,-6],[8,6]);}
    if(w.arena===8){wall([-8,-8],[-8,8]);wall([8,-8],[8,8]);}}
-  const items=[];
+  }
+  const items=nativeCorners?nativeCornersNodes(w).map(node=>({priority:node.priority,arenaQuad:node})):[];
   for(const p of w.players)if(p.alive){items.push({priority:p.drawPriority??nativeSpritePriority(p.y,p.z),draw:()=>this.player(p,w)});}
   if(w.arena===1){for(const b of w.bumpers)items.push({priority:nativeSpritePriority(b.y,0),draw:()=>{
    const ring=[[-.5,-1],[.5,-1],[1,-.5],[1,.5],[.5,1],[-.5,1],[-1,.5],[-1,-.5]];
@@ -47,7 +53,8 @@ export class Renderer {
   if(!ending)for(const image of w.afterimages??[])if(image.quad&&!image.removePending)items.push({priority:image.drawPriority,objectId:image.objectId,image});
   items.sort((a,b)=>a.priority-b.priority||(b.objectId??-1)-(a.objectId??-1));let ghosts=[];
   const flushGhosts=()=>{if(ghosts.length){this.afterimages(ghosts,w);ghosts=[];}};
-  for(const item of items){if(item.image)ghosts.push(item.image);else{flushGhosts();item.draw();}}flushGhosts();
+  let arenaQuads=[];const flushArena=()=>{if(arenaQuads.length){this.arenaQuads(arenaQuads,w);arenaQuads=[];}};
+  for(const item of items){if(item.arenaQuad){flushGhosts();arenaQuads.push(item.arenaQuad);}else if(item.image){flushArena();ghosts.push(item.image);}else{flushGhosts();flushArena();item.draw();}}flushGhosts();flushArena();
   if(w.nukeObject&&!w.nuke){const n=w.nukeObject,s=this.project(n.x/Q,n.y/Q,n.z/Q);c.strokeStyle='#ffe88a';c.lineWidth=2;c.beginPath();c.arc(s.x,s.y,Math.max(2,6*s.s),0,Math.PI*2);c.stroke();}
   for(const shot of w.projectiles)this.projectile(shot,w);
   if(w.arena===1){for(let i=0;i<8;i++)if(w.glassPanels[i].active){const x=i-4,points=[[x,8,0],[x+1,8,0],[x+1,8,1],[x,8,1]].map(v=>this.project(...v));this.poly(points,'#a7e0e333','#b2e6e6');if((w.glassPanels[i].phase>>16)>0){c.strokeStyle='#e6ffff';c.beginPath();c.moveTo(points[0].x,points[0].y);c.lineTo(points[2].x,points[2].y);c.stroke();}}}
@@ -58,6 +65,12 @@ export class Renderer {
   if(ending)return;
   c.fillStyle='#000a';c.fillRect(0,0,320,18);c.font='bold 9px monospace';c.textBaseline='middle';c.fillStyle='#dfd7b5';c.textAlign='left';c.fillText({1:'BUMPERS',5:'4 CORNERS',8:'TRAP DOOR'}[w.arena],7,9);c.textAlign='right';c.fillText(`${w.players.filter(p=>p.alive).length} MARBLES LEFT`,313,9);
   if(w.tick<180){c.textAlign='center';c.fillStyle='#f5e6a8';c.font='8px monospace';c.fillText('HAZARDS WAKING UP',160,227);}
+ }
+ arenaQuads(nodes,w){
+  let source=this.arenaSources.get(w.arena);if(!source){const image=this.images[`nativePlayfield${w.arena}`],canvas=document.createElement('canvas');canvas.width=image.width;canvas.height=image.height;const context=canvas.getContext('2d');context.drawImage(image,0,0);const rgba=context.getImageData(0,0,image.width,image.height).data;source=Uint8Array.from({length:image.width*image.height},(_,i)=>rgba[i*4]);this.arenaSources.set(w.arena,source);}
+  const pixels=this.c.getImageData(0,0,320,240),palette=SHADE_PALETTES[w.arena].palette;
+  for(const node of nodes){if(node.flags&0x80000000)continue;nativeQuadPixels({quad:node.quad,uv:node.uv,strideLog2:node.strideLog2,offset:node.sourceOffset},(destination,index)=>{const color=palette[source[index]??0],d=destination*4;pixels.data[d]=color[0];pixels.data[d+1]=color[1];pixels.data[d+2]=color[2];});}
+  this.c.putImageData(pixels,0,0);
  }
  afterimages(images,w){
   const shade=SHADE_PALETTES[w.arena];if(!shade)return;
