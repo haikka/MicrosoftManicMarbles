@@ -390,6 +390,7 @@ export class World {
    if(this.arena===5)for(const e of this.elevators){const result=nativePlatformProjectile({species:{spit:0x102,bubble:0x1be,milk:0x1bc}[shot.kind],position:[shot.x,shot.y,shot.z],direction:[shot.dx,shot.dy,shot.dz??0],diameter:Math.round(shot.radius*2)},e,this.tick,shot.angle,shot.target);[shot.x,shot.y,shot.z]=result.position;[shot.dx,shot.dy,shot.dz]=result.direction;shot.angle=result.angle;shot.target=result.target;if(result.lower){e.mode='lowering';this.event('ELEVDOWN');}if(result.remove){shot.life=0;shot.removePending=true;continue shots;}}
 
    if(this.arena===1)for(const bumper of this.bumpers){const result=nativeBumperProjectile({species:{spit:0x102,bubble:0x1be,milk:0x1bc}[shot.kind],diameter:Math.round(shot.radius*2),position:[shot.x,shot.y,shot.z],velocity:motion.velocity},{...bumper,diameter:2*Q});[shot.x,shot.y,shot.z]=result.position;if(result.remove)shot.removePending=true;}
+   if(shot.kind==='bubble')shot.visualQuad=nativePlayerQuad([shot.x,shot.y,shot.z],0x9999,this.camera.matrix);
    const floor=this.floor(shot.x,shot.y);
    if(nativeBoundaryMask(this.arena,shot.x,shot.y,Math.round(shot.radius*2))&255)shot.removePending=true;
    if(shot.kind==='spit'){shot.pending[2]+=GRAVITY/2;if(floor!==null&&shot.z<floor)shot.removePending=true;}

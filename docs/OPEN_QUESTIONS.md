@@ -1,6 +1,6 @@
 # Open questions and targeted experiments
 
-## Current unresolved work — v0.56.0
+## Current unresolved work — v0.57.0
 
 The historical queue below records the investigation over time. Use this current table for outstanding scope. Native callback agreement is finite evidence, not whole-program equivalence.
 
@@ -9,7 +9,7 @@ The historical queue below records the investigation over time. Use this current
 | Physics, collisions and abilities | Twelve longer scripted scenes /11,935 updates and twelve mixed-input scenes /10,594 updates now match sampled physics, counters, temporary forces, AI, RNG and camera. Rare combinations and arbitrary input remain unproven. | Extend to additional seeds/input profiles, overlapping attachments and controller transitions; all four species now have the first mixed-input comparison. Retain original strengths/timings unless a specific divergence is proven. |
 | Object scheduling | Cached-next birth, shared effects, passive nodes and finite arena traces are verified; full decorative/winner scheduling and arbitrary deletion/reprioritization are incomplete. | Execute original manager loops with additional actual constructors and trace life, priority, copied projection and RNG consumption. |
 | AI | Original normal decisions match isolated polls and combined scenes. Easy/Hard and neutral human aiming assistance remain adaptations. Rare combined transitions remain unproven. | Compare additional finite native scene traces; record the assistance mode explicitly. Do not retune AI weights without evidence. |
-| Rendering | Primary raster, roster-dependent bitmap remapping, charge afterimages and captured-character sine warp are integrated. Flying bubble projection/warp, other special flags, glass-chip pixels, full mesh raster/depth sorting and winner secondary objects remain incomplete. | Recover actual projectile/auxiliary rectangles and flags, glass destination remaps and native draw-list composition using isolated rasters plus scene traces. See CAPTURE_WARP_FIDELITY.md. |
+| Rendering | Primary raster, roster-dependent bitmap remapping, charge afterimages, captured-character sine warp and flying-bubble cached projection/warp are integrated. Other special flags, planar spit/milk rasterization, projectile depth composition, glass-chip pixels, full mesh raster/depth sorting and winner secondary objects remain incomplete. | Recover actual projectile/auxiliary rectangles and flags, glass destination remaps and native draw-list composition using isolated rasters plus scene traces. See BUBBLE_FLIGHT_FIDELITY.md. |
 | Rules/UI | Team/tournament/high-score trial gates and rare simultaneous-death/draw paths remain partial. | Trace reachable controller/menu callbacks with controlled survivors and original trial flags; leftover assets do not establish available retail content. |
 | Audio | Mapped music and sampled sound requests do not establish original mixing, buffer allocation or every rare cue. | Inspect remaining DirectSound setup/call sites; compare original recordings when a working runtime is available. |
 | Runtime cadence | Browser36Hz remains provisional. Local Wine startup failed at Mach bootstrap registration; original Windows gameplay has not run. | Run the preserved original on a suitable Windows/Wine/VM host and measure updates, input latency and presentation against wall time. See RUNTIME_FEASIBILITY.md. |
@@ -193,3 +193,7 @@ Directional temporary acceleration now precedes abilities as in0x415a60. Held fl
 ## v0.56.0 non-solid hazards and spit target state
 
 Flattened Wiggly now bypasses bumper/glass/platform-side contacts as original dispatcher0x421d10 requires. Wiggly spit no longer incorrectly sets the charge target-lock flag or creates extra charge afterimages/shared-projection changes.24 native dispatcher cases and10,594 mixed-input scene updates across all four species support these corrections, with explicit checks of capture and target flags. See NONSOLID_HAZARD_FIDELITY.md. Flying-bubble rectangle recovery now has160 native cases but is not yet integrated. Goal remains active.
+
+## v0.57.0 flying bubble follow-up
+
+The previously identified bubble rectangle/shader gap is now integrated, with216 native flight callbacks and168 actual projections. See BUBBLE_FLIGHT_FIDELITY.md for the remaining hazard/presentation scheduling boundaries. Goal remains active.

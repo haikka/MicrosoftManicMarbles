@@ -69,13 +69,14 @@ export class Renderer {
   }
   if(changed)this.c.putImageData(pixels,0,0);
  }
- projectile(shot,w){const creator=w.players[shot.creator??shot.owner],image=this.images[`char${w.arena}_${creator?.id}`];if(!image)return;const frame=nativeProjectileFrame(shot.kind,shot.age??0),fx=(frame%12)*56,fy=Math.floor(frame/12)*56,x=shot.x/Q,y=shot.y/Q,z=shot.z/Q;
-  if(shot.kind==='bubble'){const s=this.project(x,y,z+.3),size=Math.max(1,this.project(x+.6,y,z).x-s.x);this.c.drawImage(image,fx,fy,56,56,s.x-size/2,s.y-size/2,size,size);return;}
+ projectile(shot,w){const creator=w.players[shot.creator??shot.owner];if(!creator)return;const frame=nativeProjectileFrame(shot.kind,shot.age??0);
+  if(shot.kind==='bubble'){if(shot.visualQuad)this.primarySprite({id:creator.id},w,frame,shot.visualQuad,true);return;}
+  const image=this.images[`char${w.arena}_${creator.id}`];if(!image)return;const fx=(frame%12)*56,fy=Math.floor(frame/12)*56,x=shot.x/Q,y=shot.y/Q,z=shot.z/Q;
   // Spit and milk share the original raw0.9-square XY mesh, rotated by stored heading.
   const co=nativeCos(shot.angle)/Q,si=nativeSin(shot.angle)/Q,points=[[-.45,.45],[.45,.45],[.45,-.45],[-.45,-.45]].map(([a,b])=>this.project(x+a*co-b*si,y+a*si+b*co,z));
   this.quad(image,points,[{x:fx,y:fy+55},{x:fx+55,y:fy+55},{x:fx+55,y:fy},{x:fx,y:fy}]);
  }
- primarySprite(p,w,frame,quad){
+ primarySprite(p,w,frame,quad,warp=p.captureWarp&&!w.winnerPresentation){
   const offset=AFTERIMAGE_FRAME_OFFSETS[p.id]?.[frame];if(offset===null||offset===undefined)return;
   const roster=w.players.map(player=>player.id),rosterKey=`${w.arena}:${roster.join(',')}`;
   let atlases=this.atlases.get(rosterKey);if(!atlases){
@@ -83,7 +84,7 @@ export class Renderer {
    atlases=nativeRosterAtlases(w.arena,roster,SHADE_PALETTES[w.arena].palette,this.indexSources);this.atlases.set(rosterKey,atlases);
   }
   const source=atlases.get(p.id);
-  const pixels=this.c.getImageData(0,0,320,240),geometry={quad,...p.visual,stride:512,offset,flags:4};if(p.captureWarp&&!w.winnerPresentation)nativeRgbaWarp(pixels.data,source,geometry,w.tick);else nativeRgbaSprite(pixels.data,source,geometry);this.c.putImageData(pixels,0,0);
+  const pixels=this.c.getImageData(0,0,320,240),geometry={quad,...p.visual,stride:512,offset,flags:4};if(warp)nativeRgbaWarp(pixels.data,source,geometry,w.tick);else nativeRgbaSprite(pixels.data,source,geometry);this.c.putImageData(pixels,0,0);
  }
  player(p,w){const c=this.c,floor=w.floor(p.x,p.y)??-1,ground=this.project(p.x/Q,p.y/Q,floor/Q),s=this.project(p.x/Q,p.y/Q,p.z/Q),quad=p.visual?.quad??nativePlayerQuad([p.x,p.y,p.z],p.flatten?.meshDiameter??p.meshDiameter??0xe666,this.cameraMatrix),rect=nativeSpriteDisplayRect(quad,p.visual),size=rect[2],spriteHeight=rect[3];
   if(!p.falling&&!p.flatten&&!w.winnerPresentation){c.fillStyle='#0007';c.beginPath();c.ellipse(ground.x,ground.y,Math.max(2,size*.44),Math.max(1,size*.18),0,0,Math.PI*2);c.fill();}
