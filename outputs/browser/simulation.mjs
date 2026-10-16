@@ -186,18 +186,18 @@ export class World {
   p.animationJump=false;this.syncMotion(p);const i=p.input,s=stat(p),previousDefTime=p.defTime,impulse=p.pending;p.pending={x:0,y:0,z:0};let ground=this.floor(p.x,p.y,p.radius);const inputFloor=p.forcedFloor??p.surfaceFloor??ground,grounded=inputFloor!==null&&p.z<=inputFloor+0x3333;p.surfaceFloor=ground;let defenseStarted=false;
   if(this.controlsEnabled){p.chargeActive=false;for(let j=0;j<4;j++)p.cool[j]=Math.max(0,p.cool[j]-1);p.defTime=Math.max(0,p.defTime-1);p.offTime=Math.max(0,p.offTime-1);
    if(previousDefTime>0&&p.defTime===0){if(p.id===0)this.closeFlatten(p);if(p.id===5){p.radius=0xe666/2;p.cool[2]=Math.min(p.cool[2],s[14]-s[15]);}}
-   if(p.prev.jump&&!i.jump){p.cool[1]=Math.min(p.cool[1],s[10]-s[11]);if(p.cool[1]<s[10]-10&&p.motion.dir.z>0)p.motion.dir.z=0;}
-   if(p.prev.offense&&!i.offense){if(p.id!==8)p.cool[2]=Math.min(p.cool[2],s[14]-s[15]);p.offTime=0;if(p.id===8)p.milkActive=false;}
-   if(p.prev.defense&&!i.defense){p.defTime=0;if(p.id===0)this.closeFlatten(p);if(p.id===5)p.radius=0xe666/2;if(p.id===5)p.cool[2]=Math.min(p.cool[2],s[14]-s[15]);if(p.id===0||p.id===2)p.cool[3]=Math.min(p.cool[3],s[18]-s[19]);if(p.id===8){p.brakesActive=false;p.cool[1]=Math.min(p.cool[1],s[10]-s[11]);}}
    if(i.charge&&p.cool[0]===0){this.aimAt(p,i);p.chargeAngle=p.aimRaw??radiansToTurn(p.aim);p.chargeHeld=true;}
    if(!i.charge&&p.prev.charge&&p.cool[0]===0){p.chargeHeld=false;p.motion.speed=s[5];p.motion.dir.x=nativeCos(p.chargeAngle);p.motion.dir.y=nativeSin(p.chargeAngle);p.cool[0]=s[6];p.chargeActive=true;this.event('CHARGE');}
    else if(p.cool[0]>0&&!(p.prev.charge&&!i.charge)){if(s[6]-p.cool[0]>s[7])p.aimLocked=false;if((this.tick&1)===0&&(p.aimLocked??p.aimTarget>=0)&&s[6]-p.cool[0]<=s[7])this.afterimages.push(nativeAfterimageBirth(p,this.nextObjectId++,this.tick+(this.spawnDeferred?1:0)));const target=this.players[p.aimHandle??(p.aimTarget>=0?p.aimTarget:0)],bearing=target?.alive&&target!==p?nativeHeading(target.x-p.x,target.y-p.y):null,current=p.heading,tracking=nativeChargeTracking(current,bearing,p.cool[0],s[6],s[7]);p.chargeActive=tracking.active;p.cool[0]=tracking.remaining;if(bearing!==null&&tracking.active){p.motion.speed=s[5];if(tracking.angle!==null){p.motion.dir.x=nativeCos(tracking.angle);p.motion.dir.y=nativeSin(tracking.angle);}}}
+   if(p.prev.jump&&!i.jump){p.cool[1]=Math.min(p.cool[1],s[10]-s[11]);if(p.cool[1]<s[10]-10&&p.motion.dir.z>0)p.motion.dir.z=0;}
    if(i.jump&&!p.prev.jump&&p.cool[1]===0&&grounded){impulse.z+=s[9];p.cool[1]=s[10];p.animationJump=true;this.event('JUMP');}
+   if(p.prev.offense&&!i.offense){if(p.id!==8)p.cool[2]=Math.min(p.cool[2],s[14]-s[15]);p.offTime=0;if(p.id===8)p.milkActive=false;}
    if(i.offense&&!p.prev.offense&&p.cool[2]===0){this.aimAt(p,i,'offense');if(this.offense(p)!==false)p.cool[2]=s[14];}
-   if(i.defense&&!p.prev.defense&&p.cool[3]===0){defenseStarted=true;p.cool[3]=s[18];p.defTime=s[19];if(p.id===0){p.spriteLowPriority=10;p.flattenActive=true;p.flatten={phase:0,closing:false,solid:true,meshDiameter:0xe666};impulse.x=impulse.y=0;p.motion.dir.x=p.motion.dir.y=0;}if(p.id===2){p.enlarging=true;p.motion.speed-=Math.trunc(p.motion.speed/4);}if(p.id===8)p.brakesActive=true;this.event({0:'FLATTEN',2:'BIG',5:'SHIELD',8:'BRAKES'}[p.id]);}
-   if(p.id===0&&i.defense&&p.cool[3]>0&&!p.flatten?.closing){p.motion.dir.x=p.motion.dir.y=0;p.flattenActive=true;if(p.cool[3]===s[18]-s[19])this.closeFlatten(p);}
    if(p.id===8&&i.offense&&p.cool[2]>0&&p.cool[2]<s[14]-s[15])p.milkActive=false;
    if(p.id===2&&p.cool[2]>0&&p.cool[2]>=s[14]-s[15]&&i.offense){this.aimAt(p,i,'offense');this.scream(p);}
+   if(p.prev.defense&&!i.defense){p.defTime=0;if(p.id===0)this.closeFlatten(p);if(p.id===5)p.radius=0xe666/2;if(p.id===5)p.cool[2]=Math.min(p.cool[2],s[14]-s[15]);if(p.id===0||p.id===2)p.cool[3]=Math.min(p.cool[3],s[18]-s[19]);if(p.id===8){p.brakesActive=false;p.cool[1]=Math.min(p.cool[1],s[10]-s[11]);}}
+   if(i.defense&&!p.prev.defense&&p.cool[3]===0){defenseStarted=true;p.cool[3]=s[18];p.defTime=s[19];if(p.id===0){p.spriteLowPriority=10;p.flattenActive=true;p.flatten={phase:0,closing:false,solid:true,meshDiameter:0xe666};impulse.x=impulse.y=0;p.motion.dir.x=p.motion.dir.y=0;}if(p.id===2){p.enlarging=true;p.motion.speed-=Math.trunc(p.motion.speed/4);}if(p.id===8)p.brakesActive=true;this.event({0:'FLATTEN',2:'BIG',5:'SHIELD',8:'BRAKES'}[p.id]);}
+   if(p.id===0&&i.defense&&p.cool[3]>0&&!p.flatten?.closing){p.motion.dir.x=p.motion.dir.y=0;p.flattenActive=true;if(p.cool[3]===s[18]-s[19])this.closeFlatten(p);}
   }
   p.drawPriority=nativeSpritePriority(p.y,p.z,p.spriteLowPriority??0x3c);
   this.animate(p);this.updateFlattenAnimation(p);

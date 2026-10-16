@@ -2,11 +2,12 @@ import {SHADE_PALETTES,AFTERIMAGE_FRAME_OFFSETS} from './shade-data.mjs';
 import {nativeRgbaMask,nativeRgbaSprite} from './indexed-effects.mjs';
 import {nativeSpritePriority} from './afterimages.mjs';
 import {Q} from './simulation.mjs';
+import {nativeRosterAtlases} from './roster-palettes.mjs';
 import {nativeProjectileFrame} from './ability-physics.mjs';
 import {nativeCos,nativeSin} from './fixed-math.mjs';
 import {nativeProject,nativePerspectiveFactor,nativePlayerQuad,nativeSpriteDisplayRect,NORMAL_CAMERA_MATRIX} from './camera.mjs';
 export class Renderer {
- constructor(canvas,images){this.canvas=canvas;this.c=canvas.getContext('2d',{alpha:false});this.images=images;this.cameraMatrix=NORMAL_CAMERA_MATRIX;this.masks=new Map();this.atlases=new Map();this.paletteCaches=new Map();this.c.imageSmoothingEnabled=false;}
+ constructor(canvas,images){this.canvas=canvas;this.c=canvas.getContext('2d',{alpha:false});this.images=images;this.cameraMatrix=NORMAL_CAMERA_MATRIX;this.masks=new Map();this.atlases=new Map();this.indexSources=new Map();this.paletteCaches=new Map();this.c.imageSmoothingEnabled=false;}
  project(x,y,z=0){const p=nativeProject([Math.round(x*Q),Math.round(y*Q),Math.round(z*Q)],this.cameraMatrix);return {x:p[0]/Q,y:239-p[1]/Q,depth:p[2],s:nativePerspectiveFactor(p[2])/nativePerspectiveFactor(NORMAL_CAMERA_MATRIX[14])};}
  poly(points,fill,stroke){const c=this.c;c.beginPath();points.forEach((p,i)=>i?c.lineTo(p.x,p.y):c.moveTo(p.x,p.y));c.closePath();if(fill){c.fillStyle=fill;c.fill();}if(stroke){c.strokeStyle=stroke;c.lineWidth=.6;c.stroke();}}
  tri(image,p,uv){const c=this.c;const [a,b,d]=p,[u,v,w]=uv,den=u.x*(v.y-w.y)+v.x*(w.y-u.y)+w.x*(u.y-v.y);if(Math.abs(den)<.0001)return;
@@ -75,8 +76,13 @@ export class Renderer {
   this.quad(image,points,[{x:fx,y:fy+55},{x:fx+55,y:fy+55},{x:fx+55,y:fy},{x:fx,y:fy}]);
  }
  primarySprite(p,w,frame,quad){
-  const key=`${w.arena}_${p.id}`,offset=AFTERIMAGE_FRAME_OFFSETS[p.id]?.[frame];if(offset===null||offset===undefined)return;
-  let source=this.atlases.get(key);if(!source){const image=this.images[`atlas${key}`];if(!image)return;const canvas=document.createElement('canvas');canvas.width=image.width;canvas.height=image.height;const context=canvas.getContext('2d');context.drawImage(image,0,0);source=context.getImageData(0,0,image.width,image.height).data;this.atlases.set(key,source);}
+  const offset=AFTERIMAGE_FRAME_OFFSETS[p.id]?.[frame];if(offset===null||offset===undefined)return;
+  const roster=w.players.map(player=>player.id),rosterKey=`${w.arena}:${roster.join(',')}`;
+  let atlases=this.atlases.get(rosterKey);if(!atlases){
+   for(const species of roster)if(!this.indexSources.has(species)){const image=this.images[`indices${species}`];if(!image)return;const canvas=document.createElement('canvas');canvas.width=image.width;canvas.height=image.height;const context=canvas.getContext('2d');context.drawImage(image,0,0);const rgba=context.getImageData(0,0,image.width,image.height).data;this.indexSources.set(species,Uint8Array.from({length:image.width*image.height},(_,i)=>rgba[i*4]));}
+   atlases=nativeRosterAtlases(w.arena,roster,SHADE_PALETTES[w.arena].palette,this.indexSources);this.atlases.set(rosterKey,atlases);
+  }
+  const source=atlases.get(p.id);
   const pixels=this.c.getImageData(0,0,320,240);nativeRgbaSprite(pixels.data,source,{quad,...p.visual,stride:512,offset,flags:4});this.c.putImageData(pixels,0,0);
  }
  player(p,w){const c=this.c,floor=w.floor(p.x,p.y)??-1,ground=this.project(p.x/Q,p.y/Q,floor/Q),s=this.project(p.x/Q,p.y/Q,p.z/Q),quad=p.visual?.quad??nativePlayerQuad([p.x,p.y,p.z],p.flatten?.meshDiameter??p.meshDiameter??0xe666,this.cameraMatrix),rect=nativeSpriteDisplayRect(quad,p.visual),size=rect[2],spriteHeight=rect[3];

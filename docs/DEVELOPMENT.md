@@ -180,3 +180,9 @@ Native destination-remap experiments now verify all49,920 arena shade-table entr
 Ordinary charge afterimages now draw through native mask sampling and arena palette remaps, retaining copied source frame/rectangle/scales and original depth keys.64 births/1,088 updates,128 depth calls and147 rasters support the implementation; RGB canvas quantization and remaining mesh/auxiliary/winner/glass limits are documented in AFTERIMAGE_RENDER_FIDELITY.md. Goal remains active.
 
 Primary transparent sprite sampling/native atlas rows are also recovered in v0.52.0:27 fixed-order bitmap loads,138 actual-sprite RGBA rasters and147 synthetic primary rasters match. See PRIMARY_SPRITE_RASTER_FIDELITY.md. Remaining concrete work: roster-dependent RGB555 cache colors, capture/special shaders, glass pixels, complete draw-list/mesh composition and winner ghosts.
+
+## v0.53.0 roster palette correction
+
+Primary character colors now use the original playfield → slot sheet/icon RGB555-cache load order. All48 full RGBA atlases match original instructions across four human-first rosters and three arenas; browser source-index decoding and renderer hashes also match. See ROSTER_PALETTE_FIDELITY.md. Milk cooldown/force and winner duration were rechecked without retuning. Remaining recoverable work includes further complete-scene input/seed comparisons, projectile/capture/special shaders, glass pixels, full mesh/depth composition and winner secondary scheduling. Earlier roster-color gaps above are now resolved for primary sheets. Goal remains active.
+
+Simultaneous controls follow-up: native action order is charge → jump → offense → defense. Releasing Pete’s brakes while starting a jump now retains the original40-update jump counter instead of60. Eight new sequences/192 native callbacks and5,085 additional later-round Pete/Schreck scene updates support the correction. See SIMULTANEOUS_CONTROLS_FIDELITY.md.

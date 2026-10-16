@@ -1,0 +1,286 @@
+[
+  {
+    "human": 0,
+    "roster": [
+      0,
+      2,
+      5,
+      8
+    ],
+    "atlases": [
+      {
+        "arena": 1,
+        "species": 0,
+        "rgbaSha256": "b992e0d2db711fc33b4bb0ff4a1c41c0015786492ee1dbca04d606c53e8ce65e"
+      },
+      {
+        "arena": 1,
+        "species": 2,
+        "rgbaSha256": "21fdf4f649505e4c4a0e4387a378343434c243f377e37a2037e857fbd9927c19"
+      },
+      {
+        "arena": 1,
+        "species": 5,
+        "rgbaSha256": "3a41e54aee8ab367e24a89c747f66ba8376c701e9d00d3b7ac6ccc0f2b75b4c9"
+      },
+      {
+        "arena": 1,
+        "species": 8,
+        "rgbaSha256": "e49cdebc39096e91245a4a096783fd3fec39754de191446d607b5cbdc247c445"
+      },
+      {
+        "arena": 5,
+        "species": 0,
+        "rgbaSha256": "7b5b7ec230b1455645bb62770c780d81ec84bb3b0f2a6cf6ba11493c33629e45"
+      },
+      {
+        "arena": 5,
+        "species": 2,
+        "rgbaSha256": "0e49cc4aacaa30b10a704a6031a941044ff2ceee3f1177bc6c39be3d8dfa2972"
+      },
+      {
+        "arena": 5,
+        "species": 5,
+        "rgbaSha256": "6520d676f2efbd5f8a930a3efa7c5381fe4a45217a020990b7d57fe3f7800626"
+      },
+      {
+        "arena": 5,
+        "species": 8,
+        "rgbaSha256": "03152b92a1fe464847d38f6abe0ae62dc3ff1c163bb70e5708d76f96d1513269"
+      },
+      {
+        "arena": 8,
+        "species": 0,
+        "rgbaSha256": "924d95f26e5b84e22c18d258e6b3274025bb498f1ec5e8349dcbbc7b2cbbe9cd"
+      },
+      {
+        "arena": 8,
+        "species": 2,
+        "rgbaSha256": "2b58efe0b0d6176bc9bc1241049da6aef28b8a124c1c574167e23b01a28e4026"
+      },
+      {
+        "arena": 8,
+        "species": 5,
+        "rgbaSha256": "90bd130cbf34c0702dc0b5df018b5d1a15a61cada7baf86848743b0f7bc3c885"
+      },
+      {
+        "arena": 8,
+        "species": 8,
+        "rgbaSha256": "a99f3f36692c80fdb62ceb80c4619412bbedfc2b911a9ade5f0e4757924e0fc8"
+      }
+    ]
+  },
+  {
+    "human": 2,
+    "roster": [
+      2,
+      0,
+      5,
+      8
+    ],
+    "atlases": [
+      {
+        "arena": 1,
+        "species": 2,
+        "rgbaSha256": "21fdf4f649505e4c4a0e4387a378343434c243f377e37a2037e857fbd9927c19"
+      },
+      {
+        "arena": 1,
+        "species": 0,
+        "rgbaSha256": "b3ea5775ecb2be819d876879869d0238f7eecb8437d01b9c6bf980240ab7a31f"
+      },
+      {
+        "arena": 1,
+        "species": 5,
+        "rgbaSha256": "50a020e94d9f5d70acf6c51ce05435520c10986cc99fad9ec2c176da38df92d0"
+      },
+      {
+        "arena": 1,
+        "species": 8,
+        "rgbaSha256": "e49cdebc39096e91245a4a096783fd3fec39754de191446d607b5cbdc247c445"
+      },
+      {
+        "arena": 5,
+        "species": 2,
+        "rgbaSha256": "1e541b182cca080b7198e2c36edf09f5f1f5e632ec87492d432e332dfcd8468d"
+      },
+      {
+        "arena": 5,
+        "species": 0,
+        "rgbaSha256": "af094984f697146b20baa0dd2e1c250ca041f47daf0d600155344696aec674ec"
+      },
+      {
+        "arena": 5,
+        "species": 5,
+        "rgbaSha256": "b23bd400aaf44e76456329d4aee3832e3044fea09082e3d545ee5d0daa6d1caa"
+      },
+      {
+        "arena": 5,
+        "species": 8,
+        "rgbaSha256": "763e077f6d3660633f00d6839e19ca418e141f14cfe6f2fb1c354bd80b185be1"
+      },
+      {
+        "arena": 8,
+        "species": 2,
+        "rgbaSha256": "2b58efe0b0d6176bc9bc1241049da6aef28b8a124c1c574167e23b01a28e4026"
+      },
+      {
+        "arena": 8,
+        "species": 0,
+        "rgbaSha256": "d4758c9b91981944fbf5d9075448fae4f91b46fb0d2b626c9e063e0990103c5b"
+      },
+      {
+        "arena": 8,
+        "species": 5,
+        "rgbaSha256": "7dea32c15bf11aca26d0145eb099990fe71fe5694b0ccf83dfe61d50a4e16555"
+      },
+      {
+        "arena": 8,
+        "species": 8,
+        "rgbaSha256": "a99f3f36692c80fdb62ceb80c4619412bbedfc2b911a9ade5f0e4757924e0fc8"
+      }
+    ]
+  },
+  {
+    "human": 5,
+    "roster": [
+      5,
+      0,
+      2,
+      8
+    ],
+    "atlases": [
+      {
+        "arena": 1,
+        "species": 5,
+        "rgbaSha256": "552d1282ef1452027272c517331e30df50bb13e1451297066edec1598797d1d7"
+      },
+      {
+        "arena": 1,
+        "species": 0,
+        "rgbaSha256": "387d9b09c3496a1bd070e26434e05962547b52fa9a1466770875f430bec1a192"
+      },
+      {
+        "arena": 1,
+        "species": 2,
+        "rgbaSha256": "3ce5f89b34b8ed8ebe1430f7187e6cac97b7be4aace7e07776dd4f56318ec480"
+      },
+      {
+        "arena": 1,
+        "species": 8,
+        "rgbaSha256": "e49cdebc39096e91245a4a096783fd3fec39754de191446d607b5cbdc247c445"
+      },
+      {
+        "arena": 5,
+        "species": 5,
+        "rgbaSha256": "217d2efe928e24d759b47dafd7ac5e9a49da561aceef520db81af7a490611e95"
+      },
+      {
+        "arena": 5,
+        "species": 0,
+        "rgbaSha256": "9ba84dfe700c6206468d366f5f00ce182109f7ce98762055d11c6322b521c842"
+      },
+      {
+        "arena": 5,
+        "species": 2,
+        "rgbaSha256": "9002e29b5d5c848fd3ad0800c66681f5ef2c3f1a1001902173f1a447df4d7582"
+      },
+      {
+        "arena": 5,
+        "species": 8,
+        "rgbaSha256": "a06311f71ef990c5e9c7c24f312eb821eb0cbd5c11c2f16de4c335465b79bfef"
+      },
+      {
+        "arena": 8,
+        "species": 5,
+        "rgbaSha256": "42b2778cf727ec9a232a35821c073b75fdb9c5ed19e412831522543639ca0300"
+      },
+      {
+        "arena": 8,
+        "species": 0,
+        "rgbaSha256": "4e64eef0659e1da182eb31480201eb38c658add975ea5be746ba5d00472845de"
+      },
+      {
+        "arena": 8,
+        "species": 2,
+        "rgbaSha256": "72df8e0815471ee6f7a26d75a308122a947b7f9854dfc94dfbd847f3c57e2eb0"
+      },
+      {
+        "arena": 8,
+        "species": 8,
+        "rgbaSha256": "7be9a1363c0fa52c975c9607dc526fd6feeb29012c056c708060d9ad6f9dc369"
+      }
+    ]
+  },
+  {
+    "human": 8,
+    "roster": [
+      8,
+      0,
+      2,
+      5
+    ],
+    "atlases": [
+      {
+        "arena": 1,
+        "species": 8,
+        "rgbaSha256": "018ff7a956fd4b177a1d2faaa1c2b4617432239858bd7d275bedd9ee45b77711"
+      },
+      {
+        "arena": 1,
+        "species": 0,
+        "rgbaSha256": "3311eacd968e4fa0ee736b201e2eeb6862ab1ef14f1eb8c23178b03ecf735551"
+      },
+      {
+        "arena": 1,
+        "species": 2,
+        "rgbaSha256": "21fdf4f649505e4c4a0e4387a378343434c243f377e37a2037e857fbd9927c19"
+      },
+      {
+        "arena": 1,
+        "species": 5,
+        "rgbaSha256": "432db5c9f62a1fafca04be4e8d51e9ee776d6ae080ee7c55b836f5136ca1006c"
+      },
+      {
+        "arena": 5,
+        "species": 8,
+        "rgbaSha256": "9b77f19e09aeaaf4f952d44ac882a036534d71f240b0b681e7f9f41be258f2c8"
+      },
+      {
+        "arena": 5,
+        "species": 0,
+        "rgbaSha256": "16a9e13d344982758d14a0c083c2d31dec31dda32a2e0c7ef1f6a59264064f75"
+      },
+      {
+        "arena": 5,
+        "species": 2,
+        "rgbaSha256": "ea01ee76799261208cccb784801ec4a8b412864fd199873f4f1e2b1a04b0f17a"
+      },
+      {
+        "arena": 5,
+        "species": 5,
+        "rgbaSha256": "41048176c81f71c2bc4211c4709a5fe05d604cf346540084e3061a5514afaa6f"
+      },
+      {
+        "arena": 8,
+        "species": 8,
+        "rgbaSha256": "2df185f03cc4c5357aaab0f3ebd91db258f1d84a39c8e455a50dde83a52974e9"
+      },
+      {
+        "arena": 8,
+        "species": 0,
+        "rgbaSha256": "a06bd519226ad379e8602a6a3b092e63408029fba4da9b9deb82aadfe73d16e3"
+      },
+      {
+        "arena": 8,
+        "species": 2,
+        "rgbaSha256": "2b58efe0b0d6176bc9bc1241049da6aef28b8a124c1c574167e23b01a28e4026"
+      },
+      {
+        "arena": 8,
+        "species": 5,
+        "rgbaSha256": "63eef685a2dff4474cbcecf10f689c85d4c0898e2cbed2eb2b5a105fddfac34c"
+      }
+    ]
+  }
+]

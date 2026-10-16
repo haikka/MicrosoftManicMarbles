@@ -46,3 +46,5 @@ subprocess.run([sys.executable,str(root/'scripts/recover_victory_frames.py')],ch
 subprocess.run([sys.executable,str(root/'scripts/build_winner_assets.py')],check=True)
 
 subprocess.run([sys.executable,str(root/'scripts/build_afterimage_assets.py')],check=True)
+
+subprocess.run([sys.executable,str(root/'scripts/build_roster_palette_assets.py')],check=True)
