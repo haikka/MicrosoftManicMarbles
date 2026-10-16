@@ -185,6 +185,7 @@ export class World {
   if(p.fallKind==='nuke'&&p.nukeMotion){p.nukeMotion.pending=[p.pending.x,p.pending.y,p.pending.z];p.nukeMotion=nativeNukeActor({...p.nukeMotion,solid:this.contactSolid(p)});[p.x,p.y,p.z]=p.nukeMotion.position;[p.vx,p.vy,p.vz]=p.nukeMotion.velocity;[p.pending.x,p.pending.y,p.pending.z]=p.nukeMotion.pending;this.updatePlayerPresentation(p,p.forcedFloor);this.resizePlayer(p);p.drawPriority=nativeSpritePriority(p.y,p.z,p.drawPriority??p.spriteLowPriority??0x3c);p.phase=(p.phase+0x16666)%(12*Q);p.frame=p.nukeFrameBase+Math.floor(p.phase/Q);p.displayFrame=p.frame;return;}
   p.animationJump=false;this.syncMotion(p);const i=p.input,s=stat(p),previousDefTime=p.defTime,impulse=p.pending;p.pending={x:0,y:0,z:0};let ground=this.floor(p.x,p.y,p.radius);const inputFloor=p.forcedFloor??p.surfaceFloor??ground,grounded=inputFloor!==null&&p.z<=inputFloor+0x3333;p.surfaceFloor=ground;let defenseStarted=false;
   if(this.controlsEnabled){p.chargeActive=false;for(let j=0;j<4;j++)p.cool[j]=Math.max(0,p.cool[j]-1);p.defTime=Math.max(0,p.defTime-1);p.offTime=Math.max(0,p.offTime-1);
+   if(!i.charge){if(i.x*p.vx<s[3])impulse.x+=i.x*s[2];if(i.y*p.vy<s[3])impulse.y+=i.y*s[2];}
    if(previousDefTime>0&&p.defTime===0){if(p.id===0)this.closeFlatten(p);if(p.id===5){p.radius=0xe666/2;p.cool[2]=Math.min(p.cool[2],s[14]-s[15]);}}
    if(i.charge&&p.cool[0]===0){this.aimAt(p,i);p.chargeAngle=p.aimRaw??radiansToTurn(p.aim);p.chargeHeld=true;}
    if(!i.charge&&p.prev.charge&&p.cool[0]===0){p.chargeHeld=false;p.motion.speed=s[5];p.motion.dir.x=nativeCos(p.chargeAngle);p.motion.dir.y=nativeSin(p.chargeAngle);p.cool[0]=s[6];p.chargeActive=true;this.event('CHARGE');}
@@ -205,7 +206,6 @@ export class World {
   const platform=this.arena===5?this.elevators.find(e=>p.x>=e.x-Q&&p.x<e.x+Q&&p.y>=e.y-Q&&p.y<e.y+Q):null;
   if(flatten){p.motion.dir.x=p.motion.dir.y=0;}
   else if(this.controlsEnabled){
-   if(!i.charge){if(i.x*p.vx<s[3])impulse.x+=i.x*s[2];if(i.y*p.vy<s[3])impulse.y+=i.y*s[2];}
    // Brakes write next-update impulses; they do not scale today's motion directly.
    if(p.id===8&&i.defense&&p.cool[3]>0&&(defenseStarted||((s[18]-p.cool[3])&1)===0)){p.pending.x-=Math.trunc(p.vx/2);p.pending.y-=Math.trunc(p.vy/2);if(!defenseStarted){p.brakesActive=p.cool[3]>=s[18]-s[19]&&p.motion.speed>0;if(!p.brakesActive)p.cool[1]=Math.min(p.cool[1],s[10]-s[11]);}}
 

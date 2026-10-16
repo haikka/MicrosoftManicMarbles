@@ -18,7 +18,7 @@ parser.add_argument('--ticks',type=int,default=240)
 parser.add_argument('--arena',type=int,choices=[1,5,8])
 parser.add_argument('--character',type=int,choices=[0,2,5,8])
 parser.add_argument('--seed',type=int,default=1996)
-parser.add_argument('--input',choices=['neutral','scripted'],default='neutral')
+parser.add_argument('--input',choices=['neutral','scripted','mixed'],default='neutral')
 parser.add_argument('--output',type=Path)
 parser.add_argument('--trace-effects',action='store_true')
 parser.add_argument('--round-count',type=int,default=0)
@@ -29,7 +29,11 @@ if args.ticks<1 or args.round_count<0:parser.error('ticks must be positive and r
 if (args.ticks!=240 or args.arena or args.character is not None or args.seed!=1996 or args.input!='neutral' or args.round_count or args.stop_at_winner or args.trace_effects or args.trace_tick is not None) and not args.output:parser.error('custom runs require --output to preserve baseline fixtures')
 def input_mask(tick):
  if args.input=='neutral' or tick<=56:return 0
- t=tick-57;direction=[0x800,0x200,0x400,0x100][(t//40)%4]
+ t=tick-57
+ if args.input=='mixed':
+  direction=[0,0x800,0xa00,0x200,0x600,0x400,0x500,0x100,0x900][(t//17)%9]
+  return direction|(1 if t%83<9 else 0)|(2 if t%67<11 else 0)|(4 if t%31<17 else 0)|(32 if 47<=t%97<75 else 0)
+ direction=[0x800,0x200,0x400,0x100][(t//40)%4]
  return direction|(4 if t%90<35 else 0)|(1 if 40<=t%110<50 else 0)|(2 if 55<=t%100<62 else 0)|(32 if 70<=t%130<85 else 0)
 
 for arena,entry in [(1,0x439820),(5,0x40c5a0),(8,0x420df0)]:
@@ -70,7 +74,7 @@ for arena,entry in [(1,0x439820),(5,0x40c5a0),(8,0x420df0)]:
   h.u.mem_write(0x100100,b'\xc2\x04\x00');h.w(0x4f962c,0x100100);h.w(0x4db34c,0x20d000)
   for i,key in enumerate(virtual_keys):h.w(0x20d000+i*4,key)
   h.call(0x414760);h.call(0x4123c0,[arena]);h.w(0x44b190,args.round_count);h.w(0x44fe3c,args.seed);h.w(0x4e146c,h.call(0x43bbc0));draws.clear()
-  for slot,species in enumerate([character]+[c for c in [0,2,5,8] if c!=character]):h.w(0x4f70cc+slot*52,species);h.w(0x4f70d0+slot*52,(5 if args.input=='scripted' else 1) if slot==0 else 7)
+  for slot,species in enumerate([character]+[c for c in [0,2,5,8] if c!=character]):h.w(0x4f70cc+slot*52,species);h.w(0x4f70d0+slot*52,(5 if args.input!='neutral' else 1) if slot==0 else 7)
   try:h.call(entry)
   except Exception:
    print('arena',arena,'last boundaries',*[hex(a) for a in trace]);raise
@@ -80,14 +84,14 @@ for arena,entry in [(1,0x439820),(5,0x40c5a0),(8,0x420df0)]:
    assert len(objects)<100
   rows=[];initial_draws=list(draws)
   for tick in range(1,args.ticks+1):
-   draws.clear();h.w(0x44b5a0,tick);frame=h.call(0x43bbc0);h.w(0x4e146c,frame);human_mask=input_mask(tick);h.w(0x4f70d0,5 if args.input=='scripted' else 0)
-   try:h.call(0x425420);h.w(0x4f70d0,5 if args.input=='scripted' else 1);h.call(0x439140)
+   draws.clear();h.w(0x44b5a0,tick);frame=h.call(0x43bbc0);h.w(0x4e146c,frame);human_mask=input_mask(tick);h.w(0x4f70d0,5 if args.input!='neutral' else 0)
+   try:h.call(0x425420);h.w(0x4f70d0,5 if args.input!='neutral' else 1);h.call(0x439140)
    except Exception:
     print('update fault arena',arena,'tick',tick,'trace',*[hex(a) for a in trace]);raise
    actors=[]
    for slot in range(4):
     ptr=h.r(0x4e0fe0+slot*4)
-    actors.append(None if not ptr else {'position':[h.r(h.r(ptr+0x24)+12+j*4) for j in range(3)],**h.state(ptr),'inputMask':h.r(h.r(ptr+0x440)+0x24),'floor':h.r(ptr+0x1ac),'cool':[h.r(ptr+0x564+j*16) for j in range(4)],'heading':h.r(ptr+0x4c8),'projected':[h.r(h.r(h.r(ptr+0x24)+8)+j*4) for j in range(4)],'callback':hex(h.r(ptr+0x1c)&0xffffffff),'active':h.r(ptr+0x10)&0x3fffffff,'navigation':{'state':h.r(ptr+0x514),'index':h.r(ptr+0x510),'target':h.r(ptr+0x520),'goal':[h.r(ptr+0x524),h.r(ptr+0x528)],'deadline':h.r(ptr+0x51c)}})
+    actors.append(None if not ptr else {'position':[h.r(h.r(ptr+0x24)+12+j*4) for j in range(3)],**h.state(ptr),'spriteFlags':h.r(ptr+0xc0)&0xffffffff,'inputMask':h.r(h.r(ptr+0x440)+0x24),'floor':h.r(ptr+0x1ac),'cool':[h.r(ptr+0x564+j*16) for j in range(4)],'heading':h.r(ptr+0x4c8),'projected':[h.r(h.r(h.r(ptr+0x24)+8)+j*4) for j in range(4)],'callback':hex(h.r(ptr+0x1c)&0xffffffff),'active':h.r(ptr+0x10)&0x3fffffff,'navigation':{'state':h.r(ptr+0x514),'index':h.r(ptr+0x510),'target':h.r(ptr+0x520),'goal':[h.r(ptr+0x524),h.r(ptr+0x528)],'deadline':h.r(ptr+0x51c)}})
    camera=h.r(0x4e0b3c);rows.append({'tick':tick,'humanMask':human_mask,'frameRandom':frame,'seed':h.r(0x44fe3c)&0xffffffff,'randomCalls':list(draws),'actors':actors,'camera':{'eye':[h.r(camera+j*4) for j in range(3)],'target':[h.r(camera+12+j*4) for j in range(3)],'matrix':[h.r(camera+56+j*4) for j in range(16)]}})
    if args.trace_effects:
     extra=[];ptr=h.r(0x4bdc38)
