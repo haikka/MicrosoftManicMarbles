@@ -1,3 +1,4 @@
+import {nativeGlassShardNode} from './glass-shard-render.mjs';
 import {nativeTrapArenaNodes} from './trap-arena.mjs';
 import {nativeBumpersArenaNodes} from './bumpers-arena.mjs';
 import {GLASS_SHADE_TAIL} from './glass-shade-data.mjs';
@@ -50,6 +51,7 @@ export class Renderer {
   }
   const arenaNodes=nativeCorners?nativeCornersNodes(w):nativeBumpers?nativeBumpersArenaNodes(w):nativeTrap?nativeTrapArenaNodes(w):[];
   const items=arenaNodes.map(node=>({priority:node.priority,arenaQuad:node}));
+  if(nativeBumpers)for(const shard of w.glassShards??[])if(shard.visual){const node=nativeGlassShardNode(shard);items.push({priority:node.priority,objectId:shard.objectId,chipRank:w.glassShardDepth.order.indexOf(shard.objectId),arenaQuad:node});}
   for(const p of w.players)if(p.alive){items.push({priority:p.drawPriority??nativeSpritePriority(p.y,p.z),draw:()=>this.player(p,w)});}
   if(w.arena===1&&(this.images.nativePlayfield1||this.arenaSources.has(1))){for(const b of w.bumpers)for(const node of nativeBumperNodes(b,this.cameraMatrix))items.push({priority:node.priority,arenaQuad:node});}
   else if(w.arena===1){for(const b of w.bumpers)items.push({priority:nativeSpritePriority(b.y,0),draw:()=>{
@@ -59,7 +61,7 @@ export class Renderer {
   }});}
 
   if(!ending)for(const image of w.afterimages??[])if(image.quad&&!image.removePending)items.push({priority:image.drawPriority,objectId:image.objectId,image});
-  items.sort((a,b)=>a.priority-b.priority||(b.objectId??-1)-(a.objectId??-1));let ghosts=[];
+  items.sort((a,b)=>a.priority-b.priority||(a.chipRank!==undefined&&b.chipRank!==undefined?a.chipRank-b.chipRank:(b.objectId??-1)-(a.objectId??-1)));let ghosts=[];
   const flushGhosts=()=>{if(ghosts.length){this.afterimages(ghosts,w);ghosts=[];}};
   let arenaQuads=[];const flushArena=()=>{if(arenaQuads.length){this.arenaQuads(arenaQuads,w);arenaQuads=[];}};
   for(const item of items){if(item.arenaQuad){flushGhosts();arenaQuads.push(item.arenaQuad);}else if(item.image){flushArena();ghosts.push(item.image);}else{flushGhosts();flushArena();item.draw();}}flushGhosts();flushArena();

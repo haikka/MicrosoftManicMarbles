@@ -1,3 +1,4 @@
+import {nativeMeshProjection} from './camera.mjs';
 // Original43aa90. The second top vertex is not clamped on an oscillation turn.
 export function nativeGlassVisualStart(){return{amplitude:0,wobbleStep:0,offsets:[0,0],brightness:50};}
 export function nativeGlassVisualStep(previous){
@@ -10,3 +11,4 @@ export function nativeGlassVisualStep(previous){
  return state;
 }
 export function nativeGlassVertices(normal,visual){const axis=normal===0x400000||normal===0xc00000?1:0,vertices=[[0,0,65536,65536],[axis?65536:0,axis?0:65536,65536,65536],[axis?65536:0,axis?0:65536,0,65536],[0,0,0,65536]];for(let i=0;i<2;i++)vertices[i][axis]=visual.offsets[i];return vertices;}
+export function nativeGlassQuad(glass,cameraMatrix){return nativeMeshProjection(nativeGlassVertices(glass.normal,glass.visual),[glass.x,glass.y,0],[0,0,0],cameraMatrix).map(p=>[p[0]>>16,p[1]>>16]);}

@@ -2,15 +2,15 @@
 
 Goal: exhaust meaningful evidence-backed improvements recoverable from available files. A Git checkpoint is an intermediate result, not a reason to stop the investigation.
 
-Initial baseline: v0.18.0 / 42a629f. Current working checkpoint: v0.64.0 (native live arena meshes now integrated for all three arenas; remaining effects/composition work below). Original files remain unchanged. Automated x86 helper comparisons are sampled proofs; no complete Windows runtime trace exists yet.
+Initial baseline: v0.18.0 / 42a629f. Current working checkpoint: v0.65.0 (all three native live arena meshes and glass debris integrated; remaining effects/composition work below). Original files remain unchanged. Automated x86 helper comparisons are sampled proofs; no complete Windows runtime trace exists yet.
 
 | Area | Current evidence / integration | Remaining defensible work | Assessment |
 |---|---|---|---|
 | Physics / collisions | Original fixed-point math, surfaces, forced motion, ordered contacts and many complete mixed-input scene comparisons integrated | Target specific divergences and rare controller combinations; avoid arbitrary retuning | Near diminishing returns, still keep regression coverage |
 | Abilities / controls | Native cooldowns, action order, projectile motion, capture/flatten/enlargement and keyboard adaptation integrated | Remaining presentation bindings and rare lifecycle combinations; exact SideWinder feel cannot be asserted | Mechanics mostly confirmation work now |
 | AI | Normal decisions, live hazards, dead-player polling and RNG compared in complete scenes | Additional rare states only when there is a specific hypothesis; Easy/Hard remain adaptations | Near diminishing returns for baseline Normal |
-| Arenas | Native Bumpers floor/glass/bumper, 4 Corners platforms and Trap Door floor/panels integrated | Debris and whole-scene object ordering; ending-time arena scheduling | Arena geometry now substantially recovered |
-| Rendering / effects | Original quad/binding/palette algorithms with exact controlled references | Glass debris, shadows, planar projectiles, auxiliary effects and full inter-object draw-list history | Clearest remaining visible gains |
+| Arenas | Native Bumpers floor/glass/bumper, 4 Corners platforms and Trap Door floor/panels integrated | Whole-scene object ordering; ending-time arena scheduling | Arena geometry now substantially recovered |
+| Rendering / effects | Original quad/binding/palette algorithms with exact controlled references | Shadows, planar projectiles, auxiliary effects and full inter-object draw-list history | Clearest remaining visible gains |
 | Endings | Single-winner primary rise/camera/transformation/hold recovered | Secondary layers/afterimages, continued object scheduling, draw/nuke presentation | Worth a bounded original-code audit |
 | Timing / audio / rules | Original cues/assets and update counts largely available; fixed36Hz provisional | Runtime pacing/mixer behavior, uncommon rule/UI paths; Windows runtime attempt remains unsuccessful | Some gaps likely need new runtime evidence |
 
@@ -186,3 +186,11 @@ Stop investigating a branch once its remaining differences require runtime evide
 Trap Door now uses the original81-vertex floor and8-vertex hinged door with native rotation, UVs, clipping, texture rasterization and equal-priority insertion order.144 original callback cases and36 helper rasters match;1800 complete-scene door/tilt updates and34 live arena rasters also agree.87818 complete-scene physics/AI/RNG/camera checks found no new mechanical divergence. See TRAP_ARENA_FIDELITY.md.
 
 All three playable arenas now use native live arena geometry. Remaining meaningful work is glass debris, shadows/planar projectiles, full inter-object/auxiliary composition and ending scheduling. Runtime pacing and mixing still lack a complete Windows reference. Mechanics are near diminishing returns; rendering/effect recovery remains productive. The persistent goal remains active.
+
+## v0.65.0 glass-chip pixels and retained depth order
+
+Glass debris now draws with native meshes, inherited birth rectangles/flash brightness, fixed frame1 masks and original per-chip depth history.32 native births/544 flight callbacks and256 rasters match;657 observations across1800 original scene updates match live state.63 arena-plus-chip references use original raster replay of recorded native nodes, with45 arena-only hashes independently matching earlier live native frames. See GLASS_SHARD_RENDER_FIDELITY.md.
+
+Next: player shadows, planar projectiles, full inter-object/auxiliary composition and ending scheduling. Chip-specific ordering and arena/effect subsets do not establish complete-game pixel equivalence. Gameplay strength/cooldowns and36Hz pacing are unchanged; the persistent goal remains active.
+
+Queue update after v0.65.0: glass debris integration is complete within the documented comparison scope. Continue with shadows and planar projectile presentation, then broader ordering/auxiliary and ending work. The earlier8–16-hour estimate was a planning range for the remaining investigation, not a countdown or completion guarantee.

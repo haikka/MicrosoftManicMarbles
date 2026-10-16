@@ -383,3 +383,9 @@ Bumpers now uses the native floor mesh/UVs and impact-driven glass deformation, 
 The original floor rotates as a mesh; the previous browser approximation only added height while keeping its width fixed. The browser now uses the native floor, hinged-panel vertices, texture sources/UVs, clipping, opaque quad rasterizer and arena draw order.144 original callback cases,36 helper rasters and34 live arena frames support this change.1800 complete-scene door/tilt updates and sampled physics/AI/RNG/camera also agree. No ability strengths, cooldowns or door timings were retuned.
 
 All three arena meshes are now recovered. Shadows, planar projectile/debris drawing, complete inter-object ordering and ending-time effects remain partial;36Hz pacing remains provisional. Exact arena-only frames do not establish arbitrary full-game pixel equivalence.
+
+## Original glass debris (v0.65.0)
+
+Glass chips now display the original meshes, inherited parent flash brightness and frame1 mask, including the retained panel-sized birth rectangle before the first flight callback. Per-chip insertion/reprioritization history fixes equal-depth ordering.32 births/544 callbacks,256 isolated rasters and657 observations from1800 complete original scene updates support the integration.63 arena-plus-chip RGBA frames match original raster replay of recorded native nodes.
+
+Motion, spawn counts, RNG, strengths and cooldowns are unchanged. Full player/shadow/projectile/auxiliary composition, ending scheduling and runtime pacing remain separate gaps; these scoped comparisons do not establish arbitrary full-game pixel equivalence.
