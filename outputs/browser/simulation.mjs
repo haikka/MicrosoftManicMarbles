@@ -1,3 +1,4 @@
+import {nativeMilkParticleBirth,nativeMilkParticleStep} from './milk-particles.mjs';
 import {nativeScreamVisualBirth,nativeScreamVisualStep} from './scream-visuals.mjs';
 import {nativeNukeVisualStart,nativeNukeVisualStep} from './nuke-visuals.mjs';
 import {nativePlanarProjectileVisual,nativeProjectilePriority} from './planar-projectiles.mjs';
@@ -17,7 +18,7 @@ import {nativeNukeCamera} from './nuke-camera.mjs';
 import {nativeIntroStart,nativeIntroCamera} from './intro-camera.mjs';
 import {NORMAL_CAMERA,NORMAL_CAMERA_MATRIX,nativeProject,nativeTrackCamera,nativePlayerQuad,nativePlayerDeformation} from './camera.mjs';
 import {nativeNukeEntry,nativeNukeActor,nativeNukeFlight,nativeNukeEnd} from './nuke-physics.mjs';
-import {nativeEnlarge,nativeFlattenAnimation,nativeScreamPulse,nativeRollingAnimation,nativeEffectOrder,nativeSpawnDeferred,nativePassiveEffect} from './ability-physics.mjs';
+import {nativeEnlarge,nativeFlattenAnimation,nativeScreamPulse,nativeRollingAnimation,nativeEffectOrder,nativeSpawnDeferred,nativePassiveEffect,nativeProjectileFrame} from './ability-physics.mjs';
 import {nativeSecondChanceBindings,nativeBumperControl,nativePlatformControl} from './second-chance.mjs';
 import {nativeTargetAcquisition} from './target-acquisition.mjs';
 import {nativeProjectileMotion,nativeMilkTracking,nativePlatformProjectile} from './projectile-physics.mjs';
@@ -43,7 +44,7 @@ const stat=p=>p.spec.stats_raw;
 function norm(x,y){const d=hypot(x,y);return d?[Math.round(x*Q/d),Math.round(y*Q/d)]:[Q,0];}
 export class World {
  constructor({arena=1,character=0,seed=1996,difficulty='normal',intro=false,roundCount=0,keyboardAssistance=true}={}){
-  this.keyboardAssistance=keyboardAssistance;this.arena=Number(arena);this.aiHazardObjects=nativeInitialHazards(this.arena);this.seed=seed>>>0;this.difficulty=difficulty;this.tick=0;this.frameRandom=0;this.aiDuel={deadline:0,marked:false};this.nextObjectId=0;this.events=[];this.projectiles=[];this.glassShards=[];this.glassShardDepth={order:[],priorities:new Map()};this.afterimages=[];this.captures=[];this.passiveEffects=[];this.effects=[];this.winner=null;this.finished=false;this.nuke=false;this.cameraShake={remaining:0,amplitude:0};this.nukeObject=null;this.tilt=0;this.tiltAngle=0;this.pendingTilt=0;this.deaths=[];this.door={angle:0,rawAngle:0,state:'opening',hold:0};this.glass=Array(8).fill(0);this.glassPanels=Array.from({length:8},(_,n)=>({x:(n-4)*Q,y:8*Q,normal:0x400000,damage:0,phase:0,step:0x4000,frameCount:4,active:true,visual:nativeGlassVisualStart()}));this.bumpers=[{x:0,y:fixed(-4)},{x:0,y:fixed(4)}];
+  this.keyboardAssistance=keyboardAssistance;this.arena=Number(arena);this.aiHazardObjects=nativeInitialHazards(this.arena);this.seed=seed>>>0;this.difficulty=difficulty;this.tick=0;this.frameRandom=0;this.aiDuel={deadline:0,marked:false};this.nextObjectId=0;this.events=[];this.projectiles=[];this.glassShards=[];this.glassShardDepth={order:[],priorities:new Map()};this.afterimages=[];this.captures=[];this.passiveEffects=[];this.milkParticles=[];this.effects=[];this.winner=null;this.finished=false;this.nuke=false;this.cameraShake={remaining:0,amplitude:0};this.nukeObject=null;this.tilt=0;this.tiltAngle=0;this.pendingTilt=0;this.deaths=[];this.door={angle:0,rawAngle:0,state:'opening',hold:0};this.glass=Array(8).fill(0);this.glassPanels=Array.from({length:8},(_,n)=>({x:(n-4)*Q,y:8*Q,normal:0x400000,damage:0,phase:0,step:0x4000,frameCount:4,active:true,visual:nativeGlassVisualStart()}));this.bumpers=[{x:0,y:fixed(-4)},{x:0,y:fixed(4)}];
   for(const b of this.bumpers){b.visual=nativeBumperVisualStart();b.depth=nativeBumperDepthStart(b.y);}
   this.elevators=[[0,0],[5,5],[-5,5],[-5,-5],[5,-5]].map(([x,y])=>({x:fixed(x),y:fixed(y),height:0,target:0x24000,kind:-1,mode:'rising'}));
   if(this.arena===5)this.cornersDepth=nativeCornersDepthStart();
@@ -147,6 +148,7 @@ export class World {
  }
  updateSceneEffects(){
   this.updateEffects();
+  this.updateMilkParticles();
   this.updateGlassShards();
   if(this.arena===8)this.updateDoor();
   if(this.arena===5){this.updateElevators();nativeCornersDepthStep(this.cornersDepth,this.elevators);}
@@ -386,8 +388,8 @@ export class World {
    shot.hitTarget=p.slot;if(shot.kind==='spit'){shot.hit=true;shot.life=0;}return true;
   }
   if(shot.kind==='bubble'){if(!shot.removePending)this.capturePlayer(p,shot.creator,shot.age??0,shot.objectId);shot.contactSolid=false;}
-  else{p.pending.x=nativeMul(nativeCos(shot.angle??nativeHeading(shot.dx,shot.dy)),shot.force);p.pending.y=nativeMul(nativeSin(shot.angle??nativeHeading(shot.dx,shot.dy)),shot.force);if(shot.kind==='milk'){shot.target=p.slot;shot.contactSolid=false;if(!shot.removePending)this.passiveEffects.push({objectId:shot.objectId,type:'milkAttachment',value:0,target:p.slot,readyTick:this.tick});}}
-  shot.hit=true;shot.hitTarget=p.slot;shot.life=0;p.lastImpact={tick:this.tick,kind:shot.kind,source:shot.owner};this.effects.push({type:'hit',x:p.x,y:p.y,life:12});return true;
+  else{p.pending.x=nativeMul(nativeCos(shot.angle??nativeHeading(shot.dx,shot.dy)),shot.force);p.pending.y=nativeMul(nativeSin(shot.angle??nativeHeading(shot.dx,shot.dy)),shot.force);if(shot.kind==='milk'){shot.target=p.slot;shot.contactSolid=false;if(!shot.removePending)this.passiveEffects.push({objectId:shot.objectId,type:'milkAttachment',value:0,target:p.slot,readyTick:this.tick,angle:shot.angle??nativeHeading(shot.dx,shot.dy),species:this.players[shot.creator].id,frame:nativeProjectileFrame('milk',shot.age??0),flags:shot.visual?.flags??0});}}
+  shot.hit=true;shot.hitTarget=p.slot;shot.life=0;p.lastImpact={tick:this.tick,kind:shot.kind,source:shot.owner};if(shot.kind!=='milk')this.effects.push({type:'hit',x:p.x,y:p.y,life:12});return true;
  }
  projectileContacts(p){
   for(const shot of nativeEffectOrder(this.projectiles))this.projectileContact(shot,p);
@@ -395,13 +397,16 @@ export class World {
  hasFollowing200(){return this.projectiles.some(s=>s.kind!=='spit')||this.captures.length>0||this.passiveEffects.length>0||this.players.some(p=>!p.alive&&p.second>=0&&p.secondObjectId!==null);}
  updateEffects(){
   const controllers=this.players.filter(p=>!p.alive&&p.second>=0&&p.secondObjectId!==null).map(p=>({objectId:p.secondObjectId,controller:p}));
-  for(const object of nativeEffectOrder([...this.projectiles,...this.captures,...this.passiveEffects,...controllers])){
+  const scheduled=nativeEffectOrder([...this.projectiles,...this.captures,...this.passiveEffects,...controllers]);
+  for(const [index,object]of scheduled.entries()){
    if(object.readyTick>this.tick)continue;
    if(object.controller){if(!(object.controller.secondReadyTick>this.tick))this.secondChance(object.controller);}
-   else if(object.type){if(object.removePending){this.passiveEffects=this.passiveEffects.filter(e=>e!==object);continue;}if(object.type==='screamWave'&&object.visual)object.visual=nativeScreamVisualStep(object.visual,this.camera.matrix,this.floor(object.visual.position[0],object.visual.position[1]));Object.assign(object,nativePassiveEffect(object.type,object.value,object.target===undefined||this.players[object.target]?.alive));}
+   else if(object.type){if(object.removePending){this.passiveEffects=this.passiveEffects.filter(e=>e!==object);continue;}if(object.type==='screamWave'&&object.visual)object.visual=nativeScreamVisualStep(object.visual,this.camera.matrix,this.floor(object.visual.position[0],object.visual.position[1]));Object.assign(object,nativePassiveEffect(object.type,object.value,object.target===undefined||this.players[object.target]?.alive));if(object.type==='milkAttachment'&&object.particle&&object.species!==undefined){const p=this.players[object.target];this.milkParticles.push({...nativeMilkParticleBirth([p.x,p.y,p.z],object.angle,this.frameRandom,this.camera.matrix,{flags:object.flags}),objectId:this.nextObjectId++,species:object.species,frame:object.frame,readyTick:this.tick+(index===scheduled.length-1?1:0)});}}
    else if(object.kind)this.updateProjectiles([object]);else this.updateCaptures([object]);
   }
  }
+
+ updateMilkParticles(){this.milkParticles=this.milkParticles.filter(p=>!p.removePending);for(const p of [...this.milkParticles].reverse())if(p.readyTick<=this.tick)Object.assign(p,nativeMilkParticleStep(p,this.frameRandom,this.camera.matrix));}
 
  updateProjectiles(shots=this.projectiles){
   shots:for(const shot of shots){

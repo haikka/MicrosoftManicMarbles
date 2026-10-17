@@ -39,4 +39,22 @@ for pose in range(3):
    rows.append(row)
   assert any(row['expected']['quad'][0]!=row['expected']['quad'][2] for row in rows),'Degenerate particle projection; check original perspective initialization'
   cases.append({'position':position,'angle':pose*0x400000,'frameRandom':random,'frame':49+pose,'matrix':projection['cases'][pose]['matrix'],'rows':rows})
-report={'scope':__doc__,'executableSha256':hashlib.sha256(exe.read_bytes()).hexdigest(),'cases':cases};(root/'tests/fixtures/native-milk-particles.json').write_text(json.dumps(report,separators=(',',':'))+'\n');print({'births':len(cases),'updates':sum(len(c['rows'])-1 for c in cases),'rasters':sum(sum('raster'in r for r in c['rows']) for c in cases)})
+# Controlled full manager walks distinguish cached-next birth deferral.
+manager_cases=[];h.u.mem_write(0x210100,b'\xc2\x04\x00')
+for priority in [200,1000,4096]:
+ for count in [0,1,2]:
+  heap=0x300000
+  for a in [0x4bdc38,0x4bdc3c,0x479f48,0x479f4c]:h.w(a,0)
+  for i,v in enumerate(projection['cases'][0]['matrix']):h.w(camera+56+i*4,v)
+  h.actor(target,{'position':[0,0,0],'direction':[0,0,0],'speed':0});h.w(0x4e0fe0,target);parent=h.call(0x4392b0,[0x1c0,0x435360]);h.call(0x439120,[parent,200]);h.w(parent+0x16c,0);h.call(0x419d60,[parent+0xfc,55*65536,55*65536]);h.w(parent+0x104,0x9000000+frames[49]);h.w(parent+0x158,9);h.w(parent+0x160,4)
+  for _ in range(count):follower=h.call(0x4392b0,[0x50,0x210100]);h.call(0x439120,[follower,priority])
+  rows=[]
+  for tick in [1,2]:
+   random=1996+tick*97;h.w(0x4e146c,random);h.call(0x439140);ptr=h.r(0x4bdc38);particles=[]
+   while ptr:
+    callback=h.r(ptr+0x1c);code=bytes(h.u.mem_read(callback,5));destination=callback+5+int.from_bytes(code[1:],'little',signed=True) if code[0]==0xe9 else callback
+    if destination==0x434de0:particles.append(snap(ptr))
+    ptr=h.r(ptr)
+   rows.append({'frameRandom':random,'particles':particles})
+  manager_cases.append({'followingPriority':priority,'followingCount':count,'matrix':projection['cases'][0]['matrix'],'rows':rows})
+report={'scope':__doc__,'executableSha256':hashlib.sha256(exe.read_bytes()).hexdigest(),'cases':cases,'managerCases':manager_cases};(root/'tests/fixtures/native-milk-particles.json').write_text(json.dumps(report,separators=(',',':'))+'\n');print({'births':len(cases),'updates':sum(len(c['rows'])-1 for c in cases),'rasters':sum(sum('raster'in r for r in c['rows']) for c in cases),'managerCases':len(manager_cases),'managerUpdates':sum(len(c['rows']) for c in manager_cases)})

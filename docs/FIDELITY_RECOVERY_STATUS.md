@@ -2,7 +2,7 @@
 
 Goal: exhaust meaningful evidence-backed improvements recoverable from available files. A Git checkpoint is an intermediate result, not a reason to stop the investigation.
 
-Initial baseline: v0.18.0 / 42a629f. Current working checkpoint: v0.70.0 (native arenas, glass debris and player shadows integrated; remaining effects/composition work below). Original files remain unchanged. Automated x86 helper comparisons are sampled proofs; no complete Windows runtime trace exists yet.
+Initial baseline: v0.18.0 / 42a629f. Current working checkpoint: v0.71.0 (native arenas, glass debris and player shadows integrated; remaining effects/composition work below). Original files remain unchanged. Automated x86 helper comparisons are sampled proofs; no complete Windows runtime trace exists yet.
 
 | Area | Current evidence / integration | Remaining defensible work | Assessment |
 |---|---|---|---|
@@ -229,3 +229,7 @@ Original descending mesh, rays and icon replace the placeholder circle. Impact r
 ## Sonic-wave presentation (v0.70.0)
 
 Native433fd0/433d00 mesh, cached projection, movement, color and depth replace the generic sonic ellipse.18 constructors,234 updates and126 rasters match;312 live wave observations across4667 complete mixed-input scene updates agree. Force/cooldowns are unchanged. See SCREAM_VISUAL_FIDELITY.md for evidence, Canvas checks and composition limits.
+
+## Milk impact droplets (v0.71.0)
+
+Native434ff0/434de0 droplets replace the generic milk-hit ring. Nine births/90 updates,54 rasters,18 controlled manager updates and70 live observations across4667 complete scene updates agree. Hit area, force, cooldown and AI are unchanged. See MILK_PARTICLE_FIDELITY.md for evidence and scope; AUXILIARY_LAYER_AUDIT.md identifies the remaining two active trial actor bindings.

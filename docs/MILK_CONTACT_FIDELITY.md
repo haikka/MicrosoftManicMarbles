@@ -23,3 +23,5 @@ Checkpoint v0.21.0. Evidence: original `marbles.mmb` SHA256 e737e7ab7b004b58de60
 These fixtures do not prove full object-list ordering, platform/shield combined contacts or whole-frame execution. The native milk hit becomes an attached object0x435360 for seven updates and emits particles0x434ff0. Browser hit graphics remain a generic effect. Original collision-list membership can expose callbacks in more than one order; the browser still runs player and effect passes separately. Pending overwrite is proven but the exact surrounding order may change which force survives.
 
 Spit/bubble motion, release animation eligibility, initial action acquisition, remaining arena callbacks, live AI hazard construction, difficulty mapping and the wall-clock cadence require further work. Original audio remains unchanged in this checkpoint. This checkpoint is not completion of the persistent recovery goal.
+
+The omitted particle presentation described above is superseded in v0.71.0. Native droplets, sprite sampling and cached-next birth scheduling are integrated; see MILK_PARTICLE_FIDELITY.md for the exact verified scope.

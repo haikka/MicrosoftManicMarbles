@@ -63,6 +63,7 @@ export class Renderer {
 
   for(const image of w.afterimages??[])if(image.quad&&!image.removePending)items.push({priority:image.drawPriority,objectId:image.objectId,image});
   for(const shot of w.projectiles)if(shot.kind==='bubble'?shot.visualQuad:shot.visual)items.push({priority:shot.kind==='bubble'?shot.drawPriority:shot.visual.priority??0,draw:()=>this.projectile(shot,w)});
+  for(const particle of w.milkParticles??[])items.push({priority:particle.priority,objectId:particle.objectId,draw:()=>{if(!(particle.flags&0x80000000))this.primarySprite({id:particle.species,visual:{quad:particle.quad,scale:particle.scale,scaled:true,flags:particle.flags}},w,particle.frame,particle.quad);}});
   for(const effect of w.passiveEffects??[])if(effect.type==='screamWave'&&effect.visual)items.push({priority:effect.visual.priority,objectId:effect.objectId,draw:()=>this.scream(effect.visual,w)});
   if(w.nukeObject?.visual)for(const [part,priority]of [['icon',0x10000000],['body',0xa0000000]])items.push({priority,draw:()=>this.nuke(w,part)});
   items.sort((a,b)=>a.priority-b.priority||(b.objectId??-1)-(a.objectId??-1));mergeGlassShardTies(items);let ghosts=[];

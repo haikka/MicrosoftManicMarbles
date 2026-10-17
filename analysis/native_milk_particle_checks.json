@@ -1,0 +1,26 @@
+{
+  "scope": "Native milk droplets, scaled indexed sprite sampling, controlled manager birth scheduling and complete mixed-input scene observations. No force/cooldown retuning.",
+  "births": 9,
+  "callbackUpdates": 90,
+  "indexedRasters": 54,
+  "actualCanvasRasters": 54,
+  "managerCases": 9,
+  "managerUpdates": 18,
+  "completeSceneUpdates": 4667,
+  "particleObservations": 70,
+  "sourceTests": 335,
+  "portableTests": 335,
+  "matrix": {
+    "scenarioCount": 216,
+    "totalChecks": 17723812,
+    "maxTicks": 4375,
+    "draws": 34,
+    "nukeScenarios": 17,
+    "note": "Deterministic browser stress tests, not comparison with original runtime."
+  },
+  "executableSha256": "e737e7ab7b004b58de60f226edd562d47c71157c7850cf88d943f3903ae89f46",
+  "fixtureSha256": {
+    "native-milk-particle-scenes.json": "178e8859ebc38337b67e11d5edfbaa98f86841f843c588c1d8b9f1700561ef4c",
+    "native-milk-particles.json": "10aea30b70501c692dbcb48fff350258832ce3be4b3ad6333796b0ccaa5675ca"
+  }
+}
