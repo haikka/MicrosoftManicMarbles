@@ -19,7 +19,7 @@ for level in [1,5,8]:
   for f in [f for f in frames if f['character_id']==c['id']]:
    x,y,w,h=f['top_origin_rect'];k=f['frame_index'];strip.paste(im.crop((x,y,x+w,y+h)),((k%12)*56,(k//12)*56))
   strip.save(folder/f'char{c["id"]}.png')
-for name in ['GAME_SETUP','SEL_CHAR','GAME_STP','OPTIONS','PASSWRD','HI_SCOR','QUIT','MICROSOFT','SPLASH','MICROSOFT2','MAINMENU','LEVEL01','LEVEL02','LEVEL03','BIO_WIGGS','BIO_SCHRECK','BIO_BERTHA','BIO_BESSIE','VICTORY','SEL_SPECIES','SEL_LEVEL','SINGL_SCORE','DRAW','SS_HILITE','VIC_WINNER','VIC_GOVER','AOCU','ABOMB','AASHC','ABURP','ASUMO','APETE1','AWIGGLY','ASCHRECK1','AFLU','WIGGS','SCHRECK','BERTHA','BESSIE','H2_WIGS','H2_SCHR','H2_BURP','H2_PNB','S2_WIGS','S2_SCHR','S2_BURP','S2_PNB','VS_WIGS','VS_SCHR','VS_BURP','VS_PNB']:
+for name in ['GAME_SETUP','SEL_CHAR','GAME_STP','OPTIONS','PASSWRD','HI_SCOR','QUIT','MICROSOFT','SPLASH','MICROSOFT2','MAINMENU','LEVEL01','LEVEL02','LEVEL03','BIO_WIGGS','BIO_SCHRECK','BIO_BERTHA','BIO_BESSIE','VICTORY','SEL_SPECIES','SEL_LEVEL','SINGL_SCORE','DRAW','SS_HILITE','VIC_WINNER','VIC_GOVER','AOCU','ABOMB','AASHC','ABURP','ASUMO','APETE1','APETE2','ASCHRECK2','AWIGGLY','ASCHRECK1','AFLU','WIGGS','SCHRECK','BERTHA','BESSIE','H2_WIGS','H2_SCHR','H2_BURP','H2_PNB','S2_WIGS','S2_SCHR','S2_BURP','S2_PNB','VS_WIGS','VS_SCHR','VS_BURP','VS_PNB']:
  r=next(r for r in manifest['resources'] if r['name']==name);shutil.copy2(root/r['preview'],out/f'{name}.png')
 # VS trophy sprites use a black color key; preserve only visible indexed artwork.
 for name in ['VS_WIGS','VS_SCHR','VS_BURP','VS_PNB']:

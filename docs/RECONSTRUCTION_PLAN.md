@@ -1,6 +1,6 @@
 # Reconstruction feasibility and plan
 
-> Phase 1 assessment, retained as the original plan. A subsequent authorized playable build is documented in BROWSER_IMPLEMENTATION.md; it uses a behavioral JavaScript core while the exact port remains future work.
+> Historical Phase 1 assessment and proposed stack, retained for provenance. The current playable reconstruction uses code-derived JavaScript fixed-point logic and software raster routines with controlled native comparisons, original media, Canvas display and Web Audio. Recovered helper/scene translations are already implemented; this historical plan is not a claim that they remain future work. See FIDELITY_RECOVERY_STATUS.md and FINAL_FIDELITY_AUDIT.md for current scope and remaining limits.
 
 ## Assessment
 

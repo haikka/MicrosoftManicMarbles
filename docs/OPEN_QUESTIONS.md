@@ -1,20 +1,20 @@
 # Open questions and targeted experiments
 
-## Current unresolved work — v0.63.0
+## Current unresolved work — v0.74.0
 
-The historical queue below records the investigation over time. Use this current table for outstanding scope. Native callback agreement is finite evidence, not whole-program equivalence.
+This table supersedes the historical investigation queue below. Native comparisons are finite evidence, not whole-program equivalence. Completed shadows, arena meshes, projectiles, ending effects and GUI result scheduling must not be read as outstanding merely because an older entry mentions them.
 
-| Area | Remaining gap | Defensible next experiment |
+| Area | Current assessment | Remaining action / evidence needed |
 |---|---|---|
-| Physics, collisions and abilities | Twelve longer scripted scenes /11,935 updates and twelve mixed-input scenes /10,594 updates now match sampled physics, counters, temporary forces, AI, RNG and camera. Rare combinations and arbitrary input remain unproven. | Extend to additional seeds/input profiles, overlapping attachments and controller transitions; all four species now have the first mixed-input comparison. Retain original strengths/timings unless a specific divergence is proven. |
-| Object scheduling | Cached-next birth, shared effects, passive nodes and finite arena traces are verified; full decorative/winner scheduling and arbitrary deletion/reprioritization are incomplete. | Execute original manager loops with additional actual constructors and trace life, priority, copied projection and RNG consumption. |
-| AI | Original normal decisions match isolated polls and combined scenes. Easy/Hard and neutral human aiming assistance remain adaptations. Rare combined transitions remain unproven. | Compare additional finite native scene traces; record the assistance mode explicitly. Do not retune AI weights without evidence. |
-| Rendering | Primary raster, roster-dependent remapping, charge afterimages, capture/bubble sine warps, live4 Corners meshes and live Bumpers floor/bumper/glass are integrated. Other special flags, planar spit/milk rasterization, projectile depth composition, glass-chip pixels, full mesh raster/depth sorting and winner secondary objects remain incomplete. | Recover actual projectile/auxiliary rectangles and flags, glass destination remaps and native draw-list composition using isolated rasters plus scene traces. Use the new complete original-code raster references and mesh/UV/binding data to verify quad rasterization and scene composition; see NATIVE_SCENE_RENDER_RECOVERY.md. |
-| Rules/UI | Team/tournament/high-score trial gates and rare simultaneous-death/draw paths remain partial. | Trace reachable controller/menu callbacks with controlled survivors and original trial flags; leftover assets do not establish available retail content. |
-| Audio | Mapped music and sampled sound requests do not establish original mixing, buffer allocation or every rare cue. | Inspect remaining DirectSound setup/call sites; compare original recordings when a working runtime is available. |
-| Runtime cadence | Browser36Hz remains provisional. Local Wine startup failed at Mach bootstrap registration; original Windows gameplay has not run. | Run the preserved original on a suitable Windows/Wine/VM host and measure updates, input latency and presentation against wall time. See RUNTIME_FEASIBILITY.md. |
+| Physics, collisions, controls and abilities | Original fixed-point helpers and selected complete/mixed/extended/winner/nuke scenes agree. No currently identified mechanical defect warrants another strength/cooldown change. | Final branch/limitation cross-check; investigate further only against a concrete discrepancy. See EXTENDED_SCENE_FIDELITY.md, WINNER_SCENE_FIDELITY.md and NUKE_VISUAL_FIDELITY.md. |
+| AI and scheduling | Normal AI/RNG, live hazards, dead-player controls and recovered effect/ending callbacks match sampled scenes. Easy/Hard and neutral human aiming are explicit browser adaptations. | Assess residual rare combinations without turning arbitrary-input equivalence into an endless test requirement. |
+| Rendering | All three native arenas, primary sprites, shadows, projectiles, chips, trails, nuke, scream, droplets, charge marker and Bertha overlay are integrated. | General global equal-priority insertion history and palette transitions remain scoped limits. No specific visible unresolved occlusion defect is currently demonstrated. A reproducible defect would justify another comparison. |
+| Rules and interface | Original score/draw/victory animation, voice requests and destinations recovered in v0.73; selection ambient animation and alternate portraits in v0.74. Trial password/high-score destinations are promotional stubs. | Finish navigation/launcher coverage. Static field thumbnail, HTML controls, one-keyboard/three-CPU configuration and relocated setup options are disclosed browser adaptations; do not imply the original lacked its multiplayer/device menus. |
+| Audio admission | Winner single-buffer suppression is recovered. Further inspection shows gameplay table loader0x42d460 also requests one buffer per resource. GUI navigation0x42b770 instead allocates a separate CLACK handle per widget. | Execute gameplay loader/Play boundaries and replace inappropriate gameplay overlap/suppression if confirmed. Do not indiscriminately impose a global name-based limit on GUI CLACK. Mixing gains/resampling still need an original runtime reference. |
+| Runtime cadence | Gameplay36Hz remains provisional. The GUI's distinct51ms limiter does not establish gameplay Hz. Wine bootstrap failed before the original game launched. | A working Windows/Wine/VM host and recordings are needed for wall-clock pacing, input latency, fades and audible mixing. See RUNTIME_FEASIBILITY.md. |
+| Closure and storage | Original hashes,805 distribution files,170 resources, preview/frame/gallery paths revalidated in v0.73; current build/package checks continue. | Consolidate current/historical documentation, verify launchers and final artifacts, archive completed research traces with verified hashes, checkpoint and assess diminishing returns. |
 
-Further static/native recovery remains productive. The goal must not be marked complete because a checkpoint passes its tests. Broadening an audit may expose deliberate keyboard adaptations; document them and use an explicitly selected original-control replay rather than silently redefining equivalence.
+The goal remains active while the concrete audio check and final coverage/cleanup pass are unfinished. A passing checkpoint is not completion; neither should purely theoretical unbounded combinations keep practical preservation work open forever.
 
 ## Historical investigation queue
 
@@ -45,16 +45,16 @@ Priority is based on how much uncertainty it removes from a faithful trial recon
 | P3 | How much locked-character behavior is finished? | Trace descriptors/callbacks and run isolated tests in a disposable analysis copy if needed. Keep unsupported character access outside faithful trial behavior. |
 | P3 | Which leftover files are unused? | Cross-check static string/data references with runtime file opens. Keep even unused originals; avoid asserting that a string-only missing path blocks execution. |
 
-## Currently missing validation, not missing media
+## Phase 1 validation gaps — historical
 
 - No Windows gameplay was executed during this pass; the saved `err_manic.txt` is historical evidence from the archive.
 - No measured frame rate, input latency, performance target, full-game audio capture or screenshot corpus exists yet.
 - No whole-program equivalence claim is made from automated decompilation.
 - Full retail content is not established. Extra biographies, sprite sheets, callbacks and promotional text cannot supply absent retail arenas or tournament rules.
 
-## What would require approximation if implementation started now
+## Phase 1 approximation forecast — historical
 
-Wall-clock tick scheduling, some AI decisions/difficulty responses, unresolved projectile/defense interactions, rasterizer edge/lighting details, exact action/UI animation timing and rare round-ending cases. These should first be investigated; they are not design choices to silently invent.
+Wall-clock tick scheduling, some AI decisions/difficulty responses, unresolved projectile/defense interactions, rasterizer edge/lighting details, exact action/UI animation timing and rare round-ending cases. This was the initial forecast; many listed mechanics and rendering details have since been recovered. Use the current table and per-feature reports for remaining limitations.
 
 ## Resolved during this investigation
 

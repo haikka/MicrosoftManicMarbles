@@ -32,3 +32,11 @@ GUI scheduler investigation started after v0.72: `scripts/emulate_gui_animation.
 ## Result-screen resolution — v0.73.0
 
 The concrete GUI investigation recovered actual score/victory/draw construction, animation/RNG/restart logic and score/exit transitions. `RESULT_SCREEN_FIDELITY.md` records the original routine addresses, 4,000 native outer-loop frames, 55 voice requests and 1,008 dispatcher updates. The browser now uses those decisions, restores DRAW art, shows the final round score before victory, returns ordinary rounds to field selection with the match retained, and returns victory to the title. Trial password/high-score notice wording is corrected. These resolve concrete findings1 and2 above; the platform timing limits in finding3 remain explicit. Release verification and the remaining documentation/storage/coverage audit are still required.
+
+## Selection follow-up and remaining audio check — v0.74.0
+
+The final UI cross-check identified another bounded discrepancy: selection portraits all looped continuously and two original alternate sheets were omitted. Actual19-animator construction and1,600 ambient-block executions now support the recovered stop/restart/visibility behavior; Canvas verifies30,400 sprite observations and drawing calls. The source and standalone retain keyboard, biography and double-click navigation. See SELECTION_ANIMATION_FIDELITY.md.
+
+Current OPEN_QUESTIONS, FIDELITY_RECOVERY_STATUS and GAMEPLAY_SPEC summaries have been reconciled with completed recoveries; their initial investigation sections are explicitly historical. RECONSTRUCTION_PLAN is also clearly a historical proposed stack, rather than a claim that the current code-derived JavaScript port is still future work.
+
+A concrete remaining audio question is not a runtime blocker:0x42d460 loads each gameplay resource with one buffer, and0x413730 admits/rejects Play according to buffer status. Browser generic65ms suppression/unbounded overlap is still an adaptation here. Execute those loader/admission paths before concluding whether to replace it. GUI widget CLACK buffers are separately allocated by0x42b770, so they must not receive an indiscriminate global name-based cap. Final launcher checks, residual-limit assessment and completed-trace archival also remain.

@@ -1,0 +1,291 @@
+{
+  "scope": "Execute original41f540 prefix to recover all19 GUI animator descriptors.\n\nOriginal424830 construction,424960 registration and424c00/424c60 setters execute.\nOnly allocation, bitmap loading/registering and background boundaries are supplied.\nStops before input/navigation graph construction; does not validate its ambient\nRNG loop, biographies, mouse/keyboard controls or Windows rendering.\n",
+  "executableSha256": "e737e7ab7b004b58de60f226edd562d47c71157c7850cf88d943f3903ae89f46",
+  "animators": [
+    {
+      "name": "AOCU",
+      "count": 12,
+      "period": 50,
+      "flags": 6,
+      "columns": 5,
+      "size": [
+        96,
+        58
+      ],
+      "position": [
+        136,
+        49
+      ]
+    },
+    {
+      "name": "ABOMB",
+      "count": 18,
+      "period": 50,
+      "flags": 6,
+      "columns": 5,
+      "size": [
+        96,
+        58
+      ],
+      "position": [
+        256,
+        49
+      ]
+    },
+    {
+      "name": "AASHC",
+      "count": 5,
+      "period": 50,
+      "flags": 8,
+      "columns": 5,
+      "size": [
+        96,
+        58
+      ],
+      "position": [
+        376,
+        49
+      ]
+    },
+    {
+      "name": "ABURP",
+      "count": 16,
+      "period": 50,
+      "flags": 6,
+      "columns": 5,
+      "size": [
+        96,
+        58
+      ],
+      "position": [
+        136,
+        134
+      ]
+    },
+    {
+      "name": "ASUMO",
+      "count": 5,
+      "period": 50,
+      "flags": 6,
+      "columns": 5,
+      "size": [
+        96,
+        58
+      ],
+      "position": [
+        256,
+        134
+      ]
+    },
+    {
+      "name": "APETE1",
+      "count": 15,
+      "period": 50,
+      "flags": 6,
+      "columns": 5,
+      "size": [
+        96,
+        58
+      ],
+      "position": [
+        376,
+        134
+      ]
+    },
+    {
+      "name": "AWIGGLY",
+      "count": 20,
+      "period": 50,
+      "flags": 6,
+      "columns": 5,
+      "size": [
+        96,
+        58
+      ],
+      "position": [
+        136,
+        219
+      ]
+    },
+    {
+      "name": "ASCHRECK1",
+      "count": 13,
+      "period": 50,
+      "flags": 6,
+      "columns": 5,
+      "size": [
+        96,
+        58
+      ],
+      "position": [
+        256,
+        219
+      ]
+    },
+    {
+      "name": "AFLU",
+      "count": 9,
+      "period": 50,
+      "flags": 6,
+      "columns": 5,
+      "size": [
+        96,
+        58
+      ],
+      "position": [
+        376,
+        219
+      ]
+    },
+    {
+      "name": "AOCU",
+      "count": 12,
+      "period": 50,
+      "flags": 6,
+      "columns": 5,
+      "size": [
+        96,
+        58
+      ],
+      "position": [
+        136,
+        49
+      ]
+    },
+    {
+      "name": "ABOMB",
+      "count": 18,
+      "period": 50,
+      "flags": 6,
+      "columns": 5,
+      "size": [
+        96,
+        58
+      ],
+      "position": [
+        256,
+        49
+      ]
+    },
+    {
+      "name": "AASHC",
+      "count": 5,
+      "period": 50,
+      "flags": 8,
+      "columns": 5,
+      "size": [
+        96,
+        58
+      ],
+      "position": [
+        376,
+        49
+      ]
+    },
+    {
+      "name": "ABURP",
+      "count": 16,
+      "period": 50,
+      "flags": 6,
+      "columns": 5,
+      "size": [
+        96,
+        58
+      ],
+      "position": [
+        136,
+        134
+      ]
+    },
+    {
+      "name": "ASUMO",
+      "count": 5,
+      "period": 50,
+      "flags": 6,
+      "columns": 5,
+      "size": [
+        96,
+        58
+      ],
+      "position": [
+        256,
+        134
+      ]
+    },
+    {
+      "name": "APETE2",
+      "count": 9,
+      "period": 50,
+      "flags": 6,
+      "columns": 5,
+      "size": [
+        96,
+        58
+      ],
+      "position": [
+        376,
+        134
+      ]
+    },
+    {
+      "name": "AWIGGLY",
+      "count": 20,
+      "period": 50,
+      "flags": 6,
+      "columns": 5,
+      "size": [
+        96,
+        58
+      ],
+      "position": [
+        136,
+        219
+      ]
+    },
+    {
+      "name": "ASCHRECK2",
+      "count": 9,
+      "period": 50,
+      "flags": 6,
+      "columns": 5,
+      "size": [
+        96,
+        58
+      ],
+      "position": [
+        256,
+        219
+      ]
+    },
+    {
+      "name": "AFLU",
+      "count": 9,
+      "period": 50,
+      "flags": 6,
+      "columns": 5,
+      "size": [
+        96,
+        58
+      ],
+      "position": [
+        376,
+        219
+      ]
+    },
+    {
+      "name": "SS_HILITE",
+      "count": 2,
+      "period": 100,
+      "flags": 8,
+      "columns": 2,
+      "size": [
+        118,
+        84
+      ],
+      "position": [
+        0,
+        0
+      ]
+    }
+  ]
+}

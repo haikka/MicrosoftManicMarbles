@@ -115,3 +115,5 @@ The nuke is a generated35-vertex mesh with32 shaded faces, eight raster lines an
 ## Draw-screen runtime asset (v0.73.0)
 
 The already inventoried embedded bitmap DRAW (resource RVA `0x3e3754`, 640×480, eight-bit indexed DIB; SHA-256 `030f8423b913ec4930ab436280668d71ea2fa7e994ab4981fc64cc06c4a451f9`) is now included in the playable runtime as `outputs/browser/assets/DRAW.png`. It is copied from the existing lossless `assets/previews/resources/2/DRAW_1033.png`; the immutable original DIB remains unchanged. `scripts/build_browser_assets.py` reproduces that runtime copy. Actual `0x423160` execution confirms the background name and four portrait/score placements. See RESULT_SCREEN_FIDELITY.md.
+
+The selection ambient pass (v0.74.0) also includes APETE2 and ASCHRECK2 in `outputs/browser/assets/`, copied from their already inventoried embedded-resource PNG previews. Both nine-frame alternate portrait resources are used by actual `0x41f540` construction; they are not newly invented animations. `scripts/build_browser_assets.py` reproduces those runtime copies.

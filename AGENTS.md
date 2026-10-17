@@ -11,6 +11,10 @@ These instructions are for coding agents changing the repository. The root READM
 - Keep work/, original distributions, extracted/decompiled bulk output and generated release bundles out of ordinary commits. Runtime assets needed to run the game are tracked in outputs/browser/assets/.
 - Keep one current portable test extraction and standalone syntax snapshot. After verification, preview `python3 scripts/clean_analysis_cache.py`, then use `--apply` for recognized obsolete copies; do not accumulate a copy per checkpoint. Preserve original files, active analysis inputs, credentials and user work. See docs/WORKSPACE_STORAGE.md.
 
+## Historical checkpoint notes
+
+These notes describe their dated checkpoint. Use docs/OPEN_QUESTIONS.md and docs/FINAL_FIDELITY_AUDIT.md for current outstanding scope.
+
 ## v0.64.0 native Trap Door floor and panels
 
 Trap Door now uses the original81-vertex floor and8-vertex hinged door with native rotation, UVs, clipping, texture rasterization and equal-priority insertion order.144 original callback cases and36 helper rasters match;1800 complete-scene door/tilt updates and34 live arena rasters also agree.87818 complete-scene physics/AI/RNG/camera checks found no new mechanical divergence. See TRAP_ARENA_FIDELITY.md.
@@ -28,3 +32,7 @@ Next: player shadows, planar projectiles, full inter-object/auxiliary compositio
 The browser now uses the native prepared shadow plane, post-movement projection, frame0 masks and brightness12 palette remap.512 original geometry cases,128 raster cases and15934 shadow observations across4701 complete scene updates agree.115 arena/chip/shadow RGBA references match original raster replay; associated primary keys now retain native low depth bits, and Trap Door applies its falling draw priority immediately.228822 complete-scene physics/AI/RNG/camera checks and the216-scenario stability matrix are unchanged. See PLAYER_SHADOW_FIDELITY.md.
 
 WORKSPACE_STORAGE.md records removal of obsolete analysis copies. REMAINING_WORK_ASSESSMENT.md recommends a bounded projectile/ending review and final assessment: mechanics are near diminishing returns, while specific visible presentation defects remain worth fixing. General global tie history, auxiliary/ending layers and runtime pacing remain scoped limitations. The persistent goal remains active.
+
+## Current UI recovery — v0.74.0
+
+v0.73 restores original score/draw/victory animation, winner-voice admission and round→field/victory→title progression. v0.74 restores selection ambient animation and alternate portraits;349 source/portable tests and1,600 Canvas iterations pass. Core mechanical tuning is unchanged. Current status tables distinguish historical gaps from completed layers. Remaining concrete work: gameplay audio single-buffer admission (GUI widgets allocate independent CLACK handles), final launcher/coverage checks and verified archival of completed raw traces. Runtime pacing/mixing still needs a working Windows reference; goal remains active.

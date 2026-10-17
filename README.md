@@ -19,7 +19,7 @@ On Linux, run `python3 outputs/browser/launch.py` from the project folder.
 
 Four playable characters, three CPU opponents and three arenas: **Bumpers, 4 Corners and Trap Door**. Includes the original menu/selection artwork and audio, character abilities, collisions, Second Chance controls, scoring and matches.
 
-The remaining retail characters/arenas, multiplayer, passwords, high scores and original joystick support are unavailable. **36 Hz remains a provisional clock.** Rendering, combined physics/effect scheduling, animation and audio mixing still have approximations. Keyboard assistance, difficulty presets and some transitions are browser adaptations.
+Additional retail content, multiplayer and joystick support are unavailable in this browser build. Password/high-score options are placeholders in the original trial. **36 Hz remains provisional**; original runtime pacing, audio mixing and some rendering details remain unverified. Keyboard assistance, difficulty presets and the browser interface are adaptations.
 
 The [fidelity notes](outputs/browser/FIDELITY.md) distinguish recovered behavior from approximations. Native callback comparisons do not establish whole-game equivalence.
 

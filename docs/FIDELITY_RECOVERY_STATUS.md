@@ -2,18 +2,21 @@
 
 Goal: exhaust meaningful evidence-backed improvements recoverable from available files. A Git checkpoint is an intermediate result, not a reason to stop the investigation.
 
-Initial baseline: v0.18.0 / 42a629f. Current working checkpoint: v0.72.0 (native arenas, glass debris and player shadows integrated; remaining effects/composition work below). Original files remain unchanged. Automated x86 helper comparisons are sampled proofs; no complete Windows runtime trace exists yet.
+Initial baseline: v0.18.0 /42a629f. Current playable work: v0.74.0, following reviewed v0.73.0 /0ad7bf8. Original distribution files remain unchanged. Controlled x86 comparisons include actual gameplay and raster routines; the original Windows program has not launched successfully for full runtime comparison.
 
-| Area | Current evidence / integration | Remaining defensible work | Assessment |
-|---|---|---|---|
-| Physics / collisions | Original fixed-point math, surfaces, forced motion, ordered contacts and many complete mixed-input scene comparisons integrated | Target specific divergences and rare controller combinations; avoid arbitrary retuning | Near diminishing returns, still keep regression coverage |
-| Abilities / controls | Native cooldowns, action order, projectile motion, capture/flatten/enlargement and keyboard adaptation integrated | Remaining presentation bindings and rare lifecycle combinations; exact SideWinder feel cannot be asserted | Mechanics mostly confirmation work now |
-| AI | Normal decisions, live hazards, dead-player polling and RNG compared in complete scenes | Additional rare states only when there is a specific hypothesis; Easy/Hard remain adaptations | Near diminishing returns for baseline Normal |
-| Arenas | Native Bumpers floor/glass/bumper, 4 Corners platforms and Trap Door floor/panels integrated | Whole-scene object ordering; ending-time arena scheduling | Arena geometry now substantially recovered |
-| Rendering / effects | Original quad/binding/palette algorithms with exact controlled references | Auxiliary effects, ending scheduling and full inter-object draw-list history | Clearest remaining visible gains |
-| Endings | Single-winner primary rise/camera/transformation/hold recovered | Secondary layers/afterimages, continued object scheduling, draw/nuke presentation | Worth a bounded original-code audit |
-| Timing / audio / rules | Original cues/assets and update counts largely available; fixed36Hz provisional | Runtime pacing/mixer behavior, uncommon rule/UI paths; Windows runtime attempt remains unsuccessful | Some gaps likely need new runtime evidence |
+| Area | Current recovery | Remaining assessment |
+|---|---|---|
+| Physics / collisions / abilities | Fixed-point math, ordered contacts, surfaces, action/cooldown/projectile/capture/forced-motion paths and selected complete scenes translated and compared | Near diminishing returns. No identified new mechanical defect; retain explicit finite-input scope. |
+| Controls / AI | Keyboard action masks, Normal AI/RNG, live hazards and Second Chance callbacks integrated | Easy/Hard, neutral aiming, one keyboard player and browser input/focus are adaptations. |
+| Arenas / rendering | All three live native arena meshes, primary sprites/shadows, projectiles, glass debris, charge/winner trails and active trial auxiliary/effect layers recovered | General global tie history and palette transitions retain limits; target a specific visual discrepancy if one is found. |
+| Endings / rules | Native winner/nuke continuation, draw behavior, original result portraits/banner, score→field/victory→title progression integrated | Final coverage/limit review; Windows fades/pacing remain unmeasured. |
+| Selection / UI | Original artwork, alternate portraits and native ambient stop/restart decisions; requested keyboard/biography/setup arrangement retained | Field carousel transform and original device/team menus remain disclosed browser adaptations. Verify navigation/launchers. |
+| Audio | Recovered event/music assignments, result voice timing and single-buffer winner admission | Concrete gameplay single-buffer admission check remains. GUI widget CLACK handles must be distinguished from gameplay resource handles. Native mixing/pacing still need runtime evidence. |
+| Reproducibility / storage | Source/native tests, portable/standalone packaging, original inventory validation and reviewed Git checkpoints | Finish consolidated documentation, verified trace archival and final release checks. |
 
+## Historical investigation ledger
+
+Entries below describe their dated checkpoint, including work that was subsequently completed. They are not the current outstanding-task list.
 
 Each area must receive a concrete assessment before declaring the goal complete. A blocked sub-experiment does not block other work. Record failed recovery paths, residual approximations and what evidence would unlock them.
 
