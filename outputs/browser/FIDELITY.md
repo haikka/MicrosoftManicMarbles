@@ -430,3 +430,9 @@ Native434ff0/434de0 droplets replace the generic milk-hit ring. Nine births/90 u
 ## Active trial actor auxiliaries (v0.72.0)
 
 The original textured charge marker replaces the aiming line, and Bertha's animated overhead layer is restored. Native cases cover48 charge geometries/rasters,640 Bertha updates/32 rasters,960 charge and2939 Bertha complete-scene observations, plus blast continuation and33 composed raster references. Charge/shadow relative tie history is retained. Physics, targeting, strength and cooldowns are unchanged; keyboard assistance remains explicit. See ACTOR_AUXILIARY_FIDELITY.md for scope. The remaining queue is the final requirement/limitations assessment and archival/release verification, not an unbounded auxiliary-layer rewrite.
+
+## Original result-screen scheduler and progression (v0.73.0)
+
+The single score, draw and victory screens now use the recovered GUI frame flags, strict interval checks, one-shot portrait pauses, randomized restarts and coupled winner-voice repeats. The victory banner alternates the original WINNER/GAME OVER artwork; draws use their own original DRAW background and layout. The final round score precedes match victory. Ordinary results return to field selection while retaining the match, and victory returns to the title. Password/high-score notices correctly identify original trial promotional stubs.
+
+Evidence: 1,008 original GUI dispatches with 72 restarts and 4,000 original outer-loop frames with 55 voice requests, RNG/state comparisons, native score mutation and exit destinations. Browser RAF scheduling, text fonts, input/buttons and host audio mixing remain adaptations or runtime limits; the GUI minimum interval does not establish gameplay Hz. See docs/RESULT_SCREEN_FIDELITY.md in the repository.

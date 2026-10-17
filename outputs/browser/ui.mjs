@@ -1,5 +1,6 @@
 // Original UI resource composition. Coordinates/counts from 0x41f540,
-// 0x41ef40 and 0x41bc50. Browser navigation and animation cadence are adapted.
+// 0x41ef40,0x41bc50 and0x423160. Browser navigation/text rendering are adapted.
+import {RESULT_LAYOUT} from './result-sequence.mjs';
 export const SELECT_CELLS=[
  {id:3,name:'Ocu-Tron',sheet:'AOCU',frames:12},
  {id:6,name:'Sherri Bomb',sheet:'ABOMB',frames:18},
@@ -11,8 +12,8 @@ export const SELECT_CELLS=[
  {id:2,name:'The Schreckster',sheet:'ASCHRECK1',frames:13},
  {id:4,name:'Flu',sheet:'AFLU',frames:9}
 ];
-export const UI_RESOURCES=['MICROSOFT','SPLASH','MICROSOFT2','SEL_SPECIES','SEL_LEVEL','VICTORY','SINGL_SCORE','SS_HILITE','VIC_WINNER','VIC_GOVER','LEVEL01','LEVEL02','LEVEL03','WIGGS','SCHRECK','BERTHA','BESSIE','BIO_WIGGS','BIO_SCHRECK','BIO_BERTHA','BIO_BESSIE',...SELECT_CELLS.map(c=>c.sheet),...['H2','S2','VS'].flatMap(prefix=>['WIGS','SCHR','BURP','PNB'].map(s=>`${prefix}_${s}`))];
-const NAME_ART={0:'WIGGS',2:'SCHRECK',5:'BERTHA',8:'BESSIE'},SUFFIX={0:'WIGS',2:'SCHR',5:'BURP',8:'PNB'};
+export const UI_RESOURCES=['MICROSOFT','SPLASH','MICROSOFT2','SEL_SPECIES','SEL_LEVEL','VICTORY','DRAW','SINGL_SCORE','SS_HILITE','VIC_WINNER','VIC_GOVER','LEVEL01','LEVEL02','LEVEL03','WIGGS','SCHRECK','BERTHA','BESSIE','BIO_WIGGS','BIO_SCHRECK','BIO_BERTHA','BIO_BESSIE',...SELECT_CELLS.map(c=>c.sheet),...['H2','S2','VS'].flatMap(prefix=>['WIGS','SCHR','BURP','PNB'].map(s=>`${prefix}_${s}`))];
+const NAME_ART={0:'WIGGS',2:'SCHRECK',5:'BERTHA',8:'BESSIE'};
 function sprite(ctx,im,frame,w,h,columns,x,y){ctx.drawImage(im,(frame%columns)*w,Math.floor(frame/columns)*h,w,h,x,y,w,h);}
 // Compose the browser prompt from recovered pixels; keep the original bitmap unchanged.
 export function drawCharacterBackdrop(ctx,im){ctx.drawImage(im,0,0);ctx.fillStyle='#000';ctx.fillRect(513,177,109,100);ctx.drawImage(im,520,231,94,43,520,207,94,43);}
@@ -31,10 +32,10 @@ export function drawSelection(ctx,images,step,character,arena,time){
 }
 export function drawResult(ctx,images,result,time){
  ctx.imageSmoothingEnabled=false;ctx.clearRect(0,0,640,480);
- const elapsed=Math.max(0,time-result.started),frame=Math.floor(elapsed/100),happyCounts={0:22,2:18,5:19,8:21},sadCounts={0:16,2:17,5:18,8:5};
- if(result.champion){const id=result.winnerId;ctx.drawImage(images.VICTORY,0,0);ctx.drawImage(images.VIC_WINNER,249,344);sprite(ctx,images[`H2_${SUFFIX[id]}`],frame%happyCounts[id],96,58,5,165,210);sprite(ctx,images[`VS_${SUFFIX[id]}`],Math.floor(elapsed/80)%12,56,56,6,187,15);}
+ const sequence=result.sequence;
+ if(sequence.kind==='victory'){ctx.drawImage(images.VICTORY,0,0);ctx.drawImage(images[sequence.banner],249,344);sprite(ctx,images[sequence.nodes[0].name],sequence.nodes[0].frame,96,58,5,165,210);sprite(ctx,images[sequence.nodes[1].name],sequence.nodes[1].frame,56,56,6,187,15);}
  else{
-  ctx.drawImage(images.SINGL_SCORE,0,0);const positions=[[304,121],[36,342],[307,385],[508,342]],scorePositions=[[239,83],[164,393],[242,346],[442,394]];
-  result.order.forEach((p,i)=>{const happy=i===0&&result.winnerId!==null,counts=happy?happyCounts:sadCounts;const [x,y]=positions[i];sprite(ctx,images[`${happy?'H2':'S2'}_${SUFFIX[p.id]}`],frame%counts[p.id],96,58,5,x,y);ctx.font='bold 24px monospace';ctx.textAlign='center';ctx.textBaseline='top';ctx.fillStyle='#aaa';ctx.fillText(String(result.scores[p.slot]),...scorePositions[i]);});
+  const layout=RESULT_LAYOUT[sequence.kind];ctx.drawImage(images[layout.background],0,0);
+  result.order.forEach((p,i)=>{const node=sequence.nodes[i],[x,y]=layout.portraits[i];sprite(ctx,images[node.name],node.frame,96,58,5,x,y);ctx.font='24px "Comic Sans MS", "Comic Sans", cursive';ctx.textAlign='center';ctx.textBaseline='top';ctx.fillStyle='#ffff00';ctx.fillText(String(result.scores[p.slot]),...layout.scores[i]);});
  }
 }

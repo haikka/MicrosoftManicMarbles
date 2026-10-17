@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import fs from 'node:fs';
 import {Sound} from '../outputs/browser/audio.mjs';
 class Context {
  state='running'; currentTime=0; sources=[];
@@ -17,3 +18,5 @@ test('concurrent asset requests decode once and cache successful buffers',async(
 test('returning from pause resumes audio context',async()=>{const s=await fixture();s.setMusic(4);await s.pause();assert.equal(s.context.state,'suspended');s.clearEffects();s.setMenuMusic();await s.resume();assert.equal(s.context.state,'running');assert.equal(s.musicName,'GUISONG');});
 test('nuke warning loop is independent of music and is stopped by scene cleanup',async()=>{const s=await fixture();s.buffers.set('TICK',{});s.setMenuMusic();const music=s.music;s.setEffectLoop('TICK',true);const warning=s.effectLoops.get('TICK');assert.ok(warning.loop);s.setEffectLoop('TICK',true);assert.equal(s.effectLoops.size,1);assert.deepEqual(s.loopNames(),['GUISONG']);s.clearEffects();assert.ok(warning.stopped);assert.ok(!music.stopped);assert.equal(s.effectLoops.size,0);});
 test('intro voice stops at native controller request without interrupting gameplay music',async()=>{const s=await fixture();s.setMusic(4);const music=s.music;s.setIntroVoice('VOICE');const voice=s.introVoice;assert.equal(voice.loop,false);s.setIntroVoice(null);assert.ok(voice.stopped);assert.equal(s.introVoice,null);assert.ok(!music.stopped);});
+
+test('winner voices follow original single-buffer Play admission and clear on scene exit',async()=>{const evidence=JSON.parse(fs.readFileSync(new URL('fixtures/native-result-voice-buffer.json',import.meta.url))),s=await fixture();for(const row of evidence.rows){s.context.currentTime+=1;if(!row.status&&s.resultVoice)s.resultVoice.onended();if(row.status&&!s.resultVoice)s.resultVoice=s.play('VOICE');const count=s.context.sources.length,voice=s.playResultVoice('VOICE');assert.equal(Boolean(voice),row.result);assert.equal(s.context.sources.length-count,row.calls.includes('play')?1:0);}const voice=s.resultVoice;s.clearEffects();assert.ok(voice.stopped);assert.equal(s.resultVoice,null);s.context.currentTime++;assert.ok(s.playResultVoice('VOICE'));});

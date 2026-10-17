@@ -100,3 +100,9 @@ Browser checks verify that A advances from the focused character to the field sc
 ## v0.30.0 per-event verification
 
 360 native spit/milk/bubble impact callbacks request no sound. Removed reconstruction-only impact CLACK and repeated capture BUBBLE.576 complete player-control updates match native activation sound requests.32 actual shield constructor/contact walks expose a non-solid sensor, so the browser-only reflection SHIELD cue is also removed. Activation SHIELD remains. See LIVE_SHIELD_AUDIO_FIDELITY.md; this does not establish mixer equivalence.
+
+## Result-screen voice coupling — v0.73.0
+
+Superseding the earlier single delayed cue: the score screen starts its winner portrait/voice after elapsed >1,999 ms, then requests winner voices on eligible randomized winner restarts. Victory starts after >999 ms and repeats on its own eligible restarts. Loser and draw portrait restarts have no winner voice. These are actual `0x41ef40`/`0x41bc50`/`0x423160` requests, with 55 captured requests across 4,000 controlled original GUI frames. The browser now couples effects to the recovered scheduler rather than an independent initial timeout. GUI music remains GUISONG. See RESULT_SCREEN_FIDELITY.md for cadence and audio-mixing limits.
+
+The winner cue is loaded with a single DirectSound buffer. Actual `0x4138d0`/`0x413730` execution confirms that an already-playing buffer rejects another Play request. Browser winner-voice admission now suppresses overlapping copies, separately from recovered request timing; six controlled native status/Play cases and an audio regression test cover this.
