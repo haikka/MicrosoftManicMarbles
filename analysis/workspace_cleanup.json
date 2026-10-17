@@ -1,29 +1,29 @@
 {
   "scope": "Remove only recognized, reproducible copies in the ignored work directory.\n\nDry run by default. Keeps the newest portable test extraction and standalone\nsyntax snapshot. Never selects original/, outputs/, Git, credentials, virtual\nenvironments, native traces, decompiler projects or the installed Ghidra tools.\n",
   "applied": true,
-  "projectBytesBefore": 2680022550,
+  "projectBytesBefore": 2786472897,
   "keptNewestCopies": [
-    "work/portable-v068",
-    "work/standalone-v068.mjs"
+    "work/portable-v069",
+    "work/standalone-v069.mjs"
   ],
   "skipped": [],
   "candidates": [
     {
-      "path": "work/portable-v067",
-      "bytes": 78046114,
+      "path": "work/portable-v068",
+      "bytes": 83327388,
       "reason": "Obsolete extracted portable test package"
     },
     {
-      "path": "work/standalone-v067.mjs",
-      "bytes": 11010270,
+      "path": "work/standalone-v068.mjs",
+      "bytes": 11013472,
       "reason": "Obsolete generated standalone syntax snapshot"
     }
   ],
-  "candidateBytes": 89056384,
+  "candidateBytes": 94340860,
   "originalTreeSha256Before": "1c59a62080d1471aaa841d8774c16843a7b49b451c44108393786595a2e245aa",
   "originalTreeSha256After": "1c59a62080d1471aaa841d8774c16843a7b49b451c44108393786595a2e245aa",
-  "gitHeadUnchanged": "37b2539e57a91c99eb7b42ebb7115bfbc05625af",
-  "projectBytesAfter": 2590966166,
+  "gitHeadUnchanged": "60bc84cd365daa965ceb251bf9c165af9c81151b",
+  "projectBytesAfter": 2692132037,
   "previousRuns": [
     {
       "scope": "Remove only recognized, reproducible copies in the ignored work directory.\n\nDry run by default. Keeps the newest portable test extraction and standalone\nsyntax snapshot. Never selects original/, outputs/, Git, credentials, virtual\nenvironments, native traces, decompiler projects or the installed Ghidra tools.\n",
@@ -676,6 +676,33 @@
       "originalTreeSha256After": "1c59a62080d1471aaa841d8774c16843a7b49b451c44108393786595a2e245aa",
       "gitHeadUnchanged": "eaf048e4c163599028750d36a87f0ae9a9e6f66c",
       "projectBytesAfter": 2357839258
+    },
+    {
+      "scope": "Remove only recognized, reproducible copies in the ignored work directory.\n\nDry run by default. Keeps the newest portable test extraction and standalone\nsyntax snapshot. Never selects original/, outputs/, Git, credentials, virtual\nenvironments, native traces, decompiler projects or the installed Ghidra tools.\n",
+      "applied": true,
+      "projectBytesBefore": 2680022550,
+      "keptNewestCopies": [
+        "work/portable-v068",
+        "work/standalone-v068.mjs"
+      ],
+      "skipped": [],
+      "candidates": [
+        {
+          "path": "work/portable-v067",
+          "bytes": 78046114,
+          "reason": "Obsolete extracted portable test package"
+        },
+        {
+          "path": "work/standalone-v067.mjs",
+          "bytes": 11010270,
+          "reason": "Obsolete generated standalone syntax snapshot"
+        }
+      ],
+      "candidateBytes": 89056384,
+      "originalTreeSha256Before": "1c59a62080d1471aaa841d8774c16843a7b49b451c44108393786595a2e245aa",
+      "originalTreeSha256After": "1c59a62080d1471aaa841d8774c16843a7b49b451c44108393786595a2e245aa",
+      "gitHeadUnchanged": "37b2539e57a91c99eb7b42ebb7115bfbc05625af",
+      "projectBytesAfter": 2590966166
     }
   ]
 }

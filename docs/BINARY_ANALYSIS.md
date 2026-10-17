@@ -186,3 +186,7 @@ Original spit `0x4322d0` and milk `0x4353b0` use the four-vertex planes at `0x44
 
 
 Winner-manager follow-up (v0.68.0): full original `0x439140` traversal continues through rise, departure, placement, external animation and hold with supplied clock/file boundaries. Native `0x430b30` trails and `0x430990` updates, `0x40efa0`'s surviving-CPU branch and pre-/post-movement draw keys are integrated. All trial constructors use rolling drift scale `0x20`; the previous Bumpers assignment to `0x426180` was wrong. See WINNER_SCENE_FIDELITY.md and ROLLING_ANIMATION_FIDELITY.md.
+
+## Nuke scene recovery (v0.69.0)
+
+Original descending mesh, rays and icon replace the placeholder circle. Impact retains its final draw/movement frame; blast entry preserves shadow visibility until the first forced callback and retains interrupted flatten mesh/phase. Three controlled neutral-human original scenes confirm actor/RNG/camera/ending state across all arenas;24 actual Canvas component frames match native raster replay. The invented expanding ring is removed because installed trial floor samplers do not use radial brightness metadata. See [NUKE_VISUAL_FIDELITY](NUKE_VISUAL_FIDELITY.md) for evidence and scope.36Hz and the additional browser draw hold/fade remain explicit adaptations. Secondary-effect assessment and final coverage audit remain outstanding; the persistent goal is active.

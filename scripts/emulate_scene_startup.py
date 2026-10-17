@@ -30,12 +30,17 @@ parser.add_argument('--arena-raster-only',action='store_true',help='Restrict the
 parser.add_argument('--round-count',type=int,default=0)
 parser.add_argument('--stop-at-winner',action='store_true')
 parser.add_argument('--trace-tick',type=int)
+parser.add_argument('--neutral-humans',action='store_true',help='Controlled reference: configure all four actors as neutral human inputs, keeping AI out of the late-round scheduling experiment')
+parser.add_argument('--record-from',type=int,default=1,help='Simulate the complete prefix but retain rows only from this update; requires explicit output')
 parser.add_argument('--ending',action='store_true',help='Supply controlled CRT clock and actual external winner bitmap bytes; stop on original completion flag')
 args=parser.parse_args()
+if args.neutral_humans and (args.input!='neutral' or args.output is None):parser.error('--neutral-humans requires neutral input and explicit output')
+if not 1<=args.record_from<=args.ticks or args.record_from!=1 and args.output is None:parser.error('--record-from must be within the run and requires explicit --output')
 if args.ending and (not args.draw_list or args.output is None or args.arena is None or args.character is None or args.stop_at_winner):parser.error('--ending requires --draw-list, --output, --arena and --character; cannot stop at winner handoff')
 render_ticks={int(t) for t in args.render_ticks.split(',')} if args.render_ticks else set()
 if args.render_tick is not None:render_ticks.add(args.render_tick)
 if render_ticks and (not args.draw_list or args.bitmap_bank is None or args.arena is None or args.character is None or any(not 1<=tick<=args.ticks for tick in render_ticks)):parser.error('--render-tick requires --draw-list, --bitmap-bank, --arena, --character and a tick within --ticks')
+if any(t<args.record_from for t in render_ticks):parser.error('--render-ticks must be at or after --record-from')
 if args.arena_raster_only and not render_ticks:parser.error('--arena-raster-only requires raster sample ticks')
 if args.ticks<1 or args.round_count<0:parser.error('ticks must be positive and round count nonnegative')
 if (args.ticks!=240 or args.arena or args.character is not None or args.seed!=1996 or args.input!='neutral' or args.round_count or args.stop_at_winner or args.trace_effects or args.draw_list or args.trace_tick is not None) and not args.output:parser.error('custom runs require --output to preserve baseline fixtures')
@@ -113,7 +118,7 @@ for arena,entry in [(1,0x439820),(5,0x40c5a0),(8,0x420df0)]:
   h.u.mem_write(0x100100,b'\xc2\x04\x00');h.w(0x4f962c,0x100100);h.w(0x4db34c,0x20d000)
   for i,key in enumerate(virtual_keys):h.w(0x20d000+i*4,key)
   h.call(0x414760);h.call(0x4123c0,[arena]);h.w(0x44b190,args.round_count);h.w(0x44fe3c,args.seed);h.w(0x4e146c,h.call(0x43bbc0));draws.clear()
-  for slot,species in enumerate([character]+[c for c in [0,2,5,8] if c!=character]):h.w(0x4f70cc+slot*52,species);h.w(0x4f70d0+slot*52,(5 if args.input!='neutral' else 1) if slot==0 else 7)
+  for slot,species in enumerate([character]+[c for c in [0,2,5,8] if c!=character]):h.w(0x4f70cc+slot*52,species);h.w(0x4f70d0+slot*52,1 if args.neutral_humans else ((5 if args.input!='neutral' else 1) if slot==0 else 7))
   try:h.call(entry)
   except Exception:
    print('arena',arena,'last boundaries',*[hex(a) for a in trace]);raise
@@ -121,7 +126,7 @@ for arena,entry in [(1,0x439820),(5,0x40c5a0),(8,0x420df0)]:
    bank=json.loads(args.bitmap_bank.read_text());assert bank['roster']==[character]+[c for c in [0,2,5,8] if c!=character]
    for index,name in enumerate(bitmap_files):
     key=f'{arena}/'+name.replace('\\','/').split('/')[-1].lower();entry=bank['bitmaps'][key];pixels=zlib.decompress(base64.b64decode(entry['indicesZlibBase64']));assert len(pixels)<=0x40000 and hashlib.sha256(pixels).hexdigest()==entry['indexSha256'];h.u.mem_write(assets+index*0x40000,pixels)
-   shade=next(c for c in json.loads((root/'analysis/native_shade_palettes.json').read_text())['cases'] if c['arena']==arena);h.u.mem_write(0x4c31c0,bytes(shade['table']));h.u.mem_write(0x4e1058,b''.join(bytes((b,g,r,0)) for r,g,b in shade['palette']));h.raster_tables()
+   shade=next(c for c in json.loads((root/'analysis/native_shade_palettes.json').read_text())['cases'] if c['arena']==arena);h.u.mem_write(0x4c31c0,bytes(shade['table']));h.u.mem_write(0x4e1058,b''.join(bytes((b,g,r,0)) for r,g,b in shade['palette']));h.raster_tables();h.w(0x451960,0x4606f0)
   objects=[];ptr=h.r(0x4bdc38)
   while ptr:
    objects.append({'address':ptr,'priority':h.r(ptr+8),'type':h.r(ptr+0x14),'callback':hex(h.r(ptr+0x1c)&0xffffffff),'position':[h.r(h.r(ptr+0x24)+12+j*4) for j in range(3)] if h.r(ptr+0x24) else None});ptr=h.r(ptr)
@@ -136,9 +141,19 @@ for arena,entry in [(1,0x439820),(5,0x40c5a0),(8,0x420df0)]:
   rows=[];initial_draws=list(draws)
   for tick in range(1,args.ticks+1):
    draws.clear();h.w(0x44b5a0,tick);frame=h.call(0x43bbc0);h.w(0x4e146c,frame);human_mask=input_mask(tick);h.w(0x4f70d0,5 if args.input!='neutral' else 0)
-   try:h.call(0x425420);h.w(0x4f70d0,5 if args.input!='neutral' else 1);h.call(0x439140)
+   if args.neutral_humans:
+    for slot in range(4):h.w(0x4f70d0+slot*52,0)
+   try:
+    h.call(0x425420);h.w(0x4f70d0,5 if args.input!='neutral' else 1)
+    if args.neutral_humans:
+     for slot in range(4):h.w(0x4f70d0+slot*52,1)
+    h.call(0x439140)
    except Exception:
     print('update fault arena',arena,'tick',tick,'trace',*[hex(a) for a in trace]);raise
+   if tick<args.record_from:
+    if args.ending and h.r(0x4bdbd4):break
+    if args.stop_at_winner and sum(bool(h.r(0x4e0fe0+i*4)) for i in range(4))<=1:break
+    continue
    actors=[]
    for slot in range(4):
     ptr=h.r(0x4e0fe0+slot*4)
@@ -191,7 +206,7 @@ for arena,entry in [(1,0x439820),(5,0x40c5a0),(8,0x420df0)]:
     extra=[];ptr=h.r(0x4bdc38)
     while ptr:
      if h.r(ptr+8)>=0x200:
-      transform=h.r(ptr+0x24);extra.append({'address':ptr,'priority':h.r(ptr+8),'type':h.r(ptr+0x14),'age':h.r(ptr+0x10),'callback':hex(h.r(ptr+0x1c)&0xffffffff),'position':[h.r(transform+12+j*4) for j in range(3)] if transform else None,'floor':h.r(ptr+0x1ac),'target':h.r(ptr+0x16c),'angle':h.r(ptr+0x170),'direction':[h.r(ptr+0x19c+j*4) for j in range(3)],'flags':h.r(ptr+0xc)&0xffffffff,'inputMask':h.r(h.r(ptr+0x24)+0x24) if 0x4000<=h.r(ptr+0x14)<0x4009 else None});
+      transform=h.r(ptr+0x24);transform=transform if 0x2000000<=transform<heap else 0;extra.append({'address':ptr,'priority':h.r(ptr+8),'type':h.r(ptr+0x14),'age':h.r(ptr+0x10),'callback':hex(h.r(ptr+0x1c)&0xffffffff),'position':[h.r(transform+12+j*4) for j in range(3)] if transform else None,'floor':h.r(ptr+0x1ac),'target':h.r(ptr+0x16c),'angle':h.r(ptr+0x170),'direction':[h.r(ptr+0x19c+j*4) for j in range(3)],'flags':h.r(ptr+0xc)&0xffffffff,'inputMask':h.r(h.r(ptr+0x24)+0x24) if 0x4000<=h.r(ptr+0x14)<0x4009 else None});
      ptr=h.r(ptr)
     rows[-1]['effects']=extra
     if args.ending:
@@ -200,10 +215,18 @@ for arena,entry in [(1,0x439820),(5,0x40c5a0),(8,0x420df0)]:
       if 0x5001<=e['type']<=0x5004:e['platformHeight']=h.r(h.r(h.r(ptr+0x24)+4)+8)
       if e['callback']!='0x401361':continue
       e['storedPosition']=[h.r(ptr+0x28+j*4) for j in range(3)]
+   if args.ending:
+    rows[-1]['nuke']=None;rows[-1]['nukeEnd']=None
+    for e in rows[-1].get('effects',[]):
+     ptr=e['address'];callback=int(e['callback'],16);code=bytes(h.u.mem_read(callback,5));target=callback+5+int.from_bytes(code[1:],'little',signed=True) if code[0]==0xe9 else callback
+     if target==0x436290:
+      t=h.r(ptr+0x24);rows[-1]['nuke']={'address':ptr,'position':[h.r(t+12+j*4) for j in range(3)],'amplitude':h.r(ptr+0x3c),'removePending':bool(e['flags']&0x80000000),'drawNodes':[h.r(ptr+0x1c4)+i*0x78 for i in range(33)],'projected':[[h.r(h.r(t+8)+i*16+j*4) for j in range(4)] for i in range(35)]}
+     if target in [0x436030,0x436010]:rows[-1]['nukeEnd']={'phase':h.r(ptr+0x10),'delay':e['flags']&0xffff,'closing':target==0x436010,'finished':bool(h.r(0x4bdbd4))}
+
    if args.ending and h.r(0x4bdbd4):break
    if args.stop_at_winner and sum(a is not None for a in actors)<=1:break
   print('completed',arena,character,len(rows),flush=True)
-  cases.append({'character':character,'initialSeed':args.seed,'roundCount':args.round_count,'stageTrace':stage_trace,'arena':arena,'objects':objects,**({'initialDrawList':initial_draw_list,'bitmapFiles':bitmap_files,'bitmapBankSha256':hashlib.sha256(args.bitmap_bank.read_bytes()).hexdigest() if args.bitmap_bank else None} if args.draw_list else {}),'randomCalls':initial_draws,'seed':initial_draws[-1]['seed'],'boundaries':boundaries,'rows':rows})
-report={'scope':__doc__,'configuration':{'ticks':args.ticks,'seed':args.seed,'input':args.input,'roundCount':args.round_count,'stopAtWinner':args.stop_at_winner,**({'ending':True,'clock':'5000+tick*1000//36; provisional cadence'} if args.ending else {}),'drawList':args.draw_list,**({'renderTicks':sorted(render_ticks),'arenaRasterOnly':args.arena_raster_only} if render_ticks else {})},'executable_sha256':hashlib.sha256(exe.read_bytes()).hexdigest(),'arenas':cases};targets=[args.output] if args.output else [root/'analysis/native_scene_startup.json',root/'tests/fixtures/native-scene-startup.json']
+  cases.append({'executedTicks':tick,'character':character,'initialSeed':args.seed,'roundCount':args.round_count,'stageTrace':stage_trace,'arena':arena,'objects':objects,**({'initialDrawList':initial_draw_list,'bitmapFiles':bitmap_files,'bitmapBankSha256':hashlib.sha256(args.bitmap_bank.read_bytes()).hexdigest() if args.bitmap_bank else None} if args.draw_list else {}),'randomCalls':initial_draws,'seed':initial_draws[-1]['seed'],'boundaries':boundaries,'rows':rows})
+report={'scope':__doc__,'configuration':{'ticks':args.ticks,**({'recordFrom':args.record_from} if args.record_from!=1 else {}),'seed':args.seed,'input':args.input,**({'neutralHumans':True} if args.neutral_humans else {}),'roundCount':args.round_count,'stopAtWinner':args.stop_at_winner,**({'ending':True,'clock':'5000+tick*1000//36; provisional cadence'} if args.ending else {}),'drawList':args.draw_list,**({'renderTicks':sorted(render_ticks),'arenaRasterOnly':args.arena_raster_only} if render_ticks else {})},'executable_sha256':hashlib.sha256(exe.read_bytes()).hexdigest(),'arenas':cases};targets=[args.output] if args.output else [root/'analysis/native_scene_startup.json',root/'tests/fixtures/native-scene-startup.json']
 for target in targets:target.write_text(json.dumps(report,separators=(',',':'))+'\n')
 print([{'arena':c['arena'],'objects':len(c['objects']),'draws':len(c['randomCalls'])} for c in cases])

@@ -22,3 +22,12 @@ The stopping criterion remains evidence-based: assess each remaining branch, fix
 ## Storage and reproducibility
 
 The 5 GB local footprint was mainly ignored research tools and repeated verification copies. Cleanup removed about 3 GB of nominal file copies while preserving originals, source, history and active evidence. See WORKSPACE_STORAGE.md. Retain one current portable test extraction and syntax snapshot; Git/tags provide the actual checkpoints.
+
+## Concrete finish checklist — 2026-10-17
+
+1. Finish the native nuke/draw-ending recovery: descending mesh, icon/rays, impact and actor-entry scheduling, forced movement/animation, and exit timing. Completed in v0.69.0: mesh/rays/icon, final impact frame, shadow/flatten interruption state and three complete controlled original scene comparisons. See NUKE_VISUAL_FIDELITY.md.
+2. Assess remaining secondary character effects and draw order once, targeting meaningful visible discrepancies supported by original code. Record residual global tie-history and auxiliary-layer limits; do not require an indefinite full renderer rewrite.
+3. Complete a requirement-by-requirement coverage audit of physics, collisions, controls, abilities, AI, arenas, audio and screens. Classify remaining differences as deliberate adaptations, low-impact limitations, or behavior requiring new evidence. A missing check is not proof of completion.
+4. Verify and checkpoint the final playable artifacts: relevant regression tests, standalone/source packaging, documentation, Git release checkpoint and authorized private push, then remove recognized obsolete verification copies.
+
+The broad mechanics audits are near diminishing returns. Exact original wall-clock pacing, audio mixing and input latency require a working original Windows reference; absent retail content and multiplayer are outside the supplied trial. Those limits should be recorded, not filled with invented behavior or used to keep the current goal open indefinitely. A new meaningful, defensible defect remains grounds for a fix.

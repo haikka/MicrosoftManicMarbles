@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';
+import {World} from '../outputs/browser/simulation.mjs';
+const f=JSON.parse(fs.readFileSync(new URL('./fixtures/native-nuke-interruptions.json',import.meta.url)));
+test('14 original blast entries retain shadow/flattened mesh/solid state;168 forced animation steps wrap once',()=>{for(const c of f.cases){const w=new World(),p=w.players[0];p.flatten={phase:c.phase,meshDiameter:0x11999,solid:c.solid};p.rollFrameBase=c.base;p.shadow.flags=0x100;w.enterNukePlayer(p);const snapshot=()=>({phase:p.phase,meshDiameter:p.meshDiameter,shadowFlags:p.shadow.flags,solid:w.contactSolid(p)});const {frame,...entry}=c.entry;assert.deepEqual(snapshot(),entry);for(const row of c.rows){w.updatePlayer(p);assert.deepEqual({...snapshot(),frame:p.frame},row);}}});

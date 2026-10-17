@@ -1,3 +1,4 @@
+import {nativeNukePixels} from './nuke-visuals.mjs';
 import {nativeGlassShardNode,mergeGlassShardTies} from './glass-shard-render.mjs';
 import {nativeTrapArenaNodes} from './trap-arena.mjs';
 import {nativeBumpersArenaNodes} from './bumpers-arena.mjs';
@@ -61,11 +62,12 @@ export class Renderer {
 
   for(const image of w.afterimages??[])if(image.quad&&!image.removePending)items.push({priority:image.drawPriority,objectId:image.objectId,image});
   for(const shot of w.projectiles)if(shot.kind==='bubble'?shot.visualQuad:shot.visual)items.push({priority:shot.kind==='bubble'?shot.drawPriority:shot.visual.priority??0,draw:()=>this.projectile(shot,w)});
+  if(w.nukeObject?.visual)for(const [part,priority]of [['icon',0x10000000],['body',0xa0000000]])items.push({priority,draw:()=>this.nuke(w,part)});
   items.sort((a,b)=>a.priority-b.priority||(b.objectId??-1)-(a.objectId??-1));mergeGlassShardTies(items);let ghosts=[];
   const flushGhosts=()=>{if(ghosts.length){this.afterimages(ghosts,w);ghosts=[];}};
   let arenaQuads=[];const flushArena=()=>{if(arenaQuads.length){this.arenaQuads(arenaQuads,w);arenaQuads=[];}};
   for(const item of items){if(item.arenaQuad){flushGhosts();arenaQuads.push(item.arenaQuad);}else if(item.image){flushArena();ghosts.push(item.image);}else{flushGhosts();flushArena();item.draw();}}flushGhosts();flushArena();
-  if(w.nukeObject&&!w.nuke){const n=w.nukeObject,s=this.project(n.x/Q,n.y/Q,n.z/Q);c.strokeStyle='#ffe88a';c.lineWidth=2;c.beginPath();c.arc(s.x,s.y,Math.max(2,6*s.s),0,Math.PI*2);c.stroke();}
+
   if(w.arena===1&&!nativeBumpers){for(let i=0;i<8;i++)if(w.glassPanels[i].active){const x=i-4,points=[[x,8,0],[x+1,8,0],[x+1,8,1],[x,8,1]].map(v=>this.project(...v));this.poly(points,'#a7e0e333','#b2e6e6');if((w.glassPanels[i].phase>>16)>0){c.strokeStyle='#e6ffff';c.beginPath();c.moveTo(points[0].x,points[0].y);c.lineTo(points[2].x,points[2].y);c.stroke();}}}
   for(const e of w.effects){const s=this.project(e.x/Q,e.y/Q,.5);c.strokeStyle=e.type==='nuke'?'#fff4b0':e.type==='scream'?'#e6c7ff':'#fafad5';c.lineWidth=1;
    if(e.type==='scream'){const age=16-e.life,r=age*2;const center=this.project(e.x/Q+Math.cos(e.angle)*age*.12,e.y/Q+Math.sin(e.angle)*age*.12,.5);c.beginPath();c.ellipse(center.x,center.y,Math.max(1,r/2),Math.max(1,r/3),0,0,Math.PI*2);c.stroke();}
@@ -75,8 +77,12 @@ export class Renderer {
   c.fillStyle='#000a';c.fillRect(0,0,320,18);c.font='bold 9px monospace';c.textBaseline='middle';c.fillStyle='#dfd7b5';c.textAlign='left';c.fillText({1:'BUMPERS',5:'4 CORNERS',8:'TRAP DOOR'}[w.arena],7,9);c.textAlign='right';c.fillText(`${w.players.filter(p=>p.alive).length} MARBLES LEFT`,313,9);
   if(w.tick<180){c.textAlign='center';c.fillStyle='#f5e6a8';c.font='8px monospace';c.fillText('HAZARDS WAKING UP',160,227);}
  }
+ arenaSource(w){
+  let source=this.arenaSources.get(w.arena);if(!source){const image=this.images[`nativePlayfield${w.arena}`],canvas=document.createElement('canvas');canvas.width=image.width;canvas.height=image.height;const context=canvas.getContext('2d');context.drawImage(image,0,0);const rgba=context.getImageData(0,0,image.width,image.height).data;source=Uint8Array.from({length:image.width*image.height},(_,i)=>rgba[i*4]);this.arenaSources.set(w.arena,source);};return source;
+ }
+ nuke(w,part){const pixels=this.c.getImageData(0,0,320,240),palette=SHADE_PALETTES[w.arena].palette;nativeNukePixels(w.nukeObject.visual,w.arena,this.arenaSource(w),(d,v)=>{const color=palette[v],i=d*4;pixels.data[i]=color[0];pixels.data[i+1]=color[1];pixels.data[i+2]=color[2];},part);this.c.putImageData(pixels,0,0);}
  arenaQuads(nodes,w){
-  let source=this.arenaSources.get(w.arena);if(!source){const image=this.images[`nativePlayfield${w.arena}`],canvas=document.createElement('canvas');canvas.width=image.width;canvas.height=image.height;const context=canvas.getContext('2d');context.drawImage(image,0,0);const rgba=context.getImageData(0,0,image.width,image.height).data;source=Uint8Array.from({length:image.width*image.height},(_,i)=>rgba[i*4]);this.arenaSources.set(w.arena,source);}
+  const source=this.arenaSource(w);
   const pixels=this.c.getImageData(0,0,320,240),palette=SHADE_PALETTES[w.arena].palette;
   let indexed=null;const write=(destination,value)=>{const color=palette[value],d=destination*4;pixels.data[d]=color[0];pixels.data[d+1]=color[1];pixels.data[d+2]=color[2];};
   for(const node of nodes){

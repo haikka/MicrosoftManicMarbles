@@ -29,3 +29,5 @@ Git commits/tags are the source checkpoint mechanism; repeated unpacked test pac
 
 
 The v0.68.0 winner investigation adds three useful complete native scene traces (and compact, tracked regression fixtures). These are fresh evidence rather than redundant release copies; after removing the superseded v0.67 test package/syntax snapshot, the working footprint is roughly 2.4 GB. The original 3 GB cleanup remains recorded in the manifest history. A final archival pass can compress completed raw traces after the remaining recovery work is assessed.
+
+The v0.69.0 nuke investigation retains three new controlled late-window traces rather than full-prefix dumps. Obsolete v0.68 portable/syntax copies were removed after v0.69 verification (90MiB). The current tree is about2.5GiB, predominantly research tools/evidence. A final archive pass remains on the completion checklist. Original ZIP and executable hashes remain unchanged.

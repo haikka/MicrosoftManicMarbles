@@ -1,0 +1,8 @@
+{
+  "scope": "Actual nuke constructor, flight mesh/bindings and draw callbacks.\n\nAllocation, debug/sound sinks and playfield bitmap pointer are supplied. Geometry,\nprojection, face culling, drawing and movement execute original instructions.\nFlight samples avoid impact; complete-scene impact scheduling is separate.\n",
+  "executableSha256": "e737e7ab7b004b58de60f226edd562d47c71157c7850cf88d943f3903ae89f46",
+  "constructors": 9,
+  "flightUpdates": 288,
+  "rasters": 72,
+  "fixtureSha256": "24c491ae298513273ed6cd1bf99dad6ccff03910cf4aa60f4610c04513b18c90"
+}

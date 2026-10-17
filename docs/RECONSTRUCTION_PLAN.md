@@ -146,3 +146,7 @@ The bounded projectile pass completed in v0.67.0. Continue with the known ending
 
 
 Winner scene continuation is integrated in v0.68.0, backed by complete manager runs in all three trial arenas. Remaining priority is the bounded draw/nuke presentation review and final requirement/gap assessment. See WINNER_SCENE_FIDELITY.md.
+
+## Nuke scene recovery (v0.69.0)
+
+Original descending mesh, rays and icon replace the placeholder circle. Impact retains its final draw/movement frame; blast entry preserves shadow visibility until the first forced callback and retains interrupted flatten mesh/phase. Three controlled neutral-human original scenes confirm actor/RNG/camera/ending state across all arenas;24 actual Canvas component frames match native raster replay. The invented expanding ring is removed because installed trial floor samplers do not use radial brightness metadata. See [NUKE_VISUAL_FIDELITY](NUKE_VISUAL_FIDELITY.md) for evidence and scope.36Hz and the additional browser draw hold/fade remain explicit adaptations. Secondary-effect assessment and final coverage audit remain outstanding; the persistent goal is active.

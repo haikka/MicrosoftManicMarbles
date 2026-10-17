@@ -1,5 +1,7 @@
 # Nuke flight, actor motion and round end — build 0.19.0
 
+Historical checkpoint report. Native camera, retained capture controllers, animation/depth and draw/impact recovery have since advanced. See NUKE_CAMERA_FIDELITY.md and NUKE_VISUAL_FIDELITY.md for current evidence and remaining limitations.
+
 The late-round nuke no longer routes all actors through the browser's generic gravity fall/removal path. Native flight math, blast-entry direction/speed, post-blast actor motion and the separate scene-ending delay now have original-code fixtures and runtime translations.
 
 ## Recovered behavior
@@ -37,8 +39,6 @@ work/venv/bin/python scripts/emulate_nuke_lifecycle.py
 node --test tests/*.test.mjs
 ```
 
-## Residual approximations
+## Current residual limits
 
-The renderer still uses its existing nuke outline/ring effect rather than native mesh deformation, radial lighting and camera flight. The captured-character cleanup at blast remains a browser adaptation; combined bubble, milk, shield and forced-actor object scheduling is not fully reconstructed. The frame base is inherited from the browser's prior animation state. Team gating, original round exit/scoring and exact placement of newly created objects relative to all callbacks remain to be compared with original runtime traces.
-
-Perimeter and non-nuke fall callbacks, remaining projectile/arena contacts, live hazard-object extents and other entries in FIDELITY_RECOVERY_STATUS.md remain active work. This checkpoint is not completion of the persistent goal.
+The old circle/ring, generic camera and captured-character cleanup limitations in this historical checkpoint have been superseded. Native camera, mesh/rays/icon and complete controlled nuke scene continuation are now integrated. See NUKE_VISUAL_FIDELITY.md for the verified scope, browser hold/fade adaptation, unsupported teams, global composition limits and remaining need for an original Windows timing/mixing reference.
