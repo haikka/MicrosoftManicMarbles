@@ -37,3 +37,11 @@ The v0.73.0 result-screen checkpoint removes the superseded v0.72 portable/synta
 After v0.74 verification, another104.3MiB of superseded portable/syntax copies was removed, retaining only `portable-v074` and `standalone-v074.mjs`. The original-tree digest and Git HEAD are checked unchanged by the cleanup helper. New selection fixtures are native reference evidence, not redundant release copies.
 
 v0.75 verification removes105.0MiB of superseded v0.74 portable/syntax copies. Only `portable-v075` and `standalone-v075.mjs` remain; current nominal tree size is2,602.6MiB. The bounded native audio fixtures and launcher verification report are retained evidence. Completed raw scene traces still await verified compression.
+
+## Completed scene-trace archives — 2026-10-17
+
+Six completed winner/nuke traces now retain their full original bytes in `.json.gz` form:271.7MiB raw becomes30.6MiB compressed (about241.1MiB saved). Only the six named ignored research files are selected by `scripts/archive_research_traces.py`. Their uncompressed SHA-256 values must agree with existing versioned fixture provenance before compression. Gzip CRC, uncompressed hashes, original-tree digest and Git HEAD are checked before raw copies are removed. `analysis/research_trace_archive.json` records paths, sizes and hashes.
+
+All six affected fixture builders now read raw JSON or gzip transparently through `research_trace.py`; fixture provenance hashes the uncompressed bytes. They were rerun with every raw copy absent. All six generated fixtures are byte-identical to their pre-archive hashes (`analysis/research_trace_rebuild.json`). A full restore→verify→archive round trip also passed. Native raster references and state observations are preserved, not discarded.
+
+Preview: `python3 scripts/archive_research_traces.py`. Apply: append `--apply`. Restore raw files without deleting archives: append `--restore`. Raw files take precedence if deliberately regenerated later; a trace whose hash differs from the existing fixture is not eligible for this cleanup. Originals, Ghidra/Python tools, bitmap banks, credentials and other research files are untouched. The project is now roughly2.3GiB; most remaining bulk is useful tools/evidence, not the playable game.

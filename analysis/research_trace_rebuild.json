@@ -1,0 +1,43 @@
+{
+  "scope": "All six affected builders rerun with raw trace copies absent; shared loader decompresses gzip. Fixture bytes and uncompressed trace provenance remain unchanged.",
+  "fixtures": [
+    {
+      "fixture": "tests/fixtures/native-winner-scenes.json",
+      "beforeSha256": "0a94bc5861b05b317c3fecbbd42c1cd33d8516d013c0b5c8f0738f33c6ae252d",
+      "afterSha256": "0a94bc5861b05b317c3fecbbd42c1cd33d8516d013c0b5c8f0738f33c6ae252d",
+      "byteIdentical": true
+    },
+    {
+      "fixture": "tests/fixtures/native-scream-scenes.json",
+      "beforeSha256": "3fbe437f6c028993356e2bb888423587fea300369740489b313e21d5c7bfa30d",
+      "afterSha256": "3fbe437f6c028993356e2bb888423587fea300369740489b313e21d5c7bfa30d",
+      "byteIdentical": true
+    },
+    {
+      "fixture": "tests/fixtures/native-milk-particle-scenes.json",
+      "beforeSha256": "178e8859ebc38337b67e11d5edfbaa98f86841f843c588c1d8b9f1700561ef4c",
+      "afterSha256": "178e8859ebc38337b67e11d5edfbaa98f86841f843c588c1d8b9f1700561ef4c",
+      "byteIdentical": true
+    },
+    {
+      "fixture": "tests/fixtures/native-auxiliary-scenes.json",
+      "beforeSha256": "4f4eabec2fb1f1017a5a25d4d22f408f956e01e1fec13225736b242acfc33f77",
+      "afterSha256": "4f4eabec2fb1f1017a5a25d4d22f408f956e01e1fec13225736b242acfc33f77",
+      "byteIdentical": true
+    },
+    {
+      "fixture": "tests/fixtures/native-actor-auxiliary-compositions.json",
+      "beforeSha256": "11058a2df0b4cbf749eea64a7d4d0263ca44c11fef93c5d751ee5284cb79c7c1",
+      "afterSha256": "11058a2df0b4cbf749eea64a7d4d0263ca44c11fef93c5d751ee5284cb79c7c1",
+      "byteIdentical": true
+    },
+    {
+      "fixture": "tests/fixtures/native-nuke-scenes.json",
+      "beforeSha256": "a8f5164fd7e5548e35a1439427a0bcbc33ae91f445c66392722393d1e9e66908",
+      "afterSha256": "a8f5164fd7e5548e35a1439427a0bcbc33ae91f445c66392722393d1e9e66908",
+      "byteIdentical": true
+    }
+  ],
+  "restoreRoundTripVerified": true,
+  "archiveReappliedAfterRestore": true
+}

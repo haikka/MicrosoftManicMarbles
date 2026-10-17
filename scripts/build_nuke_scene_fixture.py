@@ -7,13 +7,14 @@ raster replay of arena/primary/shadow/nuke nodes is a component reference, not a
 claim of complete-game pixel equivalence or ordinary one-human/three-AI play.
 """
 from pathlib import Path
+from research_trace import trace_bytes,trace_exists
 import json,hashlib,zlib,base64
 from replay_scene_nodes import SceneNodeReplay
 root=Path(__file__).resolve().parents[1];cases=[];visual=json.loads((root/'tests/fixtures/native-nuke-visuals.json').read_text());colors={c['arena']:c['colors'] for c in visual['cases']}
 for arena in [1,5,8]:
  path=root/f'work/native-nuke-neutral{arena}.json'
- if not path.exists():continue
- report=json.loads(path.read_text());c=report['arenas'][0];actors=[o for o in c['objects'] if o['type'] in [0,2,5,8]];assert len(actors)==4;rows=[];replay=SceneNodeReplay(root,c,json.loads((root/'work/native-bitmapbank0.json').read_text()))
+ if not trace_exists(path):raise FileNotFoundError(f'Missing native trace or gzip archive: {path}')
+ report=json.loads(trace_bytes(path));c=report['arenas'][0];actors=[o for o in c['objects'] if o['type'] in [0,2,5,8]];assert len(actors)==4;rows=[];replay=SceneNodeReplay(root,c,json.loads((root/'work/native-bitmapbank0.json').read_text()))
  for r in c['rows']:
   nodes={n['address']:n for n in r['drawList']};nuke=r['nuke'];row={k:r[k] for k in ['tick','seed','frameRandom','camera','endingFinished','nukeEnd']};row['actors']=[{**a,'shadow':{k:nodes[o['address']+0x448][k] for k in ['flags','quad','priority']}} for a,o in zip(r['actors'],actors)]
   for a,o in zip(row['actors'],actors):
@@ -34,5 +35,5 @@ for arena in [1,5,8]:
    if nuke:selected.update(nuke['drawNodes'])
    raw=replay.render([n for n in r['drawList'] if n['address'] in selected],r['tick'],draw_state);row['raster']={'outputZlibBase64':base64.b64encode(zlib.compress(raw,9)).decode(),'indexSha256':hashlib.sha256(raw).hexdigest()}
   rows.append(row)
- cases.append({'arena':arena,'character':c['character'],'seed':c['initialSeed'],'executedTicks':c['executedTicks'],'recordFrom':report['configuration']['recordFrom'],'traceSha256':hashlib.sha256(path.read_bytes()).hexdigest(),'executableSha256':report['executable_sha256'],'rows':rows})
+ cases.append({'arena':arena,'character':c['character'],'seed':c['initialSeed'],'executedTicks':c['executedTicks'],'recordFrom':report['configuration']['recordFrom'],'traceSha256':hashlib.sha256(trace_bytes(path)).hexdigest(),'executableSha256':report['executable_sha256'],'rows':rows})
 (root/'tests/fixtures/native-nuke-scenes.json').write_text(json.dumps({'scope':__doc__,'cases':cases},separators=(',',':'))+'\n');print({'cases':len(cases),'rows':sum(len(c['rows']) for c in cases),'rasters':sum(sum('raster'in r for r in c['rows']) for c in cases)})

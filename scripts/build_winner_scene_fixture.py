@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 """Compact complete native winner-manager state, retained ghosts and arena updates."""
 from pathlib import Path
+from research_trace import trace_bytes
 import json,base64,zlib,hashlib
 from replay_scene_nodes import SceneNodeReplay
 root=Path(__file__).resolve().parents[1];paths=['native-winner-scene5','native-winner-scene1','native-winner-scene8'];cases=[]
 manifest=json.loads((root/'analysis/afterimage_browser_assets.json').read_text())['characters'];offsets={c['species']:c['frames'] for c in manifest};names={'wiggly.bmp':0,'shreck.bmp':2,'burp.bmp':5,'bessie.bmp':8}
 for path in paths:
- trace=json.loads((root/f'work/{path}.json').read_text());s=trace['arenas'][0];rows=[];ending=False;replay=None;actors={o['address'] for o in s['objects'] if o['type'] in [0,2,5,8]}
+ trace=json.loads(trace_bytes(root/f'work/{path}.json'));s=trace['arenas'][0];rows=[];ending=False;replay=None;actors={o['address'] for o in s['objects'] if o['type'] in [0,2,5,8]}
  for r in s['rows']:
   row={'tick':r['tick'],'mask':r['humanMask'],'seed':r['seed'],'phases':[a['phase'] if a else None for a in r['actors']]};live=[(slot,a) for slot,a in enumerate(r['actors']) if a]
   if len(live)==1 and live[0][1]['callback'] in ['0x401dd9','0x402090','0x40146a','0x402130','0x401136']:ending=True
@@ -27,7 +28,7 @@ for path in paths:
     old=set(r['arenaDrawList']);raw=replay.render([n for n in r['drawList'] if n['address'] in old],r['tick']);assert hashlib.sha256(raw).hexdigest()==r['render']['indexSha256']
     selected=old|{e['address']+0x50 for e in r['effects'] if e['callback']=='0x401361'}|{primary['address']};raw=replay.render([n for n in r['drawList'] if n['address'] in selected],r['tick']);row['raster']={'outputZlibBase64':base64.b64encode(zlib.compress(raw,9)).decode(),'indexSha256':hashlib.sha256(raw).hexdigest()}
   rows.append(row)
- cases.append({'arena':s['arena'],'character':s['character'],'seed':s['initialSeed'],'roundCount':s['roundCount'],'rows':rows,'executableSha256':trace['executable_sha256'],'traceSha256':hashlib.sha256((root/f'work/{path}.json').read_bytes()).hexdigest()})
+ cases.append({'arena':s['arena'],'character':s['character'],'seed':s['initialSeed'],'roundCount':s['roundCount'],'rows':rows,'executableSha256':trace['executable_sha256'],'traceSha256':hashlib.sha256(trace_bytes(root/f'work/{path}.json')).hexdigest()})
 (root/'tests/fixtures/native-winner-scenes.json').write_text(json.dumps({'scope':__doc__,'cases':cases},separators=(',',':'))+'\n');print({'totalUpdates':sum(len(c['rows']) for c in cases),'endingUpdates':sum(sum('winner' in r for r in c['rows']) for c in cases)})
 
 summary={'scope':__doc__,'scenes':[]}

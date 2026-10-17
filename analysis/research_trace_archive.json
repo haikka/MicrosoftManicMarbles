@@ -1,0 +1,68 @@
+{
+  "scope": "Losslessly archive six completed native traces, checking fixture provenance.\n\nPreview by default. --apply creates/verifies gzip archives before removing raw\ncopies; --restore restores verified raw copies without deleting their archives.\nNo original files, tools, credentials, generated fixtures or other work files\nare selected. Gzip CRC and uncompressed SHA-256 are checked in full.\n",
+  "mode": "apply",
+  "originalTreeSha256Unchanged": "1c59a62080d1471aaa841d8774c16843a7b49b451c44108393786595a2e245aa",
+  "gitHeadUnchanged": "bebd543d3017ead558c189291953e5793dd1dd1a",
+  "traces": [
+    {
+      "rawPath": "work/native-winner-scene5.json",
+      "archivePath": "work/native-winner-scene5.json.gz",
+      "uncompressedSha256": "7ca0e96e41b10dc4639fc72bd23d285fbade6177227f4d7bba25001aebb05a2c",
+      "uncompressedBytes": 47027380,
+      "archiveBytes": 4808060,
+      "archiveSha256": "3a58f93a20ba6ded636f6f4220cb62ede3339fe6531cdfdc690ecc3197764a5c",
+      "rawPresent": false,
+      "archivePresent": true
+    },
+    {
+      "rawPath": "work/native-winner-scene1.json",
+      "archivePath": "work/native-winner-scene1.json.gz",
+      "uncompressedSha256": "a90b35bb783b9e0c53ccb8795680e56f420275e0a981d9aa973fc843a234e4e0",
+      "uncompressedBytes": 70313156,
+      "archiveBytes": 7946462,
+      "archiveSha256": "650ebb467c8906dac8d52a80523ba3162b28dafab8f690bfaa487d975e133216",
+      "rawPresent": false,
+      "archivePresent": true
+    },
+    {
+      "rawPath": "work/native-winner-scene8.json",
+      "archivePath": "work/native-winner-scene8.json.gz",
+      "uncompressedSha256": "0c7938f19ddb1bfac1f07616396f151e889ed48e3dba2877135f821453d76f54",
+      "uncompressedBytes": 107594619,
+      "archiveBytes": 13218475,
+      "archiveSha256": "70ce7a1a48daf0ebacea53d87d116155307522f0d23ee981eb104e9e81ba5b5b",
+      "rawPresent": false,
+      "archivePresent": true
+    },
+    {
+      "rawPath": "work/native-nuke-neutral1.json",
+      "archivePath": "work/native-nuke-neutral1.json.gz",
+      "uncompressedSha256": "90fcc1af96d8017f44ac68a7fc051bfcd52f55fe6d1a41645681f5962a4621a7",
+      "uncompressedBytes": 23276285,
+      "archiveBytes": 2501919,
+      "archiveSha256": "c16ee483561cf83c4b0742dac8aac695f55890a975d5824e434cba9660df2fdd",
+      "rawPresent": false,
+      "archivePresent": true
+    },
+    {
+      "rawPath": "work/native-nuke-neutral5.json",
+      "archivePath": "work/native-nuke-neutral5.json.gz",
+      "uncompressedSha256": "d3fc4b4daca64cecded8da9a893882248eaa3696bb3774e81327d53c3f663744",
+      "uncompressedBytes": 18344969,
+      "archiveBytes": 1815631,
+      "archiveSha256": "9b6431845232e5435e85615556ede9a91717c9f1ea4635848feef2b97176288e",
+      "rawPresent": false,
+      "archivePresent": true
+    },
+    {
+      "rawPath": "work/native-nuke-neutral8.json",
+      "archivePath": "work/native-nuke-neutral8.json.gz",
+      "uncompressedSha256": "e8a043e74729d7b40b7596f68d6054b0a2624bb32a8d5c3f9e3317332aae81af",
+      "uncompressedBytes": 18389735,
+      "archiveBytes": 1812362,
+      "archiveSha256": "f9ba30b7d9c6b35b693b1045b62d2297f0d487719efb7c3ac286b5a72ab453ad",
+      "rawPresent": false,
+      "archivePresent": true
+    }
+  ]
+}
