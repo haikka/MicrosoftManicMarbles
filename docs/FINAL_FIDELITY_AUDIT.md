@@ -1,0 +1,28 @@
+# Final coverage audit — in progress, 2026-10-17
+
+This is a closure checklist, not a declaration that the persistent goal is complete. The v0.72.0 checkpoint finishes the concrete native scene/auxiliary presentation queue. Remaining claims below must be reconciled with current source and evidence before closure.
+
+| Requirement | Current authoritative evidence | Closure status |
+|---|---|---|
+| Preserve original distribution | Original ZIP SHA25663066bfad1ec035079fb4b24ec5bf1832891d16a22291d61822ace071153fffd; MMB SHA256e737e7ab7b004b58de60f226edd562d47c71157c7850cf88d943f3903ae89f46 rechecked2026-10-17 | Verified unchanged |
+| Inventory/extract/catalog original media | ASSET_INVENTORY.md, structured asset/audio manifests, recovered resource tree and preview/catalog scripts | Present; final reference/path review pending |
+| Actual gameplay routine recovery | Native fixed-point/contact/ability/AI helpers plus complete scripted/mixed/long/winner/nuke scene tests | Substantial direct code recovery; finite comparisons, not whole-program equivalence |
+| Physics, collisions, controls and abilities | Current339-test source/portable suites;216-scenario stability matrix17723812 checks; original source references in per-feature reports | No new mechanical discrepancy in the recent ending/effect/auxiliary passes; final hypothesis/gap review pending |
+| Normal AI/RNG and arena behavior | Recorded original scene comparisons, native navigation/hazards/dead/solo polls; three live arena mesh implementations | Native sampled behavior recovered; Easy/Hard and keyboard assistance deliberately adapted |
+| Graphics and animation | Native primary/shadow/mesh/raster/palette references, projectiles, chips, winner trails, nuke, scream, droplets and active trial auxiliaries | Concrete scene presentation queue recovered; arbitrary global depth ties/palette transitions remain scoped limits |
+| Rules, scoring and endings | Native round controller, match target, single winner/draw/nuke and continuation fixtures; original result art | Final rule/UI gating and GUI-animation review pending |
+| Audio/music | AUDIO_AUDIT.md, LIVE_SHIELD_AUDIO_FIDELITY.md, sound tables, audio tests and source event dispatch | Assignments/finite requests recovered; final rare cue/GUI scheduler review pending; mixing needs runtime reference |
+| Browser controls and interface | Original artwork, keyboard/mouse selection, full-screen biography navigation, Game Setup/Options organization and focus/pause handling | Accepted adaptations are documented; final smoke/read-through pending |
+| Mac/Windows launch and concise README | Root/runtime Start Marbles.command and .bat, standard-library launch.py; README run section | Implemented; Windows actual host execution unavailable here; final static/server checks pending |
+| Reproducibility and Git | Generated standalone/source ZIP, tests, original-execution scripts, local/private checkpoints | v0.72 verification complete; final release verification remains after audit fixes |
+| Storage cleanup | WORKSPACE_STORAGE.md and verified cleanup manifest; one current portable/syntax copy | Roughly3GB redundant copies removed earlier; final raw-trace archival assessment pending |
+
+## Concrete findings to resolve next
+
+1. Password/high-score destinations are original trial promotional stubs: `0x41b9f0` and `0x428770` explicitly create “Available in the Full Version” text. Browser wording that implies missing reconstruction of functional systems should be corrected. No real password/high-score subsystem should be invented for this trial.
+2. GUI result timing has recoverable code beyond its voice-entry thresholds. `0x4247e0` sets a51-clock-unit limiter; `0x424800` waits against it. Results set portrait intervals to50 and VS to30 through `0x424c60`; the browser currently uses100/80ms continuous frame cycles. The animation dispatcher/restart flags must be checked before translating this into a timing fix. Original result loops also have randomized restarts/voice repeats. These are defensible source investigations, not evidence that they require a Windows runtime.
+3. Gameplay pacing is a separate question. Reinspection of `0x405410`/`0x4050e0` shows per-loop logic and DirectDraw presentation, with no demonstrated fixed36Hz wall-clock gate. Preserve that explicit uncertainty; do not infer gameplay Hz from the distinct GUI limiter. Full Windows mixing/input latency/display behavior still needs a functioning original runtime.
+4. Refresh stale “current unresolved” summaries in OPEN_QUESTIONS.md and recovery/spec documents. Historical entries should remain clearly historical. The in-game Fidelity Notes popup has already been corrected in v0.72 to stop listing recovered shadows, Trap Door meshes and winner effects as unfinished.
+5. Finish remaining rule/UI/audio assessment, then perform final source/portable/browser/launcher checks and preserve a reviewed release checkpoint. Compress completed raw research traces only with verified hashes and a documented reproducible load/extraction path; preserve originals, tools, credentials and active user work.
+
+The objective remains unchanged. Evidence of a concrete meaningful discrepancy warrants a fix; unmeasured runtime behavior and explicitly accepted browser adaptations must not be mislabeled as recovered. No completion or blockage has been declared.

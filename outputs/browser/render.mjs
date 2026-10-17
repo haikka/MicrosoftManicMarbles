@@ -1,3 +1,4 @@
+import {mergeActorAuxiliaryTies} from './actor-auxiliaries.mjs';
 import {nativeScreamPixels} from './scream-visuals.mjs';
 import {nativeNukePixels} from './nuke-visuals.mjs';
 import {nativeGlassShardNode,mergeGlassShardTies} from './glass-shard-render.mjs';
@@ -53,7 +54,7 @@ export class Renderer {
   const arenaNodes=nativeCorners?nativeCornersNodes(w):nativeBumpers?nativeBumpersArenaNodes(w):nativeTrap?nativeTrapArenaNodes(w):[];
   const items=arenaNodes.map(node=>({priority:node.priority,arenaQuad:node}));
   if(nativeBumpers)for(const shard of w.glassShards??[])if(shard.visual){const node=nativeGlassShardNode(shard);items.push({priority:node.priority,objectId:shard.objectId,chipRank:w.glassShardDepth.order.indexOf(shard.objectId),arenaQuad:node});}
-  for(const p of w.players)if(p.alive){if(!ending&&p.shadow&&!(p.shadow.flags&0x80000000))items.push({priority:p.shadow.priority,draw:()=>this.shadow(p,w)});items.push({priority:p.drawPriority??nativeSpritePriority(p.y,p.z),draw:()=>this.player(p,w)});}
+  for(const p of w.players)if(p.alive){if(!ending&&p.shadow&&!(p.shadow.flags&0x80000000))items.push({priority:p.shadow.priority,actorPair:{slot:p.slot,rank:p.chargeShadowDepth?.order.indexOf('shadow')??0},draw:()=>this.shadow(p,w)});items.push({priority:p.drawPriority??nativeSpritePriority(p.y,p.z),draw:()=>this.player(p,w)});items.push(...this.actorAuxiliaryItems(p,w));}
   if(w.arena===1&&(this.images.nativePlayfield1||this.arenaSources.has(1))){for(const b of w.bumpers)for(const node of nativeBumperNodes(b,this.cameraMatrix))items.push({priority:node.priority,arenaQuad:node});}
   else if(w.arena===1){for(const b of w.bumpers)items.push({priority:nativeSpritePriority(b.y,0),draw:()=>{
    const ring=[[-.5,-1],[.5,-1],[1,-.5],[1,.5],[.5,1],[-.5,1],[-1,.5],[-1,-.5]];
@@ -66,7 +67,7 @@ export class Renderer {
   for(const particle of w.milkParticles??[])items.push({priority:particle.priority,objectId:particle.objectId,draw:()=>{if(!(particle.flags&0x80000000))this.primarySprite({id:particle.species,visual:{quad:particle.quad,scale:particle.scale,scaled:true,flags:particle.flags}},w,particle.frame,particle.quad);}});
   for(const effect of w.passiveEffects??[])if(effect.type==='screamWave'&&effect.visual)items.push({priority:effect.visual.priority,objectId:effect.objectId,draw:()=>this.scream(effect.visual,w)});
   if(w.nukeObject?.visual)for(const [part,priority]of [['icon',0x10000000],['body',0xa0000000]])items.push({priority,draw:()=>this.nuke(w,part)});
-  items.sort((a,b)=>a.priority-b.priority||(b.objectId??-1)-(a.objectId??-1));mergeGlassShardTies(items);let ghosts=[];
+  items.sort((a,b)=>a.priority-b.priority||(b.objectId??-1)-(a.objectId??-1));mergeGlassShardTies(items);mergeActorAuxiliaryTies(items);let ghosts=[];
   const flushGhosts=()=>{if(ghosts.length){this.afterimages(ghosts,w);ghosts=[];}};
   let arenaQuads=[];const flushArena=()=>{if(arenaQuads.length){this.arenaQuads(arenaQuads,w);arenaQuads=[];}};
   for(const item of items){if(item.arenaQuad){flushGhosts();arenaQuads.push(item.arenaQuad);}else if(item.image){flushArena();ghosts.push(item.image);}else{flushGhosts();flushArena();item.draw();}}flushGhosts();flushArena();
@@ -130,11 +131,13 @@ export class Renderer {
   const source=this.spriteSource(p.id,w);if(!source)return;
   const pixels=this.c.getImageData(0,0,320,240),geometry={quad,...p.visual,stride:512,offset,flags:p.visual?.flags??4};if(warp)nativeRgbaWarp(pixels.data,source,geometry,w.tick);else nativeRgbaSprite(pixels.data,source,geometry);this.c.putImageData(pixels,0,0);
  }
+ actorAuxiliaryItems(p,w){const items=[],charge=p.chargeVisual,overlay=p.berthaOverlay;if(charge&&!(charge.flags&0x80000000))items.push({priority:charge.priority,actorPair:{slot:p.slot,rank:p.chargeShadowDepth?.order.indexOf('charge')??1},draw:()=>this.chargeMarker(p,w)});if(overlay&&!(overlay.flags&0x80000000))items.push({priority:overlay.priority,draw:()=>this.primarySprite({id:p.id,visual:{quad:overlay.quad,scale:overlay.scale,scaled:!!(overlay.flags&64),flags:overlay.flags}},w,overlay.frame,overlay.quad)});return items;}
+ chargeMarker(p,w){const source=this.spriteSource(p.id,w);if(!source)return;const pixels=this.c.getImageData(0,0,320,240);nativeQuadPixels({quad:p.chargeVisual.quad,uv:[[0,0],[55<<16,0],[55<<16,55<<16],[0,55<<16]],strideLog2:9,offset:0x230a8},(d,index)=>{const i=index*4;if(source[i+3])pixels.data.set(source.subarray(i,i+4),d*4);});this.c.putImageData(pixels,0,0);}
  player(p,w){const c=this.c,s=this.project(p.x/Q,p.y/Q,p.z/Q),quad=p.visual?.quad??nativePlayerQuad([p.x,p.y,p.z],p.flatten?.meshDiameter??p.meshDiameter??0xe666,this.cameraMatrix),rect=nativeSpriteDisplayRect(quad,p.visual),spriteHeight=rect[3];
   const h=spriteHeight;
   const frame=w.winnerPresentation?p.frame:p.displayFrame??(p.id===5&&p.defTime>0?55:p.frame);
   this.primarySprite(p,w,frame,quad);
-  if(p.chargeHeld){const end=this.project(p.x/Q+Math.cos(p.aim)*2,p.y/Q+Math.sin(p.aim)*2,p.z/Q+.4);c.strokeStyle='#fff6a5';c.beginPath();c.moveTo(s.x,s.y-h/2);c.lineTo(end.x,end.y);c.stroke();c.fillStyle='#fff6a5';c.fillRect(end.x-1,end.y-1,3,3);}
+
   if(p.slot===0&&!p.falling&&!w.winnerPresentation){c.fillStyle='#ffffad';this.poly([{x:s.x-3,y:s.y-h-7},{x:s.x+3,y:s.y-h-7},{x:s.x,y:s.y-h-3}],'#ffffad');}
  }
 }

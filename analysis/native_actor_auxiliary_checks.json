@@ -1,0 +1,29 @@
+{
+  "scope": "Original charge and Bertha auxiliary meshes, animation, sampling and composed arena/actor/shadow rasters; fixed-point mechanics and keyboard policy unchanged.",
+  "chargeCases": 48,
+  "chargeRasters": 48,
+  "berthaCallbackUpdates": 640,
+  "berthaRasters": 32,
+  "completeSceneUpdates": 4667,
+  "chargeObservations": 960,
+  "berthaObservations": 2939,
+  "nativeBlastWindowUpdates": 931,
+  "composedRasters": 33,
+  "actualCanvasCompositions": 33,
+  "sourceTests": 339,
+  "portableTests": 339,
+  "matrix": {
+    "scenarioCount": 216,
+    "totalChecks": 17723812,
+    "maxTicks": 4375,
+    "draws": 34,
+    "nukeScenarios": 17,
+    "note": "Deterministic browser stress tests, not comparison with original runtime."
+  },
+  "executableSha256": "e737e7ab7b004b58de60f226edd562d47c71157c7850cf88d943f3903ae89f46",
+  "fixtureSha256": {
+    "native-actor-auxiliary-compositions.json": "11058a2df0b4cbf749eea64a7d4d0263ca44c11fef93c5d751ee5284cb79c7c1",
+    "native-actor-auxiliaries.json": "43abb5bd351c0734d23a18ac5e39caffe98cdbbd2704bad149462e31b7e18455",
+    "native-auxiliary-scenes.json": "4f4eabec2fb1f1017a5a25d4d22f408f956e01e1fec13225736b242acfc33f77"
+  }
+}

@@ -20,7 +20,7 @@ export class WinnerOutro {
  advance(ms,blocked=false,human={}){
   if(this.done||blocked)return false;ms=Math.max(0,ms);this.elapsed+=ms;this.accumulator+=ms;const period=1000/this.hz,p=this.world.players[this.world.winner];
   while(this.accumulator+1e-9>=period&&!this.done){
-   const world=this.world,stage=this.sequence.stage,oldPosition=[p.x,p.y,p.z],previousFrame=p.displayFrame??p.frame,previousFlags=p.visual?.flags??((p.visual?.scaled?64:0)|4|(p.captureWarp?128:0)),previousVisual=p.visual;
+   const world=this.world,stage=this.sequence.stage,oldPosition=[p.x,p.y,p.z],previousFrame=p.displayFrame??p.frame,previousFlags=p.visual?.flags??((p.visual?.scaled?64:0)|4|(p.captureWarp?128:0)),previousVisual=p.visual,previousPriority=p.drawPriority;
    world.beginWinnerFrame?.(typeof human==='function'?human():human);
    const clock=Math.floor(this.clockBase+this.updates*period);this.sequence.step(clock);this.updates++;this.accumulator-=period;world.tick=this.sequence.tick-1;world.camera=this.sequence.camera;
    [p.x,p.y,p.z]=this.sequence.position;p.phase=this.sequence.phase;p.frame=this.sequence.visibleRollingFrame;p.displayFrame=p.frame;p.meshDiameter=this.sequence.meshDiameter;p.flatten=null;p.chargeHeld=false;p.chargeActive=false;p.animationJump=false;p.flattenActive=false;p.brakesActive=false;p.enlarging=false;p.defTime=p.offTime=0;p.cool.fill(0);
@@ -35,6 +35,7 @@ export class WinnerOutro {
     if(stage==='rise'&&this.sequence.stage==='depart')for(const actor of world.players)if(!actor.alive)actor.secondObjectId=null;
    }
    if(this.sequence.quad)p.visual={scale:projectedVisual?.scale??previousVisual?.scale??[256,256],scaled:false,quad:this.sequence.quad,flags:this.sequence.spriteFlags};
+   if(stage==='rise'||stage==='depart'){world.updateActorAuxiliaries?.(p,stage==='depart'?previousPriority:p.drawPriority);if(p.chargeVisual)p.chargeVisual.flags=(p.chargeVisual.flags|0x80000000)>>>0;if(stage==='depart'&&this.sequence.stage==='place'&&p.berthaOverlay)p.berthaOverlay.flags=(p.berthaOverlay.flags|0x80000000)>>>0;}
    world.endWinnerFrame?.();this.events.push(...(world.events??[]));this.done=this.sequence.finished;
   }
   return this.done;

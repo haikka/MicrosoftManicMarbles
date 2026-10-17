@@ -48,7 +48,7 @@ test('36 original tilted floor/hinged panel rasters match indexed output and act
   const raw=new Uint8Array(76800);for(let y=0;y<240;y++)raw.set(indexed.subarray(y*320,y*320+320),(239-y)*320);
   assert.equal(hash(raw),c.raster.indexSha256,`indexed camera${c.cameraIndex}/tilt${c.tilt}/angle${c.after.angle}`);
   const rgba=new Uint8ClampedArray(76800*4),context={setTransform(){},fillRect(){rgba.fill(0);for(let i=3;i<rgba.length;i+=4)rgba[i]=255;},getImageData:()=>({data:rgba}),putImageData(){}},renderer=new Renderer({getContext:()=>context},{});renderer.arenaSources.set(8,source);
-  Object.assign(w,{players:[],projectiles:[],effects:[],passiveEffects:[],milkParticles:[],afterimages:[],winnerPresentation:{stage:'rise'}});renderer.render(w);
+  Object.assign(w,{players:[],projectiles:[],effects:[],passiveEffects:[],milkParticles:[],afterimages:[],winnerPresentation:{stage:'rise'}});renderer.actorAuxiliaryItems=()=>[];renderer.render(w);
   const expected=new Uint8Array(76800*4),native=inflateSync(Buffer.from(c.raster.outputZlibBase64,'base64')),palette=SHADE_PALETTES[8].palette;
   for(let y=0;y<240;y++)for(let x=0;x<320;x++){const i=y*320+x,j=((239-y)*320+x)*4;expected.set(palette[native[i]],j);expected[j+3]=255;}
   assert.equal(hash(rgba),hash(expected),`RGBA camera${c.cameraIndex}/tilt${c.tilt}/angle${c.after.angle}`);samples++;
