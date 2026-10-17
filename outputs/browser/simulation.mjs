@@ -1,3 +1,4 @@
+import {nativePlanarProjectileVisual,nativeProjectilePriority} from './planar-projectiles.mjs';
 import {nativeShadowVertices,nativeShadowQuad} from './player-shadows.mjs';
 import {nativeGlassShardVisualBirth,nativeGlassShardVisualStep,nativeGlassShardDepthInsert,nativeGlassShardDepthStep} from './glass-shard-render.mjs';
 import {nativeGlassVisualStart,nativeGlassVisualStep,nativeGlassQuad} from './glass-visuals.mjs';
@@ -311,6 +312,8 @@ export class World {
   const kind={0:'spit',5:'bubble',8:'milk'}[p.id],speed={spit:0x6147,bubble:0x4a3d,milk:0x570a}[kind];
   const shot={objectId:this.nextObjectId++,readyTick:this.tick+(this.spawnDeferred?1:0),kind,force:stat(p)[13],owner:p.slot,creator:p.slot,target:kind==='milk'&&p.aimFound===false?-1:p.aimTarget??-1,angle:p.aimRaw??radiansToTurn(p.aim),age:0,radius:{spit:0x7333/2,bubble:0x9999/2,milk:0xe666/2}[kind],vz:kind==='spit'?0x1999:0,pending:[0,0,kind==='spit'?0x1999:0],x:p.x,y:p.y,z:p.z+(kind==='milk'?0x4ccc:0),dx:nativeCos(radiansToTurn(p.aim)),dy:nativeSin(radiansToTurn(p.aim)),speed,life:kind==='bubble'?61:kind==='milk'?1:75};
   if(kind==='bubble'){const initial=nativeProjectileMotion({position:[shot.x,shot.y,shot.z],direction:[shot.dx,shot.dy,0],speed:shot.speed,pending:[0,0,0]});[shot.x,shot.y,shot.z]=initial.position;[shot.dx,shot.dy,shot.dz]=initial.direction;shot.speed=initial.speed;}
+  if(kind==='bubble')shot.drawPriority=nativeProjectilePriority(p.y,p.surfaceFloor??0);
+  if(kind!=='bubble')shot.visual={flags:0,quad:[[0,0],[0,0],[0,0],[0,0]],rotation:shot.angle,priority:nativeProjectilePriority(p.y,kind==='spit'?(p.surfaceFloor??0)+0x4ccc:0)};
   this.projectiles.push(shot);this.event({0:'SPIT',5:'BUBBLE',8:'MOO'}[p.id]);
  }
  scream(p){
@@ -391,6 +394,7 @@ export class World {
  updateProjectiles(shots=this.projectiles){
   shots:for(const shot of shots){
    if(shot.readyTick>this.tick)continue;
+   if(shot.kind!=='bubble')shot.visual??={flags:0,quad:[[0,0],[0,0],[0,0],[0,0]],rotation:shot.angle};
    const creator=this.players[shot.creator??shot.owner];
    if(shot.removePending){shot.life=0;shot.deleted=true;continue;}
    if(shot.life<=0||!creator?.alive){shot.life=0;continue;}
@@ -398,11 +402,13 @@ export class World {
    // Milk has no native age timeout; its finite life field is an enabled sentinel.
    if(shot.kind!=='milk')shot.life--;shot.age=(shot.age??0)+1;
    if(shot.kind==='bubble'){if(shot.age>=61){shot.removePending=true;shot.life=0;continue;}if((this.tick&7)===0&&(creator.aimLocked??creator.aimTarget>=0))this.trackProjectile(shot,creator.aimHandle??creator.aimTarget);shot.speed=0x2852+(this.frameRandom&0x1fff);}
+   if(shot.kind==='spit')shot.visual.rotation=shot.angle;
    const motion=nativeProjectileMotion({position:[shot.x,shot.y,shot.z],direction:[shot.dx,shot.dy,shot.dz??0],speed:shot.speed,pending:shot.pending});[shot.x,shot.y,shot.z]=motion.position;[shot.dx,shot.dy,shot.dz]=motion.direction;shot.speed=motion.speed;shot.pending=motion.pending;shot.vz=motion.velocity[2];
    if(this.arena===5)for(const e of this.elevators){const result=nativePlatformProjectile({species:{spit:0x102,bubble:0x1be,milk:0x1bc}[shot.kind],position:[shot.x,shot.y,shot.z],direction:[shot.dx,shot.dy,shot.dz??0],diameter:Math.round(shot.radius*2)},e,this.tick,shot.angle,shot.target);[shot.x,shot.y,shot.z]=result.position;[shot.dx,shot.dy,shot.dz]=result.direction;shot.angle=result.angle;shot.target=result.target;if(result.lower){e.mode='lowering';this.event('ELEVDOWN');}if(result.remove){shot.life=0;shot.removePending=true;continue shots;}}
 
    if(this.arena===1)for(const bumper of this.bumpers){const result=nativeBumperProjectile({species:{spit:0x102,bubble:0x1be,milk:0x1bc}[shot.kind],diameter:Math.round(shot.radius*2),position:[shot.x,shot.y,shot.z],velocity:motion.velocity},{...bumper,diameter:2*Q});[shot.x,shot.y,shot.z]=result.position;if(result.remove)shot.removePending=true;}
-   if(shot.kind==='bubble')shot.visualQuad=nativePlayerQuad([shot.x,shot.y,shot.z],0x9999,this.camera.matrix);
+   if(shot.kind!=='bubble'){Object.assign(shot.visual,nativePlanarProjectileVisual([shot.x,shot.y,shot.z],shot.visual.rotation,this.camera.matrix,shot.visual),{priority:nativeProjectilePriority(shot.y,shot.z)});if(shot.kind==='milk')shot.visual.rotation=shot.angle;}
+   if(shot.kind==='bubble'){shot.drawPriority=nativeProjectilePriority(shot.y,shot.z);shot.visualQuad=nativePlayerQuad([shot.x,shot.y,shot.z],0x9999,this.camera.matrix);}
    const floor=this.floor(shot.x,shot.y);
    if(nativeBoundaryMask(this.arena,shot.x,shot.y,Math.round(shot.radius*2))&255)shot.removePending=true;
    if(shot.kind==='spit'){shot.pending[2]+=GRAVITY/2;if(floor!==null&&shot.z<floor)shot.removePending=true;}

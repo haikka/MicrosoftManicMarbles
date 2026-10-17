@@ -8,7 +8,7 @@ import json,zlib,base64
 from native_harness import NativeHarness
 class SceneNodeReplay:
  def __init__(self,root,scene,bank):
-  self.h=NativeHarness(root/'original/Mmarbles/App/marbles.mmb');h=self.h;h.raster_tables();h.u.mem_map(0x300000,0x20000);h.u.mem_map(0x9000000,0x400000)
+  self.h=NativeHarness(root/'original/Mmarbles/App/marbles.mmb');h=self.h;h.trig();h.raster_tables();h.u.mem_map(0x300000,0x20000);h.u.mem_map(0x9000000,0x400000)
   for i,path in enumerate(scene['bitmapFiles']):
    key=f"{scene['arena']}/"+path.split('\\')[-1].lower();source=zlib.decompress(base64.b64decode(bank['bitmaps'][key]['indicesZlibBase64']));assert len(source)<=0x40000;h.u.mem_write(0x9000000+i*0x40000,source)
   shade=next(c for c in json.loads((root/'analysis/native_shade_palettes.json').read_text())['cases'] if c['arena']==scene['arena']);h.u.mem_write(0x4c31c0,bytes(shade['table']))

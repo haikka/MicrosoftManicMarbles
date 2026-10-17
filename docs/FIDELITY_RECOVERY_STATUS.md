@@ -2,7 +2,7 @@
 
 Goal: exhaust meaningful evidence-backed improvements recoverable from available files. A Git checkpoint is an intermediate result, not a reason to stop the investigation.
 
-Initial baseline: v0.18.0 / 42a629f. Current working checkpoint: v0.66.0 (native arenas, glass debris and player shadows integrated; remaining effects/composition work below). Original files remain unchanged. Automated x86 helper comparisons are sampled proofs; no complete Windows runtime trace exists yet.
+Initial baseline: v0.18.0 / 42a629f. Current working checkpoint: v0.67.0 (native arenas, glass debris and player shadows integrated; remaining effects/composition work below). Original files remain unchanged. Automated x86 helper comparisons are sampled proofs; no complete Windows runtime trace exists yet.
 
 | Area | Current evidence / integration | Remaining defensible work | Assessment |
 |---|---|---|---|
@@ -10,7 +10,7 @@ Initial baseline: v0.18.0 / 42a629f. Current working checkpoint: v0.66.0 (native
 | Abilities / controls | Native cooldowns, action order, projectile motion, capture/flatten/enlargement and keyboard adaptation integrated | Remaining presentation bindings and rare lifecycle combinations; exact SideWinder feel cannot be asserted | Mechanics mostly confirmation work now |
 | AI | Normal decisions, live hazards, dead-player polling and RNG compared in complete scenes | Additional rare states only when there is a specific hypothesis; Easy/Hard remain adaptations | Near diminishing returns for baseline Normal |
 | Arenas | Native Bumpers floor/glass/bumper, 4 Corners platforms and Trap Door floor/panels integrated | Whole-scene object ordering; ending-time arena scheduling | Arena geometry now substantially recovered |
-| Rendering / effects | Original quad/binding/palette algorithms with exact controlled references | Planar projectiles, auxiliary effects and full inter-object draw-list history | Clearest remaining visible gains |
+| Rendering / effects | Original quad/binding/palette algorithms with exact controlled references | Auxiliary effects, ending scheduling and full inter-object draw-list history | Clearest remaining visible gains |
 | Endings | Single-winner primary rise/camera/transformation/hold recovered | Secondary layers/afterimages, continued object scheduling, draw/nuke presentation | Worth a bounded original-code audit |
 | Timing / audio / rules | Original cues/assets and update counts largely available; fixed36Hz provisional | Runtime pacing/mixer behavior, uncommon rule/UI paths; Windows runtime attempt remains unsuccessful | Some gaps likely need new runtime evidence |
 
@@ -209,3 +209,8 @@ Current practical recommendation: finish projectile presentation and a bounded k
 ### Strong glass-flash correction (v0.66.0)
 
 Release testing found a glass palette lookup beyond the previously captured range that could freeze rendering during the default first round. The fixed adjacent reciprocal-table region is now recovered through complete brightness row 96. Expanded native checks cover 1280 callbacks, 484 rasters and a 700-update default scenario with brightness 89; all 56 sampled Bumpers arena frames agree. Uncaptured lookup addresses use bounded palette index zero, an explicit approximation. No collision force, ability strength or cooldown was changed. See docs/PLAYER_SHADOW_FIDELITY.md in the repository.
+
+
+## Projectile drawing and depth (v0.67.0)
+
+Spit/milk now use native fixed-point mesh projection, cached transform rotation, clipped direct binding and transparent quad rasterization. All three trial projectile types join the depth-sorted scene using their original packed keys; bubbles retain the pre-floor-following depth sample. Strength, cooldowns and movement are unchanged. Evidence covers 384 binding cases, 192 original rasters, 128 actual flight updates and 563 projectile observations across 4701 complete original scene updates. Ten scoped arena/chip/shadow/projectile compositions match original node replay. General global equal-key history, auxiliary/ending scheduling and runtime cadence remain explicit limits. See PLANAR_PROJECTILE_FIDELITY.md.

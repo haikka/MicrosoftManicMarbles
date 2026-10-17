@@ -11,7 +11,6 @@ import {nativeSpritePriority} from './afterimages.mjs';
 import {Q} from './simulation.mjs';
 import {nativeRosterAtlases} from './roster-palettes.mjs';
 import {nativeProjectileFrame} from './ability-physics.mjs';
-import {nativeCos,nativeSin} from './fixed-math.mjs';
 import {nativeProject,nativePerspectiveFactor,nativePlayerQuad,nativeSpriteDisplayRect,NORMAL_CAMERA_MATRIX} from './camera.mjs';
 export class Renderer {
  constructor(canvas,images){this.canvas=canvas;this.c=canvas.getContext('2d',{alpha:false});this.images=images;this.cameraMatrix=NORMAL_CAMERA_MATRIX;this.masks=new Map();this.atlases=new Map();this.indexSources=new Map();this.paletteCaches=new Map();this.arenaSources=new Map();this.glassShadeTables=new Map();this.c.imageSmoothingEnabled=false;}
@@ -61,12 +60,12 @@ export class Renderer {
   }});}
 
   if(!ending)for(const image of w.afterimages??[])if(image.quad&&!image.removePending)items.push({priority:image.drawPriority,objectId:image.objectId,image});
+  for(const shot of w.projectiles)if(shot.kind==='bubble'?shot.visualQuad:shot.visual)items.push({priority:shot.kind==='bubble'?shot.drawPriority:shot.visual.priority??0,draw:()=>this.projectile(shot,w)});
   items.sort((a,b)=>a.priority-b.priority||(b.objectId??-1)-(a.objectId??-1));mergeGlassShardTies(items);let ghosts=[];
   const flushGhosts=()=>{if(ghosts.length){this.afterimages(ghosts,w);ghosts=[];}};
   let arenaQuads=[];const flushArena=()=>{if(arenaQuads.length){this.arenaQuads(arenaQuads,w);arenaQuads=[];}};
   for(const item of items){if(item.arenaQuad){flushGhosts();arenaQuads.push(item.arenaQuad);}else if(item.image){flushArena();ghosts.push(item.image);}else{flushGhosts();flushArena();item.draw();}}flushGhosts();flushArena();
   if(w.nukeObject&&!w.nuke){const n=w.nukeObject,s=this.project(n.x/Q,n.y/Q,n.z/Q);c.strokeStyle='#ffe88a';c.lineWidth=2;c.beginPath();c.arc(s.x,s.y,Math.max(2,6*s.s),0,Math.PI*2);c.stroke();}
-  for(const shot of w.projectiles)this.projectile(shot,w);
   if(w.arena===1&&!nativeBumpers){for(let i=0;i<8;i++)if(w.glassPanels[i].active){const x=i-4,points=[[x,8,0],[x+1,8,0],[x+1,8,1],[x,8,1]].map(v=>this.project(...v));this.poly(points,'#a7e0e333','#b2e6e6');if((w.glassPanels[i].phase>>16)>0){c.strokeStyle='#e6ffff';c.beginPath();c.moveTo(points[0].x,points[0].y);c.lineTo(points[2].x,points[2].y);c.stroke();}}}
   for(const e of w.effects){const s=this.project(e.x/Q,e.y/Q,.5);c.strokeStyle=e.type==='nuke'?'#fff4b0':e.type==='scream'?'#e6c7ff':'#fafad5';c.lineWidth=1;
    if(e.type==='scream'){const age=16-e.life,r=age*2;const center=this.project(e.x/Q+Math.cos(e.angle)*age*.12,e.y/Q+Math.sin(e.angle)*age*.12,.5);c.beginPath();c.ellipse(center.x,center.y,Math.max(1,r/2),Math.max(1,r/3),0,0,Math.PI*2);c.stroke();}
@@ -104,19 +103,21 @@ export class Renderer {
  shadow(p,w){const mask=this.spriteMask(p.id),shade=SHADE_PALETTES[w.arena];if(!mask||!shade||p.shadow.flags&0x80000000)return;let cache=this.paletteCaches.get(w.arena);if(!cache){cache=new Map();this.paletteCaches.set(w.arena,cache);}const pixels=this.c.getImageData(0,0,320,240);nativeRgbaMask(pixels.data,mask,{quad:p.shadow.quad,flags:p.shadow.flags,stride:512,offset:0},p.shadow.brightness,shade,cache);this.c.putImageData(pixels,0,0);}
  projectile(shot,w){const creator=w.players[shot.creator??shot.owner];if(!creator)return;const frame=nativeProjectileFrame(shot.kind,shot.age??0);
   if(shot.kind==='bubble'){if(shot.visualQuad)this.primarySprite({id:creator.id},w,frame,shot.visualQuad,true);return;}
-  const image=this.images[`char${w.arena}_${creator.id}`];if(!image)return;const fx=(frame%12)*56,fy=Math.floor(frame/12)*56,x=shot.x/Q,y=shot.y/Q,z=shot.z/Q;
-  // Spit and milk share the original raw0.9-square XY mesh, rotated by stored heading.
-  const co=nativeCos(shot.angle)/Q,si=nativeSin(shot.angle)/Q,points=[[-.45,.45],[.45,.45],[.45,-.45],[-.45,-.45]].map(([a,b])=>this.project(x+a*co-b*si,y+a*si+b*co,z));
-  this.quad(image,points,[{x:fx,y:fy+55},{x:fx+55,y:fy+55},{x:fx+55,y:fy},{x:fx,y:fy}]);
+  if(!shot.visual||shot.visual.flags&0x80000000)return;
+  const source=this.spriteSource(creator.id,w),offset=AFTERIMAGE_FRAME_OFFSETS[creator.id]?.[frame];if(!source||offset===null||offset===undefined)return;
+  const pixels=this.c.getImageData(0,0,320,240);nativeQuadPixels({quad:shot.visual.quad,uv:[[0,0],[55<<16,0],[55<<16,55<<16],[0,55<<16]],strideLog2:9,offset},(destination,index)=>{const i=index*4;if(source[i+3])pixels.data.set(source.subarray(i,i+4),destination*4);});this.c.putImageData(pixels,0,0);
  }
- primarySprite(p,w,frame,quad,warp=p.captureWarp&&!w.winnerPresentation){
-  const offset=AFTERIMAGE_FRAME_OFFSETS[p.id]?.[frame];if(offset===null||offset===undefined)return;
+ spriteSource(species,w){
   const roster=w.players.map(player=>player.id),rosterKey=`${w.arena}:${roster.join(',')}`;
   let atlases=this.atlases.get(rosterKey);if(!atlases){
    for(const species of roster)if(!this.indexSources.has(species)){const image=this.images[`indices${species}`];if(!image)return;const canvas=document.createElement('canvas');canvas.width=image.width;canvas.height=image.height;const context=canvas.getContext('2d');context.drawImage(image,0,0);const rgba=context.getImageData(0,0,image.width,image.height).data;this.indexSources.set(species,Uint8Array.from({length:image.width*image.height},(_,i)=>rgba[i*4]));}
    atlases=nativeRosterAtlases(w.arena,roster,SHADE_PALETTES[w.arena].palette,this.indexSources);this.atlases.set(rosterKey,atlases);
   }
-  const source=atlases.get(p.id);
+  return atlases.get(species);
+ }
+ primarySprite(p,w,frame,quad,warp=p.captureWarp&&!w.winnerPresentation){
+  const offset=AFTERIMAGE_FRAME_OFFSETS[p.id]?.[frame];if(offset===null||offset===undefined)return;
+  const source=this.spriteSource(p.id,w);if(!source)return;
   const pixels=this.c.getImageData(0,0,320,240),geometry={quad,...p.visual,stride:512,offset,flags:p.visual?.flags??4};if(warp)nativeRgbaWarp(pixels.data,source,geometry,w.tick);else nativeRgbaSprite(pixels.data,source,geometry);this.c.putImageData(pixels,0,0);
  }
  player(p,w){const c=this.c,s=this.project(p.x/Q,p.y/Q,p.z/Q),quad=p.visual?.quad??nativePlayerQuad([p.x,p.y,p.z],p.flatten?.meshDiameter??p.meshDiameter??0xe666,this.cameraMatrix),rect=nativeSpriteDisplayRect(quad,p.visual),spriteHeight=rect[3];

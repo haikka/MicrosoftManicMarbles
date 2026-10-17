@@ -1,21 +1,21 @@
 # Workspace storage audit — 2026-10-16
 
-The workspace was about5GB on disk. The playable browser source/assets are only9.2MB; Git history is about51MB. Most disk usage came from the ignored `work/` research directory, not from game code or files uploaded to GitHub.
+The workspace was about 5 GB on disk. The playable browser source/assets are only 9.2 MB; Git history is about 51 MB. Most disk usage came from the ignored `work/` research directory, not from game code or files uploaded to GitHub.
 
-Cleanup reduced the workspace to about2.2GB on disk. It removed58 obsolete extracted portable test packages,55 old generated standalone syntax-check snapshots, the redundant Ghidra installer ZIP, and the expanded failed Wine experiment. The nominal removed file sizes total2996MiB; physical allocation differs because of hard links and filesystem allocation.
+Cleanup reduced the workspace to about 2.2 GB on disk. It removed 58 obsolete extracted portable test packages, 55 old generated standalone syntax-check snapshots, the redundant Ghidra installer ZIP, and the expanded failed Wine experiment. The nominal removed file sizes total 2996 MiB; physical allocation differs because of hard links and filesystem allocation.
 
 | Removed copies | Nominal file size |
 |---|---:|
-|58 old portable test extractions |1201.9MiB|
-|55 old standalone syntax snapshots |448.6MiB|
-|Ghidra ZIP, with installed working tools retained |543.3MiB|
-|Expanded Wine app, with verified installer retained |802.3MiB|
+| 58 old portable test extractions |1201.9 MiB|
+| 55 old standalone syntax snapshots |448.6 MiB|
+|Ghidra ZIP, with installed working tools retained |543.3 MiB|
+|Expanded Wine app, with verified installer retained |802.3 MiB|
 
 The latest validated portable extraction and syntax snapshot were retained. Original distribution files, editable source, runtime assets, Git commits/tags, authentication files, the Python environment, native execution traces, Ghidra projects and the working decompiler were not selected for deletion. The complete original-file tree digest and Git HEAD match before/after cleanup; exact candidates and checks are recorded in `analysis/workspace_cleanup.json`, including earlier runs when subsequent checkpoints are cleaned.
 
 ## What still occupies space
 
-The remaining `work/` directory is about1.8GB. Its largest retained components are the installed Ghidra/decompiler tools (about887MB), native execution traces used by the remaining recovery work, the verified Wine installer (about177MB), Python analysis dependencies (about93MB), and the GitHub CLI (about57MB). These are development/research tools and evidence; none is needed to play the packaged game.
+The remaining `work/` directory is about 1.9 GB. Its largest retained components are the installed Ghidra/decompiler tools (about 887 MB), native execution traces used by the remaining recovery work, the verified Wine installer (about 177 MB), Python analysis dependencies (about 93 MB), and the GitHub CLI (about 57 MB). These are development/research tools and evidence; none is needed to play the packaged game.
 
 Deleting the remaining tools while recovery is active would trade disk savings for repeated setup/downloads. Raw native traces also remain useful for projectile and ordering checks. They can receive a final archival/cleanup pass when the recovery goal is finished. A normal checkout does not download the ignored research workspace.
 

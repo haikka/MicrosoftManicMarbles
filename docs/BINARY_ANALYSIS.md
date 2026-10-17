@@ -178,3 +178,8 @@ Next: player shadows, planar projectiles, full inter-object/auxiliary compositio
 The browser now uses the native prepared shadow plane, post-movement projection, frame0 masks and brightness12 palette remap.512 original geometry cases,128 raster cases and15934 shadow observations across4701 complete scene updates agree.115 arena/chip/shadow RGBA references match original raster replay; associated primary keys now retain native low depth bits, and Trap Door applies its falling draw priority immediately.228822 complete-scene physics/AI/RNG/camera checks and the216-scenario stability matrix are unchanged. See PLAYER_SHADOW_FIDELITY.md.
 
 WORKSPACE_STORAGE.md records removal of obsolete analysis copies. REMAINING_WORK_ASSESSMENT.md recommends a bounded projectile/ending review and final assessment: mechanics are near diminishing returns, while specific visible presentation defects remain worth fixing. General global tie history, auxiliary/ending layers and runtime pacing remain scoped limitations. The persistent goal remains active.
+
+
+## Projectile projection/raster follow-up (v0.67.0)
+
+Original spit `0x4322d0` and milk `0x4353b0` use the four-vertex planes at `0x44e1b8` / `0x44e2b8`, projection `0x41d210`, direct binding `0x41a2a0` and transparent quad callback `0x41a440`. Their transform-cache timing and packed draw keys are now integrated, together with bubble `0x4330c0`'s pre-floor depth key. Evidence: 384 binding cases, 192 rasters, 128 actual flight updates and 563 original scene observations. See PLANAR_PROJECTILE_FIDELITY.md for exact scope and ten component-composition references.

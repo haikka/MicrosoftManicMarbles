@@ -250,3 +250,8 @@ WORKSPACE_STORAGE.md records removal of obsolete analysis copies. REMAINING_WORK
 ### Strong glass-flash correction (v0.66.0)
 
 Release testing found a glass palette lookup beyond the previously captured range that could freeze rendering during the default first round. The fixed adjacent reciprocal-table region is now recovered through complete brightness row 96. Expanded native checks cover 1280 callbacks, 484 rasters and a 700-update default scenario with brightness 89; all 56 sampled Bumpers arena frames agree. Uncaptured lookup addresses use bounded palette index zero, an explicit approximation. No collision force, ability strength or cooldown was changed. See docs/PLAYER_SHADOW_FIDELITY.md in the repository.
+
+
+## Projectile presentation follow-up (v0.67.0)
+
+Native spit/milk mesh projection, cached rotation and quad pixels are integrated, along with bubble/spit/milk packed depth keys. The bounded projectile pass is complete; arbitrary equal-key history and full auxiliary/ending composition remain separate limitations. The next bounded task is the known winner/secondary-effect scheduling review, followed by the final gap assessment. See PLANAR_PROJECTILE_FIDELITY.md.

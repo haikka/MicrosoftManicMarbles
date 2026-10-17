@@ -140,3 +140,6 @@ Next: player shadows, planar projectiles, full inter-object/auxiliary compositio
 The browser now uses the native prepared shadow plane, post-movement projection, frame0 masks and brightness12 palette remap.512 original geometry cases,128 raster cases and15934 shadow observations across4701 complete scene updates agree.115 arena/chip/shadow RGBA references match original raster replay; associated primary keys now retain native low depth bits, and Trap Door applies its falling draw priority immediately.228822 complete-scene physics/AI/RNG/camera checks and the216-scenario stability matrix are unchanged. See PLAYER_SHADOW_FIDELITY.md.
 
 WORKSPACE_STORAGE.md records removal of obsolete analysis copies. REMAINING_WORK_ASSESSMENT.md recommends a bounded projectile/ending review and final assessment: mechanics are near diminishing returns, while specific visible presentation defects remain worth fixing. General global tie history, auxiliary/ending layers and runtime pacing remain scoped limitations. The persistent goal remains active.
+
+
+The bounded projectile pass completed in v0.67.0. Continue with the known ending/secondary-effect scheduling audit and final requirement-by-requirement assessment; avoid another broad mechanical rewrite absent a concrete discrepancy. See REMAINING_WORK_ASSESSMENT.md and PLANAR_PROJECTILE_FIDELITY.md.

@@ -402,3 +402,8 @@ Shadows now use the original prepared mesh, cached projection, frame0 character 
 ### Strong glass-flash correction (v0.66.0)
 
 Release testing found a glass palette lookup beyond the previously captured range that could freeze rendering during the default first round. The fixed adjacent reciprocal-table region is now recovered through complete brightness row 96. Expanded native checks cover 1280 callbacks, 484 rasters and a 700-update default scenario with brightness 89; all 56 sampled Bumpers arena frames agree. Uncaptured lookup addresses use bounded palette index zero, an explicit approximation. No collision force, ability strength or cooldown was changed. See docs/PLAYER_SHADOW_FIDELITY.md in the repository.
+
+
+## Projectile drawing and depth (v0.67.0)
+
+Spit/milk now use native fixed-point mesh projection, cached transform rotation, clipped direct binding and transparent quad rasterization. All three trial projectile types join the depth-sorted scene using their original packed keys; bubbles retain the pre-floor-following depth sample. Strength, cooldowns and movement are unchanged. Evidence covers 384 binding cases, 192 original rasters, 128 actual flight updates and 563 projectile observations across 4701 complete original scene updates. Ten scoped arena/chip/shadow/projectile compositions match original node replay. General global equal-key history, auxiliary/ending scheduling and runtime cadence remain explicit limits. See PLANAR_PROJECTILE_FIDELITY.md.
