@@ -1,5 +1,8 @@
 # Cooldown follow-up — build 0.8.1
 
+> Historical checkpoint report. Its remaining-work statements describe that version, not the current build. See FIDELITY_RECOVERY_STATUS.md and FINAL_FIDELITY_AUDIT.md for the current assessment.
+
+
 User observed rapid Yarnish taps and frequent CPU attacks following build 0.8.0. Rechecked actual trial species callback dispatch, held/released flags and cooldown fields, rather than applying a shared release formula to every character.
 
 ## Confirmed executable behavior

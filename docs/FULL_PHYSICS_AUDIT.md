@@ -1,5 +1,8 @@
 # Full physics, collision and ability audit — build 0.8.0
 
+> Historical checkpoint report. Its remaining-work statements describe that version, not the current build. See FIDELITY_RECOVERY_STATUS.md and FINAL_FIDELITY_AUDIT.md for the current assessment.
+
+
 Audited the supplied trial executable against the browser simulation, including movement, charge, jump, all eight available abilities, ordinary/special contacts, projectile lifetime and ownership, capture, floor/platform contacts, arena hazards, elimination and late-round transitions. The audit found substantive errors. This release corrects the supported cases without a general strength boost.
 
 This remains a behavioral reconstruction, not a complete native logic port. The original Windows game has not been run for comparative traces. Static evidence establishes individual constants and branches; browser regression tests establish that our implementation follows the tested interpretation. Neither establishes complete equivalence.

@@ -8,7 +8,7 @@
       "status": 200,
       "mime": "text/html",
       "cacheControl": "no-store",
-      "sha256": "3579906789b13c230f9a4cae1113c6d1529b8ff922f1f8899a64b5b93f9737f7"
+      "sha256": "dac93eac5e5b9e9309417c7ac6e97f14a33ec4c87f34bc1886118ea4834b65af"
     },
     {
       "folder": "outputs/browser",
@@ -16,7 +16,7 @@
       "status": 200,
       "mime": "text/javascript",
       "cacheControl": "no-store",
-      "sha256": "bbcabe2cd4c9745f7a5fbee7551d856ac2de5fd1711a30f1dc7f869d02ae1523"
+      "sha256": "c1d273b61c6f14f7e6e656afcb32da5f49bee48953ac8ed6f592378cc6d745e9"
     },
     {
       "folder": "outputs/browser",
@@ -51,23 +51,23 @@
       "sha256": "2c541c5161cfe3ad6915ade31f099de7082fcf66279440c9bd76dd34ae8b28c0"
     },
     {
-      "folder": "work/portable-v075/marbles-browser",
+      "folder": "work/portable-v076/marbles-browser",
       "path": "index.html",
       "status": 200,
       "mime": "text/html",
       "cacheControl": "no-store",
-      "sha256": "3579906789b13c230f9a4cae1113c6d1529b8ff922f1f8899a64b5b93f9737f7"
+      "sha256": "dac93eac5e5b9e9309417c7ac6e97f14a33ec4c87f34bc1886118ea4834b65af"
     },
     {
-      "folder": "work/portable-v075/marbles-browser",
+      "folder": "work/portable-v076/marbles-browser",
       "path": "app.mjs",
       "status": 200,
       "mime": "text/javascript",
       "cacheControl": "no-store",
-      "sha256": "bbcabe2cd4c9745f7a5fbee7551d856ac2de5fd1711a30f1dc7f869d02ae1523"
+      "sha256": "c1d273b61c6f14f7e6e656afcb32da5f49bee48953ac8ed6f592378cc6d745e9"
     },
     {
-      "folder": "work/portable-v075/marbles-browser",
+      "folder": "work/portable-v076/marbles-browser",
       "path": "audio.mjs",
       "status": 200,
       "mime": "text/javascript",
@@ -75,7 +75,7 @@
       "sha256": "69700bbd1cc16c58099b7d43c101f5c5ebb0ca71e2d6faa0d34affcea89bd1d9"
     },
     {
-      "folder": "work/portable-v075/marbles-browser",
+      "folder": "work/portable-v076/marbles-browser",
       "path": "assets/APETE2.png",
       "status": 200,
       "mime": "image/png",
@@ -83,7 +83,7 @@
       "sha256": "8591ffb7b4652c11dd6ece2fc8598697d3f4da4fdeb8268fb27df1c53987471e"
     },
     {
-      "folder": "work/portable-v075/marbles-browser",
+      "folder": "work/portable-v076/marbles-browser",
       "path": "assets/ASCHRECK2.png",
       "status": 200,
       "mime": "image/png",
@@ -91,7 +91,7 @@
       "sha256": "67b0ec9d20c3902642a0a906dc9888bee14803ee16dde32bb8a82f186b9e1aee"
     },
     {
-      "folder": "work/portable-v075/marbles-browser",
+      "folder": "work/portable-v076/marbles-browser",
       "path": "assets/BURP.wav",
       "status": 200,
       "mime": "audio/x-wav",
@@ -113,9 +113,9 @@
       "windowsExecution": "not available on this host"
     },
     {
-      "mac": "work/portable-v075/marbles-browser/Start Marbles.command",
+      "mac": "work/portable-v076/marbles-browser/Start Marbles.command",
       "macShellSyntax": "pass",
-      "windows": "work/portable-v075/marbles-browser/Start Marbles.bat",
+      "windows": "work/portable-v076/marbles-browser/Start Marbles.bat",
       "windowsExecution": "not available on this host"
     }
   ],

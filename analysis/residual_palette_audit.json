@@ -1,0 +1,24 @@
+{
+  "scope": "Evaluate duplicate-index ambiguity only for the recovered65-row destination shade tables. Does not prove whole palette-transition or arbitrary RGB Canvas equivalence.",
+  "sourceSha256": "79d2622295ded4013c92c5396676ae7af0a97d2df605cec6479c601a2e15ad94",
+  "cases": [
+    {
+      "arena": 1,
+      "duplicateRgbGroups": 1,
+      "shadeRowsCompared": 65,
+      "divergentDuplicateRgbResults": 0
+    },
+    {
+      "arena": 5,
+      "duplicateRgbGroups": 0,
+      "shadeRowsCompared": 65,
+      "divergentDuplicateRgbResults": 0
+    },
+    {
+      "arena": 8,
+      "duplicateRgbGroups": 0,
+      "shadeRowsCompared": 65,
+      "divergentDuplicateRgbResults": 0
+    }
+  ]
+}

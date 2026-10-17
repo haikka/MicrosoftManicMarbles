@@ -2,7 +2,7 @@
 
 ## Status and reproducibility
 
-This is a static reverse-engineering baseline, **not a completed logic port or a runtime-verified specification**. It goes beyond imports: gameplay, physics, ability dispatch, AI, palette conversion, software rasterization and arena routines have been decompiled and inspected. Addresses below are virtual addresses in the supplied executable (image base `0x400000`). Names such as `player_update` are analyst descriptions, not recovered source symbols.
+This document preserves the initial static reverse-engineering baseline. Substantial code-derived logic/raster translations and controlled native executions have since been implemented; use FIDELITY_RECOVERY_STATUS.md and FINAL_FIDELITY_AUDIT.md for current recovery and remaining limits. It is **not a full Windows-runtime-verified specification**. It goes beyond imports: gameplay, physics, ability dispatch, AI, palette conversion, software rasterization and arena routines have been decompiled and inspected. Addresses below are virtual addresses in the supplied executable (image base `0x400000`). Names such as `player_update` are analyst descriptions, not recovered source symbols.
 
 Evidence is in `analysis/ghidra/decompiled/<8-digit-address>.c`, `disassembly.txt`, `references.tsv`, `functions.tsv`, `analysis/character_tables.json`, `frame_manifest.json`, `sound_ids.json`, and `pe_metadata.json`. Decompiler C is **not compilable original source**: inferred prototypes, register arguments, return values and stack variables are sometimes wrong. In particular, thunk calls lose arguments in several decompilations; consult assembly before translating them. Functions are indexed by original entry point and the disassembly preserves instruction addresses.
 

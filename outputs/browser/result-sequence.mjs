@@ -32,3 +32,10 @@ export class ResultSequence {
 
 //41ef40→state15 or5;423160→5;41bc50→1 (401c3a dispatcher).
 export function resultNextScreen(kind,matchWon){return kind==='victory'?'title':kind==='score'&&matchWon?'victory':'arena';}
+
+// Browser comfort adjustment after v0.75 feedback. Keep native animation/RNG
+// decisions intact, but do not flash labels or repeatedly announce a winner.
+export class ResultPresentation {
+ constructor(sequence){this.sequence=sequence;this.banner='VIC_WINNER';this.voicePlayed=false;}
+ advance(elapsed){const voice=this.sequence.advance(elapsed);this.banner=Math.floor(Math.max(0,elapsed)/3000)%2?'VIC_GOVER':'VIC_WINNER';if(!voice||this.voicePlayed)return null;this.voicePlayed=true;return voice;}
+}

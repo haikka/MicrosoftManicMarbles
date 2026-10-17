@@ -1,6 +1,14 @@
-# Original result screens — v0.73.0
+# Original result screens — recovered v0.73, presentation adjustment v0.76
 
 The browser previously cycled every portrait continuously at100 ms/frame, looped the victory sprite at80 ms/frame, displayed a permanent WINNER banner and scheduled only one winner voice. It also substituted the single-winner score layout for draws and skipped the final round score when the match target was reached.
+
+## Browser presentation adjustment — v0.76.0
+
+User observation of rapid WINNER/GAME OVER alternation and Wiggly repeatedly saying “ooh I’m good” in v0.75 was reproduced by the recovered loop. Reinspection confirms the CRT clock combines seconds and milliseconds, and the GUI limiter waits at least51ms. The banner changes every five/six iterations (roughly255/306ms at the minimum), while completed winner portraits can randomly restart their voice. These are original requests, not a duplicate browser timer or an ability/cooldown bug. Actual Windows loaded-machine pacing is still unmeasured.
+
+The default browser presentation now deliberately holds each banner for **three seconds** and admits the victory line **once per result screen**. Score and final victory are separate screens and can each speak once. Native portrait/VS animation, RNG progression, score and exit destinations are unchanged. `ResultSequence` retains the exact recovered decisions; `ResultPresentation` applies this clearly non-original comfort policy without feeding changes back into native state. The native single-buffer admission remains in the audio layer.
+
+`tests/result-presentation.test.mjs` compares two minutes of native versus adapted underlying state for all four winners on both score and victory screens, and checks first-voice admission, stalls, draw silence and new-screen reset. `build_result_comfort_proof.py` exercises actual Canvas and Web Audio for twelve seconds, recording native requests, audible starts and displayed banner transitions. The original4000-frame proof continues to exercise unadapted native decisions.
 
 ## Confirmed code recovery
 
@@ -43,3 +51,8 @@ Password and High Scores notices now correctly describe the supplied trial's ori
 Actual browser checks completed an unchanged default Bumpers draw, chose 4 Corners for round2 while preserving the one-win target, observed a natural Bertha win, displayed the round score at exactly one point, continued to a distinct victory screen without a second point, and returned to the title. Canvas proof rendered and checked all4,000 reference frames. These checks do not substitute for a Windows runtime reference.
 
 All346 source tests and346 portable-package tests pass; the final font/score-call refinement also passes the focused native suite and4,000-frame Canvas check. The standalone module passes syntax validation, and the standalone title/trial notice runs without script errors. Original805 distribution files and170 resource hashes,167 image previews,192 rolling crops and gallery links were revalidated. Both archive/executable SHA-256 values remain unchanged. Physics and ability tuning were not changed, so the previous216-scenario mechanics stability result remains the relevant unchanged baseline.
+
+
+### v0.76 verification
+
+All355 source and355 portable tests pass. The actual12-second Canvas/Web Audio comfort proof records five native voice requests, one audible start and four displayed banner transitions, without warnings/errors. Original4000-frame sequence tests remain unchanged and pass. No physics/ability/AI constants changed.

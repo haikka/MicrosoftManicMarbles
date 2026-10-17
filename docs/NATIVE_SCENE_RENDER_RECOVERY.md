@@ -1,5 +1,8 @@
 # Original arena raster references — v0.58.0
 
+> Historical checkpoint report. Its remaining-work statements describe that version, not the current build. See FIDELITY_RECOVERY_STATUS.md and FINAL_FIDELITY_AUDIT.md for the current assessment.
+
+
 The original executable now produces complete arena raster reference frames in memory emulation. This is a substantial improvement in available evidence, not a claim that the browser already uses the complete original renderer or that the original Windows game has been run.
 
 ## Recovered path

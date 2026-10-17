@@ -1,3 +1,38 @@
+# Final coverage audit — v0.76.0, 2026-10-17
+
+The supported reconstruction has reached practical diminishing returns. The bounded recovery queue has been systematically assessed; no further specific mechanical defect or missing active-trial effect is currently identified that warrants a change. This is a practical preservation conclusion, **not** whole-program equivalence or proof that no undiscovered bug exists. New reproducible defects remain valid reasons to reopen work.
+
+| Requirement | Reviewed evidence and outcome | Residual boundary |
+|---|---|---|
+| Original preservation and assets | Fresh validate_recovery.py verifies805 distribution hashes,170 resources,167 previews,192 rolling crops,27 palette previews,2054 decompiled exports and gallery links. ZIP/MMB hashes remain unchanged. ASSET_INVENTORY.md and manifests catalog the recovery. | Full retail content cannot be inferred from promotional/unused trial resources. |
+| Physics and collisions | Original fixed-point math, surface/perimeter dispatch, ordered body/projectile contacts, release dispatch, forced motion and selected complete/mixed/extended/winner/nuke scenes agree with native fixtures. Final216-scenario stress matrix passes17,723,812 checks. | Finite input/seed coverage; the stress matrix tests stability, not native equivalence. No new strength/friction multiplier is justified. |
+| Controls and abilities | PLAYER_CONTROL, SIMULTANEOUS_CONTROLS, TARGET_PLATFORM, projectile/capture/flatten/shield and later-scene reports cover actual callbacks. Milk/spit reset, release/hold behavior and hit response remain code-derived; no final retuning. | Keyboard/neutral aiming, focus pause, HUD/readiness meters and one-keyboard/three-CPU arrangement are deliberate adaptations. |
+| AI and arena rules | Normal AI/RNG, live hazards, dead-player Second Chance controls, later-round initialization, nuke and winner continuation have sampled native scene agreement. All three live arena meshes are recovered. | Easy/Hard policy is adapted; original device/team menus and CPU field roulette are outside the accepted browser arrangement. They are not claimed absent from the original. |
+| Rendering and animation | Native projection/deformation, arena raster paths, primary/shadow/projectile/chip layers, trails, nuke, scream, milk particles, charge marker and Bertha overlay are integrated with component and scene evidence. AUXILIARY_LAYER_AUDIT.md checks every constructor slot against installed trial flags. | Arbitrary global equal-depth insertion history and full indexed/palette transitions remain limited. No current concrete occlusion defect is demonstrated. A general renderer rewrite is technically possible but has no established practical benefit without a reproducing case. |
+| Palette ambiguity | audit_palette_ambiguity.mjs checks all65 current destination-shade rows: one duplicate-RGB group on Bumpers, none on other arenas; zero divergent shaded RGB results. | This narrows one risk; it does not validate arbitrary palette transitions or RGB-to-index boundaries. |
+| Menus, rules and results | Native result4000-frame and selection1600-frame fixtures; v0.76 field576-frame recovery; actual score→victory→title/ordinary score→field navigation. Trial password/high-score destinations confirmed promotional stubs. | Fonts, browser input/hotspots and startup/exit fades are adapted. Result banner holds3s and one voice per screen are an explicit comfort adjustment after user feedback, rather than native timing. |
+| Audio and music | Resource/event assignments, survivor music, native winner-buffer admission and54 gameplay loader/status cases; eight Web Audio admission checks. New12-second result check yields five native requests, one audible start and four banner transitions. | Browser gain/resampling/autoplay/widget routing are adaptations. Original music/SFX option targets43b8b0/43b8a0 are compiled return stubs, not evidence of a recovered working gain mixer. Audible balance still needs runtime comparison. |
+| Launch, package and regression |355 source tests; source ZIP, standalone module and portable tests; actual shared loopback-server byte/MIME/no-store checks and Mac-wrapper syntax. Current release verification is recorded below. | Windows launcher is supplied and statically reviewed; no Windows host execution here. |
+| Storage and reproducibility | About3GB redundant verification copies removed earlier; six completed traces271.7MiB→30.6MiB, all six fixture rebuilds byte-identical; verified restore/rearchive. Latest portable/syntax copies only. Scripts/fixtures, release tags and Git checkpoints retained. | Research tools/evidence account for most remaining local size; deleting these would discard useful reproducibility. |
+
+## What can usefully happen next
+
+There is **no remaining mandatory implementation queue** identified for this supported trial build. Additional productive work needs either a concrete new bug report or a new comparison target:
+
+1. Obtain a working original Windows runtime and capture frame/update cadence, audio mix, fades and input latency. The documented Wine attempt failed at host bootstrap before the game launched. The gameplay36Hz setting remains provisional; the separate GUI51ms limiter is confirmed and must not be used to claim gameplay pacing.
+2. Reproduce a specific rare rendering/contact/ability discrepancy, then add a targeted native comparison and fix it if supported. Arbitrary exhaustive state equivalence is not a finite acceptance requirement.
+3. Execute the existing Windows one-click launcher on a Windows host. This is platform validation, not evidence that another game implementation is required.
+
+Retail expansion, multiplayer/team UI and a full indexed/global-list renderer would be separately scoped projects or optional extensions. Extra original menu/code branches do not by themselves justify adding features beyond the accepted browser trial arrangement. Unmeasured timing is not a reason to invent new mechanics.
+
+## Release verification
+
+Source355/355 and portable355/355 pass. Standalone syntax, native GUI/component references, actual browser Canvas/audio checks and12 actual launcher HTTP byte/MIME/no-store checks pass; three Mac wrappers pass shell syntax. See RESULT_SCREEN_FIDELITY.md and FIELD_SELECTION_FIDELITY.md for the final changes and their limits. The unchanged mechanics matrix and fresh asset/original validation supplement those checks. Git revision and private-origin state are reported with the release checkpoint.
+
+## Historical audit log
+
+The entries below explain discoveries as they occurred. Their pending queues and older test counts are historical and are superseded by the current table above.
+
 # Final coverage audit — in progress, 2026-10-17
 
 This is a closure checklist, not a declaration that the persistent goal is complete. The v0.72.0 checkpoint finishes the concrete native scene/auxiliary presentation queue. Remaining claims below must be reconciled with current source and evidence before closure.

@@ -1,5 +1,7 @@
 # Gameplay specification — evidence ledger
 
+Current v0.76 result-screen policy: hold WINNER/GAME OVER for three seconds each and speak once per result screen. This is a disclosed comfort adaptation after v0.75 feedback; the original rapid banner counter and randomized repeat requests remain recovered/tested. See RESULT_SCREEN_FIDELITY.md.
+
 This specifies the supplied **August 1996 SideWinder trial**, not the advertised future retail game. No runtime session has been observed during this investigation. Readme descriptions are confirmed **documentation**, not automatically verified executable behavior.
 
 Evidence labels:
@@ -9,15 +11,15 @@ Evidence labels:
 - **U**: requires more static analysis or runtime observation.
 - **A**: explicit browser adaptation or approximation. Historical entries also record what would have required approximation before later recovery.
 
-## Current interpretation — v0.75.0
+## Current interpretation — v0.76.0
 
 The sections below preserve the original investigation ledger; their early **U** labels describe uncertainty at that stage and are superseded by subsequent code-backed reports. Use OPEN_QUESTIONS.md for current unresolved work.
 
 - **F:** the trial enables species0/2/5/8 and arenas1/5/8. Fixed-point movement, ordered contacts, grounded/airborne surfaces, jumps, charge-on-release, action counters, projectile/capture/defense paths, Normal AI/RNG, Second Chance controls, winner and nuke continuation now have translated routines with isolated and selected complete-scene comparisons. See FIDELITY_RECOVERY_STATUS.md and its linked per-feature evidence. This is not proof for arbitrary combined inputs.
 - **F:** Wiggly uses spit/flatten; Schreck uses scream/enlarge; Bertha uses capture bubbles/Bubble Shield; Pete & Bessie use milk/brakes. Preserve original force/cooldown behavior rather than intensifying it by feel. **D versus F:** the manual's shield description is not proof that every described reflection occurs; LIVE_SHIELD_AUDIO_FIDELITY.md records the original live sensor/contact quirk and removal of invented reflection.
-- **F:** score, draw and victory are distinct original screens. Ordinary results lead back to field selection, match-winning scores lead to victory, and victory leads to the title. Portrait stop/restart flags, randomized restarts/voice requests and banner behavior are recovered. Character selection has two portrait sets, including alternate Pete/Schreck sheets, with native ambient decisions. See RESULT_SCREEN_FIDELITY.md and SELECTION_ANIMATION_FIDELITY.md.
+- **F:** score, draw and victory are distinct original screens. Ordinary results lead back to field selection, match-winning scores lead to victory, and victory leads to the title. Portrait stop/restart flags, randomized restarts/voice requests and banner behavior are recovered. Character selection has two portrait sets, including alternate Pete/Schreck sheets, with native ambient decisions. Field selection uses native128×128 bitmap placement and temporary arrow overlays, not a3D carousel. See RESULT_SCREEN_FIDELITY.md and SELECTION_ANIMATION_FIDELITY.md.
 - **F:** original PCM resources and survivor-dependent music assignments are recovered. Winner and gameplay voice-buffer admission are verified; audible mixing and resampling still need runtime comparison.
-- **A:** browser36Hz gameplay pacing is provisional. Keyboard mapping/neutral aiming, Easy/Hard, HTML HUD/navigation, one keyboard player against three CPUs, static field preview and relocated setup controls are explicit adaptations. Original multiplayer/team/device-menu code exists; its absence in the browser is not evidence that the original trial lacked those interfaces. No missing retail content is invented.
+- **A:** browser36Hz gameplay pacing is provisional. Keyboard mapping/neutral aiming, Easy/Hard, HTML HUD/navigation, one keyboard player against three CPUs, human-only field choice and relocated setup controls are explicit adaptations. Original multiplayer/team/device-menu code exists; its absence in the browser is not evidence that the original trial lacked those interfaces. No missing retail content is invented.
 - **U:** exact original Windows wall-clock behavior, audible mix/input latency, some palette/display transitions and arbitrary global equal-priority draw history remain unverified. Runtime Feasibility documents the attempted Wine path and evidence needed next.
 
 ## Phase 1 documentation and semantic ledger — historical

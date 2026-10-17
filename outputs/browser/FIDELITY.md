@@ -4,7 +4,15 @@ This build is a **behavioral reconstruction of the supplied SideWinder trial**, 
 
 The distinction below applies to the implementation, not just the investigation. A recovered parameter inside a new algorithm does not make that algorithm original.
 
-## Current state — v0.52.0
+## Current browser presentation — v0.76.0
+
+Native helper/scene evidence and remaining limits are consolidated in project docs/FINAL_FIDELITY_AUDIT.md and docs/OPEN_QUESTIONS.md. Later dated recoveries supersede the historical snapshots below.
+
+Field selection now uses the recovered128×128 thumbnails, original positions, animated arrow resources and native label, rather than an enlarged thumbnail. WASD/arrow navigation, Enter/Space and double-click confirmation remain browser controls.
+
+After user feedback, result labels now hold for three seconds and the winner voice plays once per result screen. **This is an intentional browser adjustment**: the original code alternates WINNER/GAME OVER rapidly and randomly repeats the winner voice. The recovered scheduler and its native comparisons remain intact beneath this presentation layer. Portrait animation, music, score and round/match progression are unchanged.
+
+## Historical recovery snapshot — v0.52.0
 
 Executable-backed translations now cover fixed-point math; ordinary and forced motion; ordered body/projectile contacts; the four active species’ action flags/counters and abilities; arena and Second Chance control callbacks; normal AI branches; nuke motion; ordinary camera matrix/projection/tracking; rolling/flatten frames; primary sprite bounds and squash/stretch. Native fixtures validate isolated helpers and selected full callback sequences, rather than every possible combined game state.
 
@@ -444,3 +452,7 @@ Two native portrait sets, including APETE2 and ASCHRECK2, now replace the single
 ## Original gameplay sound admission (v0.75.0)
 
 All26 gameplay resources use their recovered one-buffer admission rule: another request for the same resource is ignored while its source is active, and it can replay after completion without the browser's old65ms gate.54 original loader/status/Play comparisons and eight actual Web Audio checks verify this boundary. Different effects remain independent; GUI navigation's separate widget handles are not globally merged. Original event/cooldown/AI logic is unchanged. Gains, resampling, menu routing and original audible mix still retain platform limits. See AUDIO_ADMISSION_FIDELITY.md.
+
+## Original field-selector layout and arrows (v0.76.0)
+
+Actual human-input GUI execution establishes static128×128 thumbnails at[255,200], circular horizontal navigation, original level/game labels and temporary three-frame arrow overlays.576 native iterations verify selection, placement, labels and arrow state. The former claim of a3D carousel transform was unsupported: these callbacks are ordinary bitmap widgets, and the called transition helpers are compiled stubs. Enter/Space/double-click, human-only field choice and HTML controls remain browser adaptations. See FIELD_SELECTION_FIDELITY.md.

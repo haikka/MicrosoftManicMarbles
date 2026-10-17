@@ -1,18 +1,20 @@
 # Persistent fidelity recovery status
 
-Goal: exhaust meaningful evidence-backed improvements recoverable from available files. A Git checkpoint is an intermediate result, not a reason to stop the investigation.
+Current v0.76 result-screen policy: hold WINNER/GAME OVER for three seconds each and speak once per result screen. This is a disclosed comfort adaptation after v0.75 feedback; the original rapid banner counter and randomized repeat requests remain recovered/tested. See RESULT_SCREEN_FIDELITY.md.
 
-Initial baseline: v0.18.0 /42a629f. Current playable work: v0.75.0, following reviewed v0.74.0 /3b6e8d3. Original distribution files remain unchanged. Controlled x86 comparisons include actual gameplay and raster routines; the original Windows program has not launched successfully for full runtime comparison.
+Goal: exhaust meaningful evidence-backed improvements recoverable from available files. A Git checkpoint alone is not a reason to stop. The final v0.76 coverage audit now finds practical diminishing returns and no further specific mandatory fix in the supported trial scope.
 
-| Area | Current recovery | Remaining assessment |
+Initial baseline: v0.18.0 /42a629f. Current playable work: v0.76.0, following reviewed v0.75.0 /bebd543. Original distribution files remain unchanged. Controlled x86 comparisons include actual gameplay and raster routines; the original Windows program has not launched successfully for full runtime comparison.
+
+| Area | Current recovery | Residual boundary |
 |---|---|---|
 | Physics / collisions / abilities | Fixed-point math, ordered contacts, surfaces, action/cooldown/projectile/capture/forced-motion paths and selected complete scenes translated and compared | Near diminishing returns. No identified new mechanical defect; retain explicit finite-input scope. |
 | Controls / AI | Keyboard action masks, Normal AI/RNG, live hazards and Second Chance callbacks integrated | Easy/Hard, neutral aiming, one keyboard player and browser input/focus are adaptations. |
 | Arenas / rendering | All three live native arena meshes, primary sprites/shadows, projectiles, glass debris, charge/winner trails and active trial auxiliary/effect layers recovered | General global tie history and palette transitions retain limits; target a specific visual discrepancy if one is found. |
-| Endings / rules | Native winner/nuke continuation, draw behavior, original result portraits/banner, score→field/victory→title progression integrated | Final coverage/limit review; Windows fades/pacing remain unmeasured. |
-| Selection / UI | Original artwork, alternate portraits and native ambient stop/restart decisions; requested keyboard/biography/setup arrangement retained | Field carousel transform and original device/team menus remain disclosed browser adaptations. Verify navigation/launchers. |
+| Endings / rules | Native winner/nuke continuation, draw behavior, original result portraits/banner, score→field/victory→title progression integrated | Coverage/limit review complete; Windows fades/pacing remain unmeasured. |
+| Selection / UI | Original artwork, alternate portraits and native ambient stop/restart decisions; requested keyboard/biography/setup arrangement retained | Native2D field-thumbnail layout, arrow animation and circular graph recovered in v0.76; the former carousel claim was incorrect. Original device/team menus and CPU field roulette remain disclosed browser-navigation adaptations. |
 | Audio | Recovered event/music assignments, result voice timing and single-buffer winner admission | Gameplay single-buffer admission is recovered with54 native cases and eight Web Audio checks. GUI widget routing remains adapted; audible mixing/pacing still need runtime evidence. |
-| Reproducibility / storage | Source/native tests, portable/standalone packaging, original inventory validation and reviewed Git checkpoints | Finish consolidated documentation, verified trace archival and final release checks. |
+| Reproducibility / storage | Source/native tests, portable/standalone packaging, original inventory validation and reviewed Git checkpoints | Documentation and verified trace archival/rebuild are complete; v0.76 source/portable355-test suites, standalone syntax and launcher checks pass. |
 
 ## Historical investigation ledger
 
@@ -240,3 +242,6 @@ Native434ff0/434de0 droplets replace the generic milk-hit ring. Nine births/90 u
 ## Active trial actor auxiliaries (v0.72.0)
 
 The original textured charge marker replaces the aiming line, and Bertha's animated overhead layer is restored. Native cases cover48 charge geometries/rasters,640 Bertha updates/32 rasters,960 charge and2939 Bertha complete-scene observations, plus blast continuation and33 composed raster references. Charge/shadow relative tie history is retained. Physics, targeting, strength and cooldowns are unchanged; keyboard assistance remains explicit. See ACTOR_AUXILIARY_FIDELITY.md for scope. The remaining queue is the final requirement/limitations assessment and archival/release verification, not an unbounded auxiliary-layer rewrite.
+
+
+Final assessment: FINAL_FIDELITY_AUDIT.md supersedes dated pending queues. The final result comfort adjustment retains native scheduler tests; no physics, force, cooldown or Normal-AI policy is retuned. After verified packaging/checkpoint, practical closure is justified; new evidence can reopen work.

@@ -45,3 +45,8 @@ Six completed winner/nuke traces now retain their full original bytes in `.json.
 All six affected fixture builders now read raw JSON or gzip transparently through `research_trace.py`; fixture provenance hashes the uncompressed bytes. They were rerun with every raw copy absent. All six generated fixtures are byte-identical to their pre-archive hashes (`analysis/research_trace_rebuild.json`). A full restore→verify→archive round trip also passed. Native raster references and state observations are preserved, not discarded.
 
 Preview: `python3 scripts/archive_research_traces.py`. Apply: append `--apply`. Restore raw files without deleting archives: append `--restore`. Raw files take precedence if deliberately regenerated later; a trace whose hash differs from the existing fixture is not eligible for this cleanup. Originals, Ghidra/Python tools, bitmap banks, credentials and other research files are untouched. The project is now roughly2.3GiB; most remaining bulk is useful tools/evidence, not the playable game.
+
+
+## Final v0.76 verification copies
+
+After source/portable verification, the cleanup helper removed105.0MiB of superseded v0.75 copies, retaining only work/portable-v076 and work/standalone-v076.mjs. Nominal project size is2362.5MiB (about2.31GiB), including tools, evidence and Git. The original-tree digest and Git HEAD remained unchanged during cleanup. These figures include the completed lossless trace archive described above; no original distribution files were removed.

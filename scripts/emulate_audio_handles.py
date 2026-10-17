@@ -24,7 +24,7 @@ def hook(uc,a,size,user):
  else:calls.append({'op':'play','name':handles[args[0]],'flags':args[3]});ret(16)
 for a in [0x4131b0,0x210100,0x210200]:h.u.hook_add(UC_HOOK_CODE,hook,begin=a,end=a)
 h.call(0x42d460);gameplay=allocations.copy();allocations=[];h.call(0x42d370);gui=allocations.copy();allocations=[]
-for widget in [0x202000,0x203000,0x204000]:h.call(0x42b770,[widget])
+for widget in [0x202000,0x203000,0x204000]:h.call(0x42b770,[widget,0x14])
 widgets=allocations.copy();rows=[]
 for i,resource in enumerate(gameplay):
  for status in [0,1]:

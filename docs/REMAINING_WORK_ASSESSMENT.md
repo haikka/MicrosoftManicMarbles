@@ -1,4 +1,13 @@
-# Practical remaining-work assessment — 2026-10-16
+# Practical remaining-work assessment
+
+## Current assessment — v0.76.0, 2026-10-17
+
+The bounded presentation/UI/audio/trace-archival queue below is complete. FINAL_FIDELITY_AUDIT.md now records the requirement-by-requirement assessment. No specific further mechanics or active-trial presentation fix is identified. The final user-reported result-screen flashing/repeated voice is real native behavior; the browser now deliberately holds each label3s and speaks once per result screen, clearly disclosed as an adaptation.
+
+After the verified release checkpoint, there is no mandatory coding queue left for practical completion. Further gains depend on a concrete new defect, an original Windows runtime for pacing/mixing comparison, or an actual Windows launcher test. A general renderer rewrite or multiplayer/retail expansion would need separate scope and a practical reason. This is the diminishing-returns point, not a claim of bug-free or whole-program identity. Prior4–8-hour estimates below are historical, not a new remaining estimate.
+
+## Historical assessment and recovery log
+
 
 The reconstruction is already playable with substantial evidence behind its mechanics. We are near diminishing returns on broad physics, collisions, controls, ability-strength/cooldown and Normal-AI audits. Recent scene comparisons mostly confirm behavior. Further mechanical changes should respond to a concrete discrepancy, rather than seek a different feel.
 
