@@ -10,6 +10,11 @@ class QuietHandler(SimpleHTTPRequestHandler):
     # Windows registry MIME associations must not turn modules into downloads.
     extensions_map = {**SimpleHTTPRequestHandler.extensions_map, ".mjs": "text/javascript"}
 
+    def end_headers(self):
+        # A source refresh must not mix modules from different checkpoints.
+        self.send_header("Cache-Control", "no-store")
+        super().end_headers()
+
     def log_message(self, format, *args):
         pass
 

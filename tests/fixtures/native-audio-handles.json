@@ -1,0 +1,1039 @@
+{
+  "scope": "Original gameplay/GUI/widget sound-handle allocation and gameplay admission.\n\n42d460,42d370,42b770,42d560,42d530 and138d0/13730 execute original instructions.\nThe PCM/DirectSound loader boundary records requested resource/copy count and\nsupplies a single fake COM buffer; status and Play are supplied COM boundaries.\nNo sound output, resampling, volume or buffer-loss recovery is emulated.\n",
+  "executableSha256": "e737e7ab7b004b58de60f226edd562d47c71157c7850cf88d943f3903ae89f46",
+  "gameplay": [
+    {
+      "name": "TICK",
+      "copies": 1,
+      "handle": 3145728
+    },
+    {
+      "name": "DOOR",
+      "copies": 1,
+      "handle": 3145984
+    },
+    {
+      "name": "CHARGE",
+      "copies": 1,
+      "handle": 3146240
+    },
+    {
+      "name": "YIKES",
+      "copies": 1,
+      "handle": 3146496
+    },
+    {
+      "name": "SHIELD",
+      "copies": 1,
+      "handle": 3146752
+    },
+    {
+      "name": "BUBBLE",
+      "copies": 1,
+      "handle": 3147008
+    },
+    {
+      "name": "SPIT",
+      "copies": 1,
+      "handle": 3147264
+    },
+    {
+      "name": "BIG",
+      "copies": 1,
+      "handle": 3147520
+    },
+    {
+      "name": "MOO",
+      "copies": 1,
+      "handle": 3147776
+    },
+    {
+      "name": "SCREAM",
+      "copies": 1,
+      "handle": 3148032
+    },
+    {
+      "name": "BURP",
+      "copies": 1,
+      "handle": 3148288
+    },
+    {
+      "name": "BUMPER1",
+      "copies": 1,
+      "handle": 3148544
+    },
+    {
+      "name": "BUMPER2",
+      "copies": 1,
+      "handle": 3148800
+    },
+    {
+      "name": "JUMP",
+      "copies": 1,
+      "handle": 3149056
+    },
+    {
+      "name": "BRAKES",
+      "copies": 1,
+      "handle": 3149312
+    },
+    {
+      "name": "CLACK",
+      "copies": 1,
+      "handle": 3149568
+    },
+    {
+      "name": "ELEVDOWN",
+      "copies": 1,
+      "handle": 3149824
+    },
+    {
+      "name": "ELEVUP",
+      "copies": 1,
+      "handle": 3150080
+    },
+    {
+      "name": "BOOM",
+      "copies": 1,
+      "handle": 3150336
+    },
+    {
+      "name": "FALLING",
+      "copies": 1,
+      "handle": 3150592
+    },
+    {
+      "name": "FLATTEN",
+      "copies": 1,
+      "handle": 3150848
+    },
+    {
+      "name": "CREAK",
+      "copies": 1,
+      "handle": 3151104
+    },
+    {
+      "name": "GLASS",
+      "copies": 1,
+      "handle": 3151360
+    },
+    {
+      "name": "SONG1",
+      "copies": 1,
+      "handle": 3151616
+    },
+    {
+      "name": "SONG2",
+      "copies": 1,
+      "handle": 3151872
+    },
+    {
+      "name": "SONG3",
+      "copies": 1,
+      "handle": 3152128
+    }
+  ],
+  "gui": [
+    {
+      "name": "WIGGLY_VOCAL",
+      "copies": 1,
+      "handle": 3152384
+    },
+    {
+      "name": "SHRECK_VOCAL",
+      "copies": 1,
+      "handle": 3152640
+    },
+    {
+      "name": "BERTHA_VOCAL",
+      "copies": 1,
+      "handle": 3152896
+    },
+    {
+      "name": "BESSIE_VOCAL",
+      "copies": 1,
+      "handle": 3153152
+    },
+    {
+      "name": "CLACK",
+      "copies": 1,
+      "handle": 3153408
+    },
+    {
+      "name": "SPIT",
+      "copies": 1,
+      "handle": 3153664
+    },
+    {
+      "name": "BUMPER1",
+      "copies": 1,
+      "handle": 3153920
+    },
+    {
+      "name": "YIKES",
+      "copies": 1,
+      "handle": 3154176
+    },
+    {
+      "name": "CLACK",
+      "copies": 1,
+      "handle": 3154432
+    }
+  ],
+  "widgets": [
+    {
+      "name": "CLACK",
+      "copies": 1,
+      "handle": 3154688
+    },
+    {
+      "name": "CLACK",
+      "copies": 1,
+      "handle": 3154944
+    },
+    {
+      "name": "CLACK",
+      "copies": 1,
+      "handle": 3155200
+    }
+  ],
+  "rows": [
+    {
+      "index": 0,
+      "name": "TICK",
+      "status": 0,
+      "loop": false,
+      "calls": [
+        {
+          "op": "status",
+          "name": "TICK",
+          "status": 0
+        },
+        {
+          "op": "play",
+          "name": "TICK",
+          "flags": 0
+        }
+      ]
+    },
+    {
+      "index": 0,
+      "name": "TICK",
+      "status": 1,
+      "loop": false,
+      "calls": [
+        {
+          "op": "status",
+          "name": "TICK",
+          "status": 1
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "name": "DOOR",
+      "status": 0,
+      "loop": false,
+      "calls": [
+        {
+          "op": "status",
+          "name": "DOOR",
+          "status": 0
+        },
+        {
+          "op": "play",
+          "name": "DOOR",
+          "flags": 0
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "name": "DOOR",
+      "status": 1,
+      "loop": false,
+      "calls": [
+        {
+          "op": "status",
+          "name": "DOOR",
+          "status": 1
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "CHARGE",
+      "status": 0,
+      "loop": false,
+      "calls": [
+        {
+          "op": "status",
+          "name": "CHARGE",
+          "status": 0
+        },
+        {
+          "op": "play",
+          "name": "CHARGE",
+          "flags": 0
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "CHARGE",
+      "status": 1,
+      "loop": false,
+      "calls": [
+        {
+          "op": "status",
+          "name": "CHARGE",
+          "status": 1
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "YIKES",
+      "status": 0,
+      "loop": false,
+      "calls": [
+        {
+          "op": "status",
+          "name": "YIKES",
+          "status": 0
+        },
+        {
+          "op": "play",
+          "name": "YIKES",
+          "flags": 0
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "YIKES",
+      "status": 1,
+      "loop": false,
+      "calls": [
+        {
+          "op": "status",
+          "name": "YIKES",
+          "status": 1
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "SHIELD",
+      "status": 0,
+      "loop": false,
+      "calls": [
+        {
+          "op": "status",
+          "name": "SHIELD",
+          "status": 0
+        },
+        {
+          "op": "play",
+          "name": "SHIELD",
+          "flags": 0
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "SHIELD",
+      "status": 1,
+      "loop": false,
+      "calls": [
+        {
+          "op": "status",
+          "name": "SHIELD",
+          "status": 1
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "name": "BUBBLE",
+      "status": 0,
+      "loop": false,
+      "calls": [
+        {
+          "op": "status",
+          "name": "BUBBLE",
+          "status": 0
+        },
+        {
+          "op": "play",
+          "name": "BUBBLE",
+          "flags": 0
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "name": "BUBBLE",
+      "status": 1,
+      "loop": false,
+      "calls": [
+        {
+          "op": "status",
+          "name": "BUBBLE",
+          "status": 1
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "name": "SPIT",
+      "status": 0,
+      "loop": false,
+      "calls": [
+        {
+          "op": "status",
+          "name": "SPIT",
+          "status": 0
+        },
+        {
+          "op": "play",
+          "name": "SPIT",
+          "flags": 0
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "name": "SPIT",
+      "status": 1,
+      "loop": false,
+      "calls": [
+        {
+          "op": "status",
+          "name": "SPIT",
+          "status": 1
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "name": "BIG",
+      "status": 0,
+      "loop": false,
+      "calls": [
+        {
+          "op": "status",
+          "name": "BIG",
+          "status": 0
+        },
+        {
+          "op": "play",
+          "name": "BIG",
+          "flags": 0
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "name": "BIG",
+      "status": 1,
+      "loop": false,
+      "calls": [
+        {
+          "op": "status",
+          "name": "BIG",
+          "status": 1
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "name": "MOO",
+      "status": 0,
+      "loop": false,
+      "calls": [
+        {
+          "op": "status",
+          "name": "MOO",
+          "status": 0
+        },
+        {
+          "op": "play",
+          "name": "MOO",
+          "flags": 0
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "name": "MOO",
+      "status": 1,
+      "loop": false,
+      "calls": [
+        {
+          "op": "status",
+          "name": "MOO",
+          "status": 1
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "name": "SCREAM",
+      "status": 0,
+      "loop": false,
+      "calls": [
+        {
+          "op": "status",
+          "name": "SCREAM",
+          "status": 0
+        },
+        {
+          "op": "play",
+          "name": "SCREAM",
+          "flags": 0
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "name": "SCREAM",
+      "status": 1,
+      "loop": false,
+      "calls": [
+        {
+          "op": "status",
+          "name": "SCREAM",
+          "status": 1
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "name": "BURP",
+      "status": 0,
+      "loop": false,
+      "calls": [
+        {
+          "op": "status",
+          "name": "BURP",
+          "status": 0
+        },
+        {
+          "op": "play",
+          "name": "BURP",
+          "flags": 0
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "name": "BURP",
+      "status": 1,
+      "loop": false,
+      "calls": [
+        {
+          "op": "status",
+          "name": "BURP",
+          "status": 1
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "name": "BUMPER1",
+      "status": 0,
+      "loop": false,
+      "calls": [
+        {
+          "op": "status",
+          "name": "BUMPER1",
+          "status": 0
+        },
+        {
+          "op": "play",
+          "name": "BUMPER1",
+          "flags": 0
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "name": "BUMPER1",
+      "status": 1,
+      "loop": false,
+      "calls": [
+        {
+          "op": "status",
+          "name": "BUMPER1",
+          "status": 1
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "name": "BUMPER2",
+      "status": 0,
+      "loop": false,
+      "calls": [
+        {
+          "op": "status",
+          "name": "BUMPER2",
+          "status": 0
+        },
+        {
+          "op": "play",
+          "name": "BUMPER2",
+          "flags": 0
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "name": "BUMPER2",
+      "status": 1,
+      "loop": false,
+      "calls": [
+        {
+          "op": "status",
+          "name": "BUMPER2",
+          "status": 1
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "name": "JUMP",
+      "status": 0,
+      "loop": false,
+      "calls": [
+        {
+          "op": "status",
+          "name": "JUMP",
+          "status": 0
+        },
+        {
+          "op": "play",
+          "name": "JUMP",
+          "flags": 0
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "name": "JUMP",
+      "status": 1,
+      "loop": false,
+      "calls": [
+        {
+          "op": "status",
+          "name": "JUMP",
+          "status": 1
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "name": "BRAKES",
+      "status": 0,
+      "loop": false,
+      "calls": [
+        {
+          "op": "status",
+          "name": "BRAKES",
+          "status": 0
+        },
+        {
+          "op": "play",
+          "name": "BRAKES",
+          "flags": 0
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "name": "BRAKES",
+      "status": 1,
+      "loop": false,
+      "calls": [
+        {
+          "op": "status",
+          "name": "BRAKES",
+          "status": 1
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "name": "CLACK",
+      "status": 0,
+      "loop": false,
+      "calls": [
+        {
+          "op": "status",
+          "name": "CLACK",
+          "status": 0
+        },
+        {
+          "op": "play",
+          "name": "CLACK",
+          "flags": 0
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "name": "CLACK",
+      "status": 1,
+      "loop": false,
+      "calls": [
+        {
+          "op": "status",
+          "name": "CLACK",
+          "status": 1
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "name": "ELEVDOWN",
+      "status": 0,
+      "loop": false,
+      "calls": [
+        {
+          "op": "status",
+          "name": "ELEVDOWN",
+          "status": 0
+        },
+        {
+          "op": "play",
+          "name": "ELEVDOWN",
+          "flags": 0
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "name": "ELEVDOWN",
+      "status": 1,
+      "loop": false,
+      "calls": [
+        {
+          "op": "status",
+          "name": "ELEVDOWN",
+          "status": 1
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "name": "ELEVUP",
+      "status": 0,
+      "loop": false,
+      "calls": [
+        {
+          "op": "status",
+          "name": "ELEVUP",
+          "status": 0
+        },
+        {
+          "op": "play",
+          "name": "ELEVUP",
+          "flags": 0
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "name": "ELEVUP",
+      "status": 1,
+      "loop": false,
+      "calls": [
+        {
+          "op": "status",
+          "name": "ELEVUP",
+          "status": 1
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "name": "BOOM",
+      "status": 0,
+      "loop": false,
+      "calls": [
+        {
+          "op": "status",
+          "name": "BOOM",
+          "status": 0
+        },
+        {
+          "op": "play",
+          "name": "BOOM",
+          "flags": 0
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "name": "BOOM",
+      "status": 1,
+      "loop": false,
+      "calls": [
+        {
+          "op": "status",
+          "name": "BOOM",
+          "status": 1
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "name": "FALLING",
+      "status": 0,
+      "loop": false,
+      "calls": [
+        {
+          "op": "status",
+          "name": "FALLING",
+          "status": 0
+        },
+        {
+          "op": "play",
+          "name": "FALLING",
+          "flags": 0
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "name": "FALLING",
+      "status": 1,
+      "loop": false,
+      "calls": [
+        {
+          "op": "status",
+          "name": "FALLING",
+          "status": 1
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "name": "FLATTEN",
+      "status": 0,
+      "loop": false,
+      "calls": [
+        {
+          "op": "status",
+          "name": "FLATTEN",
+          "status": 0
+        },
+        {
+          "op": "play",
+          "name": "FLATTEN",
+          "flags": 0
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "name": "FLATTEN",
+      "status": 1,
+      "loop": false,
+      "calls": [
+        {
+          "op": "status",
+          "name": "FLATTEN",
+          "status": 1
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "name": "CREAK",
+      "status": 0,
+      "loop": false,
+      "calls": [
+        {
+          "op": "status",
+          "name": "CREAK",
+          "status": 0
+        },
+        {
+          "op": "play",
+          "name": "CREAK",
+          "flags": 0
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "name": "CREAK",
+      "status": 1,
+      "loop": false,
+      "calls": [
+        {
+          "op": "status",
+          "name": "CREAK",
+          "status": 1
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "name": "GLASS",
+      "status": 0,
+      "loop": false,
+      "calls": [
+        {
+          "op": "status",
+          "name": "GLASS",
+          "status": 0
+        },
+        {
+          "op": "play",
+          "name": "GLASS",
+          "flags": 0
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "name": "GLASS",
+      "status": 1,
+      "loop": false,
+      "calls": [
+        {
+          "op": "status",
+          "name": "GLASS",
+          "status": 1
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "name": "SONG1",
+      "status": 0,
+      "loop": false,
+      "calls": [
+        {
+          "op": "status",
+          "name": "SONG1",
+          "status": 0
+        },
+        {
+          "op": "play",
+          "name": "SONG1",
+          "flags": 0
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "name": "SONG1",
+      "status": 1,
+      "loop": false,
+      "calls": [
+        {
+          "op": "status",
+          "name": "SONG1",
+          "status": 1
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "name": "SONG2",
+      "status": 0,
+      "loop": false,
+      "calls": [
+        {
+          "op": "status",
+          "name": "SONG2",
+          "status": 0
+        },
+        {
+          "op": "play",
+          "name": "SONG2",
+          "flags": 0
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "name": "SONG2",
+      "status": 1,
+      "loop": false,
+      "calls": [
+        {
+          "op": "status",
+          "name": "SONG2",
+          "status": 1
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "name": "SONG3",
+      "status": 0,
+      "loop": false,
+      "calls": [
+        {
+          "op": "status",
+          "name": "SONG3",
+          "status": 0
+        },
+        {
+          "op": "play",
+          "name": "SONG3",
+          "flags": 0
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "name": "SONG3",
+      "status": 1,
+      "loop": false,
+      "calls": [
+        {
+          "op": "status",
+          "name": "SONG3",
+          "status": 1
+        }
+      ]
+    },
+    {
+      "index": 0,
+      "name": "TICK",
+      "status": 0,
+      "loop": true,
+      "calls": [
+        {
+          "op": "status",
+          "name": "TICK",
+          "status": 0
+        },
+        {
+          "op": "play",
+          "name": "TICK",
+          "flags": 1
+        }
+      ]
+    },
+    {
+      "index": 0,
+      "name": "TICK",
+      "status": 1,
+      "loop": true,
+      "calls": [
+        {
+          "op": "status",
+          "name": "TICK",
+          "status": 1
+        }
+      ]
+    }
+  ]
+}

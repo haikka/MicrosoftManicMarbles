@@ -6,7 +6,7 @@ See the root README for launching the game. The included browser source and medi
 
 ## Launchers
 
-The root launchers forward to their counterparts in outputs/browser/. Both platforms use the shared Python-standard-library launch.py, which serves that folder on a free loopback port and opens the default browser. Windows tries py -3, python, then python3 and reports a missing interpreter. The portable source ZIP includes both launchers and the shared script. Linux can run the same script directly. No fixed port or manual URL entry is needed.
+The root launchers forward to their counterparts in outputs/browser/. Both platforms use the shared Python-standard-library launch.py, which serves that folder on a free loopback port and opens the default browser. Windows tries py -3, python, then python3 and reports a missing interpreter. The portable source ZIP includes both launchers and the shared script. Linux can run the same script directly. No fixed port or manual URL entry is needed. The shared server sends Cache-Control:no-store so refreshes do not mix source modules from different checkpoints. `python3 scripts/verify_launchers.py` checks actual loopback responses, current bytes, module MIME/cache headers and Mac wrapper syntax; it does not execute Windows batch files on this Mac.
 
 ## Routine changes
 

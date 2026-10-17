@@ -35,3 +35,5 @@ The v0.69.0 nuke investigation retains three new controlled late-window traces r
 The v0.73.0 result-screen checkpoint removes the superseded v0.72 portable/syntax copies after successful verification, reclaiming102.9MiB. One current `work/portable-v073` and `work/standalone-v073.mjs` remain. The tree is about2.54GiB (2,599MiB), including the new reproducible GUI references. Completed raw-trace archival is still pending; originals and active analysis tools/evidence were preserved.
 
 After v0.74 verification, another104.3MiB of superseded portable/syntax copies was removed, retaining only `portable-v074` and `standalone-v074.mjs`. The original-tree digest and Git HEAD are checked unchanged by the cleanup helper. New selection fixtures are native reference evidence, not redundant release copies.
+
+v0.75 verification removes105.0MiB of superseded v0.74 portable/syntax copies. Only `portable-v075` and `standalone-v075.mjs` remain; current nominal tree size is2,602.6MiB. The bounded native audio fixtures and launcher verification report are retained evidence. Completed raw scene traces still await verified compression.

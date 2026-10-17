@@ -440,3 +440,7 @@ Evidence: 1,008 original GUI dispatches with 72 restarts and 4,000 original oute
 ## Original selection ambient animation (v0.74.0)
 
 Two native portrait sets, including APETE2 and ASCHRECK2, now replace the single continuously looping browser set. Actual constructor arguments, one-shot/continuous flags, randomized visibility/restarts and highlight timing match1,600 original ambient iterations and30,400 sprite observations. Keyboard navigation, the edited prompt and dimmed locked characters remain browser adaptations. Per-RAF GUI timing is distinct from unmeasured original wall-clock pacing. See SELECTION_ANIMATION_FIDELITY.md in the repository.
+
+## Original gameplay sound admission (v0.75.0)
+
+All26 gameplay resources use their recovered one-buffer admission rule: another request for the same resource is ignored while its source is active, and it can replay after completion without the browser's old65ms gate.54 original loader/status/Play comparisons and eight actual Web Audio checks verify this boundary. Different effects remain independent; GUI navigation's separate widget handles are not globally merged. Original event/cooldown/AI logic is unchanged. Gains, resampling, menu routing and original audible mix still retain platform limits. See AUDIO_ADMISSION_FIDELITY.md.

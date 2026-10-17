@@ -1,6 +1,6 @@
 # Open questions and targeted experiments
 
-## Current unresolved work — v0.74.0
+## Current unresolved work — v0.75.0
 
 This table supersedes the historical investigation queue below. Native comparisons are finite evidence, not whole-program equivalence. Completed shadows, arena meshes, projectiles, ending effects and GUI result scheduling must not be read as outstanding merely because an older entry mentions them.
 
@@ -10,11 +10,11 @@ This table supersedes the historical investigation queue below. Native compariso
 | AI and scheduling | Normal AI/RNG, live hazards, dead-player controls and recovered effect/ending callbacks match sampled scenes. Easy/Hard and neutral human aiming are explicit browser adaptations. | Assess residual rare combinations without turning arbitrary-input equivalence into an endless test requirement. |
 | Rendering | All three native arenas, primary sprites, shadows, projectiles, chips, trails, nuke, scream, droplets, charge marker and Bertha overlay are integrated. | General global equal-priority insertion history and palette transitions remain scoped limits. No specific visible unresolved occlusion defect is currently demonstrated. A reproducible defect would justify another comparison. |
 | Rules and interface | Original score/draw/victory animation, voice requests and destinations recovered in v0.73; selection ambient animation and alternate portraits in v0.74. Trial password/high-score destinations are promotional stubs. | Finish navigation/launcher coverage. Static field thumbnail, HTML controls, one-keyboard/three-CPU configuration and relocated setup options are disclosed browser adaptations; do not imply the original lacked its multiplayer/device menus. |
-| Audio admission | Winner single-buffer suppression is recovered. Further inspection shows gameplay table loader0x42d460 also requests one buffer per resource. GUI navigation0x42b770 instead allocates a separate CLACK handle per widget. | Execute gameplay loader/Play boundaries and replace inappropriate gameplay overlap/suppression if confirmed. Do not indiscriminately impose a global name-based limit on GUI CLACK. Mixing gains/resampling still need an original runtime reference. |
+| Audio admission | Winner and gameplay single-buffer admission are recovered.54 actual gameplay loader/status/Play cases and eight actual Web Audio checks cover ownership/completion. GUI navigation allocates separate widget CLACK handles; its browser routing remains adapted. | Original audible mixing/gains/resampling need a runtime reference. Do not indiscriminately impose a global name-based cap on GUI CLACK. |
 | Runtime cadence | Gameplay36Hz remains provisional. The GUI's distinct51ms limiter does not establish gameplay Hz. Wine bootstrap failed before the original game launched. | A working Windows/Wine/VM host and recordings are needed for wall-clock pacing, input latency, fades and audible mixing. See RUNTIME_FEASIBILITY.md. |
 | Closure and storage | Original hashes,805 distribution files,170 resources, preview/frame/gallery paths revalidated in v0.73; current build/package checks continue. | Consolidate current/historical documentation, verify launchers and final artifacts, archive completed research traces with verified hashes, checkpoint and assess diminishing returns. |
 
-The goal remains active while the concrete audio check and final coverage/cleanup pass are unfinished. A passing checkpoint is not completion; neither should purely theoretical unbounded combinations keep practical preservation work open forever.
+The goal remains active while the final coverage/cleanup pass is unfinished. A passing checkpoint is not completion; neither should purely theoretical unbounded combinations keep practical preservation work open forever.
 
 ## Historical investigation queue
 

@@ -2,7 +2,7 @@
 
 Goal: exhaust meaningful evidence-backed improvements recoverable from available files. A Git checkpoint is an intermediate result, not a reason to stop the investigation.
 
-Initial baseline: v0.18.0 /42a629f. Current playable work: v0.74.0, following reviewed v0.73.0 /0ad7bf8. Original distribution files remain unchanged. Controlled x86 comparisons include actual gameplay and raster routines; the original Windows program has not launched successfully for full runtime comparison.
+Initial baseline: v0.18.0 /42a629f. Current playable work: v0.75.0, following reviewed v0.74.0 /3b6e8d3. Original distribution files remain unchanged. Controlled x86 comparisons include actual gameplay and raster routines; the original Windows program has not launched successfully for full runtime comparison.
 
 | Area | Current recovery | Remaining assessment |
 |---|---|---|
@@ -11,7 +11,7 @@ Initial baseline: v0.18.0 /42a629f. Current playable work: v0.74.0, following re
 | Arenas / rendering | All three live native arena meshes, primary sprites/shadows, projectiles, glass debris, charge/winner trails and active trial auxiliary/effect layers recovered | General global tie history and palette transitions retain limits; target a specific visual discrepancy if one is found. |
 | Endings / rules | Native winner/nuke continuation, draw behavior, original result portraits/banner, score→field/victory→title progression integrated | Final coverage/limit review; Windows fades/pacing remain unmeasured. |
 | Selection / UI | Original artwork, alternate portraits and native ambient stop/restart decisions; requested keyboard/biography/setup arrangement retained | Field carousel transform and original device/team menus remain disclosed browser adaptations. Verify navigation/launchers. |
-| Audio | Recovered event/music assignments, result voice timing and single-buffer winner admission | Concrete gameplay single-buffer admission check remains. GUI widget CLACK handles must be distinguished from gameplay resource handles. Native mixing/pacing still need runtime evidence. |
+| Audio | Recovered event/music assignments, result voice timing and single-buffer winner admission | Gameplay single-buffer admission is recovered with54 native cases and eight Web Audio checks. GUI widget routing remains adapted; audible mixing/pacing still need runtime evidence. |
 | Reproducibility / storage | Source/native tests, portable/standalone packaging, original inventory validation and reviewed Git checkpoints | Finish consolidated documentation, verified trace archival and final release checks. |
 
 ## Historical investigation ledger
