@@ -147,3 +147,6 @@ WORKSPACE_STORAGE.md records removal of obsolete analysis copies. REMAINING_WORK
 
 
 Projectile presentation follow-up (v0.67.0): spit/milk now use native cached mesh projection and transparent quad pixels; all three projectile types use their packed scene depth keys. This changes presentation/occlusion, with no strength, cooldown, hit-area, movement or AI retuning. See PLANAR_PROJECTILE_FIDELITY.md.
+
+
+Winner celebration follow-up (v0.68.0): arena/effect callbacks continue while the winner rises, with native trails every fourth update. Second Chance controls persist until the original Z=20 cleanup. Original phase/clock gates remain; Bumpers rolling-animation history is corrected without changing movement/forces/cooldowns. See WINNER_SCENE_FIDELITY.md.

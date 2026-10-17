@@ -183,3 +183,6 @@ WORKSPACE_STORAGE.md records removal of obsolete analysis copies. REMAINING_WORK
 ## Projectile projection/raster follow-up (v0.67.0)
 
 Original spit `0x4322d0` and milk `0x4353b0` use the four-vertex planes at `0x44e1b8` / `0x44e2b8`, projection `0x41d210`, direct binding `0x41a2a0` and transparent quad callback `0x41a440`. Their transform-cache timing and packed draw keys are now integrated, together with bubble `0x4330c0`'s pre-floor depth key. Evidence: 384 binding cases, 192 rasters, 128 actual flight updates and 563 original scene observations. See PLANAR_PROJECTILE_FIDELITY.md for exact scope and ten component-composition references.
+
+
+Winner-manager follow-up (v0.68.0): full original `0x439140` traversal continues through rise, departure, placement, external animation and hold with supplied clock/file boundaries. Native `0x430b30` trails and `0x430990` updates, `0x40efa0`'s surviving-CPU branch and pre-/post-movement draw keys are integrated. All trial constructors use rolling drift scale `0x20`; the previous Bumpers assignment to `0x426180` was wrong. See WINNER_SCENE_FIDELITY.md and ROLLING_ANIMATION_FIDELITY.md.

@@ -16,7 +16,7 @@ test('winner adapter adds no extra spinning delay to the native handoff fixtures
  const fs=await import('node:fs'),{WinnerOutro}=await import('../outputs/browser/presentation.mjs');
  const fixture=JSON.parse(fs.readFileSync(new URL('./fixtures/native-winner-sequence.json',import.meta.url)));
  for(const c of fixture.cases.filter(c=>c.mode==='handoff')){
-  const p={id:c.species,x:c.initialPosition[0],y:c.initialPosition[1],z:c.initialPosition[2],meshDiameter:c.meshDiameter,phase:c.initialPhase,cool:[0,0,0,0]};
+  const p={id:c.species,x:c.initialPosition[0],y:c.initialPosition[1],z:c.initialPosition[2],meshDiameter:c.meshDiameter,phase:c.initialPhase,cameraVertex:c.initialProjected,cool:[0,0,0,0]};
   const world={players:[p],winner:0,camera:c.initialCamera,tick:c.initialTick-1},outro=new WinnerOutro(world,36);outro.clockBase=5000;
   let frame=0,spinningUpdates=0;
   while(!outro.done&&frame++<1000){const old=outro.updates,stage=outro.sequence.stage;outro.advance(1000/60);if(['rise','depart','place'].includes(stage))spinningUpdates+=outro.updates-old;if(outro.updates>0)assert.equal(p.visual.flags,c.rows[outro.updates-1].spriteFlags);}
@@ -25,3 +25,6 @@ test('winner adapter adds no extra spinning delay to the native handoff fixtures
   assert.ok(outro.elapsed-c.rows.length*1000/36<1000/60+1e-6);
  }
 });
+
+test('winner action flags release retained milk even while the raw attack input remains held',async()=>{const {World}=await import('../outputs/browser/simulation.mjs'),{WinnerOutro}=await import('../outputs/browser/presentation.mjs');const w=new World({arena:1,character:8,intro:false});for(const p of w.players)p.alive=p.slot===0;const p=w.players[0];p.input.offense=true;p.aim=0;p.aimRaw=0;p.aimTarget=-1;w.offense(p);w.finished=true;w.winner=0;const outro=new WinnerOutro(w,36);outro.advance(1000/36,false,{offense:true});assert.ok(w.projectiles.every(s=>s.removePending||s.deleted));assert.equal(p.input.offense,true);assert.equal(p.offTime,0);});
+test('winner sound events survive batched updates and drain exactly once',async()=>{const {World}=await import('../outputs/browser/simulation.mjs'),{WinnerOutro}=await import('../outputs/browser/presentation.mjs');const w=new World({arena:5,intro:false});for(const p of w.players)p.alive=p.slot===0;w.finished=true;w.winner=0;const finish=w.endWinnerFrame.bind(w);w.endWinnerFrame=()=>{finish();w.events.push({type:'sound',name:'test-arena-cue'});};const outro=new WinnerOutro(w,36);outro.advance(3*1000/36);assert.equal(outro.drainEvents().filter(e=>e.name==='test-arena-cue').length,3);assert.deepEqual(outro.drainEvents(),[]);});

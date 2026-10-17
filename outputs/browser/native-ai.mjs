@@ -209,3 +209,7 @@ export function nativeDeadCPUInput(context,tick,frameRandom,random){
  }
  return {mask,context:next};
 }
+
+// 0x40efa0 keeps polling a surviving CPU after all other actors are removed.
+// It chooses a frame-random waypoint and consumes one CRT random per poll.
+export function nativeSoloCPU(context,arena,tick,frameRandom,random){return {...context,state:0x1000,goal:[...NATIVE_WAYPOINTS[arena][frameRandom&3]],deadline:tick+90+(random()&63)};}

@@ -1,0 +1,3 @@
+import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import {nativeSoloCPU} from '../outputs/browser/native-ai.mjs';
+const f=JSON.parse(fs.readFileSync(new URL('./fixtures/native-solo-cpu.json',import.meta.url)));
+test('96 original surviving-CPU polls retain navigation fields and consume one random for the new deadline',()=>{assert.equal(f.cases.length,96);for(const c of f.cases){let calls=0;const actual=nativeSoloCPU(c.before,c.arena,c.tick,c.frameRandom,()=>{calls++;return c.random;});assert.deepEqual(actual,c.after);assert.equal(calls,c.calls);assert.equal(c.mask,0);assert.deepEqual(c.before.goal,[123,456]);}});

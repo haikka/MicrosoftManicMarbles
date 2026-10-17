@@ -30,7 +30,9 @@ parser.add_argument('--arena-raster-only',action='store_true',help='Restrict the
 parser.add_argument('--round-count',type=int,default=0)
 parser.add_argument('--stop-at-winner',action='store_true')
 parser.add_argument('--trace-tick',type=int)
+parser.add_argument('--ending',action='store_true',help='Supply controlled CRT clock and actual external winner bitmap bytes; stop on original completion flag')
 args=parser.parse_args()
+if args.ending and (not args.draw_list or args.output is None or args.arena is None or args.character is None or args.stop_at_winner):parser.error('--ending requires --draw-list, --output, --arena and --character; cannot stop at winner handoff')
 render_ticks={int(t) for t in args.render_ticks.split(',')} if args.render_ticks else set()
 if args.render_tick is not None:render_ticks.add(args.render_tick)
 if render_ticks and (not args.draw_list or args.bitmap_bank is None or args.arena is None or args.character is None or any(not 1<=tick<=args.ticks for tick in render_ticks)):parser.error('--render-tick requires --draw-list, --bitmap-bank, --arena, --character and a tick within --ticks')
@@ -61,6 +63,12 @@ for arena,entry in [(1,0x439820),(5,0x40c5a0),(8,0x420df0)]:
   trace_stages={0x415e20,0x415a60,0x416a70,0x415290,0x427b40,0x421d10,0x4155b0,0x419220,0x419830,0x432eb0,0x417310,0x417270,0x416f60,0x4353b0,0x4330c0}
   def hook(u,a,size,data):
    global heap
+   if args.ending and a in [0x43bdc0,0x41e2f0]:
+    sp=u.reg_read(UC_X86_REG_ESP)
+    if a==0x43bdc0:finish(u,sp,0,5000+h.r(0x44b5a0)*1000//36)
+    else:
+     name=cstring(h.r(sp+4)).replace('\\','/').split('/')[-1];files={p.name.lower():p for p in (root/'original/Mmarbles/App/marbles').glob('*Victory.bmp')};bitmap=files[name.lower()].read_bytes();u.mem_write(h.r(sp+12),bitmap[14:54]);u.mem_write(h.r(sp+16),bitmap[54:1078]);offset=int.from_bytes(bitmap[10:14],'little');u.mem_write(0x3a00000,bitmap[offset:]);finish(u,sp,16,0x3a00000)
+    return
    if args.draw_list and a==0x419fa0:
     sp=u.reg_read(UC_X86_REG_ESP);transform=h.r(sp+4);poly=h.r(sp+8);projected=h.r(transform+8);geometry_bindings[poly-12]={'kind':'gridQuad','entry':'0x419fa0','projectedAddress':projected,'indices':[0,1,2,3],'projectedPoints':[[h.r(projected+i*16+j*4) for j in range(4)] for i in range(4)]};return
    if args.draw_list and a in [0x41a0a0,0x41a2a0,0x419e90,0x419f20]:
@@ -95,6 +103,8 @@ for arena,entry in [(1,0x439820),(5,0x40c5a0),(8,0x420df0)]:
     finish(u,sp,8)
    else:finish(u,sp,skip[a],100 if a==0x423b00 else 0)
   for address in [0x43bbe9,0x43be10,0x438170,0x41eca0,0x43bbf0,0x42ab30,0x100100,*skip]:h.u.hook_add(UC_HOOK_CODE,hook,begin=address,end=address)
+  if args.ending:
+   for address in [0x43bdc0,0x41e2f0]:h.u.hook_add(UC_HOOK_CODE,hook,begin=address,end=address)
   if args.draw_list:
    for address in [0x41a0a0,0x419e90,0x419f20,0x419fa0]:h.u.hook_add(UC_HOOK_CODE,hook,begin=address,end=address)
    h.u.hook_add(UC_HOOK_CODE,hook,begin=0x41a2a0,end=0x41a2a0)
@@ -134,6 +144,11 @@ for arena,entry in [(1,0x439820),(5,0x40c5a0),(8,0x420df0)]:
     ptr=h.r(0x4e0fe0+slot*4)
     actors.append(None if not ptr else {'position':[h.r(h.r(ptr+0x24)+12+j*4) for j in range(3)],**h.state(ptr),'spriteFlags':h.r(ptr+0xc0)&0xffffffff,'inputMask':h.r(h.r(ptr+0x440)+0x24),'floor':h.r(ptr+0x1ac),'cool':[h.r(ptr+0x564+j*16) for j in range(4)],'heading':h.r(ptr+0x4c8),'projected':[h.r(h.r(h.r(ptr+0x24)+8)+j*4) for j in range(4)],'callback':hex(h.r(ptr+0x1c)&0xffffffff),'active':h.r(ptr+0x10)&0x3fffffff,'navigation':{'state':h.r(ptr+0x514),'index':h.r(ptr+0x510),'target':h.r(ptr+0x520),'goal':[h.r(ptr+0x524),h.r(ptr+0x528)],'deadline':h.r(ptr+0x51c)}})
    camera=h.r(0x4e0b3c);rows.append({'tick':tick,'humanMask':human_mask,'frameRandom':frame,'seed':h.r(0x44fe3c)&0xffffffff,'randomCalls':list(draws),'actors':actors,'camera':{'eye':[h.r(camera+j*4) for j in range(3)],'target':[h.r(camera+12+j*4) for j in range(3)],'matrix':[h.r(camera+56+j*4) for j in range(16)]}})
+   if args.ending:
+    for slot,a in enumerate(actors):
+     if a is None:continue
+     ptr=h.r(0x4e0fe0+slot*4);a['phase']=h.r(ptr+0xcc);a['frameSource']=h.r(ptr+0x64);a['spriteQuad']=[[h.r(ptr+0x88+i*8+j*4) for j in range(2)] for i in range(4)];a['spriteScale']=[h.r(ptr+0x5c),h.r(ptr+0x60)];a['drawPriority']=h.r(ptr+0x58)&0xffffffff
+    rows[-1]['endingFinished']=bool(h.r(0x4bdbd4));rows[-1]['clock']=5000+tick*1000//36
    if args.draw_list:
     nodes=[];node=h.r(0x479f48)
     while node:
@@ -179,9 +194,16 @@ for arena,entry in [(1,0x439820),(5,0x40c5a0),(8,0x420df0)]:
       transform=h.r(ptr+0x24);extra.append({'address':ptr,'priority':h.r(ptr+8),'type':h.r(ptr+0x14),'age':h.r(ptr+0x10),'callback':hex(h.r(ptr+0x1c)&0xffffffff),'position':[h.r(transform+12+j*4) for j in range(3)] if transform else None,'floor':h.r(ptr+0x1ac),'target':h.r(ptr+0x16c),'angle':h.r(ptr+0x170),'direction':[h.r(ptr+0x19c+j*4) for j in range(3)],'flags':h.r(ptr+0xc)&0xffffffff,'inputMask':h.r(h.r(ptr+0x24)+0x24) if 0x4000<=h.r(ptr+0x14)<0x4009 else None});
      ptr=h.r(ptr)
     rows[-1]['effects']=extra
+    if args.ending:
+     for e in extra:
+      ptr=e['address']
+      if 0x5001<=e['type']<=0x5004:e['platformHeight']=h.r(h.r(h.r(ptr+0x24)+4)+8)
+      if e['callback']!='0x401361':continue
+      e['storedPosition']=[h.r(ptr+0x28+j*4) for j in range(3)]
+   if args.ending and h.r(0x4bdbd4):break
    if args.stop_at_winner and sum(a is not None for a in actors)<=1:break
   print('completed',arena,character,len(rows),flush=True)
   cases.append({'character':character,'initialSeed':args.seed,'roundCount':args.round_count,'stageTrace':stage_trace,'arena':arena,'objects':objects,**({'initialDrawList':initial_draw_list,'bitmapFiles':bitmap_files,'bitmapBankSha256':hashlib.sha256(args.bitmap_bank.read_bytes()).hexdigest() if args.bitmap_bank else None} if args.draw_list else {}),'randomCalls':initial_draws,'seed':initial_draws[-1]['seed'],'boundaries':boundaries,'rows':rows})
-report={'scope':__doc__,'configuration':{'ticks':args.ticks,'seed':args.seed,'input':args.input,'roundCount':args.round_count,'stopAtWinner':args.stop_at_winner,'drawList':args.draw_list,**({'renderTicks':sorted(render_ticks),'arenaRasterOnly':args.arena_raster_only} if render_ticks else {})},'executable_sha256':hashlib.sha256(exe.read_bytes()).hexdigest(),'arenas':cases};targets=[args.output] if args.output else [root/'analysis/native_scene_startup.json',root/'tests/fixtures/native-scene-startup.json']
+report={'scope':__doc__,'configuration':{'ticks':args.ticks,'seed':args.seed,'input':args.input,'roundCount':args.round_count,'stopAtWinner':args.stop_at_winner,**({'ending':True,'clock':'5000+tick*1000//36; provisional cadence'} if args.ending else {}),'drawList':args.draw_list,**({'renderTicks':sorted(render_ticks),'arenaRasterOnly':args.arena_raster_only} if render_ticks else {})},'executable_sha256':hashlib.sha256(exe.read_bytes()).hexdigest(),'arenas':cases};targets=[args.output] if args.output else [root/'analysis/native_scene_startup.json',root/'tests/fixtures/native-scene-startup.json']
 for target in targets:target.write_text(json.dumps(report,separators=(',',':'))+'\n')
 print([{'arena':c['arena'],'objects':len(c['objects']),'draws':len(c['randomCalls'])} for c in cases])

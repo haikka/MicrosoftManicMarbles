@@ -255,3 +255,10 @@ Release testing found a glass palette lookup beyond the previously captured rang
 ## Projectile presentation follow-up (v0.67.0)
 
 Native spit/milk mesh projection, cached rotation and quad pixels are integrated, along with bubble/spit/milk packed depth keys. The bounded projectile pass is complete; arbitrary equal-key history and full auxiliary/ending composition remain separate limitations. The next bounded task is the known winner/secondary-effect scheduling review, followed by the final gap assessment. See PLANAR_PROJECTILE_FIDELITY.md.
+
+
+## Winner scene continuation (v0.68.0)
+
+Winner celebrations now continue arena/effect updates and draw the original rising afterimages, with copied frame/UV flags, native fade/depth and deferred first-update timing. Second Chance controllers disappear when the rise crosses Z=20. The original surviving-CPU waypoint/RNG poll is restored, the first winner camera uses its cached projection, and Bumpers rolling history now uses the correct trial initialization scale. Forces, cooldowns and native winner clock gates are unchanged.
+
+Three original complete runs match 4667 updates, including 1009 winner updates and 1945 afterimage observations; seven scoped winner/arena/trail frames agree in Node and actual Canvas. The separate winner/camera fixture now covers 13 cases / 4460 updates, including stale projection. See WINNER_SCENE_FIDELITY.md. Remaining bounded work is draw/nuke presentation and final gap assessment; global palette changes, arbitrary auxiliary/tie composition and exact runtime pacing remain explicit limits.

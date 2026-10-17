@@ -26,3 +26,6 @@ Run `python3 scripts/clean_analysis_cache.py` to preview recognized redundant co
 The optional `--prune-expanded-wine` removes only the project-local experimental app, and only if the retained installer matches its previously verified publisher SHA-256. The installer, failure logs and runtime-feasibility notes remain. This cleanup does not uninstall system applications or touch an external Wine environment.
 
 Git commits/tags are the source checkpoint mechanism; repeated unpacked test packages and syntax-check copies are disposable verification artifacts. Keep one current copy rather than one per release.
+
+
+The v0.68.0 winner investigation adds three useful complete native scene traces (and compact, tracked regression fixtures). These are fresh evidence rather than redundant release copies; after removing the superseded v0.67 test package/syntax snapshot, the working footprint is roughly 2.4 GB. The original 3 GB cleanup remains recorded in the manifest history. A final archival pass can compress completed raw traces after the remaining recovery work is assessed.

@@ -23,7 +23,7 @@ import {nativeBoundary,nativeExteriorCallback,nativeFallActor,nativeBoundaryMask
 import {nativePlatformTop,nativePlatformSide,nativePlatformUpdate,nativeGlassImpact,nativeGlassPhase} from './platform-glass.mjs';
 import {nativeTrapSurface,nativeDoorControl,nativeTiltControl,nativeBumperContact,nativeBumperProjectile} from './arena-surfaces.mjs';
 import {nativeUnfoldContact,nativeBodyResponse,nativeTrapHeight,nativeSlope,nativeDistance} from './contact-surfaces.mjs';
-import {nativeDefenseChoice,nativeChargeTracking,nativeSteering,nativeAIDistance,nativeTargetChoice,nativeActionReady,nativeChargeDecision,nativeOffenseDecision,nativeMaskInput,nativeChargeStart,nativeOffenseStart,nativeHazardContext,nativeInitialHazards,nativeDeadCPUInput,NATIVE_ARENA_HAZARD_FLAGS,nativeNavigation,NATIVE_WAYPOINTS,nativeDuelControl} from './native-ai.mjs';
+import {nativeDefenseChoice,nativeChargeTracking,nativeSteering,nativeAIDistance,nativeTargetChoice,nativeActionReady,nativeChargeDecision,nativeOffenseDecision,nativeMaskInput,nativeChargeStart,nativeOffenseStart,nativeHazardContext,nativeInitialHazards,nativeDeadCPUInput,nativeSoloCPU,NATIVE_ARENA_HAZARD_FLAGS,nativeNavigation,NATIVE_WAYPOINTS,nativeDuelControl} from './native-ai.mjs';
 import {nativeHeading,nativeCos,nativeSin,radiansToTurn,turnToRadians,nativeNormalize,nativeMul} from './fixed-math.mjs';
 export const Q=65536, GRAVITY=-2424, MAX_SPEED=0x7333;
 export const CHARACTER_IDS=[0,2,5,8];
@@ -82,7 +82,7 @@ export class World {
  aiTarget(p){const live=this.players.reduce((mask,t)=>t.alive?mask|(1<<t.slot):mask,0),distances=this.players.map(t=>nativeAIDistance([p.x,p.y],[t.x,t.y]));return nativeTargetChoice(p.slot,3,live,p.ai.target,0,distances);}
  aiInput(p){return this.difficulty==='normal'?this.nativeAIInput(p):this.legacyAIInput(p);}
  nativeAIInput(p){
-  const i=blank(),a=p.ai;if(!this.players.some(t=>t!==p&&t.alive))return i;
+  const i=blank(),a=p.ai;if(!this.players.some(t=>t!==p&&t.alive)){a.navigation=nativeSoloCPU(a.navigation,this.arena,this.tick,this.frameRandom,()=>this.rand());return i;}
   const actor=this.aiActor(p);
    const actors=this.players.map(t=>({position:[t.x,t.y,t.z],floor:t.forcedFloor??t.surfaceFloor??this.floor(t.x,t.y)??-3*Q,hazardPosition:t.ai.hazard?.hazardPosition??[0,0],alive:t.alive,charging:t.chargeActive,chargeTarget:t.aimHandle??Math.max(0,t.aimTarget)}));
    a.navigation=nativeNavigation(a.navigation,actor,actors,p.slot,this.arena,p.cool,this.tick,this.frameRandom,()=>this.rand(),stat(p)[14],stat(p)[15]);
@@ -137,16 +137,24 @@ export class World {
   const actors=this.players.filter(p=>p.alive),lastSlot=actors.at(-1)?.slot;
   for(const p of actors){this.spawnDeferred=nativeSpawnDeferred(p.slot,lastSlot,this.hasFollowing200());this.updatePlayer(p);}
   this.spawnDeferred=false;
-  this.updateEffects();
-  this.updateGlassShards();
-  if(this.arena===8)this.updateDoor();
-  if(this.arena===5){this.updateElevators();nativeCornersDepthStep(this.cornersDepth,this.elevators);}
-  if(this.arena===1){this.updateGlass();for(const b of this.bumpers){b.visual??=nativeBumperVisualStart();b.depth??=nativeBumperDepthStart(b.y);if(b.visual.stage==='idle')nativeBumperDepthStep(b.depth,b.y);b.visual=nativeBumperVisualStep(b.visual,this.tick);}}
+  this.updateSceneEffects();
   if(this.tick===3900){this.nukeObject={x:0,y:this.arena===8?4*Q:0,z:10*Q,amplitude:0x11a9};this.events.push({type:'soundLoop',name:'TICK',on:true});}
   this.updateNuke();
   this.cacheCameraVertices(true);this.updateAfterimages();
   const alive=this.players.filter(p=>p.alive);if(!this.nuke&&(alive.length===0||(alive.length===1&&!alive[0].falling))){this.finished=true;this.winner=alive.length?alive[0].slot:-1;this.events.push({type:'roundEnd',winner:this.winner});}
  }
+ updateSceneEffects(){
+  this.updateEffects();
+  this.updateGlassShards();
+  if(this.arena===8)this.updateDoor();
+  if(this.arena===5){this.updateElevators();nativeCornersDepthStep(this.cornersDepth,this.elevators);}
+  if(this.arena===1){this.updateGlass();for(const b of this.bumpers){b.visual??=nativeBumperVisualStart();b.depth??=nativeBumperDepthStart(b.y);if(b.visual.stage==='idle')nativeBumperDepthStep(b.depth,b.y);b.visual=nativeBumperVisualStep(b.visual,this.tick);}}
+ }
+ beginWinnerFrame(human=blank()){
+  this.tick++;this.frameRandom=this.rand();this.events=[];this.effects=this.effects.filter(e=>--e.life>0);this.updateAIHazards();
+  for(const p of this.players){if(p.slot===0)p.input={...blank(),...human};else if(p.alive)p.input=this.aiInput(p);else{const result=nativeDeadCPUInput(p.deadCPU,this.tick,this.frameRandom,()=>this.rand());p.deadCPU=result.context;p.input=nativeMaskInput(result.mask);}}
+ }
+ endWinnerFrame(){this.updateArena();this.updateSceneEffects();this.updateAfterimages();}
  cacheCameraVertices(preserveProjection=false){for(const p of this.players)if(p.alive){p.cameraPosition=[p.x,p.y,p.z];if(!preserveProjection||!p.cameraVertex)p.cameraVertex=nativeProject(p.cameraPosition,this.camera.matrix);}}
  updateNuke(){const n=this.nukeObject;if(!n)return;
   if(this.nuke){this.nukeEnding=nativeNukeEnd(this.nukeEnding);if(this.nukeEnding.finished&&!this.finished){this.finished=true;this.winner=-1;this.events.push({type:'roundEnd',winner:-1});}return;}
@@ -268,7 +276,7 @@ export class World {
  applyBoundary(p){const result=nativeBoundary(this.nativeActor(p),this.arena);[p.x,p.y,p.z]=result.position;p.motion.dir={x:result.direction[0],y:result.direction[1],z:result.direction[2]};return result.mask;}
  animate(p){
   const i=p.input,mask=(i.x>0?0x800:i.x<0?0x400:0)|(i.y>0?0x200:i.y<0?0x100:0);
-  const r=nativeRollingAnimation({direction:[p.motion.dir.x,p.motion.dir.y,p.motion.dir.z],speed:p.motion.speed,mask,lastMask:p.rolling?.lastMask??0,drift:p.rolling?.drift??[0,0],phase:p.phase,jumpStarted:p.animationJump,inputScale:this.arena===1?0x28f:0x20});
+  const r=nativeRollingAnimation({direction:[p.motion.dir.x,p.motion.dir.y,p.motion.dir.z],speed:p.motion.speed,mask,lastMask:p.rolling?.lastMask??0,drift:p.rolling?.drift??[0,0],phase:p.phase,jumpStarted:p.animationJump,inputScale:0x20});
   p.rolling=r;p.heading=r.heading;p.rollFrameBase=r.base;
   if(!p.flatten){p.phase=r.phase;p.frame=r.base+(p.phase>>16);}
  }
@@ -398,7 +406,7 @@ export class World {
    const creator=this.players[shot.creator??shot.owner];
    if(shot.removePending){shot.life=0;shot.deleted=true;continue;}
    if(shot.life<=0||!creator?.alive){shot.life=0;continue;}
-   const milkReleased=shot.kind==='milk'&&(creator.falling?creator.milkActive===false:!creator.input.offense||creator.cool[2]<stat(creator)[14]-stat(creator)[15]);
+   const milkReleased=shot.kind==='milk'&&(this.winnerPresentation&&creator.slot===this.winner||(creator.falling?creator.milkActive===false:!creator.input.offense||creator.cool[2]<stat(creator)[14]-stat(creator)[15]));
    // Milk has no native age timeout; its finite life field is an enabled sentinel.
    if(shot.kind!=='milk')shot.life--;shot.age=(shot.age??0)+1;
    if(shot.kind==='bubble'){if(shot.age>=61){shot.removePending=true;shot.life=0;continue;}if((this.tick&7)===0&&(creator.aimLocked??creator.aimTarget>=0))this.trackProjectile(shot,creator.aimHandle??creator.aimTarget);shot.speed=0x2852+(this.frameRandom&0x1fff);}

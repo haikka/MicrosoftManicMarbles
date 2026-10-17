@@ -143,3 +143,6 @@ WORKSPACE_STORAGE.md records removal of obsolete analysis copies. REMAINING_WORK
 
 
 The bounded projectile pass completed in v0.67.0. Continue with the known ending/secondary-effect scheduling audit and final requirement-by-requirement assessment; avoid another broad mechanical rewrite absent a concrete discrepancy. See REMAINING_WORK_ASSESSMENT.md and PLANAR_PROJECTILE_FIDELITY.md.
+
+
+Winner scene continuation is integrated in v0.68.0, backed by complete manager runs in all three trial arenas. Remaining priority is the bounded draw/nuke presentation review and final requirement/gap assessment. See WINNER_SCENE_FIDELITY.md.

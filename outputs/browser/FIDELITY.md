@@ -407,3 +407,10 @@ Release testing found a glass palette lookup beyond the previously captured rang
 ## Projectile drawing and depth (v0.67.0)
 
 Spit/milk now use native fixed-point mesh projection, cached transform rotation, clipped direct binding and transparent quad rasterization. All three trial projectile types join the depth-sorted scene using their original packed keys; bubbles retain the pre-floor-following depth sample. Strength, cooldowns and movement are unchanged. Evidence covers 384 binding cases, 192 original rasters, 128 actual flight updates and 563 projectile observations across 4701 complete original scene updates. Ten scoped arena/chip/shadow/projectile compositions match original node replay. General global equal-key history, auxiliary/ending scheduling and runtime cadence remain explicit limits. See PLANAR_PROJECTILE_FIDELITY.md.
+
+
+## Winner scene continuation (v0.68.0)
+
+Winner celebrations now continue arena/effect updates and draw the original rising afterimages, with copied frame/UV flags, native fade/depth and deferred first-update timing. Second Chance controllers disappear when the rise crosses Z=20. The original surviving-CPU waypoint/RNG poll is restored, the first winner camera uses its cached projection, and Bumpers rolling history now uses the correct trial initialization scale. Forces, cooldowns and native winner clock gates are unchanged.
+
+Three original complete runs match 4667 updates, including 1009 winner updates and 1945 afterimage observations; seven scoped winner/arena/trail frames agree in Node and actual Canvas. The separate winner/camera fixture now covers 13 cases / 4460 updates, including stale projection. See WINNER_SCENE_FIDELITY.md. Remaining bounded work is draw/nuke presentation and final gap assessment; global palette changes, arbitrary auxiliary/tie composition and exact runtime pacing remain explicit limits.

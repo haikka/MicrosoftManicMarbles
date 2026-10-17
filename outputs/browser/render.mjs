@@ -59,7 +59,7 @@ export class Renderer {
    for(const {a,b:other} of faces){const x=b.x/Q,y=b.y/Q;this.quad(this.images.bumperTexture,[this.project(x+a[0],y+a[1],0),this.project(x+other[0],y+other[1],0),this.project(x+other[0]*.75,y+other[1]*.75,1.2),this.project(x+a[0]*.75,y+a[1]*.75,1.2)],[{x:0,y:31},{x:31,y:31},{x:31,y:0},{x:0,y:0}]);}
   }});}
 
-  if(!ending)for(const image of w.afterimages??[])if(image.quad&&!image.removePending)items.push({priority:image.drawPriority,objectId:image.objectId,image});
+  for(const image of w.afterimages??[])if(image.quad&&!image.removePending)items.push({priority:image.drawPriority,objectId:image.objectId,image});
   for(const shot of w.projectiles)if(shot.kind==='bubble'?shot.visualQuad:shot.visual)items.push({priority:shot.kind==='bubble'?shot.drawPriority:shot.visual.priority??0,draw:()=>this.projectile(shot,w)});
   items.sort((a,b)=>a.priority-b.priority||(b.objectId??-1)-(a.objectId??-1));mergeGlassShardTies(items);let ghosts=[];
   const flushGhosts=()=>{if(ghosts.length){this.afterimages(ghosts,w);ghosts=[];}};
@@ -95,7 +95,7 @@ export class Renderer {
   const pixels=this.c.getImageData(0,0,320,240);let changed=false;
   for(const image of images){if(image.brightness===32)continue;const species=image.species??w.players[image.owner]?.id,offset=AFTERIMAGE_FRAME_OFFSETS[species]?.[image.frame];if(offset===null||offset===undefined)continue;
    const mask=this.spriteMask(species);if(!mask)continue;
-   nativeRgbaMask(pixels.data,mask,{quad:image.quad,...image.visual,stride:512,offset,flags:4},image.brightness,shade,cache);changed=true;
+   nativeRgbaMask(pixels.data,mask,{quad:image.quad,...image.visual,stride:512,offset,flags:image.flags??4},image.brightness,shade,cache);changed=true;
   }
   if(changed)this.c.putImageData(pixels,0,0);
  }
