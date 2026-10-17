@@ -6,7 +6,7 @@ No full Windows gameplay trace has been obtained. Static and isolated x86 execut
 
 The host reports x86_64. No Wine/QEMU was initially on PATH. A local Wine package was then fetched from the [official macOS package repository](https://github.com/Gcenx/macOS_Wine_builds), whose documentation describes32/64-bit Windows support and bundled dependencies. Nothing was installed in Applications or system paths.
 
-Package: wine-stable-11.0_1-osx64.tar.xz,185,303,032 bytes, publisher asset SHA256 b50dc50ec7f41d58b115a6b685d4d1315ba3c797bd3aa0f49213f2703cb82388. Download hash matches. Bundle is under ignored work/wine-runtime/. Running its CLI with --version returns wine-11.0.
+Package: wine-stable-11.0_1-osx64.tar.xz,185,303,032 bytes, publisher asset SHA256 b50dc50ec7f41d58b115a6b685d4d1315ba3c797bd3aa0f49213f2703cb82388. Download hash matches. During the experiment, running its CLI with --version returned wine-11.0. The2026-10-16 workspace cleanup removed the unused expanded app and retained the verified installer at `work/wine-runtime/wine-stable.tar.xz`, with logs and metadata. Restore the bundle from that archive before repeating the runtime experiment; the historical failure below is unchanged.
 
 ## Blocking experiment
 

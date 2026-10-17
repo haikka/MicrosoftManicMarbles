@@ -1,5 +1,7 @@
 # Developer and analysis workflows
 
+Research storage: `work/` is ignored and is not needed to play. See [workspace storage audit](WORKSPACE_STORAGE.md). Preview redundant verification copies with `python3 scripts/clean_analysis_cache.py`; use `--apply` after verifying the current package. Keep one extraction/syntax snapshot, rather than one per release.
+
 See the root README for launching the game. The included browser source and media work without the original distribution, Python analysis packages or Ghidra.
 
 ## Launchers

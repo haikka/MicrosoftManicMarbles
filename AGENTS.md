@@ -9,6 +9,7 @@ These instructions are for coding agents changing the repository. The root READM
 - Baseline tag v0.5.0 preserves the version before original main-menu restoration. Use release tags for subsequent reviewed playable checkpoints.
 - Do not upload or push without user authorization. The private `origin` remote is https://github.com/haikka/MicrosoftManicMarbles.git.
 - Keep work/, original distributions, extracted/decompiled bulk output and generated release bundles out of ordinary commits. Runtime assets needed to run the game are tracked in outputs/browser/assets/.
+- Keep one current portable test extraction and standalone syntax snapshot. After verification, preview `python3 scripts/clean_analysis_cache.py`, then use `--apply` for recognized obsolete copies; do not accumulate a copy per checkpoint. Preserve original files, active analysis inputs, credentials and user work. See docs/WORKSPACE_STORAGE.md.
 
 ## v0.64.0 native Trap Door floor and panels
 

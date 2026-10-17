@@ -1,0 +1,28 @@
+# Workspace storage audit — 2026-10-16
+
+The workspace was about5GB on disk. The playable browser source/assets are only9.2MB; Git history is about51MB. Most disk usage came from the ignored `work/` research directory, not from game code or files uploaded to GitHub.
+
+Cleanup reduced the workspace to about2.2GB on disk. It removed58 obsolete extracted portable test packages,55 old generated standalone syntax-check snapshots, the redundant Ghidra installer ZIP, and the expanded failed Wine experiment. The nominal removed file sizes total2996MiB; physical allocation differs because of hard links and filesystem allocation.
+
+| Removed copies | Nominal file size |
+|---|---:|
+|58 old portable test extractions |1201.9MiB|
+|55 old standalone syntax snapshots |448.6MiB|
+|Ghidra ZIP, with installed working tools retained |543.3MiB|
+|Expanded Wine app, with verified installer retained |802.3MiB|
+
+The latest validated portable extraction and syntax snapshot were retained. Original distribution files, editable source, runtime assets, Git commits/tags, authentication files, the Python environment, native execution traces, Ghidra projects and the working decompiler were not selected for deletion. The complete original-file tree digest and Git HEAD match before/after cleanup; exact candidates and checks are recorded in `analysis/workspace_cleanup.json`.
+
+## What still occupies space
+
+The remaining `work/` directory is about1.8GB. Its largest retained components are the installed Ghidra/decompiler tools (about887MB), native execution traces used by the remaining recovery work, the verified Wine installer (about177MB), Python analysis dependencies (about93MB), and the GitHub CLI (about57MB). These are development/research tools and evidence; none is needed to play the packaged game.
+
+Deleting the remaining tools while recovery is active would trade disk savings for repeated setup/downloads. Raw native traces also remain useful for projectile and ordering checks. They can receive a final archival/cleanup pass when the recovery goal is finished. A normal checkout does not download the ignored research workspace.
+
+## Preventing another buildup
+
+Run `python3 scripts/clean_analysis_cache.py` to preview recognized redundant copies. Add `--apply` to remove them. The helper keeps the newest portable extraction and standalone snapshot, rejects unexpected portable-folder contents and never selects arbitrary ignored files.
+
+The optional `--prune-expanded-wine` removes only the project-local experimental app, and only if the retained installer matches its previously verified publisher SHA-256. The installer, failure logs and runtime-feasibility notes remain. This cleanup does not uninstall system applications or touch an external Wine environment.
+
+Git commits/tags are the source checkpoint mechanism; repeated unpacked test packages and syntax-check copies are disposable verification artifacts. Keep one current copy rather than one per release.

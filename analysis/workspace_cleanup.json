@@ -1,0 +1,593 @@
+{
+  "scope": "Remove only recognized, reproducible copies in the ignored work directory.\n\nDry run by default. Keeps the newest portable test extraction and standalone\nsyntax snapshot. Never selects original/, outputs/, Git, credentials, virtual\nenvironments, native traces, decompiler projects or the installed Ghidra tools.\n",
+  "applied": true,
+  "projectBytesBefore": 5422645132,
+  "keptNewestCopies": [
+    "work/portable-v0651",
+    "work/standalone-v0651.mjs",
+    "work/wine-runtime/wine-stable.tar.xz"
+  ],
+  "skipped": [],
+  "candidates": [
+    {
+      "path": "work/portable-v065",
+      "bytes": 68292260,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/portable-v064",
+      "bytes": 65518871,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/portable-v063",
+      "bytes": 60808887,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/portable-v062",
+      "bytes": 55221244,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/portable-v061",
+      "bytes": 53508982,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/portable-v060",
+      "bytes": 49845661,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/portable-v059",
+      "bytes": 49722961,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/portable-v058",
+      "bytes": 48658585,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/portable-v057",
+      "bytes": 47450700,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/portable-v056",
+      "bytes": 47387793,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/portable-v055",
+      "bytes": 45032767,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/portable-v054",
+      "bytes": 44204128,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/portable-v053",
+      "bytes": 44203541,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/portable-v052",
+      "bytes": 43417374,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/portable-v051",
+      "bytes": 40770373,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/portable-v050",
+      "bytes": 32776934,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/portable-v049",
+      "bytes": 31012349,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/portable-v048",
+      "bytes": 24177623,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/portable-v047",
+      "bytes": 19363121,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/portable-v046",
+      "bytes": 18785916,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/portable-v045",
+      "bytes": 18254498,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/portable-v044-reviewed",
+      "bytes": 15129868,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/portable-v044-final",
+      "bytes": 15129762,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/portable-v044",
+      "bytes": 15129762,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/portable-v043",
+      "bytes": 12313155,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/portable-v042",
+      "bytes": 12006506,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/portable-v041",
+      "bytes": 11465568,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/portable-v040",
+      "bytes": 11342028,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/portable-v039",
+      "bytes": 11237124,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/portable-v038",
+      "bytes": 10665685,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/portable-v037",
+      "bytes": 10391692,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/portable-v036",
+      "bytes": 10288913,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/portable-v035",
+      "bytes": 10264013,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/portable-v034",
+      "bytes": 10243300,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/portable-v033",
+      "bytes": 10210769,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/portable-v032",
+      "bytes": 10146552,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/portable-v031",
+      "bytes": 9931611,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/portable-v030",
+      "bytes": 9509495,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/portable-v029",
+      "bytes": 9458189,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/portable-v028",
+      "bytes": 9455079,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/portable-v027",
+      "bytes": 9236379,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/portable-v026",
+      "bytes": 9125883,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/portable-v025",
+      "bytes": 9115390,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/portable-v024",
+      "bytes": 9111851,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/portable-v023",
+      "bytes": 8827217,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/portable-v022",
+      "bytes": 8671586,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/portable-v021",
+      "bytes": 8414095,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/portable-v020",
+      "bytes": 8255760,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/portable-v019",
+      "bytes": 7889980,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/portable-v018",
+      "bytes": 7730895,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/portable-v017",
+      "bytes": 7433248,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/portable-v016",
+      "bytes": 6763216,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/portable-v015",
+      "bytes": 6482569,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/portable-v014",
+      "bytes": 6330071,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/portable-v013",
+      "bytes": 6197263,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/portable-v012",
+      "bytes": 6089467,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/portable-v011",
+      "bytes": 5980860,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/portable-v010",
+      "bytes": 5900326,
+      "reason": "Obsolete extracted portable test package"
+    },
+    {
+      "path": "work/standalone-v065.mjs",
+      "bytes": 10988249,
+      "reason": "Obsolete generated standalone syntax snapshot"
+    },
+    {
+      "path": "work/standalone-v064.mjs",
+      "bytes": 10985839,
+      "reason": "Obsolete generated standalone syntax snapshot"
+    },
+    {
+      "path": "work/standalone-v063.mjs",
+      "bytes": 10900253,
+      "reason": "Obsolete generated standalone syntax snapshot"
+    },
+    {
+      "path": "work/standalone-v062.mjs",
+      "bytes": 10870997,
+      "reason": "Obsolete generated standalone syntax snapshot"
+    },
+    {
+      "path": "work/standalone-v061.mjs",
+      "bytes": 10817186,
+      "reason": "Obsolete generated standalone syntax snapshot"
+    },
+    {
+      "path": "work/standalone-v060.mjs",
+      "bytes": 10712321,
+      "reason": "Obsolete generated standalone syntax snapshot"
+    },
+    {
+      "path": "work/standalone-v059.mjs",
+      "bytes": 10711402,
+      "reason": "Obsolete generated standalone syntax snapshot"
+    },
+    {
+      "path": "work/standalone-v058.mjs",
+      "bytes": 10707514,
+      "reason": "Obsolete generated standalone syntax snapshot"
+    },
+    {
+      "path": "work/standalone-v057.mjs",
+      "bytes": 10707314,
+      "reason": "Obsolete generated standalone syntax snapshot"
+    },
+    {
+      "path": "work/standalone-v056.mjs",
+      "bytes": 10707221,
+      "reason": "Obsolete generated standalone syntax snapshot"
+    },
+    {
+      "path": "work/standalone-v055.mjs",
+      "bytes": 10707133,
+      "reason": "Obsolete generated standalone syntax snapshot"
+    },
+    {
+      "path": "work/standalone-v054.mjs",
+      "bytes": 10706035,
+      "reason": "Obsolete generated standalone syntax snapshot"
+    },
+    {
+      "path": "work/standalone-v053.mjs",
+      "bytes": 10706035,
+      "reason": "Obsolete generated standalone syntax snapshot"
+    },
+    {
+      "path": "work/standalone-v052.mjs",
+      "bytes": 10160697,
+      "reason": "Obsolete generated standalone syntax snapshot"
+    },
+    {
+      "path": "work/standalone-v051.mjs",
+      "bytes": 8496115,
+      "reason": "Obsolete generated standalone syntax snapshot"
+    },
+    {
+      "path": "work/standalone-v050.mjs",
+      "bytes": 8495066,
+      "reason": "Obsolete generated standalone syntax snapshot"
+    },
+    {
+      "path": "work/standalone-v049.mjs",
+      "bytes": 8494755,
+      "reason": "Obsolete generated standalone syntax snapshot"
+    },
+    {
+      "path": "work/standalone-v048.mjs",
+      "bytes": 8492436,
+      "reason": "Obsolete generated standalone syntax snapshot"
+    },
+    {
+      "path": "work/standalone-v047.mjs",
+      "bytes": 8487937,
+      "reason": "Obsolete generated standalone syntax snapshot"
+    },
+    {
+      "path": "work/standalone-v046.mjs",
+      "bytes": 8487007,
+      "reason": "Obsolete generated standalone syntax snapshot"
+    },
+    {
+      "path": "work/standalone-v045.mjs",
+      "bytes": 8483466,
+      "reason": "Obsolete generated standalone syntax snapshot"
+    },
+    {
+      "path": "work/standalone-v044.mjs",
+      "bytes": 8483279,
+      "reason": "Obsolete generated standalone syntax snapshot"
+    },
+    {
+      "path": "work/standalone-v043.mjs",
+      "bytes": 7702373,
+      "reason": "Obsolete generated standalone syntax snapshot"
+    },
+    {
+      "path": "work/standalone-v042.mjs",
+      "bytes": 7700458,
+      "reason": "Obsolete generated standalone syntax snapshot"
+    },
+    {
+      "path": "work/standalone-v041.mjs",
+      "bytes": 7697815,
+      "reason": "Obsolete generated standalone syntax snapshot"
+    },
+    {
+      "path": "work/standalone-v040.mjs",
+      "bytes": 7697010,
+      "reason": "Obsolete generated standalone syntax snapshot"
+    },
+    {
+      "path": "work/standalone-v039.mjs",
+      "bytes": 7694712,
+      "reason": "Obsolete generated standalone syntax snapshot"
+    },
+    {
+      "path": "work/standalone-v038.mjs",
+      "bytes": 7694030,
+      "reason": "Obsolete generated standalone syntax snapshot"
+    },
+    {
+      "path": "work/standalone-v037.mjs",
+      "bytes": 7694228,
+      "reason": "Obsolete generated standalone syntax snapshot"
+    },
+    {
+      "path": "work/standalone-v036.mjs",
+      "bytes": 7693772,
+      "reason": "Obsolete generated standalone syntax snapshot"
+    },
+    {
+      "path": "work/standalone-v035.mjs",
+      "bytes": 7691813,
+      "reason": "Obsolete generated standalone syntax snapshot"
+    },
+    {
+      "path": "work/standalone-v034.mjs",
+      "bytes": 7691371,
+      "reason": "Obsolete generated standalone syntax snapshot"
+    },
+    {
+      "path": "work/standalone-v033.mjs",
+      "bytes": 7691149,
+      "reason": "Obsolete generated standalone syntax snapshot"
+    },
+    {
+      "path": "work/standalone-v032.mjs",
+      "bytes": 7690674,
+      "reason": "Obsolete generated standalone syntax snapshot"
+    },
+    {
+      "path": "work/standalone-v031.mjs",
+      "bytes": 7689226,
+      "reason": "Obsolete generated standalone syntax snapshot"
+    },
+    {
+      "path": "work/standalone-v030.mjs",
+      "bytes": 7687854,
+      "reason": "Obsolete generated standalone syntax snapshot"
+    },
+    {
+      "path": "work/standalone-v029.mjs",
+      "bytes": 7688052,
+      "reason": "Obsolete generated standalone syntax snapshot"
+    },
+    {
+      "path": "work/standalone-v028.mjs",
+      "bytes": 7687767,
+      "reason": "Obsolete generated standalone syntax snapshot"
+    },
+    {
+      "path": "work/standalone-v027.mjs",
+      "bytes": 7687782,
+      "reason": "Obsolete generated standalone syntax snapshot"
+    },
+    {
+      "path": "work/standalone-v026.mjs",
+      "bytes": 7590411,
+      "reason": "Obsolete generated standalone syntax snapshot"
+    },
+    {
+      "path": "work/standalone-v025.mjs",
+      "bytes": 7590023,
+      "reason": "Obsolete generated standalone syntax snapshot"
+    },
+    {
+      "path": "work/standalone-v024.mjs",
+      "bytes": 7589962,
+      "reason": "Obsolete generated standalone syntax snapshot"
+    },
+    {
+      "path": "work/standalone-v023.mjs",
+      "bytes": 7589939,
+      "reason": "Obsolete generated standalone syntax snapshot"
+    },
+    {
+      "path": "work/standalone-v022.mjs",
+      "bytes": 7588218,
+      "reason": "Obsolete generated standalone syntax snapshot"
+    },
+    {
+      "path": "work/standalone-v021.mjs",
+      "bytes": 7586381,
+      "reason": "Obsolete generated standalone syntax snapshot"
+    },
+    {
+      "path": "work/standalone-v020.mjs",
+      "bytes": 7584436,
+      "reason": "Obsolete generated standalone syntax snapshot"
+    },
+    {
+      "path": "work/standalone-v019.mjs",
+      "bytes": 7582505,
+      "reason": "Obsolete generated standalone syntax snapshot"
+    },
+    {
+      "path": "work/standalone-v018.mjs",
+      "bytes": 7580168,
+      "reason": "Obsolete generated standalone syntax snapshot"
+    },
+    {
+      "path": "work/standalone-v017.mjs",
+      "bytes": 7577623,
+      "reason": "Obsolete generated standalone syntax snapshot"
+    },
+    {
+      "path": "work/standalone-v016.mjs",
+      "bytes": 7575080,
+      "reason": "Obsolete generated standalone syntax snapshot"
+    },
+    {
+      "path": "work/standalone-v015.mjs",
+      "bytes": 7570249,
+      "reason": "Obsolete generated standalone syntax snapshot"
+    },
+    {
+      "path": "work/standalone-v014.mjs",
+      "bytes": 7568392,
+      "reason": "Obsolete generated standalone syntax snapshot"
+    },
+    {
+      "path": "work/standalone-v013.mjs",
+      "bytes": 7564123,
+      "reason": "Obsolete generated standalone syntax snapshot"
+    },
+    {
+      "path": "work/standalone-v012.mjs",
+      "bytes": 7560042,
+      "reason": "Obsolete generated standalone syntax snapshot"
+    },
+    {
+      "path": "work/standalone-v011.mjs",
+      "bytes": 7556171,
+      "reason": "Obsolete generated standalone syntax snapshot"
+    },
+    {
+      "path": "work/ghidra.zip",
+      "bytes": 569649598,
+      "reason": "Redundant installer; working Ghidra and built decompiler retained"
+    },
+    {
+      "path": "work/wine-runtime/Wine Stable.app",
+      "bytes": 841231988,
+      "reason": "Unused expanded Wine experiment; verified installer, failure logs and metadata retained"
+    }
+  ],
+  "candidateBytes": 3141513347,
+  "originalTreeSha256Before": "1c59a62080d1471aaa841d8774c16843a7b49b451c44108393786595a2e245aa",
+  "originalTreeSha256After": "1c59a62080d1471aaa841d8774c16843a7b49b451c44108393786595a2e245aa",
+  "gitHeadUnchanged": "7f7afdd0d0de3f9bfe9d75d550d72f77a791dac0",
+  "projectBytesAfter": 2281131785
+}
