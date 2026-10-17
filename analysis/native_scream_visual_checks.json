@@ -1,0 +1,24 @@
+{
+  "scope": "Original sonic mesh/cache/movement/line raster; full mixed-input scene wave observations. Force is covered by separate fixtures and unchanged.",
+  "constructors": 18,
+  "callbackUpdates": 234,
+  "indexedRasters": 126,
+  "actualCanvasPaletteComparisons": 378,
+  "completeSceneUpdates": 4667,
+  "waveObservations": 312,
+  "sourceTests": 331,
+  "portableTests": 331,
+  "matrix": {
+    "scenarioCount": 216,
+    "totalChecks": 17723812,
+    "maxTicks": 4375,
+    "draws": 34,
+    "nukeScenarios": 17,
+    "note": "Deterministic browser stress tests, not comparison with original runtime."
+  },
+  "executableSha256": "e737e7ab7b004b58de60f226edd562d47c71157c7850cf88d943f3903ae89f46",
+  "fixtureSha256": {
+    "native-scream-visuals.json": "e64703992a02e9eb7d20b409c335ae5ec12fdbb92bf7c18824ef45cb703515e6",
+    "native-scream-scenes.json": "3fbe437f6c028993356e2bb888423587fea300369740489b313e21d5c7bfa30d"
+  }
+}

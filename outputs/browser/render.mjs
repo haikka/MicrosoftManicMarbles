@@ -1,3 +1,4 @@
+import {nativeScreamPixels} from './scream-visuals.mjs';
 import {nativeNukePixels} from './nuke-visuals.mjs';
 import {nativeGlassShardNode,mergeGlassShardTies} from './glass-shard-render.mjs';
 import {nativeTrapArenaNodes} from './trap-arena.mjs';
@@ -62,6 +63,7 @@ export class Renderer {
 
   for(const image of w.afterimages??[])if(image.quad&&!image.removePending)items.push({priority:image.drawPriority,objectId:image.objectId,image});
   for(const shot of w.projectiles)if(shot.kind==='bubble'?shot.visualQuad:shot.visual)items.push({priority:shot.kind==='bubble'?shot.drawPriority:shot.visual.priority??0,draw:()=>this.projectile(shot,w)});
+  for(const effect of w.passiveEffects??[])if(effect.type==='screamWave'&&effect.visual)items.push({priority:effect.visual.priority,objectId:effect.objectId,draw:()=>this.scream(effect.visual,w)});
   if(w.nukeObject?.visual)for(const [part,priority]of [['icon',0x10000000],['body',0xa0000000]])items.push({priority,draw:()=>this.nuke(w,part)});
   items.sort((a,b)=>a.priority-b.priority||(b.objectId??-1)-(a.objectId??-1));mergeGlassShardTies(items);let ghosts=[];
   const flushGhosts=()=>{if(ghosts.length){this.afterimages(ghosts,w);ghosts=[];}};
@@ -80,6 +82,7 @@ export class Renderer {
  arenaSource(w){
   let source=this.arenaSources.get(w.arena);if(!source){const image=this.images[`nativePlayfield${w.arena}`],canvas=document.createElement('canvas');canvas.width=image.width;canvas.height=image.height;const context=canvas.getContext('2d');context.drawImage(image,0,0);const rgba=context.getImageData(0,0,image.width,image.height).data;source=Uint8Array.from({length:image.width*image.height},(_,i)=>rgba[i*4]);this.arenaSources.set(w.arena,source);};return source;
  }
+ scream(visual,w){const pixels=this.c.getImageData(0,0,320,240),palette=SHADE_PALETTES[w.arena].palette;nativeScreamPixels(visual,(d,v)=>{const color=palette[v],i=d*4;pixels.data[i]=color[0];pixels.data[i+1]=color[1];pixels.data[i+2]=color[2];});this.c.putImageData(pixels,0,0);}
  nuke(w,part){const pixels=this.c.getImageData(0,0,320,240),palette=SHADE_PALETTES[w.arena].palette;nativeNukePixels(w.nukeObject.visual,w.arena,this.arenaSource(w),(d,v)=>{const color=palette[v],i=d*4;pixels.data[i]=color[0];pixels.data[i+1]=color[1];pixels.data[i+2]=color[2];},part);this.c.putImageData(pixels,0,0);}
  arenaQuads(nodes,w){
   const source=this.arenaSource(w);

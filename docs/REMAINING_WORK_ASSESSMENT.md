@@ -31,3 +31,5 @@ The 5 GB local footprint was mainly ignored research tools and repeated verifica
 4. Verify and checkpoint the final playable artifacts: relevant regression tests, standalone/source packaging, documentation, Git release checkpoint and authorized private push, then remove recognized obsolete verification copies.
 
 The broad mechanics audits are near diminishing returns. Exact original wall-clock pacing, audio mixing and input latency require a working original Windows reference; absent retail content and multiplayer are outside the supplied trial. Those limits should be recorded, not filled with invented behavior or used to keep the current goal open indefinitely. A new meaningful, defensible defect remains grounds for a fix.
+
+The bounded secondary-effects pass recovered the sonic scream's original line mesh/cache/movement in v0.70.0, replacing another visible placeholder without retuning attack force. Milk attachment particles and other auxiliary bindings still need their concrete assessment before the final coverage audit. This is a smaller queue, not evidence that the persistent goal is complete.

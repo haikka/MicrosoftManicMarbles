@@ -1,0 +1,15 @@
+#!/usr/bin/env python3
+"""Actual Canvas sonic-wave raster comparison against original instruction output."""
+from pathlib import Path
+import ast,re
+root=Path(__file__).resolve().parents[1];app=root/'outputs/browser';line=next(l for l in (root/'scripts/package_browser.py').read_text().splitlines() if l.startswith('for name in ['));names=ast.literal_eval(line.split('in ',1)[1][:-1]);js='const tables='+(app/'assets/tables.json').read_text()+';\n'
+for name in names:
+ if name in ['app.mjs','ui.mjs','audio.mjs']:continue
+ s=(app/name).read_text();s=re.sub(r'^import .*?;\n','',s,flags=re.M);s=re.sub(r'\bexport (?=(const|class|function)\b)','',s);js+=s.replace('export default ','const lookups=')+'\n'
+js+='const fixture='+(root/'tests/fixtures/native-scream-visuals.json').read_text()+';\n'
+html='''<!doctype html><meta charset="utf-8"><title>Recovered sonic scream</title><style>body{font:16px system-ui;background:#111;color:#ddd;margin:24px}button{padding:12px}canvas{width:640px;height:480px;image-rendering:pixelated}</style><h1>Recovered sonic scream wave</h1><p>Original eight-vertex line mesh, cached projection, movement and changing palette index. Attack force and cooldown are unchanged.</p><button id="verify">Verify original wave pixels</button><p id="result">Waiting.</p><canvas id="preview" width="320" height="240"></canvas><script type="module">'''+js+'''
+const unzip=async text=>new Uint8Array(await new Response(new Blob([Uint8Array.from(atob(text),c=>c.charCodeAt(0))]).stream().pipeThrough(new DecompressionStream('deflate'))).arrayBuffer());
+document.querySelector('#verify').onclick=async()=>{try{let count=0;const canvas=document.querySelector('#preview'),context=canvas.getContext('2d',{alpha:false}),renderer=new Renderer(canvas,{});for(const arena of [1,5,8]){const palette=SHADE_PALETTES[arena].palette;for(const c of fixture.cases)for(const row of c.rows){if(!row.raster)continue;const pixels=context.createImageData(320,240);for(let i=0;i<76800;i++){const d=((239-Math.floor(i/320))*320+i%320)*4;pixels.data.set(palette[(i*37+29)%255],d);pixels.data[d+3]=255;}context.putImageData(pixels,0,0);renderer.scream(row.expected,{arena});const actual=context.getImageData(0,0,320,240).data,raw=await unzip(row.raster.outputZlibBase64);for(let i=0;i<76800;i++){const d=((239-Math.floor(i/320))*320+i%320)*4;if(palette[raw[i]].some((v,k)=>v!==actual[d+k]))throw Error(`arena${arena}, angle${c.angle}, scale${row.expected.scale}, pixel${i}`);}count++;}}
+context.fillStyle='#000';context.fillRect(0,0,320,240);const c=fixture.cases[2];for(const i of [0,4,8,12])renderer.scream(c.rows[i].expected,{arena:1});document.querySelector('#result').textContent=`PASS: ${count} actual Canvas wave rasters match original pixels across all three arena palettes. Four successive native wave snapshots shown together for inspection; gameplay draws each at its own update.`;
+}catch(e){document.querySelector('#result').textContent=`FAILED: ${e.message}`;console.error(e);}};
+</script>''';(root/'outputs/SCREAM_VISUAL_CHECK.html').write_text(html);print('Built outputs/SCREAM_VISUAL_CHECK.html')

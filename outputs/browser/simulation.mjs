@@ -1,3 +1,4 @@
+import {nativeScreamVisualBirth,nativeScreamVisualStep} from './scream-visuals.mjs';
 import {nativeNukeVisualStart,nativeNukeVisualStep} from './nuke-visuals.mjs';
 import {nativePlanarProjectileVisual,nativeProjectilePriority} from './planar-projectiles.mjs';
 import {nativeShadowVertices,nativeShadowQuad} from './player-shadows.mjs';
@@ -335,7 +336,7 @@ export class World {
   const result=nativeScreamPulse(p.slot,effectiveMask,actors,p.aimHandle??p.screamFlags??0,this.tick);p.screamFlags=result.flags;p.aimHandle=result.flags&3;
   for(const [slot,force] of result.pending.entries())[this.players[slot].pending.x,this.players[slot].pending.y,this.players[slot].pending.z]=force;
   if(result.target>=0){const target=this.players[result.target];p.aimTarget=result.target;p.aim=turnToRadians(nativeHeading(target.x-p.x,target.y-p.y));if(!(actors[result.target].blocksScream&&actors[result.target].activeDefense))target.lastImpact={tick:this.tick,kind:'scream',source:p.slot};}
-  if((this.tick&3)===0){this.passiveEffects.push({objectId:this.nextObjectId++,type:'screamWave',value:0x51e,readyTick:this.tick+(this.spawnDeferred?1:0)});this.effects.push({type:'scream',x:p.x,y:p.y,angle:p.aim,life:16});}
+  if((this.tick&3)===0){this.passiveEffects.push({objectId:this.nextObjectId++,type:'screamWave',value:0x51e,readyTick:this.tick+(this.spawnDeferred?1:0),visual:nativeScreamVisualBirth([p.x,p.y,p.z],result.waves[0],this.frameRandom,this.camera.matrix)});}
  }
 
  queueImpulse(p,x,y){p.pending.x=x;p.pending.y=y;}
@@ -397,7 +398,7 @@ export class World {
   for(const object of nativeEffectOrder([...this.projectiles,...this.captures,...this.passiveEffects,...controllers])){
    if(object.readyTick>this.tick)continue;
    if(object.controller){if(!(object.controller.secondReadyTick>this.tick))this.secondChance(object.controller);}
-   else if(object.type){if(object.removePending){this.passiveEffects=this.passiveEffects.filter(e=>e!==object);continue;}Object.assign(object,nativePassiveEffect(object.type,object.value,object.target===undefined||this.players[object.target]?.alive));}
+   else if(object.type){if(object.removePending){this.passiveEffects=this.passiveEffects.filter(e=>e!==object);continue;}if(object.type==='screamWave'&&object.visual)object.visual=nativeScreamVisualStep(object.visual,this.camera.matrix,this.floor(object.visual.position[0],object.visual.position[1]));Object.assign(object,nativePassiveEffect(object.type,object.value,object.target===undefined||this.players[object.target]?.alive));}
    else if(object.kind)this.updateProjectiles([object]);else this.updateCaptures([object]);
   }
  }
