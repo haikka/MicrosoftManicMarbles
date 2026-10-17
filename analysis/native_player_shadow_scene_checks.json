@@ -1,0 +1,254 @@
+{
+  "scope": "Six finite complete original scene comparisons after shadow/draw-priority integration. Does not establish arbitrary-program equivalence.",
+  "updates": 4701,
+  "checks": 228822,
+  "reports": [
+    {
+      "scope": "Finite original-execution trace comparison; does not establish arbitrary-game equivalence.",
+      "executableSha256": "e737e7ab7b004b58de60f226edd562d47c71157c7850cf88d943f3903ae89f46",
+      "traceSha256": "bb390909aec2b2c54092e234a128a796f43dc644251535f838448e3eb5195b34",
+      "configuration": {
+        "ticks": 900,
+        "seed": 1996,
+        "input": "mixed",
+        "roundCount": 1,
+        "stopAtWinner": true,
+        "drawList": true,
+        "renderTicks": [
+          1,
+          20,
+          56,
+          90,
+          150,
+          200,
+          250,
+          300,
+          400,
+          500,
+          600,
+          700,
+          800,
+          888,
+          889,
+          890,
+          900
+        ],
+        "arenaRasterOnly": true
+      },
+      "keyboardAssistance": false,
+      "warpedSamples": 0,
+      "checks": 40753,
+      "updates": 900,
+      "scenes": [
+        {
+          "arena": 1,
+          "character": 5,
+          "updates": 900,
+          "roundCount": 1,
+          "initialSeed": 1996
+        }
+      ]
+    },
+    {
+      "scope": "Finite original-execution trace comparison; does not establish arbitrary-game equivalence.",
+      "executableSha256": "e737e7ab7b004b58de60f226edd562d47c71157c7850cf88d943f3903ae89f46",
+      "traceSha256": "7e5d7899d88d6fc1240665d32ef29808dcdc1de73b342b4d0a92595e7139ce70",
+      "configuration": {
+        "ticks": 900,
+        "seed": 42,
+        "input": "mixed",
+        "roundCount": 1,
+        "stopAtWinner": true,
+        "drawList": true,
+        "renderTicks": [
+          1,
+          20,
+          56,
+          90,
+          150,
+          200,
+          250,
+          300,
+          400,
+          443,
+          444,
+          445,
+          446,
+          447,
+          448,
+          449,
+          450,
+          451,
+          452,
+          453,
+          500,
+          600,
+          700,
+          800,
+          888,
+          889,
+          890,
+          900
+        ],
+        "arenaRasterOnly": true
+      },
+      "keyboardAssistance": false,
+      "warpedSamples": 0,
+      "checks": 48589,
+      "updates": 900,
+      "scenes": [
+        {
+          "arena": 1,
+          "character": 2,
+          "updates": 900,
+          "roundCount": 1,
+          "initialSeed": 42
+        }
+      ]
+    },
+    {
+      "scope": "Finite original-execution trace comparison; does not establish arbitrary-game equivalence.",
+      "executableSha256": "e737e7ab7b004b58de60f226edd562d47c71157c7850cf88d943f3903ae89f46",
+      "traceSha256": "2e10e0b55f342eb50fea93b590f23a78da6c48e026585f36b31ab9f99455ba3c",
+      "configuration": {
+        "ticks": 900,
+        "seed": 1996,
+        "input": "mixed",
+        "roundCount": 1,
+        "stopAtWinner": false,
+        "drawList": true,
+        "renderTicks": [
+          1,
+          57,
+          90,
+          180,
+          240,
+          300,
+          360,
+          420,
+          480,
+          540,
+          600,
+          660,
+          720,
+          780,
+          840,
+          899,
+          900
+        ],
+        "arenaRasterOnly": true
+      },
+      "keyboardAssistance": false,
+      "warpedSamples": 90,
+      "checks": 42697,
+      "updates": 900,
+      "scenes": [
+        {
+          "arena": 8,
+          "character": 5,
+          "updates": 900,
+          "roundCount": 1,
+          "initialSeed": 1996
+        }
+      ]
+    },
+    {
+      "scope": "Finite original-execution trace comparison; does not establish arbitrary-game equivalence.",
+      "executableSha256": "e737e7ab7b004b58de60f226edd562d47c71157c7850cf88d943f3903ae89f46",
+      "traceSha256": "482f5a8f0c5cb9695558c4758c31802787754cdeb23636d43a748ad3f6d36640",
+      "configuration": {
+        "ticks": 900,
+        "seed": 42,
+        "input": "mixed",
+        "roundCount": 1,
+        "stopAtWinner": false,
+        "drawList": true,
+        "renderTicks": [
+          1,
+          57,
+          90,
+          180,
+          240,
+          300,
+          360,
+          420,
+          480,
+          540,
+          600,
+          660,
+          720,
+          780,
+          840,
+          899,
+          900
+        ],
+        "arenaRasterOnly": true
+      },
+      "keyboardAssistance": false,
+      "warpedSamples": 0,
+      "checks": 45121,
+      "updates": 900,
+      "scenes": [
+        {
+          "arena": 8,
+          "character": 2,
+          "updates": 900,
+          "roundCount": 1,
+          "initialSeed": 42
+        }
+      ]
+    },
+    {
+      "scope": "Finite original-execution trace comparison; does not establish arbitrary-game equivalence.",
+      "executableSha256": "e737e7ab7b004b58de60f226edd562d47c71157c7850cf88d943f3903ae89f46",
+      "traceSha256": "cbd12fbdb06c56c5b7b23828cd29b0e5559b42583c301c4a1464611f93cbdd5f",
+      "configuration": {
+        "ticks": 900,
+        "seed": 1996,
+        "input": "mixed",
+        "roundCount": 1,
+        "stopAtWinner": true,
+        "drawList": true
+      },
+      "keyboardAssistance": false,
+      "warpedSamples": 0,
+      "checks": 26685,
+      "updates": 547,
+      "scenes": [
+        {
+          "arena": 5,
+          "character": 5,
+          "updates": 547,
+          "roundCount": 1,
+          "initialSeed": 1996
+        }
+      ]
+    },
+    {
+      "scope": "Finite original-execution trace comparison; does not establish arbitrary-game equivalence.",
+      "executableSha256": "e737e7ab7b004b58de60f226edd562d47c71157c7850cf88d943f3903ae89f46",
+      "traceSha256": "87be88919261c0972b0f8cffe047dd10a9be72e17f69183154b8afd39396e6b8",
+      "configuration": {
+        "ticks": 900,
+        "seed": 42,
+        "input": "mixed",
+        "roundCount": 0,
+        "stopAtWinner": true,
+        "drawList": true
+      },
+      "keyboardAssistance": false,
+      "warpedSamples": 0,
+      "checks": 24977,
+      "updates": 554,
+      "scenes": [
+        {
+          "arena": 5,
+          "character": 5,
+          "updates": 554,
+          "roundCount": 0,
+          "initialSeed": 42
+        }
+      ]
+    }
+  ]
+}

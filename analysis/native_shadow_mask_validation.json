@@ -1,0 +1,173 @@
+{
+  "scope": "Verify packaged PNG alpha against actual converted first-frame shadow sources.",
+  "cases": [
+    {
+      "bank": "tests/fixtures/native-scene-render-bitmaps.json",
+      "arena": 1,
+      "species": 0,
+      "pngSha256": "069685ba8ed86c27362b604b13ea473b928ec243e2e416370abdc7132d4ae079",
+      "first56RowsMaskSha256": "e175de0b00928125d9bc73913933bcf99f0fdac0bc6a958145a8cd9e05ed66aa"
+    },
+    {
+      "bank": "tests/fixtures/native-scene-render-bitmaps.json",
+      "arena": 1,
+      "species": 2,
+      "pngSha256": "4d784d5c6927a98719f2f60cd78740ae94af72e9a32485c048d0bea790ac736d",
+      "first56RowsMaskSha256": "510e9ef9dad3206b7b9f2134eba5e00e711fa9383ce6b95e66df2825f7438cdd"
+    },
+    {
+      "bank": "tests/fixtures/native-scene-render-bitmaps.json",
+      "arena": 1,
+      "species": 5,
+      "pngSha256": "40cf7982b92a595845a755fba8352e79dfe8dc1075727b5df0753002ad0a0235",
+      "first56RowsMaskSha256": "efc0e02fe021f6f15d7b241eb3fdf62a307892ab1a19b5173f10a5bb412c269a"
+    },
+    {
+      "bank": "tests/fixtures/native-scene-render-bitmaps.json",
+      "arena": 1,
+      "species": 8,
+      "pngSha256": "203860362c5bbd43fd72a462e75ba2c2fb348fe610329f5d0f98acda83642519",
+      "first56RowsMaskSha256": "a53a6cb3b6008cd977e7a68db827ad16863ea8c08cca854c1f2b0f4cf8d1e82c"
+    },
+    {
+      "bank": "tests/fixtures/native-scene-render-bitmaps.json",
+      "arena": 5,
+      "species": 0,
+      "pngSha256": "069685ba8ed86c27362b604b13ea473b928ec243e2e416370abdc7132d4ae079",
+      "first56RowsMaskSha256": "e175de0b00928125d9bc73913933bcf99f0fdac0bc6a958145a8cd9e05ed66aa"
+    },
+    {
+      "bank": "tests/fixtures/native-scene-render-bitmaps.json",
+      "arena": 5,
+      "species": 2,
+      "pngSha256": "4d784d5c6927a98719f2f60cd78740ae94af72e9a32485c048d0bea790ac736d",
+      "first56RowsMaskSha256": "510e9ef9dad3206b7b9f2134eba5e00e711fa9383ce6b95e66df2825f7438cdd"
+    },
+    {
+      "bank": "tests/fixtures/native-scene-render-bitmaps.json",
+      "arena": 5,
+      "species": 5,
+      "pngSha256": "40cf7982b92a595845a755fba8352e79dfe8dc1075727b5df0753002ad0a0235",
+      "first56RowsMaskSha256": "efc0e02fe021f6f15d7b241eb3fdf62a307892ab1a19b5173f10a5bb412c269a"
+    },
+    {
+      "bank": "tests/fixtures/native-scene-render-bitmaps.json",
+      "arena": 5,
+      "species": 8,
+      "pngSha256": "203860362c5bbd43fd72a462e75ba2c2fb348fe610329f5d0f98acda83642519",
+      "first56RowsMaskSha256": "a53a6cb3b6008cd977e7a68db827ad16863ea8c08cca854c1f2b0f4cf8d1e82c"
+    },
+    {
+      "bank": "tests/fixtures/native-scene-render-bitmaps.json",
+      "arena": 8,
+      "species": 0,
+      "pngSha256": "069685ba8ed86c27362b604b13ea473b928ec243e2e416370abdc7132d4ae079",
+      "first56RowsMaskSha256": "e175de0b00928125d9bc73913933bcf99f0fdac0bc6a958145a8cd9e05ed66aa"
+    },
+    {
+      "bank": "tests/fixtures/native-scene-render-bitmaps.json",
+      "arena": 8,
+      "species": 2,
+      "pngSha256": "4d784d5c6927a98719f2f60cd78740ae94af72e9a32485c048d0bea790ac736d",
+      "first56RowsMaskSha256": "510e9ef9dad3206b7b9f2134eba5e00e711fa9383ce6b95e66df2825f7438cdd"
+    },
+    {
+      "bank": "tests/fixtures/native-scene-render-bitmaps.json",
+      "arena": 8,
+      "species": 5,
+      "pngSha256": "40cf7982b92a595845a755fba8352e79dfe8dc1075727b5df0753002ad0a0235",
+      "first56RowsMaskSha256": "efc0e02fe021f6f15d7b241eb3fdf62a307892ab1a19b5173f10a5bb412c269a"
+    },
+    {
+      "bank": "tests/fixtures/native-scene-render-bitmaps.json",
+      "arena": 8,
+      "species": 8,
+      "pngSha256": "203860362c5bbd43fd72a462e75ba2c2fb348fe610329f5d0f98acda83642519",
+      "first56RowsMaskSha256": "a53a6cb3b6008cd977e7a68db827ad16863ea8c08cca854c1f2b0f4cf8d1e82c"
+    },
+    {
+      "bank": "work/native-bitmapbank2.json",
+      "arena": 1,
+      "species": 0,
+      "pngSha256": "069685ba8ed86c27362b604b13ea473b928ec243e2e416370abdc7132d4ae079",
+      "first56RowsMaskSha256": "e175de0b00928125d9bc73913933bcf99f0fdac0bc6a958145a8cd9e05ed66aa"
+    },
+    {
+      "bank": "work/native-bitmapbank2.json",
+      "arena": 1,
+      "species": 2,
+      "pngSha256": "4d784d5c6927a98719f2f60cd78740ae94af72e9a32485c048d0bea790ac736d",
+      "first56RowsMaskSha256": "510e9ef9dad3206b7b9f2134eba5e00e711fa9383ce6b95e66df2825f7438cdd"
+    },
+    {
+      "bank": "work/native-bitmapbank2.json",
+      "arena": 1,
+      "species": 5,
+      "pngSha256": "40cf7982b92a595845a755fba8352e79dfe8dc1075727b5df0753002ad0a0235",
+      "first56RowsMaskSha256": "efc0e02fe021f6f15d7b241eb3fdf62a307892ab1a19b5173f10a5bb412c269a"
+    },
+    {
+      "bank": "work/native-bitmapbank2.json",
+      "arena": 1,
+      "species": 8,
+      "pngSha256": "203860362c5bbd43fd72a462e75ba2c2fb348fe610329f5d0f98acda83642519",
+      "first56RowsMaskSha256": "a53a6cb3b6008cd977e7a68db827ad16863ea8c08cca854c1f2b0f4cf8d1e82c"
+    },
+    {
+      "bank": "work/native-bitmapbank2.json",
+      "arena": 5,
+      "species": 0,
+      "pngSha256": "069685ba8ed86c27362b604b13ea473b928ec243e2e416370abdc7132d4ae079",
+      "first56RowsMaskSha256": "e175de0b00928125d9bc73913933bcf99f0fdac0bc6a958145a8cd9e05ed66aa"
+    },
+    {
+      "bank": "work/native-bitmapbank2.json",
+      "arena": 5,
+      "species": 2,
+      "pngSha256": "4d784d5c6927a98719f2f60cd78740ae94af72e9a32485c048d0bea790ac736d",
+      "first56RowsMaskSha256": "510e9ef9dad3206b7b9f2134eba5e00e711fa9383ce6b95e66df2825f7438cdd"
+    },
+    {
+      "bank": "work/native-bitmapbank2.json",
+      "arena": 5,
+      "species": 5,
+      "pngSha256": "40cf7982b92a595845a755fba8352e79dfe8dc1075727b5df0753002ad0a0235",
+      "first56RowsMaskSha256": "efc0e02fe021f6f15d7b241eb3fdf62a307892ab1a19b5173f10a5bb412c269a"
+    },
+    {
+      "bank": "work/native-bitmapbank2.json",
+      "arena": 5,
+      "species": 8,
+      "pngSha256": "203860362c5bbd43fd72a462e75ba2c2fb348fe610329f5d0f98acda83642519",
+      "first56RowsMaskSha256": "a53a6cb3b6008cd977e7a68db827ad16863ea8c08cca854c1f2b0f4cf8d1e82c"
+    },
+    {
+      "bank": "work/native-bitmapbank2.json",
+      "arena": 8,
+      "species": 0,
+      "pngSha256": "069685ba8ed86c27362b604b13ea473b928ec243e2e416370abdc7132d4ae079",
+      "first56RowsMaskSha256": "e175de0b00928125d9bc73913933bcf99f0fdac0bc6a958145a8cd9e05ed66aa"
+    },
+    {
+      "bank": "work/native-bitmapbank2.json",
+      "arena": 8,
+      "species": 2,
+      "pngSha256": "4d784d5c6927a98719f2f60cd78740ae94af72e9a32485c048d0bea790ac736d",
+      "first56RowsMaskSha256": "510e9ef9dad3206b7b9f2134eba5e00e711fa9383ce6b95e66df2825f7438cdd"
+    },
+    {
+      "bank": "work/native-bitmapbank2.json",
+      "arena": 8,
+      "species": 5,
+      "pngSha256": "40cf7982b92a595845a755fba8352e79dfe8dc1075727b5df0753002ad0a0235",
+      "first56RowsMaskSha256": "efc0e02fe021f6f15d7b241eb3fdf62a307892ab1a19b5173f10a5bb412c269a"
+    },
+    {
+      "bank": "work/native-bitmapbank2.json",
+      "arena": 8,
+      "species": 8,
+      "pngSha256": "203860362c5bbd43fd72a462e75ba2c2fb348fe610329f5d0f98acda83642519",
+      "first56RowsMaskSha256": "a53a6cb3b6008cd977e7a68db827ad16863ea8c08cca854c1f2b0f4cf8d1e82c"
+    }
+  ]
+}

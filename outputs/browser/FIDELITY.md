@@ -391,3 +391,14 @@ Glass chips now display the original meshes, inherited parent flash brightness a
 Motion, spawn counts, RNG, strengths and cooldowns are unchanged. Full player/shadow/projectile/auxiliary composition, ending scheduling and runtime pacing remain separate gaps; these scoped comparisons do not establish arbitrary full-game pixel equivalence.
 
 Follow-up v0.65.1: chip history is merged into equal-depth chip slots after the existing mixed-object sort. This avoids a comparator cycle when an afterimage has a creation ID between two chips whose native order differs from creation order. Other objects retain their existing slots; their original global tie history remains unproven.
+
+## Original player shadows and priority history (v0.66.0)
+
+Shadows now use the original prepared mesh, cached projection, frame0 character mask and brightness12 palette remapping. The generic black ellipses are removed. Native primary priority low bits now carry forward between updates, and Trap Door applies the original same-update falling draw key. No movement, cooldown, attack-strength or AI parameter changed.
+
+512 helper cases,128 rasters and15934 observations from4701 original scene updates support the recovery.115 scoped arena/chip/shadow RGBA frames match original saved-node raster replay. Full primary/projectile/auxiliary global composition and winner/nuke scheduling remain partial, and36Hz pacing remains provisional.
+
+
+### Strong glass-flash correction (v0.66.0)
+
+Release testing found a glass palette lookup beyond the previously captured range that could freeze rendering during the default first round. The fixed adjacent reciprocal-table region is now recovered through complete brightness row 96. Expanded native checks cover 1280 callbacks, 484 rasters and a 700-update default scenario with brightness 89; all 56 sampled Bumpers arena frames agree. Uncaptured lookup addresses use bounded palette index zero, an explicit approximation. No collision force, ability strength or cooldown was changed. See docs/PLAYER_SHADOW_FIDELITY.md in the repository.

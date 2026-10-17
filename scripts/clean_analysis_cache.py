@@ -20,9 +20,10 @@ def digest_original():
  return digest.hexdigest()
 candidates=[];kept=[];skipped=[]
 portable=sorted((p for p in work.glob('portable-v*') if p.is_dir() and not p.is_symlink()),key=lambda p:p.stat().st_mtime,reverse=True)
-for i,p in enumerate(portable):
+retained_portable=False
+for p in portable:
  if {q.name for q in p.iterdir()}!={'README.md','marbles-browser','tests'}:skipped.append({'path':str(p.relative_to(root)),'reason':'Unrecognized contents'});continue
- if i==0:kept.append(str(p.relative_to(root)));continue
+ if not retained_portable:kept.append(str(p.relative_to(root)));retained_portable=True;continue
  candidates.append((p,'Obsolete extracted portable test package'))
 snapshots=sorted((p for p in work.glob('standalone-v*.mjs') if re.fullmatch(r'standalone-v[0-9]+[a-z-]*\.mjs',p.name) and p.is_file() and not p.is_symlink()),key=lambda p:p.stat().st_mtime,reverse=True)
 if snapshots:kept.append(str(snapshots[0].relative_to(root)))
@@ -42,5 +43,8 @@ if args.apply:
   if p.is_dir():shutil.rmtree(p)
   else:p.unlink()
  original_after=digest_original();assert original_after==original_before;assert subprocess.check_output(['git','rev-parse','HEAD'],cwd=root).decode().strip()==head_before
- report.update(originalTreeSha256Before=original_before,originalTreeSha256After=original_after,gitHeadUnchanged=head_before,projectBytesAfter=size(root));(root/'analysis/workspace_cleanup.json').write_text(json.dumps(report,indent=2)+'\n')
+ report.update(originalTreeSha256Before=original_before,originalTreeSha256After=original_after,gitHeadUnchanged=head_before,projectBytesAfter=size(root));destination=root/'analysis/workspace_cleanup.json'
+ if destination.exists():
+  previous=json.loads(destination.read_text());history=previous.pop('previousRuns',[]);report['previousRuns']=[*history,previous]
+ destination.write_text(json.dumps(report,indent=2)+'\n')
 print(json.dumps({'applied':args.apply,'candidateCount':len(candidates),'candidateMiB':round(report['candidateBytes']/1024**2,1),'projectMiBBefore':round(report['projectBytesBefore']/1024**2,1),'projectMiBAfter':round(report.get('projectBytesAfter',report['projectBytesBefore'])/1024**2,1),'kept':kept,'skipped':skipped},indent=2))

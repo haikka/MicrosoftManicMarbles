@@ -1,0 +1,807 @@
+{
+  "scope": "Targeted finite browser range audit after the strong-glass render crash. This is not an original-execution proof.",
+  "maximum": 89,
+  "cases": [
+    {
+      "character": 0,
+      "difficulty": "easy",
+      "seed": 1996,
+      "mode": "CPU",
+      "max": 60,
+      "maxTick": 274
+    },
+    {
+      "character": 0,
+      "difficulty": "easy",
+      "seed": 1996,
+      "mode": "scripted",
+      "max": 59,
+      "maxTick": 746
+    },
+    {
+      "character": 0,
+      "difficulty": "easy",
+      "seed": 213,
+      "mode": "CPU",
+      "max": 59,
+      "maxTick": 539
+    },
+    {
+      "character": 0,
+      "difficulty": "easy",
+      "seed": 213,
+      "mode": "scripted",
+      "max": 60,
+      "maxTick": 165
+    },
+    {
+      "character": 0,
+      "difficulty": "easy",
+      "seed": 712,
+      "mode": "CPU",
+      "max": 60,
+      "maxTick": 459
+    },
+    {
+      "character": 0,
+      "difficulty": "easy",
+      "seed": 712,
+      "mode": "scripted",
+      "max": 60,
+      "maxTick": 603
+    },
+    {
+      "character": 0,
+      "difficulty": "easy",
+      "seed": 2973,
+      "mode": "CPU",
+      "max": 60,
+      "maxTick": 381
+    },
+    {
+      "character": 0,
+      "difficulty": "easy",
+      "seed": 2973,
+      "mode": "scripted",
+      "max": 55,
+      "maxTick": 225
+    },
+    {
+      "character": 0,
+      "difficulty": "normal",
+      "seed": 1996,
+      "mode": "CPU",
+      "max": 60,
+      "maxTick": 87
+    },
+    {
+      "character": 0,
+      "difficulty": "normal",
+      "seed": 1996,
+      "mode": "scripted",
+      "max": 60,
+      "maxTick": 885
+    },
+    {
+      "character": 0,
+      "difficulty": "normal",
+      "seed": 213,
+      "mode": "CPU",
+      "max": 60,
+      "maxTick": 234
+    },
+    {
+      "character": 0,
+      "difficulty": "normal",
+      "seed": 213,
+      "mode": "scripted",
+      "max": 75,
+      "maxTick": 225
+    },
+    {
+      "character": 0,
+      "difficulty": "normal",
+      "seed": 712,
+      "mode": "CPU",
+      "max": 67,
+      "maxTick": 1471
+    },
+    {
+      "character": 0,
+      "difficulty": "normal",
+      "seed": 712,
+      "mode": "scripted",
+      "max": 50,
+      "maxTick": 1
+    },
+    {
+      "character": 0,
+      "difficulty": "normal",
+      "seed": 2973,
+      "mode": "CPU",
+      "max": 60,
+      "maxTick": 86
+    },
+    {
+      "character": 0,
+      "difficulty": "normal",
+      "seed": 2973,
+      "mode": "scripted",
+      "max": 60,
+      "maxTick": 86
+    },
+    {
+      "character": 0,
+      "difficulty": "hard",
+      "seed": 1996,
+      "mode": "CPU",
+      "max": 60,
+      "maxTick": 345
+    },
+    {
+      "character": 0,
+      "difficulty": "hard",
+      "seed": 1996,
+      "mode": "scripted",
+      "max": 56,
+      "maxTick": 242
+    },
+    {
+      "character": 0,
+      "difficulty": "hard",
+      "seed": 213,
+      "mode": "CPU",
+      "max": 59,
+      "maxTick": 175
+    },
+    {
+      "character": 0,
+      "difficulty": "hard",
+      "seed": 213,
+      "mode": "scripted",
+      "max": 59,
+      "maxTick": 387
+    },
+    {
+      "character": 0,
+      "difficulty": "hard",
+      "seed": 712,
+      "mode": "CPU",
+      "max": 59,
+      "maxTick": 438
+    },
+    {
+      "character": 0,
+      "difficulty": "hard",
+      "seed": 712,
+      "mode": "scripted",
+      "max": 50,
+      "maxTick": 1
+    },
+    {
+      "character": 0,
+      "difficulty": "hard",
+      "seed": 2973,
+      "mode": "CPU",
+      "max": 60,
+      "maxTick": 173
+    },
+    {
+      "character": 0,
+      "difficulty": "hard",
+      "seed": 2973,
+      "mode": "scripted",
+      "max": 58,
+      "maxTick": 717
+    },
+    {
+      "character": 2,
+      "difficulty": "easy",
+      "seed": 1996,
+      "mode": "CPU",
+      "max": 60,
+      "maxTick": 834
+    },
+    {
+      "character": 2,
+      "difficulty": "easy",
+      "seed": 1996,
+      "mode": "scripted",
+      "max": 60,
+      "maxTick": 390
+    },
+    {
+      "character": 2,
+      "difficulty": "easy",
+      "seed": 213,
+      "mode": "CPU",
+      "max": 60,
+      "maxTick": 542
+    },
+    {
+      "character": 2,
+      "difficulty": "easy",
+      "seed": 213,
+      "mode": "scripted",
+      "max": 55,
+      "maxTick": 240
+    },
+    {
+      "character": 2,
+      "difficulty": "easy",
+      "seed": 712,
+      "mode": "CPU",
+      "max": 60,
+      "maxTick": 367
+    },
+    {
+      "character": 2,
+      "difficulty": "easy",
+      "seed": 712,
+      "mode": "scripted",
+      "max": 65,
+      "maxTick": 216
+    },
+    {
+      "character": 2,
+      "difficulty": "easy",
+      "seed": 2973,
+      "mode": "CPU",
+      "max": 50,
+      "maxTick": 1
+    },
+    {
+      "character": 2,
+      "difficulty": "easy",
+      "seed": 2973,
+      "mode": "scripted",
+      "max": 55,
+      "maxTick": 1910
+    },
+    {
+      "character": 2,
+      "difficulty": "normal",
+      "seed": 1996,
+      "mode": "CPU",
+      "max": 64,
+      "maxTick": 1010
+    },
+    {
+      "character": 2,
+      "difficulty": "normal",
+      "seed": 1996,
+      "mode": "scripted",
+      "max": 59,
+      "maxTick": 346
+    },
+    {
+      "character": 2,
+      "difficulty": "normal",
+      "seed": 213,
+      "mode": "CPU",
+      "max": 68,
+      "maxTick": 2648
+    },
+    {
+      "character": 2,
+      "difficulty": "normal",
+      "seed": 213,
+      "mode": "scripted",
+      "max": 58,
+      "maxTick": 252
+    },
+    {
+      "character": 2,
+      "difficulty": "normal",
+      "seed": 712,
+      "mode": "CPU",
+      "max": 50,
+      "maxTick": 1
+    },
+    {
+      "character": 2,
+      "difficulty": "normal",
+      "seed": 712,
+      "mode": "scripted",
+      "max": 59,
+      "maxTick": 378
+    },
+    {
+      "character": 2,
+      "difficulty": "normal",
+      "seed": 2973,
+      "mode": "CPU",
+      "max": 60,
+      "maxTick": 86
+    },
+    {
+      "character": 2,
+      "difficulty": "normal",
+      "seed": 2973,
+      "mode": "scripted",
+      "max": 60,
+      "maxTick": 86
+    },
+    {
+      "character": 2,
+      "difficulty": "hard",
+      "seed": 1996,
+      "mode": "CPU",
+      "max": 60,
+      "maxTick": 1085
+    },
+    {
+      "character": 2,
+      "difficulty": "hard",
+      "seed": 1996,
+      "mode": "scripted",
+      "max": 60,
+      "maxTick": 1300
+    },
+    {
+      "character": 2,
+      "difficulty": "hard",
+      "seed": 213,
+      "mode": "CPU",
+      "max": 60,
+      "maxTick": 1007
+    },
+    {
+      "character": 2,
+      "difficulty": "hard",
+      "seed": 213,
+      "mode": "scripted",
+      "max": 59,
+      "maxTick": 372
+    },
+    {
+      "character": 2,
+      "difficulty": "hard",
+      "seed": 712,
+      "mode": "CPU",
+      "max": 58,
+      "maxTick": 171
+    },
+    {
+      "character": 2,
+      "difficulty": "hard",
+      "seed": 712,
+      "mode": "scripted",
+      "max": 60,
+      "maxTick": 817
+    },
+    {
+      "character": 2,
+      "difficulty": "hard",
+      "seed": 2973,
+      "mode": "CPU",
+      "max": 60,
+      "maxTick": 342
+    },
+    {
+      "character": 2,
+      "difficulty": "hard",
+      "seed": 2973,
+      "mode": "scripted",
+      "max": 59,
+      "maxTick": 671
+    },
+    {
+      "character": 5,
+      "difficulty": "easy",
+      "seed": 1996,
+      "mode": "CPU",
+      "max": 59,
+      "maxTick": 1578
+    },
+    {
+      "character": 5,
+      "difficulty": "easy",
+      "seed": 1996,
+      "mode": "scripted",
+      "max": 50,
+      "maxTick": 1
+    },
+    {
+      "character": 5,
+      "difficulty": "easy",
+      "seed": 213,
+      "mode": "CPU",
+      "max": 60,
+      "maxTick": 538
+    },
+    {
+      "character": 5,
+      "difficulty": "easy",
+      "seed": 213,
+      "mode": "scripted",
+      "max": 60,
+      "maxTick": 365
+    },
+    {
+      "character": 5,
+      "difficulty": "easy",
+      "seed": 712,
+      "mode": "CPU",
+      "max": 58,
+      "maxTick": 440
+    },
+    {
+      "character": 5,
+      "difficulty": "easy",
+      "seed": 712,
+      "mode": "scripted",
+      "max": 56,
+      "maxTick": 221
+    },
+    {
+      "character": 5,
+      "difficulty": "easy",
+      "seed": 2973,
+      "mode": "CPU",
+      "max": 60,
+      "maxTick": 485
+    },
+    {
+      "character": 5,
+      "difficulty": "easy",
+      "seed": 2973,
+      "mode": "scripted",
+      "max": 50,
+      "maxTick": 1
+    },
+    {
+      "character": 5,
+      "difficulty": "normal",
+      "seed": 1996,
+      "mode": "CPU",
+      "max": 59,
+      "maxTick": 86
+    },
+    {
+      "character": 5,
+      "difficulty": "normal",
+      "seed": 1996,
+      "mode": "scripted",
+      "max": 70,
+      "maxTick": 2100
+    },
+    {
+      "character": 5,
+      "difficulty": "normal",
+      "seed": 213,
+      "mode": "CPU",
+      "max": 68,
+      "maxTick": 499
+    },
+    {
+      "character": 5,
+      "difficulty": "normal",
+      "seed": 213,
+      "mode": "scripted",
+      "max": 67,
+      "maxTick": 711
+    },
+    {
+      "character": 5,
+      "difficulty": "normal",
+      "seed": 712,
+      "mode": "CPU",
+      "max": 56,
+      "maxTick": 178
+    },
+    {
+      "character": 5,
+      "difficulty": "normal",
+      "seed": 712,
+      "mode": "scripted",
+      "max": 64,
+      "maxTick": 1285
+    },
+    {
+      "character": 5,
+      "difficulty": "normal",
+      "seed": 2973,
+      "mode": "CPU",
+      "max": 57,
+      "maxTick": 251
+    },
+    {
+      "character": 5,
+      "difficulty": "normal",
+      "seed": 2973,
+      "mode": "scripted",
+      "max": 59,
+      "maxTick": 1744
+    },
+    {
+      "character": 5,
+      "difficulty": "hard",
+      "seed": 1996,
+      "mode": "CPU",
+      "max": 60,
+      "maxTick": 868
+    },
+    {
+      "character": 5,
+      "difficulty": "hard",
+      "seed": 1996,
+      "mode": "scripted",
+      "max": 50,
+      "maxTick": 1
+    },
+    {
+      "character": 5,
+      "difficulty": "hard",
+      "seed": 213,
+      "mode": "CPU",
+      "max": 60,
+      "maxTick": 1155
+    },
+    {
+      "character": 5,
+      "difficulty": "hard",
+      "seed": 213,
+      "mode": "scripted",
+      "max": 60,
+      "maxTick": 569
+    },
+    {
+      "character": 5,
+      "difficulty": "hard",
+      "seed": 712,
+      "mode": "CPU",
+      "max": 50,
+      "maxTick": 1
+    },
+    {
+      "character": 5,
+      "difficulty": "hard",
+      "seed": 712,
+      "mode": "scripted",
+      "max": 60,
+      "maxTick": 277
+    },
+    {
+      "character": 5,
+      "difficulty": "hard",
+      "seed": 2973,
+      "mode": "CPU",
+      "max": 60,
+      "maxTick": 809
+    },
+    {
+      "character": 5,
+      "difficulty": "hard",
+      "seed": 2973,
+      "mode": "scripted",
+      "max": 60,
+      "maxTick": 428
+    },
+    {
+      "character": 8,
+      "difficulty": "easy",
+      "seed": 1996,
+      "mode": "CPU",
+      "max": 60,
+      "maxTick": 370
+    },
+    {
+      "character": 8,
+      "difficulty": "easy",
+      "seed": 1996,
+      "mode": "scripted",
+      "max": 50,
+      "maxTick": 1
+    },
+    {
+      "character": 8,
+      "difficulty": "easy",
+      "seed": 213,
+      "mode": "CPU",
+      "max": 58,
+      "maxTick": 543
+    },
+    {
+      "character": 8,
+      "difficulty": "easy",
+      "seed": 213,
+      "mode": "scripted",
+      "max": 60,
+      "maxTick": 246
+    },
+    {
+      "character": 8,
+      "difficulty": "easy",
+      "seed": 712,
+      "mode": "CPU",
+      "max": 50,
+      "maxTick": 1
+    },
+    {
+      "character": 8,
+      "difficulty": "easy",
+      "seed": 712,
+      "mode": "scripted",
+      "max": 55,
+      "maxTick": 235
+    },
+    {
+      "character": 8,
+      "difficulty": "easy",
+      "seed": 2973,
+      "mode": "CPU",
+      "max": 59,
+      "maxTick": 460
+    },
+    {
+      "character": 8,
+      "difficulty": "easy",
+      "seed": 2973,
+      "mode": "scripted",
+      "max": 50,
+      "maxTick": 1
+    },
+    {
+      "character": 8,
+      "difficulty": "normal",
+      "seed": 1996,
+      "mode": "CPU",
+      "max": 60,
+      "maxTick": 86
+    },
+    {
+      "character": 8,
+      "difficulty": "normal",
+      "seed": 1996,
+      "mode": "scripted",
+      "max": 60,
+      "maxTick": 780
+    },
+    {
+      "character": 8,
+      "difficulty": "normal",
+      "seed": 213,
+      "mode": "CPU",
+      "max": 74,
+      "maxTick": 192
+    },
+    {
+      "character": 8,
+      "difficulty": "normal",
+      "seed": 213,
+      "mode": "scripted",
+      "max": 60,
+      "maxTick": 1451
+    },
+    {
+      "character": 8,
+      "difficulty": "normal",
+      "seed": 712,
+      "mode": "CPU",
+      "max": 73,
+      "maxTick": 1528
+    },
+    {
+      "character": 8,
+      "difficulty": "normal",
+      "seed": 712,
+      "mode": "scripted",
+      "max": 59,
+      "maxTick": 1475
+    },
+    {
+      "character": 8,
+      "difficulty": "normal",
+      "seed": 2973,
+      "mode": "CPU",
+      "max": 55,
+      "maxTick": 344
+    },
+    {
+      "character": 8,
+      "difficulty": "normal",
+      "seed": 2973,
+      "mode": "scripted",
+      "max": 59,
+      "maxTick": 715
+    },
+    {
+      "character": 8,
+      "difficulty": "hard",
+      "seed": 1996,
+      "mode": "CPU",
+      "max": 60,
+      "maxTick": 1231
+    },
+    {
+      "character": 8,
+      "difficulty": "hard",
+      "seed": 1996,
+      "mode": "scripted",
+      "max": 57,
+      "maxTick": 1522
+    },
+    {
+      "character": 8,
+      "difficulty": "hard",
+      "seed": 213,
+      "mode": "CPU",
+      "max": 56,
+      "maxTick": 688
+    },
+    {
+      "character": 8,
+      "difficulty": "hard",
+      "seed": 213,
+      "mode": "scripted",
+      "max": 60,
+      "maxTick": 259
+    },
+    {
+      "character": 8,
+      "difficulty": "hard",
+      "seed": 712,
+      "mode": "CPU",
+      "max": 60,
+      "maxTick": 2376
+    },
+    {
+      "character": 8,
+      "difficulty": "hard",
+      "seed": 712,
+      "mode": "scripted",
+      "max": 60,
+      "maxTick": 920
+    },
+    {
+      "character": 8,
+      "difficulty": "hard",
+      "seed": 2973,
+      "mode": "CPU",
+      "max": 60,
+      "maxTick": 335
+    },
+    {
+      "character": 8,
+      "difficulty": "hard",
+      "seed": 2973,
+      "mode": "scripted",
+      "max": 58,
+      "maxTick": 372
+    },
+    {
+      "character": 0,
+      "difficulty": "normal",
+      "seed": 2973,
+      "mode": "default-idle",
+      "max": 89,
+      "maxTick": 617
+    },
+    {
+      "character": 2,
+      "difficulty": "normal",
+      "seed": 2973,
+      "mode": "default-idle",
+      "max": 60,
+      "maxTick": 86
+    },
+    {
+      "character": 5,
+      "difficulty": "normal",
+      "seed": 2973,
+      "mode": "default-idle",
+      "max": 60,
+      "maxTick": 853
+    },
+    {
+      "character": 8,
+      "difficulty": "normal",
+      "seed": 2973,
+      "mode": "default-idle",
+      "max": 60,
+      "maxTick": 270
+    }
+  ],
+  "scenarios": 100
+}

@@ -11,7 +11,7 @@ import json,zlib,base64,hashlib
 from native_harness import NativeHarness
 from unicorn import UC_HOOK_CODE
 from unicorn.x86_const import UC_X86_REG_ESP,UC_X86_REG_EIP
-root=Path(__file__).resolve().parents[1];exe=root/'original/Mmarbles/App/marbles.mmb';h=NativeHarness(exe);h.trig();h.raster_tables();h.u.mem_map(0x9000000,0x40000);actor=0x202000;transform=0x204000;raw=0x205000;projected=0x206000;camera=0x20b000;scene=json.loads((root/'tests/fixtures/native-scene-render-frames.json').read_text())['cases'][0];bank=json.loads((root/'tests/fixtures/native-scene-render-bitmaps.json').read_text());source=zlib.decompress(base64.b64decode(bank['bitmaps']['1/playfield01.bmp']['indicesZlibBase64']));h.u.mem_write(0x9000000,source);shade=json.loads((root/'analysis/native_shade_palettes.json').read_text())['cases'][0];h.u.mem_write(0x4c31c0,bytes(shade['table']));tail=bytes(h.u.mem_read(0x4c72c0,11*256));h.w(0x4e0b3c,camera);h.w(camera+40,0x1e00000);h.call(0x420c30)
+root=Path(__file__).resolve().parents[1];exe=root/'original/Mmarbles/App/marbles.mmb';h=NativeHarness(exe);h.trig();h.raster_tables();h.u.mem_map(0x9000000,0x40000);actor=0x202000;transform=0x204000;raw=0x205000;projected=0x206000;camera=0x20b000;scene=json.loads((root/'tests/fixtures/native-scene-render-frames.json').read_text())['cases'][0];bank=json.loads((root/'tests/fixtures/native-scene-render-bitmaps.json').read_text());source=zlib.decompress(base64.b64decode(bank['bitmaps']['1/playfield01.bmp']['indicesZlibBase64']));h.u.mem_write(0x9000000,source);shade=json.loads((root/'analysis/native_shade_palettes.json').read_text())['cases'][0];h.u.mem_write(0x4c31c0,bytes(shade['table']));tail=bytes(h.u.mem_read(0x4c72c0,0x2010));h.w(0x4e0b3c,camera);h.w(camera+40,0x1e00000);h.call(0x420c30)
 for i,value in enumerate(scene['camera']['matrix']):h.w(camera+56+i*4,value)
 voices=[]
 def sound(u,a,size,data):
@@ -19,6 +19,7 @@ def sound(u,a,size,data):
 h.u.hook_add(UC_HOOK_CODE,sound,begin=0x42d560,end=0x42d560)
 background=bytes((i*37+29)%255 for i in range(76800));cases=[]
 profiles=[{}, {0:(19655,14250,6553),10:(19655,14250,6553),24:(0,0,6553),30:(19655,14250,6553)}, {0:(32768,50750,7864),10:(32768,50750,7864),40:(32768,50750,7864)}, {0:(32768,51609,7864),3:(32768,51609,7864),8:(32768,51609,7864)}]
+profiles += [{0:(32768,80227,7864),3:(32768,80227,7864)}, {0:(32768,96255,7864),5:(32768,96255,7864)}]
 for normal in [0,0x400000,0x800000,0xc00000]:
  for profile in profiles:
   h.u.mem_write(actor,b'\0'*256);h.u.mem_write(transform,b'\0'*128);h.w(actor+0x24,transform);h.w(actor+0xc,0x20000000);h.w(actor+0x14,4098);h.w(actor+0xfc,normal);h.w(transform,4);h.w(transform+4,raw);h.w(transform+8,projected);position=[65536,5*65536,0]

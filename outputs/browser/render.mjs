@@ -52,7 +52,7 @@ export class Renderer {
   const arenaNodes=nativeCorners?nativeCornersNodes(w):nativeBumpers?nativeBumpersArenaNodes(w):nativeTrap?nativeTrapArenaNodes(w):[];
   const items=arenaNodes.map(node=>({priority:node.priority,arenaQuad:node}));
   if(nativeBumpers)for(const shard of w.glassShards??[])if(shard.visual){const node=nativeGlassShardNode(shard);items.push({priority:node.priority,objectId:shard.objectId,chipRank:w.glassShardDepth.order.indexOf(shard.objectId),arenaQuad:node});}
-  for(const p of w.players)if(p.alive){items.push({priority:p.drawPriority??nativeSpritePriority(p.y,p.z),draw:()=>this.player(p,w)});}
+  for(const p of w.players)if(p.alive){if(!ending&&p.shadow&&!(p.shadow.flags&0x80000000))items.push({priority:p.shadow.priority,draw:()=>this.shadow(p,w)});items.push({priority:p.drawPriority??nativeSpritePriority(p.y,p.z),draw:()=>this.player(p,w)});}
   if(w.arena===1&&(this.images.nativePlayfield1||this.arenaSources.has(1))){for(const b of w.bumpers)for(const node of nativeBumperNodes(b,this.cameraMatrix))items.push({priority:node.priority,arenaQuad:node});}
   else if(w.arena===1){for(const b of w.bumpers)items.push({priority:nativeSpritePriority(b.y,0),draw:()=>{
    const ring=[[-.5,-1],[.5,-1],[1,-.5],[1,.5],[.5,1],[-.5,1],[-1,.5],[-1,-.5]];
@@ -85,7 +85,7 @@ export class Renderer {
    if(node.callback==='0x41a530'){
     if(!indexed){let cache=this.paletteCaches.get(w.arena);if(!cache){cache=new Map();this.paletteCaches.set(w.arena,cache);}indexed=nativeRgbaIndices(pixels.data,palette,cache);}
     let table=this.glassShadeTables.get(w.arena);if(!table){table=Uint8Array.from([...SHADE_PALETTES[w.arena].table,...GLASS_SHADE_TAIL]);this.glassShadeTables.set(w.arena,table);}
-    nativeQuadPixels(geometry,(destination,index)=>{if(source[index]){const value=table[node.brightness*256+indexed[destination]];indexed[destination]=value;write(destination,value);}});
+    nativeQuadPixels(geometry,(destination,index)=>{if(source[index]){const value=table[node.brightness*256+indexed[destination]]??0;indexed[destination]=value;write(destination,value);}});
    }else nativeQuadPixels(geometry,(destination,index)=>{const value=source[index]??0;if(indexed)indexed[destination]=value;write(destination,value);});
   }
   this.c.putImageData(pixels,0,0);
@@ -95,11 +95,13 @@ export class Renderer {
   let cache=this.paletteCaches.get(w.arena);if(!cache){cache=new Map();this.paletteCaches.set(w.arena,cache);}
   const pixels=this.c.getImageData(0,0,320,240);let changed=false;
   for(const image of images){if(image.brightness===32)continue;const species=image.species??w.players[image.owner]?.id,offset=AFTERIMAGE_FRAME_OFFSETS[species]?.[image.frame];if(offset===null||offset===undefined)continue;
-   let mask=this.masks.get(species);if(!mask){const source=this.images[`mask${species}`];if(!source)continue;const canvas=document.createElement('canvas');canvas.width=source.width;canvas.height=source.height;const context=canvas.getContext('2d');context.drawImage(source,0,0);const rgba=context.getImageData(0,0,source.width,source.height).data;mask=Uint8Array.from({length:source.width*source.height},(_,i)=>rgba[i*4+3]?1:0);this.masks.set(species,mask);}
+   const mask=this.spriteMask(species);if(!mask)continue;
    nativeRgbaMask(pixels.data,mask,{quad:image.quad,...image.visual,stride:512,offset,flags:4},image.brightness,shade,cache);changed=true;
   }
   if(changed)this.c.putImageData(pixels,0,0);
  }
+ spriteMask(species){let mask=this.masks.get(species);if(mask)return mask;const source=this.images[`mask${species}`];if(!source)return null;const canvas=document.createElement('canvas');canvas.width=source.width;canvas.height=source.height;const context=canvas.getContext('2d');context.drawImage(source,0,0);const rgba=context.getImageData(0,0,source.width,source.height).data;mask=Uint8Array.from({length:source.width*source.height},(_,i)=>rgba[i*4+3]?1:0);this.masks.set(species,mask);return mask;}
+ shadow(p,w){const mask=this.spriteMask(p.id),shade=SHADE_PALETTES[w.arena];if(!mask||!shade||p.shadow.flags&0x80000000)return;let cache=this.paletteCaches.get(w.arena);if(!cache){cache=new Map();this.paletteCaches.set(w.arena,cache);}const pixels=this.c.getImageData(0,0,320,240);nativeRgbaMask(pixels.data,mask,{quad:p.shadow.quad,flags:p.shadow.flags,stride:512,offset:0},p.shadow.brightness,shade,cache);this.c.putImageData(pixels,0,0);}
  projectile(shot,w){const creator=w.players[shot.creator??shot.owner];if(!creator)return;const frame=nativeProjectileFrame(shot.kind,shot.age??0);
   if(shot.kind==='bubble'){if(shot.visualQuad)this.primarySprite({id:creator.id},w,frame,shot.visualQuad,true);return;}
   const image=this.images[`char${w.arena}_${creator.id}`];if(!image)return;const fx=(frame%12)*56,fy=Math.floor(frame/12)*56,x=shot.x/Q,y=shot.y/Q,z=shot.z/Q;
@@ -117,8 +119,7 @@ export class Renderer {
   const source=atlases.get(p.id);
   const pixels=this.c.getImageData(0,0,320,240),geometry={quad,...p.visual,stride:512,offset,flags:p.visual?.flags??4};if(warp)nativeRgbaWarp(pixels.data,source,geometry,w.tick);else nativeRgbaSprite(pixels.data,source,geometry);this.c.putImageData(pixels,0,0);
  }
- player(p,w){const c=this.c,floor=w.floor(p.x,p.y)??-1,ground=this.project(p.x/Q,p.y/Q,floor/Q),s=this.project(p.x/Q,p.y/Q,p.z/Q),quad=p.visual?.quad??nativePlayerQuad([p.x,p.y,p.z],p.flatten?.meshDiameter??p.meshDiameter??0xe666,this.cameraMatrix),rect=nativeSpriteDisplayRect(quad,p.visual),size=rect[2],spriteHeight=rect[3];
-  if(!p.falling&&!p.flatten&&!w.winnerPresentation){c.fillStyle='#0007';c.beginPath();c.ellipse(ground.x,ground.y,Math.max(2,size*.44),Math.max(1,size*.18),0,0,Math.PI*2);c.fill();}
+ player(p,w){const c=this.c,s=this.project(p.x/Q,p.y/Q,p.z/Q),quad=p.visual?.quad??nativePlayerQuad([p.x,p.y,p.z],p.flatten?.meshDiameter??p.meshDiameter??0xe666,this.cameraMatrix),rect=nativeSpriteDisplayRect(quad,p.visual),spriteHeight=rect[3];
   const h=spriteHeight;
   const frame=w.winnerPresentation?p.frame:p.displayFrame??(p.id===5&&p.defTime>0?55:p.frame);
   this.primarySprite(p,w,frame,quad);

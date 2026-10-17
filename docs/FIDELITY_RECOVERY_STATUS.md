@@ -2,7 +2,7 @@
 
 Goal: exhaust meaningful evidence-backed improvements recoverable from available files. A Git checkpoint is an intermediate result, not a reason to stop the investigation.
 
-Initial baseline: v0.18.0 / 42a629f. Current working checkpoint: v0.65.1 (all three native live arena meshes and glass debris integrated; remaining effects/composition work below). Original files remain unchanged. Automated x86 helper comparisons are sampled proofs; no complete Windows runtime trace exists yet.
+Initial baseline: v0.18.0 / 42a629f. Current working checkpoint: v0.66.0 (native arenas, glass debris and player shadows integrated; remaining effects/composition work below). Original files remain unchanged. Automated x86 helper comparisons are sampled proofs; no complete Windows runtime trace exists yet.
 
 | Area | Current evidence / integration | Remaining defensible work | Assessment |
 |---|---|---|---|
@@ -10,7 +10,7 @@ Initial baseline: v0.18.0 / 42a629f. Current working checkpoint: v0.65.1 (all th
 | Abilities / controls | Native cooldowns, action order, projectile motion, capture/flatten/enlargement and keyboard adaptation integrated | Remaining presentation bindings and rare lifecycle combinations; exact SideWinder feel cannot be asserted | Mechanics mostly confirmation work now |
 | AI | Normal decisions, live hazards, dead-player polling and RNG compared in complete scenes | Additional rare states only when there is a specific hypothesis; Easy/Hard remain adaptations | Near diminishing returns for baseline Normal |
 | Arenas | Native Bumpers floor/glass/bumper, 4 Corners platforms and Trap Door floor/panels integrated | Whole-scene object ordering; ending-time arena scheduling | Arena geometry now substantially recovered |
-| Rendering / effects | Original quad/binding/palette algorithms with exact controlled references | Shadows, planar projectiles, auxiliary effects and full inter-object draw-list history | Clearest remaining visible gains |
+| Rendering / effects | Original quad/binding/palette algorithms with exact controlled references | Planar projectiles, auxiliary effects and full inter-object draw-list history | Clearest remaining visible gains |
 | Endings | Single-winner primary rise/camera/transformation/hold recovered | Secondary layers/afterimages, continued object scheduling, draw/nuke presentation | Worth a bounded original-code audit |
 | Timing / audio / rules | Original cues/assets and update counts largely available; fixed36Hz provisional | Runtime pacing/mixer behavior, uncommon rule/UI paths; Windows runtime attempt remains unsuccessful | Some gaps likely need new runtime evidence |
 
@@ -196,3 +196,16 @@ Next: player shadows, planar projectiles, full inter-object/auxiliary compositio
 Queue update after v0.65.0: glass debris integration is complete within the documented comparison scope. Continue with shadows and planar projectile presentation, then broader ordering/auxiliary and ending work. The earlier8–16-hour estimate was a planning range for the remaining investigation, not a countdown or completion guarantee.
 
 v0.65.1 follow-up: recovered per-chip tie history is merged after the mixed-object sort to avoid a non-transitive comparator around interleaved afterimages. Other object slots remain the documented approximation until global history recovery. Regression coverage includes the concrete cyclic-order case.
+
+## v0.66.0 original player shadows and retained draw priorities
+
+The browser now uses the native prepared shadow plane, post-movement projection, frame0 masks and brightness12 palette remap.512 original geometry cases,128 raster cases and15934 shadow observations across4701 complete scene updates agree.115 arena/chip/shadow RGBA references match original raster replay; associated primary keys now retain native low depth bits, and Trap Door applies its falling draw priority immediately.228822 complete-scene physics/AI/RNG/camera checks and the216-scenario stability matrix are unchanged. See PLAYER_SHADOW_FIDELITY.md.
+
+WORKSPACE_STORAGE.md records removal of obsolete analysis copies. REMAINING_WORK_ASSESSMENT.md recommends a bounded projectile/ending review and final assessment: mechanics are near diminishing returns, while specific visible presentation defects remain worth fixing. General global tie history, auxiliary/ending layers and runtime pacing remain scoped limitations. The persistent goal remains active.
+
+Current practical recommendation: finish projectile presentation and a bounded known-ending review, then perform the final requirements/gap assessment. See REMAINING_WORK_ASSESSMENT.md for the revised4–8-hour effort range and diminishing-return rationale. Do not keep retuning mechanics or expanding into theoretical pixel differences without a concrete discrepancy.
+
+
+### Strong glass-flash correction (v0.66.0)
+
+Release testing found a glass palette lookup beyond the previously captured range that could freeze rendering during the default first round. The fixed adjacent reciprocal-table region is now recovered through complete brightness row 96. Expanded native checks cover 1280 callbacks, 484 rasters and a 700-update default scenario with brightness 89; all 56 sampled Bumpers arena frames agree. Uncaptured lookup addresses use bounded palette index zero, an explicit approximation. No collision force, ability strength or cooldown was changed. See docs/PLAYER_SHADOW_FIDELITY.md in the repository.

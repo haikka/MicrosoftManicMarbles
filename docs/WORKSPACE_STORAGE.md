@@ -11,7 +11,7 @@ Cleanup reduced the workspace to about2.2GB on disk. It removed58 obsolete extra
 |Ghidra ZIP, with installed working tools retained |543.3MiB|
 |Expanded Wine app, with verified installer retained |802.3MiB|
 
-The latest validated portable extraction and syntax snapshot were retained. Original distribution files, editable source, runtime assets, Git commits/tags, authentication files, the Python environment, native execution traces, Ghidra projects and the working decompiler were not selected for deletion. The complete original-file tree digest and Git HEAD match before/after cleanup; exact candidates and checks are recorded in `analysis/workspace_cleanup.json`.
+The latest validated portable extraction and syntax snapshot were retained. Original distribution files, editable source, runtime assets, Git commits/tags, authentication files, the Python environment, native execution traces, Ghidra projects and the working decompiler were not selected for deletion. The complete original-file tree digest and Git HEAD match before/after cleanup; exact candidates and checks are recorded in `analysis/workspace_cleanup.json`, including earlier runs when subsequent checkpoints are cleaned.
 
 ## What still occupies space
 

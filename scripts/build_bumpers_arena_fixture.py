@@ -3,8 +3,8 @@
 from pathlib import Path
 import json,zlib,base64
 root=Path(__file__).resolve().parents[1];cases=[]
-for character in [5,2]:
- trace=json.loads((root/f'work/native-bumpers-arena{character}.json').read_text());case=trace['arenas'][0];samples=[];rows=[]
+for name in ['native-bumpers-arena5','native-bumpers-arena2','native-default-glass-flash']:
+ trace=json.loads((root/f'work/{name}.json').read_text());case=trace['arenas'][0];character=case['character'];samples=[];rows=[]
  for row in case['rows']:
   rows.append({'tick':row['tick'],'mask':row['humanMask'],'glass':row['glassVisuals']})
   if 'render' not in row:continue
